@@ -1,0 +1,5486 @@
+{
+  "scope": "Exact finite regularized double integration of the full symmetric square density; no expected coefficient supplied",
+  "input_term_counts": {
+    "K2": 416,
+    "mixed": 224,
+    "Sx": 36,
+    "Sy": 36
+  },
+  "q_integral": [
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "3456/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-9408/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-960/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "2304/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "768/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1920/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1728/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "960/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-6720/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-3360/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "960/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "3072/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-5376/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-2688/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1728/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "3072/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-3840/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1920/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1152/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "8832/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "6144/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "3072/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1440/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "4992/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "2496/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "960/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-960/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1728/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "480/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "128/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "3840/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1920/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "384/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-3840/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "7872/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "5376/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "2688/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1152/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "3456/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1728/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "960/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-2304/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "3072/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "4224/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-2688/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "2688/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1344/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "2304/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1920/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "2880/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1920/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "960/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1728/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1920/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "3072/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1920/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-960/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "2304/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "960/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-1344/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-960/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "(576 - 192*x)/(x**2 - x)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "(1344*x - 576)/(x**2 - x)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "(288 - 96*x)/(x**2 - x)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1440/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "960/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-960/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "480/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "128/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x - 1)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "384/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "3072/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1536/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "1152/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-576/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "2304/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "1152/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-768/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-384/(x**2 - 2*x + 1)"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-192/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-576/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "576/x"
+    }
+  ],
+  "q_integral_term_count": 335,
+  "MZV_words": {
+    "00000011": "195840",
+    "00000101": "97920",
+    "0000011": "-46080",
+    "00000111": "-1382400",
+    "00001001": "42624",
+    "0000101": "-22272",
+    "00001011": "-891264",
+    "000011": "26880",
+    "00001101": "-430080",
+    "0000111": "92928",
+    "00001111": "1590144",
+    "00010001": "14976",
+    "0001001": "-8832",
+    "00010011": "-550272",
+    "000101": "13440",
+    "00010101": "-271104",
+    "0001011": "55680",
+    "00010111": "1074432",
+    "00011001": "-134208",
+    "0001101": "25344",
+    "00011011": "638592",
+    "00011101": "281280",
+    "00100001": "3456",
+    "0010001": "-2688",
+    "00100011": "-311232",
+    "001001": "4992",
+    "00100101": "-155136",
+    "0010011": "28800",
+    "00100111": "662400",
+    "00101001": "-74304",
+    "0010101": "13824",
+    "00101011": "401280",
+    "00101101": "180096",
+    "00110001": "-29760",
+    "0011001": "6912",
+    "00110011": "231552",
+    "00110101": "110400",
+    "00111001": "69120",
+    "0100001": "-768",
+    "01000011": "-136704",
+    "010001": "768",
+    "01000101": "-68352",
+    "0100011": "10752",
+    "01000111": "316992",
+    "01001001": "-31680",
+    "0100101": "5376",
+    "01001011": "193152",
+    "01001101": "87552",
+    "01010001": "-12480",
+    "0101001": "2304",
+    "01010011": "111552",
+    "01010101": "53376",
+    "01011001": "33408",
+    "01100001": "-4608",
+    "01100011": "48768",
+    "01100101": "23808",
+    "01101001": "14208",
+    "01110001": "6528"
+  },
+  "MZV_word_count": 58,
+  "weights": [
+    6,
+    7,
+    8
+  ]
+}

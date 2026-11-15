@@ -1,0 +1,47 @@
+{
+  "scope": "Exact local cochain identities. The finite relative-chain contraction and cluster degree proof are in zigzag-moving-green.md.",
+  "check_count": 10,
+  "checks": {
+    "coefficient_primitive": {
+      "passed": true,
+      "residual": "0"
+    },
+    "total_dlog_w": {
+      "passed": true,
+      "residual": "0"
+    },
+    "total_dlog_z": {
+      "passed": true,
+      "residual": "0"
+    },
+    "total_dlog_s": {
+      "passed": true,
+      "residual": "0"
+    },
+    "central_dq": {
+      "passed": true,
+      "residual": "0"
+    },
+    "central_logarithmic_circle": {
+      "passed": true,
+      "residual": "0"
+    },
+    "central_remainder_positive_order": {
+      "passed": true,
+      "residual": "0"
+    },
+    "common_collision_homogeneity": {
+      "passed": true,
+      "residual": "0"
+    },
+    "Dirichlet_inversion": {
+      "passed": true,
+      "residual": "0"
+    },
+    "primitive_inversion_target_factor": {
+      "passed": true,
+      "residual": "0"
+    }
+  },
+  "all_passed": true
+}

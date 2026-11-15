@@ -1,0 +1,422 @@
+{
+  "scope": "Exact completed triangle product construction and new J^2/J^3 graph certificates; no numerical amplitude evaluation",
+  "source_file": "marked-product-source.json",
+  "source_sha256": "bea970beea42ad81fefd984f7287f906d8ebb1b941cb3cef5d384737597824f6",
+  "C63_triangles": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      5,
+      7,
+      8
+    ],
+    [
+      6,
+      7,
+      8
+    ]
+  ],
+  "initial_disjoint_marks": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      5,
+      7,
+      8
+    ]
+  ],
+  "product": [
+    {
+      "power_of_J": 2,
+      "completed_vertex_count": 13,
+      "completed_edge_count": 26,
+      "decompletion_loop_order": 11,
+      "retained_triangle_marks": [
+        [
+          5,
+          7,
+          8
+        ],
+        [
+          10,
+          12,
+          13
+        ]
+      ],
+      "completed_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "construction": {
+        "gluing_triangle": [
+          1,
+          2,
+          3
+        ],
+        "right_vertex_map": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 9,
+          "5": 10,
+          "6": 11,
+          "7": 12,
+          "8": 13
+        },
+        "deleted_port_for_two_sum": 1,
+        "eligible_two_sum_edge": [
+          2,
+          3
+        ],
+        "two_sum_equality": true
+      },
+      "cut_certificate": {
+        "checked_nontrivial_unordered_cuts": 4082,
+        "minimum": 6,
+        "minimum_witness": [
+          1,
+          4
+        ],
+        "histogram": {
+          "6": 42,
+          "8": 189,
+          "10": 502,
+          "12": 1304,
+          "14": 1210,
+          "16": 641,
+          "18": 162,
+          "20": 27,
+          "22": 4,
+          "24": 1
+        }
+      }
+    },
+    {
+      "power_of_J": 3,
+      "completed_vertex_count": 18,
+      "completed_edge_count": 36,
+      "decompletion_loop_order": 16,
+      "retained_triangle_marks": [
+        [
+          10,
+          12,
+          13
+        ],
+        [
+          15,
+          17,
+          18
+        ]
+      ],
+      "completed_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          18
+        ]
+      ],
+      "construction": {
+        "gluing_triangle": [
+          5,
+          7,
+          8
+        ],
+        "right_vertex_map": {
+          "1": 5,
+          "2": 7,
+          "3": 8,
+          "4": 14,
+          "5": 15,
+          "6": 16,
+          "7": 17,
+          "8": 18
+        },
+        "deleted_port_for_two_sum": 5,
+        "eligible_two_sum_edge": [
+          7,
+          8
+        ],
+        "two_sum_equality": true
+      },
+      "cut_certificate": {
+        "checked_nontrivial_unordered_cuts": 131053,
+        "minimum": 6,
+        "minimum_witness": [
+          1,
+          4
+        ],
+        "histogram": {
+          "6": 63,
+          "8": 337,
+          "10": 1221,
+          "12": 4647,
+          "14": 12462,
+          "16": 28338,
+          "18": 35914,
+          "20": 28720,
+          "22": 13867,
+          "24": 4329,
+          "26": 961,
+          "28": 167,
+          "30": 24,
+          "32": 3
+        }
+      }
+    }
+  ],
+  "general_graph_formula": "h(product of factors)=1+sum_i(h_i-1)",
+  "canonical_result": "Completion plus the canonical eligible two-sum gives A_Z[J] contained in V, with arbitrary finite powers of J",
+  "proof_status": "General cut, mark and relative-framing arguments recorded in triangle-product-route.md; awaiting review"
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Finite coefficient algebra and blowup Jacobians for the word contour; no original graph comparison is certified",
+  "check": {
+    "k_divided_difference": true,
+    "full_subtracted_corner": true,
+    "half_jump_coefficient": true,
+    "corner_jacobian": true,
+    "ladder_branch_log_h": true,
+    "ladder_branch_log_k": true,
+    "cutoff_db_coefficient": true,
+    "cutoff_dtau_coefficient": true,
+    "endpoint_normal_factor": true
+  },
+  "check_count": 9,
+  "all_passed": true,
+  "subtracted_top_form_normal_factor": "b^2*tau in the relative logarithmic top-form basis",
+  "endpoint_one_form_normal_factor": "b^2 in the logarithmic one-form basis",
+  "cutoff_difference_normal_factor": "b^2*tau, with angular cutoff a=b*tau",
+  "geometric_argument": "six-loop-contour-corner.md"
+}

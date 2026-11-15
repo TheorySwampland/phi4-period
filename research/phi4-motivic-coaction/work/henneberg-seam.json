@@ -1,0 +1,70 @@
+{
+  "scope": "Universal full Kummer-interval cap; not a graph coaction closure certificate",
+  "pair": {
+    "X": "Gm_a x Gm_b",
+    "D": [
+      "b=1",
+      "a=b"
+    ],
+    "B_rho": [
+      "a=rho",
+      "b=1",
+      "a=b"
+    ]
+  },
+  "loop_map": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ]
+  ],
+  "cap_boundary": [
+    1,
+    1,
+    -1
+  ],
+  "generic_boundary_nerve_H1": 1,
+  "collision_boundary_nerve_H1": 0,
+  "relative_H2": {
+    "original_D": "Q(-2)",
+    "rho_equal_1": "Q(-1)_(swap+) direct_sum Q(-2)_(swap-)",
+    "rho_not_equal_1": "Sym^2 K_rho, rank 3 with weights 0,2,4"
+  },
+  "period_matrix": [
+    [
+      "1",
+      "ell",
+      "ell**2/2"
+    ],
+    [
+      "0",
+      "L",
+      "L*ell"
+    ],
+    [
+      "0",
+      "0",
+      "L**2"
+    ]
+  ],
+  "cap_period": {
+    "ordered_triangle": "L^2/2",
+    "swap_even_seam": "0",
+    "moving_normalized_cap": "L*log(rho)",
+    "graph_pullback_sum": "-L*I_G^m"
+  },
+  "check": {
+    "boundary_loop_relation": true,
+    "original_pair_loop_isomorphism": true,
+    "collision_nerve_loss": true,
+    "swap_eigensplitting": true,
+    "symmetric_square_period_matrix": true,
+    "moving_internal_boundary_cancellation": true
+  }
+}

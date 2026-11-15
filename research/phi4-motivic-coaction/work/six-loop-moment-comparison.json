@@ -1,0 +1,26 @@
+{
+  "scope": "New angular normalization, exact tensor telescoping and radial prefactors; relative boundary proof is separate",
+  "check": {
+    "triangle_inversion_density": true,
+    "triangle_inversion_log_path": true,
+    "fourth_power_tensor_telescope": true,
+    "canonical_angular_coefficient": true,
+    "finite_fourth_moment_normal_factor": true,
+    "infinity_fourth_moment_normal_factor": true,
+    "mixed_zero_normal_factor": true,
+    "mixed_one_normal_factor": true,
+    "mixed_infinity_normal_factor": true,
+    "real_axis_factor": true
+  },
+  "fourth_moment_log_normal_degree": {
+    "zero": 3,
+    "one": 3,
+    "infinity": 3
+  },
+  "mixed_external_comparison_log_normal_degree": {
+    "zero": 3,
+    "one": 1,
+    "infinity": 3
+  },
+  "status": "Weighted base comparison and fourth-moment transport recorded; mixed ladder comparison requires the moving Green diagram"
+}

@@ -1,0 +1,51 @@
+{
+  "scope": "New rational chart identities for zigzag-double-infinity.md; not a categorical proof checker.",
+  "checks": {
+    "inner_cross_ratio_difference": {
+      "passed": true,
+      "residual": "0"
+    },
+    "relative_scale_inversion": {
+      "passed": true,
+      "residual": "0"
+    },
+    "real_endpoint_involution_A": {
+      "passed": true,
+      "residual": "0"
+    },
+    "real_endpoint_involution_N": {
+      "passed": true,
+      "residual": "0"
+    },
+    "outer_fixed_point_cross_ratio": {
+      "passed": true,
+      "residual": "0"
+    },
+    "first_scale_chart": {
+      "passed": true,
+      "residual": "0"
+    },
+    "second_scale_chart": {
+      "passed": true,
+      "residual": "0"
+    },
+    "interior_moving_diagonal": {
+      "passed": true,
+      "residual": "0"
+    },
+    "real_diagonal_denominator": {
+      "passed": true,
+      "residual": "0"
+    },
+    "real_diagonal_numerator": {
+      "passed": true,
+      "residual": "0"
+    },
+    "exceptional_numerator_unit": {
+      "passed": true,
+      "residual": "0"
+    }
+  },
+  "check_count": 11,
+  "all_passed": true
+}

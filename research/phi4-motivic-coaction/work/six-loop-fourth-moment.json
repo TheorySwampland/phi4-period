@@ -1,0 +1,2137 @@
+{
+  "scope": "Finite word-model fourth moment; no original graph-to-word comparison asserted",
+  "input": "one half square integral (-4 b A^3 + 4 pi^2 b^3 A)/(1-xq)^2; pi^2=6 zeta(2)",
+  "input_term_count": 430,
+  "q_integral_term_count": 133,
+  "q_integral": [
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "192/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "192/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "432/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "720/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "480/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-480/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "240/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "64/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "192/(x - 1)"
+    },
+    {
+      "word": [
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "48/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "48/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "144/(x - 1)"
+    },
+    {
+      "word": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "288/(x - 1)"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "432/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "720/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "480/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-480/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "240/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "64/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-192/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "192/x"
+    },
+    {
+      "word": [
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "576/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "48/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "48/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "96/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-96/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "-48/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-288/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [
+        [
+          0,
+          1
+        ]
+      ],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "constant_factors": [],
+      "coefficient": "-144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "144/x"
+    },
+    {
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "constant_factors": [],
+      "coefficient": "288/x"
+    }
+  ],
+  "MZV_words": {
+    "00000011": "17280",
+    "00000101": "8640",
+    "00000111": "-25920",
+    "00001001": "4032",
+    "00001011": "-14976",
+    "00001101": "-6336",
+    "00001111": "4608",
+    "00010001": "1728",
+    "00010011": "-7776",
+    "00010101": "-3456",
+    "00010111": "-864",
+    "00011001": "-2016",
+    "00011011": "-1728",
+    "00100001": "576",
+    "00100011": "-3744",
+    "00100101": "-1728",
+    "00100111": "-2304",
+    "00101001": "-1152",
+    "00101011": "-2016",
+    "00101101": "-384",
+    "00110001": "-1152",
+    "00110011": "192",
+    "00110101": "192",
+    "00111001": "1152",
+    "01000011": "-1728",
+    "01000101": "-864",
+    "01000111": "-864",
+    "01001001": "-576",
+    "01001011": "-864",
+    "01001101": "-192",
+    "01010001": "-576",
+    "01010011": "96",
+    "01010101": "96",
+    "01011001": "576",
+    "01100001": "-576",
+    "01100011": "1440",
+    "01100101": "576",
+    "01101001": "288"
+  },
+  "MZV_word_count": 38,
+  "weights": [
+    8
+  ]
+}

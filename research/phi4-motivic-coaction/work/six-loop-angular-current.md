@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry and current status were reread in full. This is a finite current and endpoint evaluation for one explicitly specified sector of the six-loop word contour. The full signed graph relation remains unproved.
 
+The subsequent [finite square integration](six-loop-square-bulk.md) completes the residual word evaluation and proves the word-model signed relation. The open status here now concerns the canonical graph and global contour realization assembly, not an unevaluated square bulk.
+
 The new coefficient is the angular Kummer logarithm
 
 \[

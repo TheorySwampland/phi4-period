@@ -1,0 +1,26 @@
+{
+  "scope": "Finite explicit word-model relation; graph-frame and global contour transport remain separate",
+  "input": [
+    "six-loop-square-bulk-reduce.json",
+    "six-loop-square-endpoint.json",
+    "six-loop-angular-mzv.json",
+    "six-loop-fourth-moment-reduce.json"
+  ],
+  "N": {
+    "zeta(8)": "2400",
+    "zeta(3)*zeta(5)": "1440"
+  },
+  "M_plus_16L": {
+    "zeta(3)*zeta(5)": "1440"
+  },
+  "M": {
+    "zeta(5,3)": "-6912/5",
+    "zeta(8)": "16704/5",
+    "zeta(3)*zeta(5)": "-2592"
+  },
+  "L": {
+    "zeta(5,3)": "432/5",
+    "zeta(8)": "-1044/5",
+    "zeta(3)*zeta(5)": "252"
+  }
+}

@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: the desired signed relation remains unproved in this exploration. This batch gives exact canonical graph-to-moment reductions, positive rational kernels for both required ladder functions, and a framed Green/contact identity that turns the desired relation into an explicit remaining zero combination. No numerical period injectivity is assumed.
 
+At the latest [pause checkpoint](pause-checkpoint.md), the [word-model signed relation and both moment values](six-loop-square-bulk.md) have finite exact certificates. The [moment comparison](six-loop-moment-comparison.md) and [contour realization record](six-loop-contour-realization.md) state the remaining geometric assembly separately. The canonical signed graph relation is not inferred from the completed word calculation alone.
+
 The target is
 
 \[

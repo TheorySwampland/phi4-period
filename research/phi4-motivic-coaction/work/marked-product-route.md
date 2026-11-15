@@ -4,6 +4,8 @@ Status: new canonical product inclusions using [the proved two-sum lemma](produc
 
 Prepared 2026-11-15 after rereading `ENTRY.md` in full.
 
+The later [completed triangle product](triangle-product-route.md) removes this note's fixed-decompletion two-copy restriction and proves \(\mathcal A_Z[J]\subseteq V\) with arbitrary powers. The matching obstruction below remains a limitation of the earlier construction, not of the expanded family.
+
 ## Result
 
 Let $Z_n=C_{n+2}^{1,2}\setminus\{0\}$ be the standard $n$-loop zigzag decompletion, for $n\geq3$, and let

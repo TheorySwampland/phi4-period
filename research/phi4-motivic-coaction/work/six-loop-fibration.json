@@ -1,0 +1,99 @@
+{
+  "scope": "One moving first letter and arbitrary binary suffix; preserves full x-HPLs and MZV constants; no full graph or outer-endpoint gluing claim",
+  "forms": {
+    "0": "dq/q",
+    "1": "dq/(1-q)",
+    "a": "dq/(q-1/x)"
+  },
+  "rational_residual": {
+    "moving_kernel_derivative": "0",
+    "one_suffix_partial_fraction": "0",
+    "cutoff_coefficient": "0"
+  },
+  "suffixes_checked_through_length_8": 511,
+  "maximum_terms": 256,
+  "examples": {
+    "empty": [
+      {
+        "x_word": [
+          1
+        ],
+        "constant_factors": [],
+        "coefficient": "-1"
+      }
+    ],
+    "0": [
+      {
+        "x_word": [
+          0,
+          1
+        ],
+        "constant_factors": [],
+        "coefficient": "1"
+      }
+    ],
+    "1": [
+      {
+        "x_word": [
+          0,
+          1
+        ],
+        "constant_factors": [],
+        "coefficient": "-1"
+      },
+      {
+        "x_word": [
+          1,
+          1
+        ],
+        "constant_factors": [],
+        "coefficient": "-1"
+      }
+    ],
+    "00": [
+      {
+        "x_word": [
+          0,
+          0,
+          1
+        ],
+        "constant_factors": [],
+        "coefficient": "-1"
+      }
+    ],
+    "01": [
+      {
+        "x_word": [
+          0,
+          0,
+          1
+        ],
+        "constant_factors": [],
+        "coefficient": "1"
+      },
+      {
+        "x_word": [
+          0,
+          1,
+          1
+        ],
+        "constant_factors": [],
+        "coefficient": "1"
+      },
+      {
+        "x_word": [
+          1
+        ],
+        "constant_factors": [
+          [
+            0,
+            1
+          ]
+        ],
+        "coefficient": "-1"
+      }
+    ]
+  },
+  "collision_example": "Reg_{x=1} F_(1)(x) = -zeta(2); setting a=1 before q-regularization instead gives 0",
+  "x0_constant": "0 for every suffix"
+}

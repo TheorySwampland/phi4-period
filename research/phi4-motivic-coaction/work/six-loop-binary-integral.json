@@ -1,0 +1,1374 @@
+{
+  "scope": "Exact regularized binary HPL integration with complete finite endpoint jets; no expected bulk value supplied",
+  "check": {
+    "pole_times_vanishing_log_at_one": true,
+    "pole_times_vanishing_word_at_zero": true,
+    "second_jet_at_one": true,
+    "convergent_double_pole": true,
+    "finite_double_pole_log": true,
+    "simple_pole_prefix": true
+  },
+  "input_term_count": 335,
+  "input_file": "six-loop-square-bulk.json",
+  "input_sha256": "13d6cf0c25dc14a44fb50eff1f9fbf34a3e78675030e97e3be7263abac539019",
+  "endpoint_unreduced_divergence": {
+    "0": [],
+    "1": []
+  },
+  "endpoint_certificate": {
+    "0": {
+      "rational_pole_term_count": 64,
+      "maximum_rational_pole_order": 1,
+      "maximum_required_HPL_jet_order": 0,
+      "nonzero_scalar_word_contribution_count": 0,
+      "cancellation_witness": []
+    },
+    "1": {
+      "rational_pole_term_count": 274,
+      "maximum_rational_pole_order": 2,
+      "maximum_required_HPL_jet_order": 1,
+      "nonzero_scalar_word_contribution_count": 2156,
+      "cancellation_witness": [
+        {
+          "power": -2,
+          "log_power": 0,
+          "positive": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "437760"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "218880"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "1589760"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "101376"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "1063296"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "536832"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "42624"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "682176"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "348864"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "170688"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "16128"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "403008"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "207744"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "107136"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "55104"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "5760"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "187776"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "97536"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "51840"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "29184"
+            },
+            {
+              "word": [
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "15360"
+            }
+          ],
+          "negative": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "437760"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "218880"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "1589760"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "101376"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "1063296"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "536832"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "42624"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "682176"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "348864"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "170688"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "16128"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "403008"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "207744"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "107136"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "55104"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "5760"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "187776"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "97536"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "51840"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "29184"
+            },
+            {
+              "word": [
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "15360"
+            }
+          ],
+          "literal_word_cancellation": true
+        },
+        {
+          "power": -2,
+          "log_power": 1,
+          "positive": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "49920"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "26880"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "15168"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "8640"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "4608"
+            }
+          ],
+          "negative": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "49920"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "26880"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "15168"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "8640"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "4608"
+            }
+          ],
+          "literal_word_cancellation": true
+        },
+        {
+          "power": -2,
+          "log_power": 2,
+          "positive": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "1920"
+            }
+          ],
+          "negative": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "1920"
+            }
+          ],
+          "literal_word_cancellation": true
+        },
+        {
+          "power": -1,
+          "log_power": 0,
+          "positive": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "220800"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "9984"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "110784"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "61440"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "675264"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "50112"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "31296"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "444384"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "220800"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "19488"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "16896"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "269184"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "136800"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "61248"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "5376"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "8832"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "129216"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "66048"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "32544"
+            },
+            {
+              "word": [
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "14208"
+            }
+          ],
+          "negative": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "220800"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "9984"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "110784"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "61440"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "coefficient": "675264"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "50112"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "31296"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "444384"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "220800"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "19488"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "16896"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "269184"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "136800"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "61248"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "5376"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "8832"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "129216"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "66048"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "32544"
+            },
+            {
+              "word": [
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "14208"
+            }
+          ],
+          "literal_word_cancellation": true
+        },
+        {
+          "power": -1,
+          "log_power": 1,
+          "positive": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "5760"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "42240"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "21120"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "11328"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "6336"
+            }
+          ],
+          "negative": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "5760"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "coefficient": "42240"
+            },
+            {
+              "word": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "coefficient": "21120"
+            },
+            {
+              "word": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "11328"
+            },
+            {
+              "word": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "6336"
+            }
+          ],
+          "literal_word_cancellation": true
+        },
+        {
+          "power": -1,
+          "log_power": 2,
+          "positive": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "1728"
+            }
+          ],
+          "negative": [
+            {
+              "word": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "coefficient": "1728"
+            }
+          ],
+          "literal_word_cancellation": true
+        }
+      ]
+    }
+  },
+  "q_integral_sha256": "c5d989989733729fce82729d5ddaa338aa177dddd5adf95b0aa0c5275430c3d5"
+}
