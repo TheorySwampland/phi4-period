@@ -1,0 +1,14 @@
+{
+  "source": "double-transition-resume.json.gz",
+  "new_state_count": 65590,
+  "maximum_depth": 5,
+  "new_state_max_absolute_coefficient_by_depth": {
+    "4": 3,
+    "5": 3
+  },
+  "new_state_central_edge_range": [
+    -7,
+    5
+  ],
+  "no_infinite_order_transport_claim": true
+}

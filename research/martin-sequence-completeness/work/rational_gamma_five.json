@@ -1,0 +1,711 @@
+{
+  "scope": "Common coefficient denominator 5; a,b,c positive; r=a+b+c",
+  "full_form_count": 1328,
+  "complement_pair_count": 664,
+  "integer_pair_count": 12,
+  "noninteger_pair_count": 652,
+  "direction_vertex_count": 1033,
+  "direction_component_count": 388,
+  "direction_incidence_rank": 645,
+  "direction_kernel_dimension": 7,
+  "peeled_edge_count": 636,
+  "core_edge_count": 16,
+  "core_edges": [
+    {
+      "numerator": [
+        1,
+        1,
+        1
+      ],
+      "complement_numerator": [
+        9,
+        9,
+        9
+      ],
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "complement_direction": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "numerator": [
+        1,
+        1,
+        4
+      ],
+      "complement_numerator": [
+        9,
+        9,
+        6
+      ],
+      "direction": [
+        1,
+        1,
+        4
+      ],
+      "complement_direction": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "numerator": [
+        1,
+        4,
+        1
+      ],
+      "complement_numerator": [
+        9,
+        6,
+        9
+      ],
+      "direction": [
+        1,
+        4,
+        1
+      ],
+      "complement_direction": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "numerator": [
+        1,
+        4,
+        4
+      ],
+      "complement_numerator": [
+        9,
+        6,
+        6
+      ],
+      "direction": [
+        1,
+        4,
+        4
+      ],
+      "complement_direction": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "numerator": [
+        2,
+        2,
+        2
+      ],
+      "complement_numerator": [
+        8,
+        8,
+        8
+      ],
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "complement_direction": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "numerator": [
+        2,
+        2,
+        8
+      ],
+      "complement_numerator": [
+        8,
+        8,
+        2
+      ],
+      "direction": [
+        1,
+        1,
+        4
+      ],
+      "complement_direction": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "numerator": [
+        2,
+        8,
+        2
+      ],
+      "complement_numerator": [
+        8,
+        2,
+        8
+      ],
+      "direction": [
+        1,
+        4,
+        1
+      ],
+      "complement_direction": [
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "numerator": [
+        2,
+        8,
+        8
+      ],
+      "complement_numerator": [
+        8,
+        2,
+        2
+      ],
+      "direction": [
+        1,
+        4,
+        4
+      ],
+      "complement_direction": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "numerator": [
+        3,
+        3,
+        3
+      ],
+      "complement_numerator": [
+        7,
+        7,
+        7
+      ],
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "complement_direction": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "numerator": [
+        4,
+        1,
+        1
+      ],
+      "complement_numerator": [
+        6,
+        9,
+        9
+      ],
+      "direction": [
+        4,
+        1,
+        1
+      ],
+      "complement_direction": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "numerator": [
+        4,
+        1,
+        4
+      ],
+      "complement_numerator": [
+        6,
+        9,
+        6
+      ],
+      "direction": [
+        4,
+        1,
+        4
+      ],
+      "complement_direction": [
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "numerator": [
+        4,
+        4,
+        1
+      ],
+      "complement_numerator": [
+        6,
+        6,
+        9
+      ],
+      "direction": [
+        4,
+        4,
+        1
+      ],
+      "complement_direction": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "numerator": [
+        4,
+        4,
+        4
+      ],
+      "complement_numerator": [
+        6,
+        6,
+        6
+      ],
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "complement_direction": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "numerator": [
+        4,
+        4,
+        6
+      ],
+      "complement_numerator": [
+        6,
+        6,
+        4
+      ],
+      "direction": [
+        2,
+        2,
+        3
+      ],
+      "complement_direction": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "numerator": [
+        4,
+        6,
+        4
+      ],
+      "complement_numerator": [
+        6,
+        4,
+        6
+      ],
+      "direction": [
+        2,
+        3,
+        2
+      ],
+      "complement_direction": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "numerator": [
+        4,
+        6,
+        6
+      ],
+      "complement_numerator": [
+        6,
+        4,
+        4
+      ],
+      "direction": [
+        2,
+        3,
+        3
+      ],
+      "complement_direction": [
+        3,
+        2,
+        2
+      ]
+    }
+  ],
+  "integer_pair_numerators": [
+    [
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      10
+    ],
+    [
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      5,
+      5
+    ],
+    [
+      0,
+      5,
+      10
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      10,
+      5
+    ],
+    [
+      0,
+      10,
+      10
+    ],
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      5
+    ],
+    [
+      5,
+      0,
+      10
+    ],
+    [
+      5,
+      5,
+      0
+    ]
+  ],
+  "coordinate_cycle_pole_certificates": [
+    {
+      "coordinate": "a",
+      "hyperplane": "a=-7/6, r=1",
+      "net_pole_order": 1,
+      "terms": [
+        {
+          "numerator": [
+            1,
+            4,
+            4
+          ],
+          "exponent": 1,
+          "argument_at_pole": "3/2"
+        },
+        {
+          "numerator": [
+            2,
+            8,
+            8
+          ],
+          "exponent": -1,
+          "argument_at_pole": "3"
+        },
+        {
+          "numerator": [
+            4,
+            1,
+            1
+          ],
+          "exponent": -1,
+          "argument_at_pole": "-1/2"
+        },
+        {
+          "numerator": [
+            4,
+            6,
+            6
+          ],
+          "exponent": -1,
+          "argument_at_pole": "5/3"
+        },
+        {
+          "numerator": [
+            6,
+            4,
+            4
+          ],
+          "exponent": 1,
+          "argument_at_pole": "1/3"
+        },
+        {
+          "numerator": [
+            6,
+            9,
+            9
+          ],
+          "exponent": 1,
+          "argument_at_pole": "5/2"
+        },
+        {
+          "numerator": [
+            8,
+            2,
+            2
+          ],
+          "exponent": 1,
+          "argument_at_pole": "-1"
+        },
+        {
+          "numerator": [
+            9,
+            6,
+            6
+          ],
+          "exponent": -1,
+          "argument_at_pole": "1/2"
+        }
+      ],
+      "charge_coefficients": [
+        "2/5",
+        "-2/5",
+        "-2/5"
+      ]
+    },
+    {
+      "coordinate": "b",
+      "hyperplane": "b=-7/6, r=1",
+      "net_pole_order": 1,
+      "terms": [
+        {
+          "numerator": [
+            1,
+            4,
+            1
+          ],
+          "exponent": -1,
+          "argument_at_pole": "-1/2"
+        },
+        {
+          "numerator": [
+            2,
+            8,
+            2
+          ],
+          "exponent": 1,
+          "argument_at_pole": "-1"
+        },
+        {
+          "numerator": [
+            4,
+            1,
+            4
+          ],
+          "exponent": 1,
+          "argument_at_pole": "3/2"
+        },
+        {
+          "numerator": [
+            4,
+            6,
+            4
+          ],
+          "exponent": 1,
+          "argument_at_pole": "1/3"
+        },
+        {
+          "numerator": [
+            6,
+            4,
+            6
+          ],
+          "exponent": -1,
+          "argument_at_pole": "5/3"
+        },
+        {
+          "numerator": [
+            6,
+            9,
+            6
+          ],
+          "exponent": -1,
+          "argument_at_pole": "1/2"
+        },
+        {
+          "numerator": [
+            8,
+            2,
+            8
+          ],
+          "exponent": -1,
+          "argument_at_pole": "3"
+        },
+        {
+          "numerator": [
+            9,
+            6,
+            9
+          ],
+          "exponent": 1,
+          "argument_at_pole": "5/2"
+        }
+      ],
+      "charge_coefficients": [
+        "-2/5",
+        "2/5",
+        "-2/5"
+      ]
+    },
+    {
+      "coordinate": "c",
+      "hyperplane": "c=-7/6, r=1",
+      "net_pole_order": 1,
+      "terms": [
+        {
+          "numerator": [
+            1,
+            1,
+            4
+          ],
+          "exponent": -1,
+          "argument_at_pole": "-1/2"
+        },
+        {
+          "numerator": [
+            2,
+            2,
+            8
+          ],
+          "exponent": 1,
+          "argument_at_pole": "-1"
+        },
+        {
+          "numerator": [
+            4,
+            4,
+            1
+          ],
+          "exponent": 1,
+          "argument_at_pole": "3/2"
+        },
+        {
+          "numerator": [
+            4,
+            4,
+            6
+          ],
+          "exponent": 1,
+          "argument_at_pole": "1/3"
+        },
+        {
+          "numerator": [
+            6,
+            6,
+            4
+          ],
+          "exponent": -1,
+          "argument_at_pole": "5/3"
+        },
+        {
+          "numerator": [
+            6,
+            6,
+            9
+          ],
+          "exponent": -1,
+          "argument_at_pole": "1/2"
+        },
+        {
+          "numerator": [
+            8,
+            8,
+            2
+          ],
+          "exponent": -1,
+          "argument_at_pole": "3"
+        },
+        {
+          "numerator": [
+            9,
+            9,
+            6
+          ],
+          "exponent": 1,
+          "argument_at_pole": "5/2"
+        }
+      ],
+      "charge_coefficients": [
+        "-2/5",
+        "-2/5",
+        "2/5"
+      ]
+    }
+  ],
+  "remaining_scalar_residue_prime_rows": {
+    "2": [
+      0,
+      -2,
+      0,
+      1
+    ],
+    "3": [
+      -2,
+      0,
+      1,
+      -1
+    ],
+    "7": [
+      0,
+      0,
+      -1,
+      0
+    ]
+  },
+  "remaining_scalar_residue_kernel": [
+    -1,
+    1,
+    0,
+    2
+  ],
+  "remaining_scalar_kernel_charge": "-2/5 r",
+  "conclusion": "Physical-constant divisor cancellation and residue balance leave only scalar factors; zero charge then forces the empty counter."
+}

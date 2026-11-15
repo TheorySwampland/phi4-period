@@ -1,0 +1,190 @@
+{
+  "purpose": "Symbolic Franel recurrence and universal coefficient-polynomial obstructions; no Martin prefix",
+  "boundary": "A=B=r, C=0, giving H_r=sum_k binom(r,k)^4",
+  "telescoper": {
+    "P_coefficients_ascending_k": [
+      "-5*n*(n + 1)**3*(15*n**2 + 10*n + 2)",
+      "4*(n + 1)**2*(65*n**3 + 59*n**2 + 16*n + 1)",
+      "(-2*n - 2)*(11*n + 4)*(17*n**2 + 14*n + 2)",
+      "276*n**3 + 416*n**2 + 184*n + 24",
+      "(-8*n - 2)*(13*n + 8)",
+      "16*n + 4"
+    ],
+    "identity": "(n+1-k)^4 P(n,k+1)-k^4 P(n,k)=R(n,k)",
+    "polynomial_remainder": "0",
+    "certificate_term": "k^4 P(n,k) binom(n+1,k)^4 / (n^3(n+1)^4)"
+  },
+  "hypergeometric_growth": [
+    {
+      "exponential_root": "-4",
+      "power_exponent": "-3/2"
+    },
+    {
+      "exponential_root": "16",
+      "power_exponent": "-3/2"
+    }
+  ],
+  "normal_form_candidates": [
+    {
+      "numerator_linear_parameters": [],
+      "denominator_power_of_n_plus_1": 0,
+      "power_shift": "0",
+      "required_polynomial_degree": "-3/2"
+    },
+    {
+      "numerator_linear_parameters": [
+        "1"
+      ],
+      "denominator_power_of_n_plus_1": 1,
+      "power_shift": "0",
+      "required_polynomial_degree": "-3/2"
+    },
+    {
+      "numerator_linear_parameters": [
+        "3/4"
+      ],
+      "denominator_power_of_n_plus_1": 1,
+      "power_shift": "-1/4",
+      "required_polynomial_degree": "-5/4"
+    },
+    {
+      "numerator_linear_parameters": [
+        "5/4"
+      ],
+      "denominator_power_of_n_plus_1": 1,
+      "power_shift": "1/4",
+      "required_polynomial_degree": "-7/4"
+    },
+    {
+      "numerator_linear_parameters": [
+        "1",
+        "3/4"
+      ],
+      "denominator_power_of_n_plus_1": 2,
+      "power_shift": "-1/4",
+      "required_polynomial_degree": "-5/4"
+    },
+    {
+      "numerator_linear_parameters": [
+        "1",
+        "5/4"
+      ],
+      "denominator_power_of_n_plus_1": 2,
+      "power_shift": "1/4",
+      "required_polynomial_degree": "-7/4"
+    },
+    {
+      "numerator_linear_parameters": [
+        "3/4",
+        "5/4"
+      ],
+      "denominator_power_of_n_plus_1": 2,
+      "power_shift": "0",
+      "required_polynomial_degree": "-3/2"
+    },
+    {
+      "numerator_linear_parameters": [
+        "1",
+        "3/4",
+        "5/4"
+      ],
+      "denominator_power_of_n_plus_1": 3,
+      "power_shift": "0",
+      "required_polynomial_degree": "-3/2"
+    }
+  ],
+  "matching_quadric_hessian_rank": 6,
+  "source_twin_pair": [
+    6,
+    7
+  ],
+  "source_common_neighbors": [
+    3,
+    5,
+    9,
+    10
+  ],
+  "target_all_neighbor_sets_distinct": true,
+  "target_representative_neighbor_sets": [
+    {
+      "removed_pair": [
+        1,
+        6
+      ],
+      "neighbor_sets": [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "removed_pair": [
+        1,
+        10
+      ],
+      "neighbor_sets": [
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "removed_pair": [
+        2,
+        4
+      ],
+      "neighbor_sets": [
+        [
+          1,
+          3,
+          6,
+          9
+        ],
+        [
+          1,
+          5,
+          6,
+          8
+        ]
+      ]
+    },
+    {
+      "removed_pair": [
+        2,
+        7
+      ],
+      "neighbor_sets": [
+        [
+          1,
+          3,
+          6,
+          9
+        ],
+        [
+          3,
+          5,
+          6,
+          10
+        ]
+      ]
+    }
+  ]
+}

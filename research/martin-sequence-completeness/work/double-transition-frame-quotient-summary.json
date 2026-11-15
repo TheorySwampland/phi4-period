@@ -1,0 +1,149 @@
+{
+  "source": "double-transition-duality-extension.json.gz",
+  "state_count": 10001,
+  "unique_forms": 103,
+  "initial_graph_and_gamma_symmetry": [
+    {
+      "frame": 0,
+      "block_swap": false,
+      "permutation": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "substitution_rows": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "vertex_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "5": 5,
+        "9": 9,
+        "6": 6,
+        "8": 8,
+        "3": 3,
+        "4": 4,
+        "7": 7
+      }
+    },
+    {
+      "frame": 8,
+      "block_swap": false,
+      "permutation": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "substitution_rows": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "vertex_mapping": {
+        "3": 0,
+        "6": 1,
+        "2": 2,
+        "4": 5,
+        "9": 9,
+        "1": 6,
+        "8": 8,
+        "0": 3,
+        "5": 4,
+        "7": 7
+      }
+    }
+  ],
+  "safe_symmetry_quotient_count": 7241,
+  "safe_class_size_distribution": {
+    "1": 4481,
+    "2": 2760
+  },
+  "full_72_frame_quotient_count": 7241,
+  "full_class_size_distribution": {
+    "1": 4481,
+    "2": 2760
+  },
+  "full_frame_scope": "Combinatorial orbit count only; source-frame transport must be retained if used beyond the proved initial symmetry subgroup",
+  "elapsed_seconds": 10.163236416876316
+}

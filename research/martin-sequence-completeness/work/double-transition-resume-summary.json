@@ -1,0 +1,36 @@
+{
+  "purpose": "Resumable continuation modulo a proved two-element source graph/gamma symmetry",
+  "source": "double-transition-duality-extension.json.gz",
+  "source_state_count": 10001,
+  "source_partial_expansion": 1056,
+  "symmetry": "(r,a,b,d,e)->(r,a,r-a-b,e,d)",
+  "symmetry_certificate": "double-transition-frame-quotient-summary.json",
+  "initial_symmetry_class_count": 7241,
+  "initial_pending_count": 8945,
+  "initial_pending_after_symmetry": 6457,
+  "rank_pruning": "Only contractions can lower the inherited edge-form rank; rank<5 cannot reach any target",
+  "rank_pruned_generated_move": {},
+  "state_count": 75591,
+  "new_state_count": 65590,
+  "symmetry_class_count": 72831,
+  "processed_this_run": 9582,
+  "partial_expansion": 13126,
+  "stopped": "total_state_or_time_limit",
+  "exhausted": false,
+  "hit": null,
+  "move_count_this_run": {
+    "twist": 256202,
+    "four_star_reflection": 20974,
+    "star_to_triangle": 10247
+  },
+  "vertex_count_distribution": {
+    "8": 1,
+    "9": 874,
+    "10": 74716
+  },
+  "time_limit_seconds": 120,
+  "total_state_limit": 100000,
+  "elapsed_seconds": 121.22751012491062,
+  "queue_remaining": 62464,
+  "completed_state_index_count": 10638
+}

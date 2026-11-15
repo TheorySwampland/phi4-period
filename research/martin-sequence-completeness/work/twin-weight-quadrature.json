@@ -1,0 +1,14 @@
+{
+  "purpose": "Bounded exact scalar-identity check, not a graph invariant prefix",
+  "maximum_r": 3,
+  "convolution_cases": 50,
+  "legendre_functional_cases": 10,
+  "all_equal": true,
+  "example": {
+    "r": 3,
+    "A": 2,
+    "B": 2,
+    "C": 2,
+    "H": 88
+  }
+}
