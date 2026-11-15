@@ -6,6 +6,8 @@ This batch establishes a canonical loop-insertion formula valid for every zigzag
 
 A subsequent [Green–Stokes batch](zigzag-green-route.md) supplies the finite coefficient identity, a canonical graphical base, and the framed collision specialization. It also identifies a remaining total-diagram boundary cone; those components are not combined into an all-loop evaluation without that further comparison.
 
+The next [first-append calculation](zigzag-first-append.md) closes that comparison for $f_{20}=F_2$ and $f_{21}$ by a specific retained-kernel homotopy. It does not yet give the uniform induction required for all zigzag words.
+
 It does not yet prove
 
 \[

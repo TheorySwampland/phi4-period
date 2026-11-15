@@ -1,0 +1,200 @@
+{
+  "theta4": {
+    "path_lengths": [
+      2,
+      1,
+      1
+    ],
+    "picard_basis": [
+      "H",
+      "E_long_path",
+      "E_first_direct",
+      "E_second_direct"
+    ],
+    "q2_complex_dimension": [
+      8,
+      5
+    ],
+    "differential_rank": 5,
+    "cohomology_dimension": [
+      3,
+      0
+    ],
+    "ambient_image_rank": 3,
+    "restriction_matrix": [
+      [
+        "0",
+        "-1",
+        "-1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "-1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "ambient_matrix": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    "relative_result": "H^3=Q(0), other degrees zero"
+  },
+  "figure_eight": {
+    "cycle_lengths": [
+      2,
+      2
+    ],
+    "edge_order": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "q2_complex_dimension": [
+      4,
+      4
+    ],
+    "differential_rank": 3,
+    "cohomology_dimension": [
+      1,
+      1
+    ],
+    "restriction_matrix": [
+      [
+        "-1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "-1",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "-1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "-1",
+        "0",
+        "1"
+      ]
+    ],
+    "cokernel_functional": [
+      [
+        "1",
+        "-1",
+        "-1",
+        "1"
+      ]
+    ],
+    "relative_result": "H^3=Q(0), H^4=Q(-1), other degrees zero"
+  },
+  "bubble_tadpole": {
+    "absolute_to_boundary_H2": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "relative_result": "H^2=Q(0), H^3=Q(-1), other degrees zero"
+  },
+  "scope": "The companion note supplies geometric and Betti-framing arguments."
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Finite differential/monodromy polynomials; framing is proved in zigzag-first-append.md.",
+  "checks": {
+    "mixed_differential": "0",
+    "anti_diagonal_monodromy_at_one": "0"
+  },
+  "check_count": 2,
+  "all_passed": true
+}

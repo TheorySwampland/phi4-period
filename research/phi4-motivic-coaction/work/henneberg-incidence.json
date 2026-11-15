@@ -1,0 +1,417 @@
+{
+  "scope": "New compact exceptional pair and direct-positive-face incidence; no complete simplex filling claim",
+  "exceptional_surface": "P1_a x P1_t minus graph t=-1-a",
+  "parent_residue": "dt wedge da/(t+1+a)^2",
+  "scalar_henneberg_exceptional_residue": {
+    "omega_p": 0,
+    "omega_q": 0
+  },
+  "boundary_label_support": {
+    "s": [
+      "H_s"
+    ],
+    "v": [
+      "H_v"
+    ],
+    "u": [
+      "F_0",
+      "F_inf"
+    ],
+    "w": [
+      "F_0",
+      "F_minus1"
+    ],
+    "k": [
+      "F_inf",
+      "F_minus1"
+    ]
+  },
+  "boundary_point_support": {
+    "P_s0": [
+      "F_0",
+      "H_s"
+    ],
+    "P_v0": [
+      "F_0",
+      "H_v"
+    ],
+    "P_sinf": [
+      "F_inf",
+      "H_s"
+    ],
+    "P_vminus1": [
+      "F_minus1",
+      "H_v"
+    ]
+  },
+  "cech_basis": [
+    [
+      {
+        "label": [
+          "s"
+        ],
+        "component": "H_s"
+      },
+      {
+        "label": [
+          "v"
+        ],
+        "component": "H_v"
+      },
+      {
+        "label": [
+          "u"
+        ],
+        "component": "F_0"
+      },
+      {
+        "label": [
+          "u"
+        ],
+        "component": "F_inf"
+      },
+      {
+        "label": [
+          "w"
+        ],
+        "component": "F_0"
+      },
+      {
+        "label": [
+          "w"
+        ],
+        "component": "F_minus1"
+      },
+      {
+        "label": [
+          "k"
+        ],
+        "component": "F_inf"
+      },
+      {
+        "label": [
+          "k"
+        ],
+        "component": "F_minus1"
+      }
+    ],
+    [
+      {
+        "label": [
+          "s",
+          "u"
+        ],
+        "component": "P_s0"
+      },
+      {
+        "label": [
+          "s",
+          "u"
+        ],
+        "component": "P_sinf"
+      },
+      {
+        "label": [
+          "s",
+          "w"
+        ],
+        "component": "P_s0"
+      },
+      {
+        "label": [
+          "s",
+          "k"
+        ],
+        "component": "P_sinf"
+      },
+      {
+        "label": [
+          "v",
+          "u"
+        ],
+        "component": "P_v0"
+      },
+      {
+        "label": [
+          "v",
+          "w"
+        ],
+        "component": "P_v0"
+      },
+      {
+        "label": [
+          "v",
+          "w"
+        ],
+        "component": "P_vminus1"
+      },
+      {
+        "label": [
+          "v",
+          "k"
+        ],
+        "component": "P_vminus1"
+      },
+      {
+        "label": [
+          "u",
+          "w"
+        ],
+        "component": "F_0"
+      },
+      {
+        "label": [
+          "u",
+          "k"
+        ],
+        "component": "F_inf"
+      },
+      {
+        "label": [
+          "w",
+          "k"
+        ],
+        "component": "F_minus1"
+      }
+    ],
+    [
+      {
+        "label": [
+          "s",
+          "u",
+          "w"
+        ],
+        "component": "P_s0"
+      },
+      {
+        "label": [
+          "s",
+          "u",
+          "k"
+        ],
+        "component": "P_sinf"
+      },
+      {
+        "label": [
+          "v",
+          "u",
+          "w"
+        ],
+        "component": "P_v0"
+      },
+      {
+        "label": [
+          "v",
+          "w",
+          "k"
+        ],
+        "component": "P_vminus1"
+      }
+    ]
+  ],
+  "cech_differential": [
+    [
+      [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        1
+      ]
+    ]
+  ],
+  "cech_dimension": [
+    8,
+    11,
+    4
+  ],
+  "cech_rank": [
+    7,
+    4
+  ],
+  "boundary_cohomology_dimension": [
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "relative_cohomology": {
+    "H2": "Q(-1)",
+    "other_reduced_degree": 0
+  },
+  "chart_transition": {
+    "a": "1/y-1",
+    "b": "y-y^2*h",
+    "lambda_1": "-h dy",
+    "lambda_2": "-b da",
+    "lambda_1_minus_lambda_2": "-dlog y"
+  },
+  "check": {
+    "exceptional_parent_residue": true,
+    "scalar_residue_vanishes": true,
+    "two_blowup_chart": true,
+    "residue_boundary_compatibility": true,
+    "global_polar_section_no_spurious_fiber": true,
+    "two_affine_area_form": true,
+    "cech_primitive_transition": true,
+    "labelled_boundary_complex": true
+  }
+}

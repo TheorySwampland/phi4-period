@@ -8,6 +8,8 @@ The bare torus-relative pair is not automatically dual to Brown’s projective g
 
 A valid geometric dual is obtained after resolving the union of the two divisors and assigning every exceptional component lying over the graph hypersurface to the removed side of the original pair. After duality, those exceptional components become part of the relative divisor and remain present in the ambient space. The bare torus model deletes them instead, losing the correction.
 
+The subsequent [global boundary calculation](theta-boundary-route.md) avoids the invalid swap and computes the original theta relative realization directly as Q(0)[−4]. It also determines the exchange cone's global hypercohomology and gives a corrected-dual section splitting the bare H⁴(T,Y_T) extension. It does not classify the defect separately on every supporting stratum.
+
 No global dimension or weight classification of the theta graph motive is inferred from the local defect. Other defect strata, including possible tangencies on exceptional graph faces, must also be considered in a global calculation.
 
 ## Exact source condition

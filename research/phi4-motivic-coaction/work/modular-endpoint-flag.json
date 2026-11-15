@@ -1,0 +1,81 @@
+{
+  "scope": "Exact local normal-form flags over the coefficient-unit locus; no global relative endpoint comparison asserted",
+  "source_file": "modular-next-block.json",
+  "source_sha256": "b4585c3d668940a8e4271bda8d84360590b32bb3c3de7cc13e745cf92be0175d",
+  "joint_alpha5_alpha6_block_monomial_count": {
+    "a": {
+      "(0, 0)": 83,
+      "(0, 1)": 101,
+      "(1, 0)": 101,
+      "(1, 1)": 0
+    },
+    "p": {
+      "(0, 0)": 3,
+      "(0, 1)": 20,
+      "(1, 0)": 21,
+      "(1, 1)": 101
+    },
+    "q": {
+      "(0, 0)": 48,
+      "(0, 1)": 84,
+      "(1, 0)": 48,
+      "(1, 1)": 0
+    },
+    "r": {
+      "(0, 0)": 46,
+      "(0, 1)": 46,
+      "(1, 0)": 82,
+      "(1, 1)": 0
+    },
+    "k": {
+      "(0, 0)": 30,
+      "(0, 1)": 64,
+      "(1, 0)": 66,
+      "(1, 1)": 130
+    },
+    "m": {
+      "(0, 0)": 94,
+      "(0, 1)": 130,
+      "(1, 0)": 130,
+      "(1, 1)": 0
+    },
+    "hq": {
+      "(0, 0)": 51,
+      "(0, 1)": 104,
+      "(1, 0)": 69,
+      "(1, 1)": 101
+    },
+    "hr": {
+      "(0, 0)": 49,
+      "(0, 1)": 66,
+      "(1, 0)": 103,
+      "(1, 1)": 101
+    }
+  },
+  "variables": {
+    "epsilon": "1/alpha6",
+    "xi": "1/(1+alpha5)"
+  },
+  "initial_flag": [
+    "epsilon=xi*v",
+    "xi=epsilon*v"
+  ],
+  "p_corner_flag": [
+    "u>=xi or u<=xi in the first chart",
+    "u>=epsilon or u<=epsilon in the second chart",
+    "blow up (z,y) in each small-u chart"
+  ],
+  "normal_form": "epsilon times a relative logarithmic top form, with zero relative boundary components, locally on the resolved coefficient-unit charts",
+  "identity_residual": {
+    "linear_Bernstein": "0",
+    "bilinear_Bernstein": "0",
+    "positive_p_log_identity": "0",
+    "chart1_large_u": "0",
+    "chart1_small_u": "0",
+    "chart2_small_u": "0",
+    "corner_z_larger": "0",
+    "corner_y_larger": "0"
+  },
+  "remaining_step": "Assemble horizontal boundary and chart incidence and compare the physical relative specialization with the normalized word nearby-cycle endpoint, including remaining core-boundary degeneration",
+  "block_count_index_order": "(power of alpha5, power of alpha6); the note's coefficient c01 corresponds to (1,0)"
+}

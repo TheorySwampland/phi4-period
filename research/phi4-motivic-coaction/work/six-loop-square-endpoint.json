@@ -1,0 +1,1344 @@
+{
+  "scope": "Standalone symmetrized endpoint path period; no graph-lift or full contour identity assertion",
+  "stokes_primitive": "q*C*(B^2+2*B*L+2*L^2)/(1-q)",
+  "exact_stokes_residual": "0",
+  "grade": {
+    "6": {
+      "basis_coefficient": {
+        "zeta(6)": "-42",
+        "zeta(3)^2": "-54"
+      },
+      "convergent_word_vector": {
+        "2,4": "-24",
+        "3,3": "-156",
+        "4,2": "-420",
+        "5,1": "-840"
+      },
+      "admissible_count": 16,
+      "convergent_relation_rank": 13,
+      "total_relation_rank": 14,
+      "relation_witness": [
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            4
+          ],
+          "coefficient": "-12"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            3
+          ],
+          "coefficient": "-6"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "dual": [
+            6
+          ],
+          "coefficient": "-24"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "dual": [
+            2,
+            4
+          ],
+          "coefficient": "24"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "dual": [
+            3,
+            3
+          ],
+          "coefficient": "24"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "dual": [
+            4,
+            2
+          ],
+          "coefficient": "24"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "dual": [
+            5,
+            1
+          ],
+          "coefficient": "24"
+        },
+        {
+          "kind": "single_zeta1_double_shuffle_cancellation",
+          "right": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "24"
+        }
+      ],
+      "exact_witness_residual": "0"
+    },
+    "7": {
+      "basis_coefficient": {
+        "zeta(7)": "315/4",
+        "zeta(2)*zeta(5)": "-48",
+        "zeta(3)*zeta(4)": "0"
+      },
+      "convergent_word_vector": {
+        "2,2,3": "-72",
+        "2,3,2": "-168",
+        "2,4,1": "-336",
+        "2,5": "24",
+        "3,1,3": "-216",
+        "3,2,2": "-432",
+        "3,3,1": "-900",
+        "3,4": "84",
+        "4,1,2": "-792",
+        "4,2,1": "-1740",
+        "4,3": "276",
+        "5,1,1": "-2904",
+        "5,2": "696",
+        "6,1": "1440"
+      },
+      "admissible_count": 32,
+      "convergent_relation_rank": 28,
+      "total_relation_rank": 29,
+      "relation_witness": [
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "39168/563"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            1,
+            2
+          ],
+          "coefficient": "-11568/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": "-93360/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            3
+          ],
+          "coefficient": "-138057/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": "-344928/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            3,
+            2
+          ],
+          "coefficient": "-993717/15764"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            4,
+            1
+          ],
+          "coefficient": "-1146423/15764"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            5
+          ],
+          "coefficient": "-477555/31528"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-19584/563"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            2,
+            2
+          ],
+          "coefficient": "111768/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            3,
+            1
+          ],
+          "coefficient": "365880/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            4
+          ],
+          "coefficient": "-17520/563"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-215316/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            2,
+            2
+          ],
+          "coefficient": "-70347/3941"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            3,
+            1
+          ],
+          "coefficient": "-706911/7882"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            4
+          ],
+          "coefficient": "2960385/31528"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            1,
+            2
+          ],
+          "dual": [
+            2,
+            5
+          ],
+          "coefficient": "12"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "dual": [
+            3,
+            4
+          ],
+          "coefficient": "-32412/563"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            3
+          ],
+          "dual": [
+            2,
+            1,
+            4
+          ],
+          "coefficient": "32412/563"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "dual": [
+            4,
+            3
+          ],
+          "coefficient": "-58752/563"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "dual": [
+            2,
+            2,
+            3
+          ],
+          "coefficient": "30936/3941"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            3,
+            1
+          ],
+          "dual": [
+            3,
+            1,
+            3
+          ],
+          "coefficient": "398676/3941"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "dual": [
+            5,
+            2
+          ],
+          "coefficient": "-39168/563"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            1,
+            2
+          ],
+          "dual": [
+            2,
+            3,
+            2
+          ],
+          "coefficient": "-206352/3941"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "dual": [
+            3,
+            2,
+            2
+          ],
+          "coefficient": "-316464/3941"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            3,
+            1,
+            1
+          ],
+          "dual": [
+            4,
+            1,
+            2
+          ],
+          "coefficient": "-26112/563"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            4,
+            1
+          ],
+          "dual": [
+            3,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "217860/3941"
+        },
+        {
+          "kind": "single_zeta1_double_shuffle_cancellation",
+          "right": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "cancelled_divergent_index": [
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-12"
+        }
+      ],
+      "exact_witness_residual": "0"
+    },
+    "8": {
+      "basis_coefficient": {
+        "zeta(5,3)": "54/5",
+        "zeta(8)": "-1307/20",
+        "zeta(3)*zeta(5)": "132",
+        "zeta(2)*zeta(3)^2": "-24"
+      },
+      "convergent_word_vector": {
+        "2,2,1,3": "-96",
+        "2,2,2,2": "-120",
+        "2,2,3,1": "-240",
+        "2,2,4": "24",
+        "2,3,1,2": "-240",
+        "2,3,2,1": "-528",
+        "2,3,3": "120",
+        "2,4,1,1": "-912",
+        "2,4,2": "312",
+        "2,5,1": "648",
+        "3,1,1,3": "-264",
+        "3,1,2,2": "-312",
+        "3,1,3,1": "-624",
+        "3,1,4": "48",
+        "3,2,1,2": "-552",
+        "3,2,2,1": "-1248",
+        "3,2,3": "264",
+        "3,3,1,1": "-2172",
+        "3,3,2": "672",
+        "3,4,1": "1404",
+        "4,1,1,2": "-936",
+        "4,1,2,1": "-2160",
+        "4,1,3": "504",
+        "4,2,1,1": "-3828",
+        "4,2,2": "1176",
+        "4,3,1": "2484",
+        "5,1,1,1": "-5928",
+        "5,1,2": "1920",
+        "5,2,1": "4104",
+        "6,1,1": "6480"
+      },
+      "admissible_count": 64,
+      "convergent_relation_rank": 60,
+      "total_relation_rank": 60,
+      "relation_witness": [
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "58597335/1598924"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "coefficient": "-127391724/1998655"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "coefficient": "-127986981/1598924"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            1,
+            3
+          ],
+          "coefficient": "-16588320009/255827840"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-42766089/3197848"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            2,
+            2
+          ],
+          "coefficient": "300772162687/383741760"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            3,
+            1
+          ],
+          "coefficient": "569643408971/767483520"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            2,
+            4
+          ],
+          "coefficient": "8033359825/38374176"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "603563601/7994620"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            3,
+            1,
+            2
+          ],
+          "coefficient": "74962336789/95935440"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            3,
+            2,
+            1
+          ],
+          "coefficient": "695516130479/767483520"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            3,
+            3
+          ],
+          "coefficient": "31880398903/127913920"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            4,
+            1,
+            1
+          ],
+          "coefficient": "18119004489/63956960"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            4,
+            2
+          ],
+          "coefficient": "11131111007/19187088"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            5,
+            1
+          ],
+          "coefficient": "139296926801/127913920"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2
+          ],
+          "right": [
+            6
+          ],
+          "coefficient": "97979609987/1534967040"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "9520155/799462"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            2,
+            1,
+            2
+          ],
+          "coefficient": "146273013/3997310"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": "11504577/15989240"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            2,
+            3
+          ],
+          "coefficient": "13315449849/255827840"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": "-375659007/3997310"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            3,
+            2
+          ],
+          "coefficient": "-4756953735/51165568"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            4,
+            1
+          ],
+          "coefficient": "-14261970117/63956960"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            5
+          ],
+          "coefficient": "-1383306069/15989240"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "coefficient": "127391724/1998655"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            2,
+            1,
+            2
+          ],
+          "coefficient": "20141794281/255827840"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            2,
+            2,
+            1
+          ],
+          "coefficient": "-4403943213/31978480"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            2,
+            3
+          ],
+          "coefficient": "-70206057/31978480"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            3,
+            1,
+            1
+          ],
+          "coefficient": "-12945326481/31978480"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            3,
+            2
+          ],
+          "coefficient": "36131762009/767483520"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            4,
+            1
+          ],
+          "coefficient": "-38872020379/255827840"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3
+          ],
+          "right": [
+            5
+          ],
+          "coefficient": "-198289706051/1534967040"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1,
+            1
+          ],
+          "right": [
+            2,
+            1,
+            1
+          ],
+          "coefficient": "-31859433/1598924"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1,
+            1
+          ],
+          "right": [
+            2,
+            2
+          ],
+          "coefficient": "-56643867/7994620"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1,
+            1
+          ],
+          "right": [
+            3,
+            1
+          ],
+          "coefficient": "37070619/1598924"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            1,
+            1
+          ],
+          "right": [
+            4
+          ],
+          "coefficient": "-202016373/3997310"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            2
+          ],
+          "right": [
+            2,
+            2
+          ],
+          "coefficient": "-155195402483/383741760"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            2
+          ],
+          "right": [
+            3,
+            1
+          ],
+          "coefficient": "-277138926697/383741760"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            2,
+            2
+          ],
+          "right": [
+            4
+          ],
+          "coefficient": "-4629177991/38374176"
+        },
+        {
+          "kind": "convergent_double_shuffle",
+          "left": [
+            3,
+            1
+          ],
+          "right": [
+            3,
+            1
+          ],
+          "coefficient": "949055835/6395696"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            1,
+            2,
+            1
+          ],
+          "dual": [
+            3,
+            5
+          ],
+          "coefficient": "-58597335/1598924"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            1,
+            3
+          ],
+          "dual": [
+            2,
+            1,
+            5
+          ],
+          "coefficient": "58597335/1598924"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "dual": [
+            4,
+            4
+          ],
+          "coefficient": "-34058745/399731"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "dual": [
+            2,
+            2,
+            4
+          ],
+          "coefficient": "-207182673/3997310"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            1,
+            3,
+            1
+          ],
+          "dual": [
+            3,
+            1,
+            4
+          ],
+          "coefficient": "1916888913/7994620"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "dual": [
+            5,
+            3
+          ],
+          "coefficient": "-169194069/1598924"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "dual": [
+            2,
+            3,
+            3
+          ],
+          "coefficient": "-166748913/7994620"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            2,
+            2,
+            1
+          ],
+          "dual": [
+            3,
+            2,
+            3
+          ],
+          "coefficient": "-4713129/7994620"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "dual": [
+            4,
+            1,
+            3
+          ],
+          "coefficient": "261160458/1998655"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            3,
+            2
+          ],
+          "dual": [
+            2,
+            2,
+            1,
+            3
+          ],
+          "coefficient": "-51857757/3997310"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            1,
+            4,
+            1
+          ],
+          "dual": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "coefficient": "21321858/1998655"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "dual": [
+            6,
+            2
+          ],
+          "coefficient": "-56398023/799462"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            1,
+            1,
+            2
+          ],
+          "dual": [
+            2,
+            4,
+            2
+          ],
+          "coefficient": "-204511491/3997310"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "dual": [
+            3,
+            3,
+            2
+          ],
+          "coefficient": "-208662363/1998655"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "dual": [
+            4,
+            2,
+            2
+          ],
+          "coefficient": "-629823669/15989240"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            2,
+            3,
+            1
+          ],
+          "dual": [
+            3,
+            1,
+            2,
+            2
+          ],
+          "coefficient": "14631573/1998655"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            3,
+            1,
+            1,
+            1
+          ],
+          "dual": [
+            5,
+            1,
+            2
+          ],
+          "coefficient": "-18799341/399731"
+        },
+        {
+          "kind": "duality",
+          "index": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "dual": [
+            3,
+            2,
+            1,
+            2
+          ],
+          "coefficient": "-68170497/1998655"
+        }
+      ],
+      "exact_witness_residual": "0"
+    }
+  }
+}

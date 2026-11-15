@@ -1,0 +1,55 @@
+{
+  "scope": "Coupled base-cylinder coefficients and exact Dirichlet normal factors. The relative homotopy and corner argument are in the note.",
+  "check_count": 12,
+  "checks": {
+    "coupled_log_beta_plus_one": {
+      "passed": true,
+      "residual": "0"
+    },
+    "coupled_log_beta_plus_U": {
+      "passed": true,
+      "residual": "0"
+    },
+    "coupled_log_beta": {
+      "passed": true,
+      "residual": "0"
+    },
+    "coupled_log_R": {
+      "passed": true,
+      "residual": "0"
+    },
+    "base_divided_log": {
+      "passed": true,
+      "residual": "0"
+    },
+    "Dirichlet_difference": {
+      "passed": true,
+      "residual": "0"
+    },
+    "infinity_outer_area": {
+      "passed": true,
+      "residual": "0"
+    },
+    "infinity_norm": {
+      "passed": true,
+      "residual": "0"
+    },
+    "infinity_Dirichlet_positive_order": {
+      "passed": true,
+      "residual": "0"
+    },
+    "infinity_outer_denominator": {
+      "passed": true,
+      "residual": "0"
+    },
+    "anchor_Dirichlet_positive_order": {
+      "passed": true,
+      "residual": "0"
+    },
+    "fixed_square_tail": {
+      "passed": true,
+      "residual": "0"
+    }
+  },
+  "all_passed": true
+}

@@ -8,6 +8,8 @@ This note proves an affine criterion when the total boundary comparison is clean
 
 Thus this note does not close the all-loop graph/word assembly. It replaces the unspecified assembly gap by a particular natural morphism and its cone.
 
+The [first-append calculation](zigzag-first-append.md) now gives an actual framed lift for one specific diagram: the canonical triangle base carried through a single graphical append. Its retained Dirichlet path removes the otherwise nonzero infinity transition coefficient, and its explicit homotopy handles the lift ambiguity. The conditional theorem and counterexample below remain relevant to later append and outer-moment steps; that single calculation does not prove a universal clean-comparison statement.
+
 ## Relative family
 
 Let $B$ be a smooth affine variety of complex dimension $b$, let $\Sigma\subset B$ be a divisor, and put

@@ -1,6 +1,6 @@
 # Six-loop cut kernel
 
-Date: 2026-11-15. Status: an explicit analytic cut model, a local endpoint correction, and a finite Stokes target. This note does not prove the signed canonical relation. In particular, the mixed moment cannot be evaluated by dropping the endpoint arc in the all-triangle contour argument.
+Date: 2026-11-15. Status: an explicit analytic cut model, a local endpoint correction, and a finite Stokes target. The subsequent [global contour calculation](six-loop-global-contour.md) proves the endpoint-corrected ordinary integral formula for the explicitly defined word-ladder model, including its joint corner and infinity. The canonical graph-to-word comparison and signed relation remain open. In particular, the mixed moment cannot be evaluated by dropping the endpoint arc in the all-triangle contour argument.
 
 The entry was read in full. The canonical position-space comparison and fixed graph representatives are supplied by [position-space-route.md](position-space-route.md) and [marked-product-route.md](marked-product-route.md). The corresponding positive rational kernels are developed in the six-loop parent route; the polylogarithmic expressions below remain an analytic computational model until their framed transport is established.
 
@@ -186,7 +186,7 @@ Thus the endpoint-corrected candidate representation for the mixed moment is
 \tag{9}
 \]
 
-For each fixed $y>1$, the subtraction removes the nonintegrable endpoint explicitly. The local arc calculation gives the displayed coefficient and sign. A complete use of (9) still needs the global contour argument at the joint corner $x=y=1$, the large-$y$ boundary, and the framed interpretation of the limiting contour. These have not been supplied in this branch, so (9) is deliberately marked as a candidate, not a canonical identity.
+For each fixed $y>1$, the subtraction removes the nonintegrable endpoint explicitly. The local arc calculation gives the displayed coefficient and sign. The subsequent [global argument](six-loop-global-contour.md) supplies the joint-corner and large-$y$ bounds and proves (9) for the ordinary word-model moment. The framed interpretation of the limiting contour and its total comparison with the original graph remain open, so the question mark still applies to its use as a canonical graph identity.
 
 Exploratory quadrature was used only to diagnose endpoint behavior; it converged slowly in poorly adapted coordinates and is not part of the certificate. No coefficient or normalization has been selected from the desired signed relation or a numerical fit. The displayed factors come from the explicit position-space measure, contour orientation, and local arc calculation. No high-precision validation or numerical period lifting is claimed.
 

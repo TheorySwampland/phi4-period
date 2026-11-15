@@ -1,0 +1,24 @@
+{
+  "scope": "Exact enlarged-coefficient two-current identity at finite cutoff; full residual and boundary cancellation remain open",
+  "sympy": "1.14.0",
+  "new_coefficient": {
+    "D2": "Li2(x)-Li2(q)",
+    "S0": "log(1-x*q)"
+  },
+  "check": {
+    "two_current_exact_residual": true,
+    "mixed_ladder_H_cancels": true,
+    "dilog_coefficient_integrable": true,
+    "radial_kummer_prefactor_primitive": true,
+    "radial_kummer_transverse_derivative": true,
+    "b_current_symmetric": true,
+    "l_current_antisymmetric": true,
+    "diagonal_l_current_zero": true,
+    "alternate_prefactor_residual": true
+  },
+  "P_over_r": "16*C*b*(2*A*Y + A*b - 2*D2*R*ell)",
+  "Q_over_r": "64*A*D2*H*b",
+  "error_E": "16*A*C*b - 16*A*D2*b*ell*(-Y + Z*ell) + 16*C*D2*R*b*ell*(R + U) + 16*C*R*W*b*ell + 32*C*b*(-Y + Z*ell)*(Y + b/2) + C*(A*(Y + b/2) - D2*R*ell)*(32*U*b + 32)",
+  "remaining_density_over_r": "-2*A**3*b + A**2*R*b**3 - A**2*R*b*ell**2 - 32*A*C*U*Y*b - 16*A*C*U*b**2 - 32*A*C*Y - 32*A*C*b - 16*A*D2*Y*b*ell + 16*A*D2*Z*b*ell**2 - 16*C*D2*R**2*b*ell + 16*C*D2*R*U*b*ell + 32*C*D2*R*ell - 16*C*R*W*b*ell + 32*C*Y**2*b - 32*C*Y*Z*b*ell + 16*C*Y*b**2 - 16*C*Z*b**2*ell",
+  "prefactor_primitive": "S0 + b*(U - 1)/2"
+}

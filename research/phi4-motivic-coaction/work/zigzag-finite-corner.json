@@ -1,0 +1,31 @@
+{
+  "scope": "Rational identities; the boundary-chain argument is in zigzag-finite-corner.md.",
+  "check_count": 6,
+  "checks": {
+    "anchor_zero_divided_log_form": {
+      "passed": true,
+      "residual": "0"
+    },
+    "large_to_small_chart": {
+      "passed": true,
+      "residual": "0"
+    },
+    "anchor_one_measure": {
+      "passed": true,
+      "residual": "0"
+    },
+    "anchor_one_log_ratio": {
+      "passed": true,
+      "residual": "0"
+    },
+    "anchor_one_regular_log_argument": {
+      "passed": true,
+      "residual": "0"
+    },
+    "cylinder_antisymmetric_factor": {
+      "passed": true,
+      "residual": "0"
+    }
+  },
+  "all_passed": true
+}

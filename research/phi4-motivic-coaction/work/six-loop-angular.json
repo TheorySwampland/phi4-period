@@ -1,0 +1,19 @@
+{
+  "scope": "Exact word-model angular-log current and endpoint algebra; presentation-dependent explicit pi-squared sector only",
+  "check": {
+    "triangle_l_derivative": true,
+    "angular_log_l_derivative": true,
+    "r_is_l_constant": true,
+    "current_derivative": true,
+    "half_rectangle_jacobian": true,
+    "endpoint_log_factor": true,
+    "regular_endpoint_rewrite": true,
+    "finite_top_boundary": true,
+    "boundary_IBP": true,
+    "arc_IBP_numerator": true
+  },
+  "orientation": "dell wedge db = 2 dx wedge dq/(x*q), q<x<1",
+  "boundary_J": "integral_0^1 [-4 log(q)^4 (Li2(q)-zeta2)-log(q)^6]/(1-q)^2 dq",
+  "arc_Epi": "-1/3 integral_0^1 C(q) log(q)^2/(1-q)^2 dq",
+  "MZV_certificate": "six-loop-angular-mzv.json"
+}

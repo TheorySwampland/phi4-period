@@ -1,0 +1,18 @@
+{
+  "scope": "Exact contour algebra on the finite word-ladder model; no canonical graph-to-word comparison is certified",
+  "check": {
+    "mixed_measure_pullback": true,
+    "angular_endpoint_residue": true,
+    "angular_origin_order": true,
+    "arc_average": true,
+    "subtraction_primitive": true,
+    "uniform_corner_decomposition": true,
+    "normal_coefficient_identity": true,
+    "corner_leading_remainder": true
+  },
+  "joint_corner_bound": "|D-S| <= C*(1+|log(a)|+|log(b)|)^K for 0<a<=b<1/2",
+  "large_y_integrated_bound": "integral_(1/y)^1 |D-S| dx + |E(y)| <= C*y^(-2)*(1+log(y))^8",
+  "endpoint_arc": "F0(R)*((v*log(epsilon)+B(v))^2-pi^2*v^2/3)",
+  "analytic_word_identity_status": "Full ordinary contour deformation and boundary estimate recorded in six-loop-global-contour.md; limiting realization diagram remains open",
+  "graph_identity_status": "Unproved: actual total graph-to-ladder comparison and signed bulk identity remain open"
+}

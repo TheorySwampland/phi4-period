@@ -1,0 +1,5587 @@
+{
+  "scope": "Exact grouped sixth-variable Chen connection with finite-path initial logs and dilogs; independent tangential endpoint identification remains open",
+  "input": [
+    {
+      "file": "modular-next-block.json",
+      "sha256": "b4585c3d668940a8e4271bda8d84360590b32bb3c3de7cc13e745cf92be0175d"
+    },
+    {
+      "file": "modular-sixth-extended-inventory.json",
+      "sha256": "cca9604e5b975c178bb28e9e2009da298ee3e69e448173b83581c362efc1c4a5"
+    }
+  ],
+  "target": "N = rho*(F_p+F_q+F_r), rho=r1*q0-q1*r0=F07*F03",
+  "target_term_count": 94,
+  "target_node": 0,
+  "target_scalar": -1,
+  "node_count": 26,
+  "node_count_by_weight": {
+    "0": 1,
+    "1": 16,
+    "2": 8,
+    "3": 1
+  },
+  "active_factor": [
+    "F01",
+    "F02",
+    "F03",
+    "F05",
+    "F06",
+    "F08",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F18",
+    "F19",
+    "F20",
+    "F23"
+  ],
+  "active_factor_count": 17,
+  "all_active_factors_affine": true,
+  "all_active_factors_nonnegative_coefficients": true,
+  "quadratic_factors_absent": true,
+  "all_slope_terms_cancelled": true,
+  "weighted_quadratic_cancellation": [
+    {
+      "collision": [
+        "hq",
+        "m"
+      ],
+      "rate_combination": [
+        {
+          "label": [
+            "collision",
+            "m",
+            "q"
+          ],
+          "coefficient": 2
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "m"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "k",
+            "m"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "hq",
+            "q"
+          ],
+          "coefficient": -2
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "hq"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "hq",
+            "k"
+          ],
+          "coefficient": 1
+        }
+      ],
+      "factor_exponent_residual": {}
+    },
+    {
+      "collision": [
+        "hr",
+        "m"
+      ],
+      "rate_combination": [
+        {
+          "label": [
+            "collision",
+            "m",
+            "r"
+          ],
+          "coefficient": -2
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "m"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "k",
+            "m"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "hr",
+            "r"
+          ],
+          "coefficient": 2
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "hr"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "hr",
+            "k"
+          ],
+          "coefficient": -1
+        }
+      ],
+      "factor_exponent_residual": {}
+    },
+    {
+      "collision": [
+        "hr",
+        "q"
+      ],
+      "rate_combination": [
+        {
+          "label": [
+            "collision",
+            "q",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "p",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "k",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "hr",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "hr",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "hr"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "hr",
+            "k"
+          ],
+          "coefficient": 1
+        }
+      ],
+      "factor_exponent_residual": {}
+    },
+    {
+      "collision": [
+        "hq",
+        "r"
+      ],
+      "rate_combination": [
+        {
+          "label": [
+            "collision",
+            "q",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "p",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "hq",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "hq",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "hq"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "a",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "label": [
+            "collision",
+            "hq",
+            "k"
+          ],
+          "coefficient": -1
+        },
+        {
+          "label": [
+            "collision",
+            "k",
+            "r"
+          ],
+          "coefficient": 1
+        }
+      ],
+      "factor_exponent_residual": {}
+    }
+  ],
+  "active_endpoint_support": {
+    "F01": {
+      "0": 60,
+      "1": 101
+    },
+    "F02": {
+      "0": 24,
+      "1": 101
+    },
+    "F03": {
+      "0": 48,
+      "1": 130
+    },
+    "F05": {
+      "0": 12,
+      "1": 46
+    },
+    "F06": {
+      "0": 36,
+      "1": 84
+    },
+    "F08": {
+      "0": 83,
+      "1": 101
+    },
+    "F10": {
+      "0": 51,
+      "1": 104
+    },
+    "F11": {
+      "0": 69,
+      "1": 101
+    },
+    "F12": {
+      "0": 49,
+      "1": 66
+    },
+    "F13": {
+      "0": 103,
+      "1": 101
+    },
+    "F14": {
+      "0": 30,
+      "1": 64
+    },
+    "F15": {
+      "0": 66,
+      "1": 130
+    },
+    "F16": {
+      "0": 94,
+      "1": 130
+    },
+    "F18": {
+      "0": 3,
+      "1": 20
+    },
+    "F19": {
+      "0": 21,
+      "1": 101
+    },
+    "F20": {
+      "0": 48,
+      "1": 84
+    },
+    "F23": {
+      "0": 46,
+      "1": 46
+    }
+  },
+  "sixth_integration": {
+    "integrated_state": "Z",
+    "weight": 4,
+    "initial_value": 0,
+    "connection": [
+      {
+        "factor": "F03",
+        "coefficient": -1,
+        "target": 0
+      }
+    ],
+    "closed_state_count_with_Z": 27,
+    "F03_constant_coefficient": [
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      }
+    ],
+    "F03_linear_coefficient": [
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "coefficient": 1
+      },
+      {
+        "power": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": 1
+      }
+    ],
+    "D6": "F07 times the alpha6 coefficient of F03",
+    "physical_fibre": "Z_physical/D6 retains the inherited graph boundary and unnormalized quotient chart; it is not identified with an independently regularized word endpoint",
+    "compact_coordinate": "xi=F03(0)/F03(alpha6)",
+    "independent_tangential_endpoint_identification": "open; analytic decay does not prove motivic boundary coefficient vanishing"
+  },
+  "initial_value_rule": "Set alpha6=0 in each initial log/dilog and in the fifth-edge iterated integral; retain all specified real paths",
+  "node": [
+    {
+      "id": 0,
+      "weight": 3,
+      "connection": [
+        {
+          "factor": "F01",
+          "coefficient": 1,
+          "target": 1
+        },
+        {
+          "factor": "F02",
+          "coefficient": -1,
+          "target": 2
+        },
+        {
+          "factor": "F03",
+          "coefficient": -1,
+          "target": 3
+        },
+        {
+          "factor": "F05",
+          "coefficient": 1,
+          "target": 4
+        },
+        {
+          "factor": "F06",
+          "coefficient": -1,
+          "target": 5
+        },
+        {
+          "factor": "F16",
+          "coefficient": 1,
+          "target": 6
+        },
+        {
+          "factor": "F20",
+          "coefficient": -1,
+          "target": 7
+        },
+        {
+          "factor": "F23",
+          "coefficient": 1,
+          "target": 8
+        }
+      ],
+      "expression": [
+        {
+          "initial": "B:p",
+          "word": [
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "B:p",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "B:q",
+          "word": [
+            "m"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "B:q",
+          "word": [
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "B:r",
+          "word": [
+            "m"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "B:r",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "m",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "m",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "p",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "p",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "q",
+            "m"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "q",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "q",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "r",
+            "m"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "r",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "r",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "a",
+            "m"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "a",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "k",
+            "m"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "k",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "p",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "p",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "q",
+            "m"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "q",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "q",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "a",
+            "m"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "a",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "k",
+            "m"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "k",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "p",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "p",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "r",
+            "m"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "r",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "r",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "m",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "m",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "p",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "p",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "q",
+            "m"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "q",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "q",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "r",
+            "m"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "r",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "r",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "m",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "m",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "p",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "p",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "q",
+            "m"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "q",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "q",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "r",
+            "m"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "r",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "r",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "a",
+            "m"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "a",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "k",
+            "m"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "k",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "p",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "p",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "q",
+            "m"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "q",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "q",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "a",
+            "m"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "a",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "k",
+            "m"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "k",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "p",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "p",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "r",
+            "m"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "r",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "r",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "m",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "m",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "p",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "p",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "q",
+            "m"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "q",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "q",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "r",
+            "m"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "r",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "r",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "a",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "a",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "k",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "k",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "m",
+            "q"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "m",
+            "r"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "q",
+            "m"
+          ],
+          "coefficient": -2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "q",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "q",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "r",
+            "m"
+          ],
+          "coefficient": 2
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "r",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "r",
+            "r"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F02",
+          "coefficient": 1,
+          "target": 9
+        },
+        {
+          "factor": "F03",
+          "coefficient": 1,
+          "target": 10
+        },
+        {
+          "factor": "F06",
+          "coefficient": 1,
+          "target": 11
+        },
+        {
+          "factor": "F08",
+          "coefficient": -1,
+          "target": 12
+        },
+        {
+          "factor": "F18",
+          "coefficient": -1,
+          "target": 13
+        },
+        {
+          "factor": "F19",
+          "coefficient": 1,
+          "target": 14
+        },
+        {
+          "factor": "F23",
+          "coefficient": 1,
+          "target": 15
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "a"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "a"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "a"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "r"
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F01",
+          "coefficient": 1,
+          "target": 16
+        },
+        {
+          "factor": "F03",
+          "coefficient": 1,
+          "target": 10
+        },
+        {
+          "factor": "F05",
+          "coefficient": 1,
+          "target": 17
+        },
+        {
+          "factor": "F08",
+          "coefficient": -1,
+          "target": 18
+        },
+        {
+          "factor": "F18",
+          "coefficient": -1,
+          "target": 13
+        },
+        {
+          "factor": "F19",
+          "coefficient": 1,
+          "target": 14
+        },
+        {
+          "factor": "F20",
+          "coefficient": 1,
+          "target": 19
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "a"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "a"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "a"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "q"
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F01",
+          "coefficient": 1,
+          "target": 16
+        },
+        {
+          "factor": "F02",
+          "coefficient": -1,
+          "target": 9
+        },
+        {
+          "factor": "F05",
+          "coefficient": 1,
+          "target": 17
+        },
+        {
+          "factor": "F06",
+          "coefficient": -1,
+          "target": 11
+        },
+        {
+          "factor": "F14",
+          "coefficient": -1,
+          "target": 20
+        },
+        {
+          "factor": "F15",
+          "coefficient": 1,
+          "target": 21
+        },
+        {
+          "factor": "F20",
+          "coefficient": -1,
+          "target": 19
+        },
+        {
+          "factor": "F23",
+          "coefficient": 1,
+          "target": 15
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "k"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "k"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "k"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "k"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "r"
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F02",
+          "coefficient": -1,
+          "target": 9
+        },
+        {
+          "factor": "F03",
+          "coefficient": -1,
+          "target": 10
+        },
+        {
+          "factor": "F06",
+          "coefficient": -1,
+          "target": 11
+        },
+        {
+          "factor": "F14",
+          "coefficient": -1,
+          "target": 12
+        },
+        {
+          "factor": "F15",
+          "coefficient": 1,
+          "target": 22
+        },
+        {
+          "factor": "F18",
+          "coefficient": -1,
+          "target": 13
+        },
+        {
+          "factor": "F19",
+          "coefficient": 1,
+          "target": 14
+        },
+        {
+          "factor": "F23",
+          "coefficient": 1,
+          "target": 15
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "k"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "k"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "r"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "r"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "k"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "r"
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F01",
+          "coefficient": -1,
+          "target": 16
+        },
+        {
+          "factor": "F03",
+          "coefficient": -1,
+          "target": 10
+        },
+        {
+          "factor": "F05",
+          "coefficient": -1,
+          "target": 17
+        },
+        {
+          "factor": "F14",
+          "coefficient": -1,
+          "target": 18
+        },
+        {
+          "factor": "F15",
+          "coefficient": 1,
+          "target": 23
+        },
+        {
+          "factor": "F18",
+          "coefficient": -1,
+          "target": 13
+        },
+        {
+          "factor": "F19",
+          "coefficient": 1,
+          "target": 14
+        },
+        {
+          "factor": "F20",
+          "coefficient": 1,
+          "target": 19
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:a",
+          "word": [
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hq",
+          "word": [
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "k"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq",
+            "q"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "k"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr",
+            "p"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "p"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k",
+            "q"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "k"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m",
+            "q"
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": -1,
+          "target": 20
+        },
+        {
+          "factor": "F14",
+          "coefficient": -1,
+          "target": 20
+        },
+        {
+          "factor": "F20",
+          "coefficient": -2,
+          "target": 19
+        },
+        {
+          "factor": "F23",
+          "coefficient": 2,
+          "target": 15
+        }
+      ],
+      "expression": [
+        {
+          "initial": "B:q",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "B:r",
+          "word": [],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": 1,
+          "target": 18
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 18
+        },
+        {
+          "factor": "F16",
+          "coefficient": -1,
+          "target": 24
+        },
+        {
+          "factor": "F18",
+          "coefficient": 1,
+          "target": 13
+        },
+        {
+          "factor": "F20",
+          "coefficient": -1,
+          "target": 19
+        },
+        {
+          "factor": "F23",
+          "coefficient": 1,
+          "target": 15
+        }
+      ],
+      "expression": [
+        {
+          "initial": "B:p",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "B:q",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "weight": 2,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": 1,
+          "target": 12
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 12
+        },
+        {
+          "factor": "F16",
+          "coefficient": -1,
+          "target": 24
+        },
+        {
+          "factor": "F18",
+          "coefficient": 1,
+          "target": 13
+        },
+        {
+          "factor": "F20",
+          "coefficient": 1,
+          "target": 19
+        },
+        {
+          "factor": "F23",
+          "coefficient": -1,
+          "target": 15
+        }
+      ],
+      "expression": [
+        {
+          "initial": "B:p",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "B:r",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F10",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F11",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "one",
+          "word": [
+            "a"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F14",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F15",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F16",
+          "coefficient": 1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "one",
+          "word": [
+            "k"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F10",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F11",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F15",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "one",
+          "word": [
+            "hq"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F10",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F16",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:hq",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F10",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F12",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F11",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F13",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F15",
+          "coefficient": 1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:hr",
+          "word": [],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "a"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr"
+          ],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k"
+          ],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F12",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F16",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F12",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F13",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "one",
+          "word": [
+            "a"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F12",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F13",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F15",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "one",
+          "word": [
+            "hr"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "k"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F12",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F16",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:hr",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F10",
+          "coefficient": -1,
+          "target": 25
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F16",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hq",
+          "word": [],
+          "coefficient": -1
+        },
+        {
+          "initial": "L:k",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F10",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F12",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:hq",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F11",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F13",
+          "coefficient": -1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:hq",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:hr",
+          "word": [],
+          "coefficient": -1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F11",
+          "coefficient": 1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:hq",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hq"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F13",
+          "coefficient": 1,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:hr",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "hr"
+          ],
+          "coefficient": 1
+        },
+        {
+          "initial": "one",
+          "word": [
+            "m"
+          ],
+          "coefficient": -1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "weight": 1,
+      "connection": [
+        {
+          "factor": "F08",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F14",
+          "coefficient": 1,
+          "target": 25
+        },
+        {
+          "factor": "F16",
+          "coefficient": -2,
+          "target": 25
+        }
+      ],
+      "expression": [
+        {
+          "initial": "L:a",
+          "word": [],
+          "coefficient": 1
+        },
+        {
+          "initial": "L:k",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "weight": 0,
+      "connection": [],
+      "expression": [
+        {
+          "initial": "one",
+          "word": [],
+          "coefficient": 1
+        }
+      ]
+    }
+  ]
+}

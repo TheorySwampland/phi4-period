@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: complete calculation of the torus hypersurface and its bare torus-relative cohomology, with exact residue and restriction matrices. This is one term of the non-toric low-weight calculation. It is not identified with Brown's graph motive: [the duality calculation](theta-duality-route.md) exhibits a nonzero boundary exchange defect. The new derivation awaits review.
 
+The subsequent [global boundary calculation](theta-boundary-route.md) computes the original graph realization directly as Q(0) in degree four, determines the global exchange-cone cohomology, and supplies a corrected-dual section that splits the bare H⁴ extension below. The bare pair and the original graph pair remain different objects.
+
 ## Graph and coordinate
 
 Let the theta graph have three paths between its two terminals: paths with edge parameters $(a_1,a_2)$ and $(a_3,a_4)$, and the single edge $a_5$. It has five edges and two loops. It is a motic small graph relevant to boundary calculations, although it is not a primitive logarithmic generator of the target span.
@@ -148,13 +150,13 @@ and an exact sequence
 }
 \]
 
-The other relative groups vanish. The last extension is not declared split. The matrices determine its graded pieces, not its full comparison matrix.
+The other relative groups vanish. These matrices determine the last extension's graded pieces, not its splitting. The subsequent [global calculation](theta-boundary-route.md) supplies a canonical section of its map to H⁴(T)=Q(−4), proving H⁴(T,Y)=Q(−3)³⊕Q(−4) in realizations by additional geometric information.
 
 An unqualified application of swapped-pair duality would turn this last sequence into a claim that the ordinary graph motive has only weights zero and two. That inference is invalid for the uncorrected pair. The projective quadric has a singular line inside the coordinate boundary, and the required extension-by-zero/direct-image exchange has a genuine defect there, including a $\mathbb Q(-2)$ contribution. The exact primary-source hypothesis and corrected resolved pair are in [theta-duality-route.md](theta-duality-route.md).
 
 ## Research consequence
 
-The non-toric small-graph calculation now has an explicit uncorrected term and an explicit nonzero local correction. To use it in an all-graph weight-four bound, one must assemble the boundary-supported defect complex, its incidence maps, and its Betti-invisible quotient. The torus calculation alone cannot discard these contributions.
+The non-toric small-graph calculation has an explicit uncorrected term and a nonzero local correction. The [global boundary calculation](theta-boundary-route.md) has now computed the original relative realization and the exchange cone's global hypercohomology for this exact theta. Extending that calculation to an all-graph weight-four bound still requires compatible face incidence and Betti-invisible quotients in larger skeletons. The torus calculation alone cannot discard these contributions.
 
 Ordinary top-degree theta periods can be compared with the three-edge banana using the published subdivision result. That does not identify the full derived relative complex or remove the correction in a skeletal gluing. This is why the cohomology calculation, although elementary and finite, is a separate step in the research problem.
 

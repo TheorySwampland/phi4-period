@@ -1,6 +1,6 @@
 # Modular framing route
 
-Status: explicit reduced differential, residue, and positive-fibre transport obtained for the first modular graph. The [actual-simplex calculation](modular-simplex-route.md) handles the first four edges, and the subsequent [fifth-edge model](modular-next-block.md) retains the grouped framing as iterated integrals. Six further reductions still separate it from this $D_{11}$ model, so no full canonical orbit or counterexample is claimed.
+Status: explicit reduced differential, residue, and positive-fibre transport obtained for the first modular graph. The [actual-simplex calculation](modular-simplex-route.md) handles the first four edges, and the [fifth-edge model](modular-next-block.md) retains the grouped framing as iterated integrals. The subsequent [sixth-edge system](modular-sixth-transport.md) has 27 states and 17 affine factors, with its original graph endpoint retained; independent canonical tangential endpoint comparison remains open. Five further ordered variables separate that system from this $D_{11}$ model. No full canonical orbit or counterexample is claimed.
 
 Prepared 2026-11-15 after rereading `ENTRY.md` and `STATUS.md`. Existing cohomology results are used as inputs, without repeating their proofs.
 

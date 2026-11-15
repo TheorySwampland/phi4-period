@@ -170,6 +170,8 @@ Equation (5) evaluates the separately specified endpoint object (3). It does not
 
 ## Remaining target
 
+The subsequent [angular-log current](six-loop-angular-current.md) supplies a distinct coefficient $W=\log(1-x)-\log(1-q)$ outside the ruled-out $A,C$ algebra. It evaluates the explicit $\pi^2$ monodromy part of the bulk together with its endpoint pairing as $-2400\zeta^{\mathfrak m}(8)$. This is a presentation-dependent word-formula sector, not a Galois-invariant component or a proof of the signed graph identity. The new note gives the exact residual convergent word integral.
+
 The zero form (1) remains the actual required six-loop step. The next productive construction must go beyond the bounded local currents ruled out here, while keeping the finite boundary data. Two concrete options are a transverse current for the cut bulk with the complete endpoint object (5), or an expanded configuration-space numerator identity different from the contraction (2).
 
 The exact endpoint evaluation is useful evidence of what must cancel; it is not a substitute for that cancellation. No failure of the main coaction conjecture or of the six-loop signed identity is inferred from the unsuccessful current ansätze.

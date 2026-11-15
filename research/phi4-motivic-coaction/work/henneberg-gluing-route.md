@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The entry and current status were reread before this batch.
 
-The clean \(A=0\) calculation admits a sharper conclusion than the preceding coefficient analysis: the rank-three Kummer **invariant nearby variation** is not the cohomological tube residue. The latter quotients out its scalar line, leaving constant Tate coefficient directions. For the tetrahedron core these directions carry two explicit nonzero logarithmic three-forms, whereas the parent's absolute residue is exact and survives only as a relative boundary class.
+The clean \(A=0\) calculation admits a sharper conclusion than the preceding coefficient analysis: the rank-three Kummer **invariant nearby variation** is not the cohomological tube residue. The latter quotients out its scalar line, leaving constant Tate coefficient directions. On the displayed affine tetrahedron-core chart these directions carry two explicit nonzero logarithmic three-forms, whereas the parent is exact there and is represented by a relative boundary class. This is a chart statement: the subsequent [compact exceptional calculation](henneberg-incidence-route.md) retains a nonzero parent residue and its Čech primitive transition.
 
 This supplies an actual map of transverse cohomology classes and a precise obstruction to the simplest parent reconstruction. It does not determine the global simplex framing or prove the all-graph closure conjecture.
 

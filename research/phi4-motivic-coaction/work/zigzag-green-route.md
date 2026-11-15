@@ -12,6 +12,8 @@ The [coefficient calculation](zigzag-motivic-coefficient.md) proves that the fin
 
 One substantive step remains before asserting the all-loop canonical zigzag formula: the comparison of the actual total graph/word diagrams through successive outer integrations. The issue is now isolated to a boundary cone, with a minimal counterexample showing why generic affine-fiber bounds alone do not remove it. The all-loop formula and the canonical $441\zeta^{\mathfrak m}(7)/8$ value for $Z_5$ therefore remain unproved here.
 
+The subsequent [first-append calculation](zigzag-first-append.md) closes the first instance of that total comparison. It retains the original Dirichlet logarithm, the explicit parameter-cylinder homotopy, and finite flag models for all its joint corners. It identifies $f_{20}=F_2$ and its anchor-reflected partner $f_{21}$ as canonical families. No induction through every later append, or through the separate six-loop outer moment, is inferred from that result.
+
 ## Actual coefficient identity
 
 Use independent algebraic coordinates $w,\xi$ on

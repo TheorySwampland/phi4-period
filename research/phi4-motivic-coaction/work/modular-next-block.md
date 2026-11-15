@@ -2,6 +2,8 @@
 
 Status: the full three-sector framing is carried through the fifth ordered edge as a finite length-at-most-three iterated-integral model. An explicit triangular system has rank at most twelve along this edge. A naive sixth-edge alphabet obstruction is identified and shown to cancel at the relevant word level; the generic sixth-edge transport remains unfinished.
 
+The subsequent [sixth-edge calculation](modular-sixth-transport.md) closes the complete grouped variation, including all initial lower-length terms, in a 27-state integrated presentation with 17 affine factors. It retains the inherited graph endpoint separately from the normalized tangential word endpoint. That later note supersedes the alphabet-only diagnostic here; it does not supply the full constant coaction orbit.
+
 Prepared 2026-11-15 after rereading `ENTRY.md`, `STATUS.md` and [the first-block certificate](modular-simplex-route.md). The retained forest monomials were reused; no spanning-tree enumeration was repeated.
 
 ## Full fibre after four edges

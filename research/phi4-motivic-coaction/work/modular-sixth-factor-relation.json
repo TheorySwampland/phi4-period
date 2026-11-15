@@ -1,0 +1,22 @@
+{
+  "scope": "Exact generic polynomial relations between normalized collision factors",
+  "inventory_file": "modular-sixth-extended-inventory.json",
+  "input_sha256": "b4585c3d668940a8e4271bda8d84360590b32bb3c3de7cc13e745cf92be0175d",
+  "notation": {
+    "X": "F01",
+    "Y": "F02",
+    "Z": "F03",
+    "C": "F07",
+    "U": "F06",
+    "T": "F04*F05",
+    "F04": "alpha12"
+  },
+  "residual": {
+    "X-Y-C": "0",
+    "Z-U-T": "0",
+    "R(hq,m)-(Y*Z-C*U)": "0",
+    "R(hr,m)-(X*Z+C*T)": "0",
+    "R(hr,q)-(X*U+C*T)": "0",
+    "R(hq,r)-(Y*T-C*U)": "0"
+  }
+}
