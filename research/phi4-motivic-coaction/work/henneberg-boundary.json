@@ -1,0 +1,88 @@
+{
+  "scope": "Local relative boundary and first normal jet; no global coaction coefficient assertion",
+  "blowup": {
+    "rho": "u+s*q(u)^2/(A(u)*C0(u))",
+    "z": "s*q(u)^2/(A(u)*C0(u)*rho)",
+    "density": "d rho wedge d z / (A(u)*q(u))",
+    "exceptional_pair": "(A1_z,{0,1})",
+    "exceptional_period": 1
+  },
+  "generic_sector_partition": {
+    "theta": "P0/(P0+R0)",
+    "p_map": "z=theta*s_p",
+    "r_map": "z=theta+(1-theta)*s_r",
+    "common_normal_coefficient": "1/(A0*Q0)"
+  },
+  "tetrahedron_boundary": {
+    "A0": "k*s + k*v + k*w + s*v + v*w",
+    "Q0": "w*(k*s + k*v + s*v)",
+    "P0": "k*s + k*v + s*v + v*w",
+    "R0": "k*w",
+    "C0": "w*(k*s + k*v + s*v)",
+    "theta": "(k*s + k*v + s*v + v*w)/(k*s + k*v + k*w + s*v + v*w)",
+    "parent_normal_density": "1/(w*(k*s + k*v + s*v)*(k*s + k*v + k*w + s*v + v*w))"
+  },
+  "monodromy_matrix_pair": [
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "monodromy_matrix_D": [
+    [
+      0,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "check": {
+    "blowup_jacobian": true,
+    "exact_form_transport": true,
+    "both_blowup_chart": true,
+    "exceptional_endpoint": true,
+    "sector_partition": true,
+    "nilpotent_nearby_residue": true,
+    "physical_invariant_specialization": true,
+    "tetrahedron_parent_normal_jet": true,
+    "binary_entropy_parent_residue": true
+  }
+}

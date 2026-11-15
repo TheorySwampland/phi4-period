@@ -1,0 +1,35 @@
+{
+  "scope": "Exact graph and rational algebra; the signed period relation remains unproved",
+  "source_graph_file": "marked-product-source.json",
+  "networkx": "3.7",
+  "sympy": "1.14.0",
+  "check": {
+    "banana_1111_is_P64": true,
+    "banana_0112_is_P63": true,
+    "F2_at_one_is_K4": true,
+    "F3_at_one_is_W4": true,
+    "triangle_resultant": true,
+    "massive_propagator_factorization": true,
+    "massive_constant": true,
+    "massive_triangle_resultant": true,
+    "alpha_interval_pullback": true
+  },
+  "kernel": {
+    "kappa": "b*(1 - v)/(b + v)",
+    "mu_squared": "b*v*(b + 1)**2/(b + v)**2",
+    "E": "A + b**2*(1 - v)**2/(b + v)**2 - 2*b*s*(1 - v)/(b + v) + b*v*(b + 1)**2/(b + v)**2",
+    "K": "b*v*(b + 1)**2/(b + v)**2 + beta*(A + b**2*(1 - v)**2/(b + v)**2 - 2*b*s*(1 - v)/(b + v) + b*v*(b + 1)**2/(b + v)**2)",
+    "D2": "A*beta**2 + b**2*(1 - v)**2/(b + v)**2 + 2*b*beta*s*(1 - v)/(b + v)",
+    "F2_rational_denominator": "(b+v)*(K+t*D2), b,beta>0 and 0<v,t<1"
+  },
+  "graph": {
+    "B1111": {
+      "vertex_count": 8,
+      "edge_count": 16
+    },
+    "B0112": {
+      "vertex_count": 8,
+      "edge_count": 16
+    }
+  }
+}

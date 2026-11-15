@@ -1,0 +1,120 @@
+{
+  "ambient": "P^5",
+  "boundary": "union of six coordinate P^4 hyperplanes",
+  "row": [
+    {
+      "q": 0,
+      "tate_index": 0,
+      "dimensions_by_cech_degree": [
+        6,
+        15,
+        20,
+        15,
+        6
+      ],
+      "differential_rank": [
+        5,
+        10,
+        10,
+        5
+      ],
+      "cohomology_dimension": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "d_squared_zero": true,
+      "nonzero_total_degree": [
+        {
+          "degree": 0,
+          "dimension": 1
+        },
+        {
+          "degree": 4,
+          "dimension": 1
+        }
+      ]
+    },
+    {
+      "q": 2,
+      "tate_index": 1,
+      "dimensions_by_cech_degree": [
+        6,
+        15,
+        20,
+        15
+      ],
+      "differential_rank": [
+        5,
+        10,
+        10
+      ],
+      "cohomology_dimension": [
+        1,
+        0,
+        0,
+        5
+      ],
+      "d_squared_zero": true,
+      "nonzero_total_degree": [
+        {
+          "degree": 2,
+          "dimension": 1
+        },
+        {
+          "degree": 5,
+          "dimension": 5
+        }
+      ]
+    },
+    {
+      "q": 4,
+      "tate_index": 2,
+      "dimensions_by_cech_degree": [
+        6,
+        15,
+        20
+      ],
+      "differential_rank": [
+        5,
+        10
+      ],
+      "cohomology_dimension": [
+        1,
+        0,
+        10
+      ],
+      "d_squared_zero": true,
+      "nonzero_total_degree": [
+        {
+          "degree": 4,
+          "dimension": 1
+        },
+        {
+          "degree": 6,
+          "dimension": 10
+        }
+      ]
+    }
+  ],
+  "weight_four_diagonal": {
+    "domain_dimension": 6,
+    "rank": 5,
+    "kernel_dimension": 1,
+    "all_ones_is_kernel": true,
+    "interpretation": "restriction of the ambient hyperplane-square class"
+  },
+  "total_degree_four_graded": [
+    {
+      "weight": 0,
+      "dimension": 1
+    },
+    {
+      "weight": 4,
+      "dimension": 1
+    }
+  ],
+  "scope": "Exact incidence calculation. Betti annihilation of the diagonal and the realization-category conclusion are proved in the companion note."
+}

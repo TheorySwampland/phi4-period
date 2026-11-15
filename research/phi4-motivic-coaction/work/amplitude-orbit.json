@@ -1,0 +1,782 @@
+{
+  "scope": "Orbits of a certified finite move list; not a classification of all period identities",
+  "networkx": "3.7",
+  "labelg": "/opt/homebrew/bin/labelg",
+  "loop": [
+    {
+      "loop": 3,
+      "completion_count": 1,
+      "candidate_move_count": 5,
+      "rejected_nonprimitive_twist": 0,
+      "relation_count": 0,
+      "orbit_count": 1,
+      "orbit_without_product": 1,
+      "relation": [],
+      "orbit": [
+        {
+          "completion_graph6": [
+            "D~{"
+          ],
+          "product_representative": []
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "completion_count": 1,
+      "candidate_move_count": 6,
+      "rejected_nonprimitive_twist": 0,
+      "relation_count": 0,
+      "orbit_count": 1,
+      "orbit_without_product": 1,
+      "relation": [],
+      "orbit": [
+        {
+          "completion_graph6": [
+            "E}lw"
+          ],
+          "product_representative": []
+        }
+      ]
+    },
+    {
+      "loop": 5,
+      "completion_count": 2,
+      "candidate_move_count": 17,
+      "rejected_nonprimitive_twist": 0,
+      "relation_count": 0,
+      "orbit_count": 2,
+      "orbit_without_product": 1,
+      "relation": [],
+      "orbit": [
+        {
+          "completion_graph6": [
+            "F}hXw"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "F}oxw"
+          ],
+          "product_representative": [
+            "F}oxw"
+          ]
+        }
+      ]
+    },
+    {
+      "loop": 6,
+      "completion_count": 5,
+      "candidate_move_count": 54,
+      "rejected_nonprimitive_twist": 0,
+      "relation_count": 0,
+      "orbit_count": 5,
+      "orbit_without_product": 4,
+      "relation": [],
+      "orbit": [
+        {
+          "completion_graph6": [
+            "Gs`zro"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "G}_xq["
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "G}hHg{"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "G}hPW{"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "G}h_w{"
+          ],
+          "product_representative": [
+            "G}h_w{"
+          ]
+        }
+      ]
+    },
+    {
+      "loop": 7,
+      "completion_count": 14,
+      "candidate_move_count": 255,
+      "rejected_nonprimitive_twist": 0,
+      "relation_count": 2,
+      "orbit_count": 12,
+      "orbit_without_product": 9,
+      "relation": [
+        {
+          "source": "H{`XrOV",
+          "target": "H{dQXgj",
+          "move": {
+            "kind": "planar dual of decompletion",
+            "deleted_vertex": 4
+          }
+        },
+        {
+          "source": "H{dX`TF",
+          "target": "H}gWqKf",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                0,
+                6
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            "internal_vertex": [
+              1,
+              2,
+              8
+            ]
+          }
+        }
+      ],
+      "orbit": [
+        {
+          "completion_graph6": [
+            "Hs`yppb"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H{_yqgj"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H{`Xqgj"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H{`XrOV",
+            "H{dQXgj"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H{`Ypgj"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H{`rOwZ"
+          ],
+          "product_representative": [
+            "H{`rOwZ"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "H{dX`TF",
+            "H}gWqKf"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H{dahWZ"
+          ],
+          "product_representative": [
+            "H{dahWZ"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "H{db?{]"
+          ],
+          "product_representative": [
+            "H{db?{]"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "H|ogqKV"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H|pGpKV"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "H}hPOkN"
+          ],
+          "product_representative": []
+        }
+      ]
+    },
+    {
+      "loop": 8,
+      "completion_count": 49,
+      "candidate_move_count": 984,
+      "rejected_nonprimitive_twist": 0,
+      "relation_count": 13,
+      "orbit_count": 36,
+      "orbit_without_product": 31,
+      "relation": [
+        {
+          "source": "Is_JJd[N?",
+          "target": "Isk_i\\cSg",
+          "move": {
+            "kind": "planar dual of decompletion",
+            "deleted_vertex": 0
+          }
+        },
+        {
+          "source": "Is`aiWyMO",
+          "target": "IscaXXT[_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                0,
+                6
+              ],
+              [
+                2,
+                7
+              ]
+            ],
+            "internal_vertex": [
+              3,
+              4,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IscOZLsY_",
+          "target": "IscQXXb\\?",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                6
+              ]
+            ],
+            "internal_vertex": [
+              0,
+              4,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IscbBK]V?",
+          "target": "ItsI@KfT_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "internal_vertex": [
+              3,
+              4,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IsdbHPRFO",
+          "target": "IskAIkm\\?",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                0,
+                8
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            "internal_vertex": [
+              3,
+              4,
+              7,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IskAI[u\\?",
+          "target": "ItoHGlJ\\?",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            "internal_vertex": [
+              5,
+              6,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IskAXlcTG",
+          "target": "I{cGYgrX_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                6
+              ]
+            ],
+            "internal_vertex": [
+              5,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IskPIXRX_",
+          "target": "IskQIWrX_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            "internal_vertex": [
+              5,
+              6,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IskaIXRL_",
+          "target": "IugGXdTX_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                0,
+                6
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            "internal_vertex": [
+              2,
+              4,
+              5,
+              9
+            ]
+          }
+        },
+        {
+          "source": "IslAH\\QLG",
+          "target": "IukAHLLL_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                0,
+                3
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            "internal_vertex": [
+              1,
+              5,
+              6,
+              8
+            ]
+          }
+        },
+        {
+          "source": "Is{?JLUL_",
+          "target": "Itp?W[r\\?",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            "internal_vertex": [
+              5,
+              6,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "source": "Itp?W[r\\?",
+          "target": "Iuk?JLeF_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                0,
+                6
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            "internal_vertex": [
+              1,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "source": "Itp?XKZ\\?",
+          "target": "Iuk?g\\dX_",
+          "move": {
+            "kind": "balanced twist",
+            "port_pair": [
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "internal_vertex": [
+              0,
+              1,
+              9
+            ]
+          }
+        }
+      ],
+      "orbit": [
+        {
+          "completion_graph6": [
+            "Is_BjX[N?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Is_JJd[N?",
+            "Isk_i\\cSg"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Is`@W|s]?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Is`aiWyMO",
+            "IscaXXT[_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Is`b?{]]?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IscIPle\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IscIZCt\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IscOZLe]?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IscOZLsY_",
+            "IscQXXb\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Isc_yXb\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Isc`Q\\U\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IscaP\\U\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IscbBK]V?",
+            "ItsI@KfT_"
+          ],
+          "product_representative": [
+            "IscbBK]V?",
+            "ItsI@KfT_"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "Isd@P\\U\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Isd@XXR\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IsdbHPRFO",
+            "IskAIkm\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IskAI[u\\?",
+            "ItoHGlJ\\?"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IskAXlcTG",
+            "I{cGYgrX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IskIIKr\\?"
+          ],
+          "product_representative": [
+            "IskIIKr\\?"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "IskOa\\eX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IskPIXRX_",
+            "IskQIWrX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IskaIXRL_",
+            "IugGXdTX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IslAH\\QLG",
+            "IukAHLLL_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Is{?JLUL_",
+            "Itp?W[r\\?",
+            "Iuk?JLeF_"
+          ],
+          "product_representative": [
+            "Is{?JLUL_",
+            "Itp?W[r\\?",
+            "Iuk?JLeF_"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "Itp?XKZ\\?",
+            "Iuk?g\\dX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "Its_QKVX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IugGhXbT_"
+          ],
+          "product_representative": [
+            "IugGhXbT_"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "IugOXhJX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IukAHLTJ_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IukAHLUJO"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IukGaKfX_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IukH@LFT_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "IukI@KfT_"
+          ],
+          "product_representative": [
+            "IukI@KfT_"
+          ]
+        },
+        {
+          "completion_graph6": [
+            "Iuk`?\\FT_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "I{cAiWtJ_"
+          ],
+          "product_representative": []
+        },
+        {
+          "completion_graph6": [
+            "I{cBIkkFG"
+          ],
+          "product_representative": []
+        }
+      ]
+    }
+  ],
+  "modular_example": {
+    "source": "modular-framing.json",
+    "completion_graph6": "Isc`Q\\U\\?",
+    "recorded_relation_component": {
+      "completion_graph6": [
+        "Isc`Q\\U\\?"
+      ],
+      "product_representative": []
+    }
+  }
+}

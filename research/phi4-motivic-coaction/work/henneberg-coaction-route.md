@@ -346,7 +346,7 @@ If these maps intertwine the de Rham coaction and reproduce the original framed 
 
 The first and third points are distinct: realizing only scalar pieces does not determine extension periods. Conversely, realizing each sector as a \(C_{0,0}\)-module is stronger than necessary; cancellation in the total framing may remove the additional sector objects. Same-loop auxiliary graphs remain permitted throughout.
 
-The present batch proves the universal algebra and the local boundary obstruction. It does not construct the required graph realizations. The most concrete next calculation is the relative nearby-cycle/face diagram of the pencil \(D+sp^2\), retaining the common \(p,q,r\) framing so that the vanishing-monodromy coefficients from (10) survive.
+This calculation proves the universal algebra and the local boundary obstruction. The subsequent [boundary diagram](henneberg-boundary-route.md) resolves one positive terminal-edge face, couples its three sectors, and identifies its exceptional unit interval and parent normal jet. It does not construct the general required graph realizations. The remaining diagram must retain the common \(p,q,r\) framing across higher-codimension intersections, including the surviving logarithmic residue over \(A=0\).
 
 ## Exact calculation
 

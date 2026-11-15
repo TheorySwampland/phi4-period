@@ -1,0 +1,18 @@
+{
+  "scope": "Kernel and formal differential algebra; not a proof of the signed six-loop graph identity",
+  "sympy": "1.14.0",
+  "check": {
+    "triangle_mobius": true,
+    "massive_triangle_completion": true,
+    "phi1_euler": true,
+    "phi2_euler": true,
+    "phi2_mixed_derivative": true,
+    "triangle_quadratic_factor": true
+  },
+  "positive_triangle_kernel": "integral b>0,0<v<1 of 1/[b B+v((1+b)(A+b)-bB)]",
+  "massive_triangle": {
+    "lambda": "b + v",
+    "center": "b*(1 - v)/(b + v)",
+    "mass_squared": "b*v*(b + 1)**2/(b + v)**2"
+  }
+}

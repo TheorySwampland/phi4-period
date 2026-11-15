@@ -117,7 +117,7 @@ There are consequently two concrete versions of the same next task:
 * In the projective skeleton, control the weight-four higher-relative-cohomology terms, beginning with the R₃ Q(−2) class and the B₄ absolute H⁴ summands, together with the face incidence maps and canonical Betti class.
 * In the affine model, compute the image of the projective relative complex through the added-divisor localization sequence. Prove that the explicit banana ζᵐ(2) residue and its analogues cannot survive in the projective image after descent from a large graph.
 
-Neither calculation has been completed here. The canonical K₄ result supplies the necessary positive ζᵐ(3) generator for a potential weight-seven theorem, but does not itself answer either weight-four obstruction.
+Neither general calculation has been completed here. A subsequent [six-face toric gluing](weight-four-kernel-route.md) computes one full incidence complex and its Betti-invisible weight-four line, leaving the framed quotient Q(0). It does not settle arbitrary graph-face assemblies. The canonical K₄ result supplies the necessary positive ζᵐ(3) generator for a potential weight-seven theorem, but does not itself resolve these weight-four obstructions.
 
 ## Residue-kernel formulation
 

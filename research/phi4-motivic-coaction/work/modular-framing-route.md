@@ -1,6 +1,6 @@
 # Modular framing route
 
-Status: explicit reduced differential, residue, and positive-fibre transport obtained for the first modular graph. The original simplex has not been transported through the first eleven denominator-reduction steps, so no full canonical orbit or counterexample is claimed.
+Status: explicit reduced differential, residue, and positive-fibre transport obtained for the first modular graph. The subsequent [actual-simplex calculation](modular-simplex-route.md) now handles the first four ordered edges. Seven further reductions still separate it from this $D_{11}$ model, so no full canonical orbit or counterexample is claimed.
 
 Prepared 2026-11-15 after rereading `ENTRY.md` and `STATUS.md`. Existing cohomology results are used as inputs, without repeating their proofs.
 
@@ -250,6 +250,6 @@ The exact identities (3)–(14) are implemented in [modular_framing.py](modular_
 
 The end of the construction is now explicit: a localized residue takes the reduced rational differential to (14), and (15) projects it to the rank-two transcendental realization. The positive-fibre version carries a relative Kummer interval and the logarithm in (1). Brown–Doryn's earlier denominator steps establish nonvanishing implications on specified absolute Hodge-graded pieces, using residues, localization and Mayer–Vietoris maps. They do not provide the transport of Brown's blown-up relative simplex through those steps.
 
-To compute the canonical orbit, the concrete missing task is to carry that relative chain through the first eleven reductions while retaining the endpoint and exceptional-divisor data. In particular, the successive residue maps have dual Leray-tube maps, whereas the original Betti framing is a relative positive simplex. One must identify its relevant extension or boundary class and its pairing with the two-dimensional pure target. Substituting the absolute residue chain for the physical Betti framing would discard precisely the information distinguishing the amplitude from the larger stable graph-period space.
+The [first-four-edge transport](modular-simplex-route.md) now supplies three convergent fixed-square models over a twelve-edge core, beginning with the actual canonical simplex. The remaining task is to continue those models through seven further reductions while retaining their endpoint and exceptional-divisor data. Successive absolute residues have dual Leray-tube maps, whereas the physical Betti framing is a relative positive simplex. One must identify its relevant extension or boundary class and its pairing with the two-dimensional pure target. Substituting an absolute residue chain for that framing would discard precisely the distinguishing information.
 
 No conclusion about the rank of the actual Betti-visible K3 component, the value of $P_{8,37}$, or membership of any conjugate in the all-loop span $V$ follows without that step. The new formulas provide a concrete local model for performing it: a rational Kummer family with explicitly identified collision divisor, tube residue, real domain and pure de Rham generator.

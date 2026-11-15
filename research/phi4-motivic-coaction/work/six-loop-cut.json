@@ -1,0 +1,14 @@
+{
+  "scope": "Formal differential, monodromy and local arc algebra; no global contour or canonical-lift proof",
+  "check": {
+    "mixed_ladder_derivative": true,
+    "triangle_derivative": true,
+    "radial_triangle_identity": true,
+    "radial_ladder_identity": true,
+    "quartic_jump": true,
+    "mixed_jump": true,
+    "ladder_monodromy": true,
+    "small_arc_log_square": true
+  },
+  "endpoint_arc_constant": "C0/(y-1)^2 * (4*(Li2(1/y)-zeta(2))^2 - pi^2*log(y)^2/3)"
+}
