@@ -1,0 +1,29 @@
+{
+  "purpose": "Finite numerical candidate screen; not a proof of equality or inequality",
+  "source_url": "https://arxiv.org/src/1603.04289v2/anc/Periods",
+  "source_sha256": "093d458994903b3b397f3ce3cd5cc9578221c065e5a6b3fb0947abf1b2ddce19",
+  "source_bytes": 5666527,
+  "record_count": 10119,
+  "known_numeric_count": 852,
+  "known_numeric_by_loop": {
+    "1": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 4,
+    "7": 11,
+    "8": 33,
+    "9": 84,
+    "10": 213,
+    "11": 503
+  },
+  "grouping_significant_digits": 40,
+  "numeric_group_count": 299,
+  "cross_loop_group": [],
+  "pair_product_count": 44850,
+  "nontrivial_pair_product_collision": [],
+  "ratio_pair_count": 44551,
+  "rational_denominator_limit": 1000000,
+  "rational_ratio_tolerance": "1e-70",
+  "rational_ratio_candidate": []
+}
