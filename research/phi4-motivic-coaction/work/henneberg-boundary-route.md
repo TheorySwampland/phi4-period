@@ -326,6 +326,8 @@ If \(\Omega_K=dA\wedge\nu\), the pole residue of the physical form at \(A=0\) is
 
 Its monodromy difference is the form \(-2\pi i\,C\Omega_K/(pqr)\), which is regular in \(A\) and therefore has zero logarithmic residue there. A nonzero scalar coefficient in this local meromorphic module does not yet prove a nonzero integrated scalar period. Its global face maps and transported simplex still have to be computed.
 
+The subsequent [residue-gluing calculation](henneberg-gluing-route.md) makes an additional distinction: the vector \(v_0\in\ker N\) above is invariant nearby **coefficient** data. The cohomological transverse residue lies in \(\operatorname{coker}N\), and the physical invariant plane maps through \(\ker N/\operatorname{im}N\). Its scalar line is therefore removed. The rank-three Kummer specialization should not be identified with the already-quotiented tube residue.
+
 ### Residual path
 
 The invariant pole coefficient has an explicit relative-path representative. With \(x=1/p,y=1/q\), equation (15) is
@@ -364,7 +366,7 @@ Thus two universal coefficient derivatives of the surviving Kummer extension rec
 
 The positive terminal-edge face is now explicit: two blowup charts, the exceptional relative pair, its unit period, the sector-coupling maps, and the parent normal density are all identified. The generic pair-sum and \(AC\) divisors also have explicit nearby-cycle matrices.
 
-What remains is the incidence map coupling these local objects across higher-codimension intersections and into the original Betti-framed global class. For a general core, the \(A=0\) residue in (15) is the first unresolved component: it is a logarithmic extension over a core graph hypersurface, not just the exceptional unit fiber computed above. No global reconstruction or new counterexample follows from this local calculation.
+What remains is the incidence map coupling these local objects across higher-codimension intersections and into the original Betti-framed global class. For a general core, the invariant \(A=0\) specialization in (15) supplies logarithmic coefficient data over a core graph hypersurface. Its further passage through the transverse cohomology quotient is worked out in [Henneberg residue gluing](henneberg-gluing-route.md), where the remaining scalar and relative boundary classes are separated. No global reconstruction or new counterexample follows from this local calculation.
 
 ## Exact calculation
 

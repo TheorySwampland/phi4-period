@@ -17,11 +17,12 @@ The recorded canonical evaluations now include \(I_{K_4}^{\mathfrak m}=6\zeta^{\
 | Canonical amplitudes multiply under a two-sum; suitable marked edges keep the result in the φ⁴ class | Explicit rational substitution and relative-cohomology comparison in the [product argument](../work/product-route.md) | Complete recorded argument, awaiting independent review |
 | Canonical completion and balanced four-port twist identities | [Position-space comparison](../work/position-space-route.md), [quadric comparison](../work/quadric-comparison.md), and [twist calculation](../work/twist-route.md) | Explicit algebraic framing transport for physical amplitudes; no assertion about all de Rham classes |
 | All canonical zigzag monomials and their products with up to two copies of a selected \(P_{6,3}\) amplitude lie in \(V\) | [Marked-family proof](../work/marked-product-route.md), exact source edge lists, and explicit product graphs | Complete recorded deduction from the product identity; no general zigzag zeta lift asserted |
-| Every zigzag has a canonical loop-insertion formula with a moving rectangle kernel | [All-loop local correspondence](../work/zigzag-canonical-route.md) and [explicit five-loop instance](../work/zigzag-five-integral.md) | Canonical recurrence established; the general zeta evaluation remains open here |
-| The six-loop signed relation reduces to a specified combination of finite ladder moments and a contact term | [Moment and rational-kernel construction](../work/six-loop-relation-route.md) | The remaining zero identity is explicitly stated but unproved |
-| Henneberg reduction has a rank-four system and an explicit coupled boundary interval | [Coefficient mechanism](../work/henneberg-coaction-route.md) and [boundary diagram](../work/henneberg-boundary-route.md) | One exceptional fiber is the unit; the parent normal jet must not be mistaken for a coaction coefficient |
+| Zigzag insertion, finite coefficient Green theorem, canonical base and collision comparison | [Insertion](../work/zigzag-canonical-route.md) and [Green–Stokes components](../work/zigzag-green-route.md) | Total graph/word comparison through successive integrations remains open; no new all-loop zeta evaluation |
+| A standalone six-loop contour endpoint has an exact motivic weight-eight evaluation | [Stokes search and word certificate](../work/six-loop-stokes-route.md) | Global bulk/endpoint transport and the signed graph relation remain unproved |
+| The clean Henneberg tube complex splits; its physical scalar classes differ from the parent's relative class | [Tube and relative-boundary calculation](../work/henneberg-gluing-route.md) | Direct horizontal parent identification is obstructed; global simplex filling remains open |
 | The affine three-edge banana contains canonical \(\zeta^{\mathfrak m}(2)\), outside its ordinary graph-period space | [Explicit form, residue and localization criterion](../work/low-weight-route.md) | Obstructs a naive affine-to-projective low-weight argument; not a counterexample to the target |
-| The actual modular simplex is transported through its first four edges; the final K3 residue is separately explicit | [First-four-edge transport](../work/modular-simplex-route.md) and [reduced Kummer/K3 model](../work/modular-framing-route.md) | Seven intervening reductions still need the logarithmic paths and boundary data |
+| The actual modular framing passes through edge five with eight affine letters and a grouped triangular system | [Fifth-edge transport](../work/modular-next-block.md) and [reduced Kummer/K3 target](../work/modular-framing-route.md) | An exact word cancellation removes a naive quadratic obstruction; generic sixth-edge transport remains open |
+| Five-edge theta torus cohomology and a nonzero boundary-duality defect are explicit | [Residue/restriction matrices](../work/theta-cohomology-route.md) and [corrected dual pair](../work/theta-duality-route.md) | The bare torus-relative pair is not identified with the graph motive |
 | A common toric model gives a candidate framed planar-duality comparison | [Duality derivation](../work/duality-route.md), including a proper relative-modification lemma | Candidate pending review; a localized source discrepancy remains |
 | Edge subdivision has a genuine motivic comparison theorem | Tapušković, Proposition 3.3 and Corollary 3.4, catalogued in the [literature record](../work/literature-route.md) | Published bridge; subdivision leaves the target primitive graph class |
 
@@ -59,7 +60,9 @@ The extra linear polar divisor and changed logarithmic power count explain why t
 
 The [coefficient calculation](../work/henneberg-coaction-route.md) identifies the exact cancellation \(p^{-1}d\log R_p+q^{-1}d\log R_q+r^{-1}d\log R_r=0\), with \(R_p=(p+q)(p+r)/(AC)\), cyclically. The universal decoration is a rank-four Kummer system over seven linear divisors in reciprocal coordinates. Its positive box model has logarithmic monodromy coefficients vanishing on the corresponding branch hyperplanes. This does not determine the integrated Galois action: a concrete core boundary makes the bare coefficient \(\int\Omega_K/(Ap)\) diverge. The fixed-interval pencil \(p\Omega_K\,ds/[A(AC+sp^2)]\) retains the cancellation and specifies the next relative-boundary calculation.
 
-The [new boundary diagram](../work/henneberg-boundary-route.md) resolves a terminal-edge face explicitly. Its exceptional pair is \((\mathbb A^1,\{0,1\})\), carrying the canonical unit. Rational interval partitions match the collapsed sectors to the parent graph's first normal density. The physical form is regular there and has zero Poincaré residue; the normal coefficient is not a new Galois conjugate. At generic \(A=0\), a binary-entropy Kummer extension survives, and its global Betti continuation and face assembly remain to be constructed.
+The [boundary diagram](../work/henneberg-boundary-route.md) resolves a terminal-edge face explicitly. Its exceptional pair is \((\mathbb A^1,\{0,1\})\), carrying the canonical unit. Rational interval partitions match the collapsed sectors to the parent's first normal density. The physical form is regular there and has zero Poincaré residue; the normal coefficient is not a new Galois conjugate.
+
+The [tube calculation](../work/henneberg-gluing-route.md) now distinguishes the binary-entropy invariant nearby variation from the actual transverse cohomology. The clean complex splits as \(\ker N\oplus\mathbb Q(-2)^3[-1]\). Its physical tube plane has scalar representatives \((\nu/p,\nu/q)\). On the tetrahedron core these give two independent logarithmic three-classes, whereas the parent's \(\nu/(p+q)\) is exact absolutely and represented by a boundary two-form relatively. Neither a normal-jet match nor a universal coefficient derivative gives the needed horizontal class map. The remaining problem is scalar relative cohomology, boundary incidence, and the original simplex filling.
 
 ## Explicit mixed-weight calculation
 
@@ -120,9 +123,23 @@ The [zigzag correspondence](../work/zigzag-canonical-route.md) proves, for every
 F(X,Y)=\int_0^X\!\int_0^Y\frac{dx\,dy}{x+y+xy}.
 \]
 
-Its two arguments are ratios of three marked edge parameters of the preceding zigzag. This is a moving-kernel identity, not a scalar recurrence on already evaluated periods. A concrete nested rational integral for \(Z_5\) is recorded. The known numerical value \(441\zeta(7)/8\) has not been promoted to a canonical identity. A second route has a finite angular reduction of the append convolution to a complex logarithmic kernel; its coefficient-valued Green–Stokes pairing and collision specialization remain open.
+Its two arguments are ratios of three marked edge parameters of the preceding zigzag. This is a moving-kernel identity, not a scalar recurrence on already evaluated periods. A concrete nested rational integral for \(Z_5\) is recorded. The known numerical value \(441\zeta(7)/8\) has not been promoted to a canonical identity.
+
+The [Green route](../work/zigzag-green-route.md) now supplies a finite coefficient-valued Green theorem, a canonical rational base-triangle comparison, a framed collision-specialization lemma, and motivic verification of the source's coefficient identities. The Green primitive and all puncture contributions are explicit. What remains is the actual total graph/word comparison through successive outer integrations. Generic fiber agreement and affine generic-fiber bounds do not control its supported boundary cone: already \(\mathbb G_m\hookrightarrow\mathbb A^1\) has a nonzero higher direct image at the omitted point. The first joint corner of the base comparison has been computed, but no all-strata induction invariant has been established. The proved stable algebra therefore remains \(\mathbb Q[\zeta^{\mathfrak m}(3),\zeta^{\mathfrak m}(5)]\).
 
 For the [six-loop relation](../work/six-loop-relation-route.md), exact canonical graph identifications give \(P_{6,4}\) as the fourth moment of a one-loop triangle function and \(P_{6,3}\) as a mixed triangle/two-loop-ladder moment. Both functions now have positive rational kernels. A framed contact calculation gives \(\mathcal A-\mathcal B/2=P_3P_4\), reducing the desired identity to the explicit, still-unproved zero combination \(M+16L-12\mathcal A+6\mathcal B\). The combined gradient numerator must be kept intact; splitting it creates divergent doubled-propagator terms.
+
+The [new Stokes calculation](../work/six-loop-stokes-route.md) evaluates the separately specified contour endpoint object:
+
+\[
+E^{\mathfrak m}
+=\frac{108}{5}\zeta^{\mathfrak m}(5,3)
+-\frac{1041}{5}\zeta^{\mathfrak m}(8)
+-72\zeta^{\mathfrak m}(3)\zeta^{\mathfrak m}(5)
++162\zeta^{\mathfrak m}(2)(\zeta^{\mathfrak m}(3))^2.
+\]
+
+An exact relation witness reduces thirty convergent words; no numerical fitting or completeness assumption for MZV relations is used. The identification of this object with the entire global contour correction remains unproved. Its extra depth-two and Tate terms must cancel against the bulk, not be silently replaced by a product. Two precisely bounded current ansätze are also ruled out, without claiming that every possible Stokes construction fails.
 
 ## Non-Tate target
 
@@ -132,7 +149,9 @@ The [non-Tate route](../work/non-tate-route.md) gives a conditional rank obstruc
 
 The [modular calculation](../work/modular-framing-route.md) supplies an explicit local target. The reduced differential has kernel \(\log(1+J/D)/J\), with \(J=b(a+c)(ac+b)-a(b+c)(c+1)\); logarithmic monodromy exposes the K3 two-form. The positive reduced domain lies away from the residue divisor. Exact discrepancies in source displays are recorded with a corrected substitution, without re-auditing the cited Hodge theorem.
 
-The [new simplex transport](../work/modular-simplex-route.md) starts from the actual canonical \(G_8\) amplitude. Its first triangle maps to three positive Kummer sectors, and the fourth edge produces three convergent fixed-square models over a twelve-edge core. Exact forest data verify all 3785 spanning-tree monomials. The bare denominator \(D_3=rk\) drops the moving logarithmic interval and consequently has a divergent positive integral where the actual sector decays quadratically. The seven further reductions must carry those square/extension data; the original simplex cannot be replaced by the bare denominator's chain.
+The [first simplex block](../work/modular-simplex-route.md) starts from the actual canonical \(G_8\) amplitude. Its first triangle maps to three positive Kummer sectors, and the fourth edge produces three convergent fixed-square models. Exact forest data verify all 3785 spanning-tree monomials. The bare denominator \(D_3=rk\) drops the moving logarithmic interval and has a divergent positive integral where the actual sector decays quadratically.
+
+The [fifth-edge construction](../work/modular-next-block.md) retains that full framing as grouped iterated integrals of length at most three, with an eight-letter affine alphabet and a rank-at-most-twelve triangular relative system. The leading 50-word combination cancels an alphabet collision whose unrestricted resultant would introduce an irreducible quadratic at edge six. This removes that particular false obstruction. Splitting at one specialization is only diagnostic evidence; the generic compatible sixth-edge system and the six further reductions to \(D_{11}\) remain unfinished.
 
 ## Low-weight obstruction
 
@@ -140,13 +159,19 @@ The [low-weight calculation](../work/low-weight-route.md) gives an affine banana
 
 Classifying small ordinary graph periods therefore does not by itself prove the proposed weight-four or weight-seven bounds. The note gives the localization-kernel condition after quotienting Betti-invisible classes. A [worked six-face gluing](../work/weight-four-kernel-route.md) now exhibits the required distinction: its weight-four Tate line survives the incidence matrices but lies in the ambient-image subobject and is annihilated by the canonical boundary Betti class. The framed quotient is exactly \(\mathbb Q(0)\). This complete toric block does not cover arbitrary non-toric graph-face assemblies.
 
+The new [five-edge theta calculation](../work/theta-cohomology-route.md) gives \(H^0(Y)=\mathbb Q\), \(H^1(Y)=\mathbb Q(-1)^5\), \(H^2(Y)=\mathbb Q(-2)^{10}\), and \(H^3(Y)=\mathbb Q(-3)^7\), with explicit residue and torus-restriction matrices. Its bare relative fourth cohomology has graded pieces \(\mathbb Q(-3)^3\) and \(\mathbb Q(-4)\). A [nonzero exchange defect](../work/theta-duality-route.md) prevents using this as the dual graph motive: locally it contains \(\mathbb Q(-1)\) in degree two and \(\mathbb Q(-2)\) in degree three. The corrected dual retains exceptional components as relative boundary. Their global extension, incidence, and Betti pairing still need to be assembled. This is a defect of the new bare-pair shortcut, not of the earlier explicit canonical Cremona or position-space correspondences.
+
+## Common boundary problem
+
+The routes now identify several forms of the same remaining task. A correct comparison on an open parameter region can acquire a supported boundary correction. The toric example exhibits a correction killed by the Betti frame; the theta example exhibits a genuine exchange defect; the Henneberg example distinguishes nearby coefficients from closed tube classes; and the zigzag induction needs the total comparison cone. Each requires the actual framed map, rather than a scalar equality or isolated residue rank.
+
 ## Continuation
 
 The strongest directions from this batch are geometric rather than a larger numerical census:
 
-1. Reduce the six-loop combined zero form, or the explicit \(Z_5\) nested kernel, to finite framed relations. For an all-loop zigzag proof, construct the coefficient-valued Green–Stokes pairing and its collision specialization.
-2. Assemble the explicit Henneberg unit-face maps across higher-codimension intersections and handle the surviving \(A=0\) Kummer residue with its transported Betti path. Normal jets alone are not coaction coefficients.
-3. Compute a non-toric small-face gluing and its full Betti-invisible subobject, then seek an incidence-compatible general weight-four localization map. No all-graph weight-seven theorem is claimed.
-4. Continue the modular graph's three fixed-square models through the remaining seven reductions to the Kummer/K3 target, retaining all sectors and boundary paths.
+1. Construct the total derived graph/word comparison for each zigzag append step, including the supported boundary cone, or reduce the explicit \(Z_5\) nested kernel directly. In the six-loop branch, combine the exact endpoint object with the bulk through a new current or framed contour transport.
+2. Assemble the Henneberg scalar tube classes, invariant nearby part, and relative boundary primitive across excluded divisors, carrying the original simplex filling. A direct horizontal parent map is already ruled out.
+3. Attach the theta boundary-supported correction to its computed torus-relative term and determine the Betti-visible quotient. Then seek compatibility with other small-face incidences; no all-graph weight-seven theorem is claimed.
+4. Compute the generic compatible sixth-edge alphabet and transported initial values of the modular triangular system, preserving the exact word cancellations.
 
 The literature search located no proof or counterexample to the selected proposition. This is a search outcome, not an exhaustive open-status theorem. The full goal remains active.

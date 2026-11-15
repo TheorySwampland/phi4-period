@@ -1,0 +1,14 @@
+{
+  "scope": "Formal radial-current ansatz only; no obstruction to the actual six-loop period identity",
+  "current_class": "J=z H(ell,F1,F2,F3), H in Q(ell)[F1,F2,F3], no explicit F0 or position-dependent coefficient",
+  "forced_term": "-16*f1**3*f2/(3*ell)",
+  "forced_residual": "5*f1**4/3 + 32*f1**3*f2/(3*ell**2)",
+  "free_term": "K(ell,F2,F3)",
+  "free_divergence_max_F1_degree": 1,
+  "check": {
+    "forced_w_coefficient": true,
+    "forced_residual": true,
+    "free_term_max_f1_degree": true,
+    "coefficient_six_remainder": true
+  }
+}

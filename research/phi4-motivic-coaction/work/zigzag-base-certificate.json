@@ -1,0 +1,43 @@
+{
+  "scope": "Algebraic identities for zigzag-base-route.md, not a categorical proof checker.",
+  "checks": {
+    "resultant": {
+      "passed": true,
+      "residual": "0"
+    },
+    "mobius_log_path": {
+      "passed": true,
+      "residual": "0"
+    },
+    "antisymmetric_kernel": {
+      "passed": true,
+      "residual": "0"
+    },
+    "stokes_primitive": {
+      "passed": true,
+      "residual": "0"
+    },
+    "rational_partial_fraction": {
+      "passed": true,
+      "residual": "0"
+    },
+    "zero_endpoint_log_coefficient": {
+      "passed": true,
+      "residual": "0"
+    },
+    "infinity_log_coefficient": {
+      "passed": true,
+      "residual": "0"
+    },
+    "target_dilog_differential": {
+      "passed": true,
+      "residual": "0"
+    },
+    "joint_corner_positive_order": {
+      "passed": true,
+      "residual": "0"
+    }
+  },
+  "check_count": 9,
+  "all_passed": true
+}

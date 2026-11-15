@@ -160,7 +160,7 @@ The output gives the displayed ranks and identifies the one-dimensional diagonal
 
 ## Remaining step
 
-This calculation removes the previously identified higher Tate classes in one complete toric assembly, with the exact Betti-invisible subspace exhibited. It does not show that all weight-four classes of every projective graph skeleton are combinations of such complete blocks. Nor does it classify the localization kernel of all nonmonomial small graph complements after arbitrary face incidence. A useful next target is to find a non-toric small face gluing whose weight-four quotient is not immediately a full-boundary toric calculation, and compute the same ambient-image/relative-quotient diagram there.
+This calculation removes the previously identified higher Tate classes in one complete toric assembly, with the exact Betti-invisible subspace exhibited. It does not show that every projective graph skeleton is assembled from such blocks. The subsequent [five-edge theta calculation](theta-cohomology-route.md) supplies a non-toric hypersurface and bare relative complex, while [its duality analysis](theta-duality-route.md) exhibits a nonzero boundary correction that must be attached before using it for the graph motive. Computing that corrected global quotient and its Betti frame is a concrete next step.
 
 ## Source
 

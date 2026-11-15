@@ -1,0 +1,61 @@
+{
+  "scope": "Universal currents B(z,F)+sum A_i(z,F) grad F_i, using only Laplace equations; not all actual ladder identities",
+  "sympy": "1.14.0",
+  "finite_linear_system": [
+    {
+      "coefficient_degree_bound": 1,
+      "unknown_count": 12,
+      "equation_count": 6,
+      "rank": 6,
+      "augmented_rank": 6,
+      "homogeneous_solution_dimension": 6,
+      "only_affine_killing_freedom": true
+    },
+    {
+      "coefficient_degree_bound": 2,
+      "unknown_count": 30,
+      "equation_count": 24,
+      "rank": 24,
+      "augmented_rank": 24,
+      "homogeneous_solution_dimension": 6,
+      "only_affine_killing_freedom": true
+    },
+    {
+      "coefficient_degree_bound": 3,
+      "unknown_count": 60,
+      "equation_count": 60,
+      "rank": 54,
+      "augmented_rank": 54,
+      "homogeneous_solution_dimension": 6,
+      "only_affine_killing_freedom": true
+    },
+    {
+      "coefficient_degree_bound": 4,
+      "unknown_count": 105,
+      "equation_count": 120,
+      "rank": 99,
+      "augmented_rank": 99,
+      "homogeneous_solution_dimension": 6,
+      "only_affine_killing_freedom": true
+    }
+  ],
+  "check": {
+    "green_current_low_degree_part": true,
+    "residual_is_requested_high_degree_part": true,
+    "quadratic_ansatz_cannot_supply_quartic_coefficient": true,
+    "finite_system_affine_only": true,
+    "quartic_lowering_nilpotence": true,
+    "quartic_radial_homogeneous_normal_form": true,
+    "quartic_radial_particular": true,
+    "simple_pole_residue_constant_nonzero": true
+  },
+  "unmatched_residual": "16*F0*F1**2*F2 + F1**4",
+  "radial_extension": {
+    "coefficient_field": "K(r,ell), with delta=r*d/dr+2*d/dell and K a field of rational direction parameters",
+    "ladder_degree_bound": 4,
+    "quartic_normal_form": "H4=ell*F1^4/2+exp(ell^2*N/4) C4, N=F1*dF2/2+F2*dF3/3",
+    "required_simple_pole_residue": "16*F1^2*F2+ell*dH4/dF1=0",
+    "obstruction": "The constant term in ell of the required residue is nonzero."
+  },
+  "conclusion": "Neither the stated universal first-jet current nor the degree-at-most-four rational-position radial correction can produce the target using their respective formal differential rules."
+}

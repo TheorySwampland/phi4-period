@@ -4,6 +4,8 @@
 
 This batch establishes a canonical loop-insertion formula valid for every zigzag graph. It expresses the next graph amplitude as a specified rational rectangle period over the preceding graph's parameter cell. The formula generalizes the explicit $Z_5$ calculation and retains both frames.
 
+A subsequent [Green–Stokes batch](zigzag-green-route.md) supplies the finite coefficient identity, a canonical graphical base, and the framed collision specialization. It also identifies a remaining total-diagram boundary cone; those components are not combined into an all-loop evaluation without that further comparison.
+
 It does not yet prove
 
 \[
@@ -263,13 +265,13 @@ The upper-half-plane form (8) is preferable for the canonical comparison because
 
 [zigzag-source.md](zigzag-source.md) records the version-locked source formulas. Brown–Schnetz constructs a finite polylogarithmic numerator at every fixed loop order and proves the graph evaluation by analytic uniqueness. The MZV coefficient identities used in that construction already have motivic versions, notably Brown's Theorem 4.3 for Hoffman words. Coefficient arithmetic is therefore not the principal remaining obstruction.
 
-The missing comparison is between the actual framed append kernel (8) and the formal single-valued primitive, including the residues at $0,1,\infty$. Brown–Dupont's single-valued integration framework identifies the appropriate kind of cohomological pairing, but its theorem for algebraic logarithmic forms on a projective pair does not by itself cover a polylogarithm coefficient times the Green logarithm. One must specify its auxiliary iterated-integral fibers, or the required coefficient system, and identify the resulting twisted-diagonal Betti chain.
+The finite word-side comparison is now constructed in [green-coefficient-theorem.md](green-coefficient-theorem.md). It specifies the coefficient system, the twisted anti-diagonal chain, an explicit algebraic one-form primitive, and the four puncture boundary terms. Brown–Dupont's scalar theorem is used as framework; the coefficient extension is the recorded derivation, not an attribution to that source.
 
-A promising finite Green–Stokes mechanism is now sharply constrained. The Brown–Schnetz numerators are antisymmetric under $z\leftrightarrow\bar z$. A formally single-valued regular-singular expansion has only radial logarithms in its order-zero term; antisymmetry would remove that term. This suggests positive powers times logarithms near $0,1$ and inverse powers times logarithms at infinity, which would kill the corresponding boundary classes. The small circle around $w=z$ would then supply the required residue and identify the explicit primitive with the append integral.
+The Brown–Schnetz numerators are antisymmetric under $z\leftrightarrow\bar z$. Their formal monodromy makes the order-zero logarithm polynomial radial, so antisymmetry kills it. The remaining finite paths carry positive normal order. The Green theorem handles those terms by explicit flag coordinates and identifies the central circle with the Tate residue. The required coefficient identities and local normalization are supplied in [zigzag-motivic-coefficient.md](zigzag-motivic-coefficient.md).
 
-This is a proof target, not a completed canonical identification in this note. The requisite auxiliary-chain gluing, formal boundary normalization and residue maps have not been constructed here. A numerical bound or the uniqueness of the numerical PDE solution cannot replace them.
+The remaining canonical identification concerns the actual total graph-to-word comparison through successive outer integrations. Equality of generic fiber matrix coefficients cannot be inserted into an arbitrary outer integral. The supported boundary cone and a counterexample to that shortcut are recorded in [zigzag-green-route.md](zigzag-green-route.md). A proved induction invariant for the total cochain maps and their joint boundaries is still required.
 
-There is one further endpoint issue: the zigzag period is obtained by colliding the free point with $0$. The source uses a regularized limit. A canonical proof must show that the specialization of the framed graphical family is the actual convergent graph amplitude, including possible vertical boundary components. The primitive graph's collision power counting is favorable, but the required specialization morphism has not yet been recorded.
+The endpoint collision is now treated in [zigzag-collision-route.md](zigzag-collision-route.md). The relevant vertical logarithmic coefficients have order at least two by the primitive graph inequality, and a central-to-nearby framed diagram identifies the actual graph specialization. This does not eliminate the separate total-comparison issue at the preceding recursive integrations.
 
 For $Z_5$, the formal endpoint coefficient is already explicit:
 
@@ -279,7 +281,7 @@ For $Z_5$, the formal endpoint coefficient is already explicit:
 =\frac{441}{8}\zeta^{\mathfrak m}(7).
 \]
 
-It becomes a canonical graph evaluation only after the append and collision comparisons, or after a direct finite reduction of (6). Neither condition is asserted complete.
+It becomes a canonical graph evaluation only after the total append comparison, or after a direct finite reduction of (6). Neither condition is asserted complete.
 
 ## Evidence and next calculation
 
@@ -288,6 +290,6 @@ The [six-check $Z_5$ certificate](zigzag-five-certificate.py) and its [output](z
 The two most concrete next calculations are:
 
 * Reduce the nested rational kernel (6) by the compact path and shuffle methods that evaluated $W_4$.
-* Construct the coefficient-valued relative Green–Stokes pairing for (8) and its collision specialization. This could transfer the existing motivic coefficient algebra to the whole zigzag family.
+* Complete the total graph/word comparison through outer integration, using the coefficient Green theorem and collision specialization while retaining their supported boundary cone. This could transfer the existing motivic coefficient algebra to the whole zigzag family.
 
 The new all-loop insertion formula (5) is unconditional within the recorded canonical rational-correspondence framework. The all-loop zeta evaluation (1), and therefore the corresponding enlargement of the coaction-stable odd-zeta algebra, remain open in this exploration.

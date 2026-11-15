@@ -1,0 +1,46 @@
+{
+  "scope": "Exact clean-open tube quotient and absolute/relative residue distinction; no global closure claim",
+  "tube_cohomology": {
+    "H0": "rank-three Kummer kernel",
+    "H1": "Q(-2)^3",
+    "physical_image": "Q(-2)^2 with scalar forms nu/p and nu/q"
+  },
+  "quadric_chart": {
+    "u": "(-s*v - s - v*w - v - w)/(s + w + 1)",
+    "A1": "s + w + 1",
+    "P": "s*v + s + v*w + v",
+    "nu_over_p_coefficient": "-1/(P*(P + w)*(v + 1))",
+    "nu_over_q_coefficient": "1/(P*w*(v + 1))",
+    "parent_coefficient": "-1/(P**2*(v + 1))",
+    "parent_primitive_coefficient": "1/(P*(v + 1))",
+    "s_zero_boundary_coefficient": "1/(v*(v + 1)*(w + 1))"
+  },
+  "curve_on_A_zero": {
+    "k": 1,
+    "v": 1,
+    "s": 1,
+    "u": "-3/(lambda+2)",
+    "w": "-3*lambda/(2*lambda+1)",
+    "q_over_p": "lambda"
+  },
+  "normalized_torus_period_matrix": [
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "check": {
+    "horizontal_tube_quasi_isomorphism": true,
+    "simplex_functional_not_closed_tube": true,
+    "constant_parent_map_obstruction": true,
+    "quadric_forest_factorization": true,
+    "logarithmic_scalar_forms": true,
+    "parent_relative_boundary_primitive": true,
+    "actual_core_ratio_curve": true,
+    "independent_absolute_torus_class": true
+  }
+}

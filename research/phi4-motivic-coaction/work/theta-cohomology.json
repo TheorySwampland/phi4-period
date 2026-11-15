@@ -1,0 +1,498 @@
+{
+  "scope": "Torus hypersurface Y and H*(Gm^4,Y); no identification with the graph motive without boundary corrections",
+  "sympy": "1.14.0",
+  "one_form_basis": [
+    "dlog(delta)",
+    "dlog(1+delta)",
+    "dlog(u)",
+    "dlog(1-u)",
+    "dlog(v)",
+    "dlog(1-v)"
+  ],
+  "row": [
+    {
+      "degree": 0,
+      "open_basis": [
+        []
+      ],
+      "open_dimension": 1,
+      "hypersurface_dimension": 1,
+      "residue": null,
+      "torus_restriction": {
+        "shape": [
+          1,
+          1
+        ],
+        "entry": [
+          [
+            1
+          ]
+        ],
+        "rank": 1
+      }
+    },
+    {
+      "degree": 1,
+      "open_basis": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "open_dimension": 6,
+      "hypersurface_dimension": 5,
+      "residue": {
+        "shape": [
+          1,
+          6
+        ],
+        "entry": [
+          [
+            1,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "rank": 1
+      },
+      "torus_restriction": {
+        "shape": [
+          6,
+          4
+        ],
+        "entry": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "rank": 4
+      }
+    },
+    {
+      "degree": 2,
+      "open_basis": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "open_dimension": 12,
+      "hypersurface_dimension": 10,
+      "residue": {
+        "shape": [
+          2,
+          12
+        ],
+        "entry": [
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "rank": 2
+      },
+      "torus_restriction": {
+        "shape": [
+          12,
+          6
+        ],
+        "entry": [
+          [
+            -1,
+            -1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "rank": 6
+      }
+    },
+    {
+      "degree": 3,
+      "open_basis": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "open_dimension": 8,
+      "hypersurface_dimension": 7,
+      "residue": {
+        "shape": [
+          1,
+          8
+        ],
+        "entry": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "rank": 1
+      },
+      "torus_restriction": {
+        "shape": [
+          8,
+          4
+        ],
+        "entry": [
+          [
+            -1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "rank": 4
+      }
+    },
+    {
+      "degree": 4,
+      "open_basis": [],
+      "open_dimension": 0,
+      "hypersurface_dimension": 0,
+      "residue": null,
+      "torus_restriction": {
+        "shape": [
+          0,
+          1
+        ],
+        "entry": [],
+        "rank": 0
+      }
+    }
+  ],
+  "bare_relative_graded": [
+    {
+      "degree": 1,
+      "graded_piece": []
+    },
+    {
+      "degree": 2,
+      "graded_piece": [
+        {
+          "weight": 2,
+          "dimension": 1
+        }
+      ]
+    },
+    {
+      "degree": 3,
+      "graded_piece": [
+        {
+          "weight": 4,
+          "dimension": 4
+        }
+      ]
+    },
+    {
+      "degree": 4,
+      "graded_piece": [
+        {
+          "weight": 6,
+          "dimension": 3
+        },
+        {
+          "weight": 8,
+          "dimension": 1
+        }
+      ]
+    },
+    {
+      "degree": 5,
+      "graded_piece": []
+    }
+  ]
+}
