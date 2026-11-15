@@ -87,6 +87,71 @@ The chamber principle proves the all-index identity of the **original completed 
 
 This distinction does not obstruct the original objective. Barnes reconstruction uses strictly positive real parts, and the original graphs satisfy the strict convergence hypotheses needed by the integer dimension criterion. It avoids any need to infer missing boundary terms of the first-transition sum individually.
 
+## Barnes-compatible parameter change
+
+The target parameter map need not be a permutation. Let \(T\) be an invertible real \(3\times3\) matrix preserving the parameter sum,
+
+\[
+(1,1,1)T=(1,1,1),\qquad
+\alpha' =T\alpha,\quad \alpha=(a,b,c)^{\mathsf T}.
+\]
+
+Suppose a nonempty open homogeneous cone has both \(\alpha>0\) and \(T\alpha>0\). Write
+
+\[
+W_k(\alpha)=
+\frac{\Gamma(a)^2\Gamma(b)^2\Gamma(c)^2}{\Gamma(k)^4},
+\qquad a+b+c=k.
+\]
+
+A sufficient core identity for equality of the original periods is
+
+\[
+\mathcal C_1^{(k)}(\alpha)
+=|\det T|\,
+\frac{W_k(T\alpha)}{W_k(\alpha)}
+\mathcal C_2^{(k)}(T\alpha)
+\tag{3}
+\]
+
+on that open cone, for every positive integer \(k\), with all local integral steps justified there.
+
+To prove this, extend (3) holomorphically to the intersection tube \(\Re\alpha>0,\ T\Re\alpha>0\). Choose a Barnes contour through any real point \(\sigma\) of this intersection with sum \(k\). The four-star formula and its absolute-interchange proof work on any such positive contour, not only on the symmetric one. The linear map \(T\) takes the complete imaginary two-plane onto itself and sends this contour to the contour through \(T\sigma\). Its two-dimensional absolute Jacobian is \(|\det T|\): the third direction, the sum coordinate, is fixed. Substituting (3) therefore turns the first Barnes integral exactly into the second.
+
+Equality in every integer dimension again gives the full original Martin identity by the integer-dimension criterion. No bijection of the finite integer transition simplex is required.
+
+For an integer unimodular \(T\), only the gamma-weight ratio remains. For example,
+
+\[
+(a,b,c)\longmapsto(a-b,\ b,\ b+c)
+\]
+
+preserves the sum and has determinant one; it maps \(a>b>0,c>0\) into positive parameters. On the ordered coordinates \(a=x+y+z,b=y+z,c=z\), its target arguments are \(x,y+z,y+2z\), all positive.
+
+In a search whose stored gamma potential satisfies \(\mathcal P_{\rm state}=F(\alpha)\mathcal C_1(\alpha)\), an endpoint isomorphic to \(\mathcal C_2(T\alpha)\) should therefore be accepted when
+
+\[
+F(\alpha)=
+\frac{W_k(\alpha)}{|\det T|\,W_k(T\alpha)}.
+\tag{4}
+\]
+
+For unimodular \(T\), the target gamma counter is twice the multiset of old parameter forms minus twice the multiset of new parameter forms. Requiring an empty counter only tests the permutation special case.
+
+This enlarges the certificate target as well as the allowed intermediate chamber. No nonpermutation target certificate for the remaining exceptional pair has yet been produced.
+
+Within the integer-form search class, the gamma potential gives a finite target filter without guessing matrices \(T\). In a chosen independent coordinate basis, let \(O_L\) count occurrences of a form \(L\) among the three old parameters, and let \(F_L\) be the stored gamma exponent of \(L\). Define
+
+\[
+N_L=O_L-\frac12F_L.
+\]
+
+For a determinant-one-in-absolute-value certificate, the \(N_L\) must be nonnegative integers with total three. They determine the multiset of target parameter forms. Check that these forms sum to the old parameter sum, are linearly independent, and have the same absolute determinant as the old three forms. Their at most six assignments to \(a',b',c'\) then give all target graphs to test.
+
+The [gamma uniqueness argument](signed-period-move.md) shows why hidden identities among homogeneous gamma factors cannot invalidate this filter: choose a generic positive integer direction in the common chamber and use consecutive-integer gamma ratios. The same argument forces a constant Jacobian factor to have absolute value one when the local certificate contains only such gamma factors.
+
+There is an additional restriction in the original full positive cone with direct coordinates \(a,b,c\). If all local gamma arguments have nonnegative integer coefficients there, every recovered target form has the same property. Three independent such forms summing to \(a+b+c\) must just be its three individual parameters. Thus a nonpermutation Barnes target requires chamber-dependent gamma arguments (or another local factor class); merely allowing negative residual graph edges while keeping all star arguments positive on the full cone does not suffice.
+
 ## Even-degree extension
 
 For completeness, the integer dimension criterion extends to primitive even-regular graphs. This explains what can also be concluded about strictly positive integer core triples.
@@ -105,7 +170,7 @@ edges. In dimension \(D=2hs\), give each edge exponent \(s\). For positive integ
 \mathcal I_Q(s),\qquad
 \mathcal I_Q(s)=
 \int\Omega\,\frac{\prod_e x_e^{(h-1)s-1}}{\Psi_{Q\setminus v}^{hs}}.
-\tag{3}
+\tag{5}
 \]
 
 In the gauge \(x_{e_0}=1\), this is the Mellin integral of the positive Laurent polynomial
@@ -121,12 +186,12 @@ Convergence at \(s=1\) puts the origin inside its Newton polytope; thus \(\mathc
 \[
 M(Q^{[r]})
 =\frac{(r!)^m}{(hr)!}\operatorname{CT}\mathcal F_Q^r.
-\tag{4}
+\tag{6}
 \]
 
-Indeed, the tree polynomial of the \(r\)-fold edge duplication is obtained by replacing each edge variable by the sum of its \(r\) copies. Extracting one copy of every duplicated edge introduces \((r!)^m\). Complementing tree monomials converts the target powers \(r\) to \((h-1)r\), which are precisely the constant-term condition in (4). This is the general \(2h\)-regular version of the supplied Panzer–Yeats coefficient theorem.
+Indeed, the tree polynomial of the \(r\)-fold edge duplication is obtained by replacing each edge variable by the sum of its \(r\) copies. Extracting one copy of every duplicated edge introduces \((r!)^m\). Complementing tree monomials converts the target powers \(r\) to \((h-1)r\), which are precisely the constant-term condition in (6). This is the general \(2h\)-regular version of the supplied Panzer–Yeats coefficient theorem.
 
-For two such graphs of the same \(h\) and \(n\), equality of \(\mathcal J_Q(s)\) at every positive integer \(s\) cancels the common gamma prefactor in (3). Compact moment determinacy then gives equality of the whole \(\mathcal I_Q\) families. The proposed Mellin-pole formula and (4) give equality of all Martin terms.
+For two such graphs of the same \(h\) and \(n\), equality of \(\mathcal J_Q(s)\) at every positive integer \(s\) cancels the common gamma prefactor in (5). Compact moment determinacy then gives equality of the whole \(\mathcal I_Q\) families. The proposed Mellin-pole formula and (6) give equality of all Martin terms.
 
 The corresponding signed interpolation is
 
@@ -135,7 +200,7 @@ The corresponding signed interpolation is
 M(Q^{[r]})
 =(-1)^{(h+m)r}
 \frac{\mathcal J_Q(-r)}{\mathcal J_Q(0)}.
-\tag{5}
+\tag{7}
 \]
 
 The sign follows from \(\Gamma(-hr+h\epsilon)\) and \(\Gamma(-r+\epsilon)^{-m}\). It is always positive in the four-regular case \(h=2\), and also for the transition cores below, where \(h\) is even.

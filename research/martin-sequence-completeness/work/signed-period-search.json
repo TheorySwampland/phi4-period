@@ -1,0 +1,55 @@
+[
+  {
+    "insertion_mode": "whole",
+    "maximum_vertices": 11,
+    "seed_state_count": 36,
+    "state_count": 10021,
+    "processed": 509,
+    "exhausted": false,
+    "stopped": "state_or_time_limit",
+    "hit": null,
+    "hit_gamma_factor_is_one": false,
+    "move_count": {
+      "signed_twist": 22519,
+      "triangle_to_star": 144,
+      "star_to_triangle": 640
+    },
+    "elapsed_seconds": 6.1943757080007344,
+    "file": "signed-star-period-whole-11.json.gz",
+    "queue_remaining": 9512,
+    "gamma_conflict_count": 0,
+    "vertex_distribution": {
+      "9": 1,
+      "10": 609,
+      "11": 9411
+    },
+    "negative_coefficient_state_count": 9957,
+    "globally_negative_edge_state_count": 9920
+  },
+  {
+    "insertion_mode": "two_saturated",
+    "maximum_vertices": 10,
+    "seed_state_count": 1,
+    "state_count": 2604,
+    "processed": 2604,
+    "exhausted": true,
+    "stopped": null,
+    "hit": null,
+    "hit_gamma_factor_is_one": false,
+    "move_count": {
+      "signed_twist": 58123,
+      "triangle_to_star": 34,
+      "star_to_triangle": 1530
+    },
+    "elapsed_seconds": 16.548229000065476,
+    "file": "signed-star-period-two_saturated-10.json.gz",
+    "queue_remaining": 0,
+    "gamma_conflict_count": 0,
+    "vertex_distribution": {
+      "9": 1,
+      "10": 2603
+    },
+    "negative_coefficient_state_count": 2558,
+    "globally_negative_edge_state_count": 2522
+  }
+]

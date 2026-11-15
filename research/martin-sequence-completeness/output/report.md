@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15.
 
-The full proposition remains unresolved. This exploration produces a complete **proposed equivalence between the raw Martin sequence and the whole positive Mellin family**, subject to independent review. It implies period recovery and gives an explicit interpolation of Martin values at negative integers. An exact symbolic certificate proves the previously unexplained all-index identity for \(P_{8,30}\) and \(P_{8,36}\), using star insertion, weighted twists, and star contraction. A new direct integral argument now proves their period equality and equality of all positive Mellin samples independently of the recovery theorem. Two approaches also give proposed all-index five-twist invariance. The full equivalence is established for pairs of admissible graphs with at most seven vertices. The general converse, equality of the single physical period implying equality of all Martin terms, remains the central research target.
+The full proposition remains unresolved. This exploration produces a complete **proposed equivalence between the raw Martin sequence and the whole positive Mellin family**, subject to independent review. It implies period recovery and gives an explicit interpolation of Martin values at negative integers. An exact symbolic certificate proves the previously unexplained all-index identity for \(P_{8,30}\) and \(P_{8,36}\), using star insertion, weighted twists, and star contraction. A direct integral argument proves their period equality and equality of all positive Mellin samples independently of the recovery theorem. Two approaches also give proposed all-index five-twist invariance. The full equivalence is established for pairs of admissible graphs with at most seven vertices, and separately on every fixed-size slice of an infinite \(K_5\)/octahedron product family. The general converse, equality of the single physical period implying equality of all Martin terms, remains the central research target.
 
 ## Proposed period recovery theorem
 
@@ -174,6 +174,27 @@ Every admissible graph is either the doubled triangle or a simple graph on at le
 
 Elementary bounds separate all five period values; no conjectural independence of zeta values is used. Hence the full equivalence holds for every pair in this range. The classification, known evaluation sources, and rational inequalities are recorded in [counterexample exploration](../work/counterexample.md#exact-small-graph-result).
 
+## Exact product family
+
+Let \(A=6\zeta(3)\) and \(B=20\zeta(5)\), the periods of \(K_5\) and the octahedron. Their repeated triangle products are admissible. A product with \(p,q\) copies has \(3+2p+3q\) vertices, period \(A^pB^q\), and first Martin value \(6^p14^q\). The prime valuations at 3 and 7 recover both counts.
+
+Within a fixed vertex count, two count pairs differ by \((3t,-2t)\). Elementary rational bounds prove \(A^3<B^2\), so their periods agree only when \(t=0\). The full Martin sequences then agree by multiplicativity. This proves the original equivalence on every fixed-size slice of this infinite graph family, without numerical-independence assumptions or the proposed analytic recovery theorem.
+
+A further [zigzag-product ordering theorem](../work/zigzag-product-order.md) settles all products of at most two arbitrary zigzag factors at each fixed total grade \(g=|V|-3\). It also gives strict separation for refinement-comparable grade partitions, and for majorization-comparable partitions of fixed length with every grade at least three. The main estimates are
+
+\[
+Z(g+h)>\frac{71442}{69169}Z(g)Z(h),\qquad
+m(g+h)<m(g)m(h)\qquad(g,h\geq2),
+\]
+
+where \(Z(g)\) and \(m(g)\) are the zigzag period and first Martin value. Beyond the explicitly handled small-grade exception, \(Z(g)\) is strictly log-convex and \(m(g)\) strictly log-concave. These results give unconditional infinite comparison classes; they do not order arbitrary products with three or more incomparable factors.
+
+The [arithmetic-converse note](../work/arithmetic-converse.md) also identifies the exact remaining number-theoretic question across sizes: completeness on all these products is equivalent to irrationality of \(\log B/\log A\). A third factor \(C=(441/8)\zeta(7)\), with first Martin value 34, produces an arithmetic obstruction even at fixed size. Writing \(U=A^3/B^2\), \(V=A^2/C\), completeness on all fixed-size three-factor slices is equivalent to irrationality of \(\log U/\log V\). Any relation \(U^s=V^t\) with positive integers \(s,t\) would give two explicit admissible graphs with \(3+6s+4t\) vertices, equal periods, and distinct first Martin values.
+
+An elementary prime-avoidance argument constructs infinitely many zigzags with multiplicatively independent first Martin values. Thus the full conjecture would imply numerical multiplicative independence of the corresponding normalized odd-zeta periods. These are exact reductions and conditional consequences, not proofs of the required numerical independence.
+
+For the displayed two-factor cross-size criterion and three-factor fixed-size criterion, the explicit hypothesis that nonzero homogeneous numerical MZVs of different weights cannot be equal is already sufficient. Under that hypothesis, the remaining equal-weight cases reduce to elementary strict inequalities. Numerical weight separation is not assumed in any of the unconditional product-ordering results above.
+
 ## Counterexample search
 
 A reproducible finite screen of the version-locked Panzer–Schnetz ancillary data used 852 numerical graph periods, grouped into 299 distinct numerical values. It found no cross-loop collision, no nontrivial collision among 44,850 pair products, and no rational-ratio candidate within the stated denominator and precision bounds. These negative numerical findings are search evidence only. The [script](../work/screen_period_product.py), [result](../work/period-product-screen.json), and [source provenance](../work/counterexample.md#numerical-product-screen) are retained.
@@ -215,6 +236,14 @@ The analytic interpretation permits a further [chamber continuation principle](.
 
 The first [bounded chamber search](../work/ordered-cone-search.md) finds no \(31/35\) certificate: three representative orderings each exhaust 36 whole-triangle states at eleven vertices, and partial insertion on \(a>b>c>0\) exhausts 436 states at ten vertices. Of the latter, 384 contain forms that require the chamber restriction. Thus the method enlarges the available states, but these bounds do not yet resolve the pair.
 
+An [exact arbitrary-chamber closure](../work/chamber-escape.md) strengthens the whole-triangle exclusion: of 1,826 formal twists from the 36-state component, only the same 432 are positive on any open parameter chamber, and every feasible insertion or contraction stays in the component. Thus changing the positive chamber cannot enlarge that particular eleven-vertex whole-triangle class.
+
+The subsequent [signed period move](../work/signed-period-move.md) escapes its edge-positivity restriction. Compensated twists preserve every strict completed cut inequality for arbitrary real edge exponents. Inverse star insertion with positive local arguments also preserves convergence even if a residual edge becomes a numerator. Gamma potentials are unique, and the coefficient bounds from cut convergence make the specified search finite at a fixed vertex bound. These intermediate objects are period integrals; no Martin invariant is assigned to a negative multiplicity. The [initial signed searches](../work/signed-period-search.md) leave a 10,021-state eleven-vertex frontier and exhaust a 2,604-state one-auxiliary class without a connection.
+
+A separate [weighted five-twist census](../work/weighted-five-patch.md) tests connected planar patches of the two initial cores, including signed exterior and completion corrections. All 478 and 488 convergent labeled reflections in the signed mode return a weighted-isomorphic starting core. The specified initial-patch route therefore produces no new connection; subsequent star moves, more general patch allocations, and the derived leaf-compensated extension remain outside that census.
+
+Finally, the chamber criterion now permits Barnes-compatible target parameter changes. A linear map preserving \(a+b+c\) can be used when the core multiplier exactly compensates the Barnes gamma weight and its Jacobian. The stored gamma counter determines a finite list of possible target argument forms. A nonpermutation target in this class requires chamber-dependent gamma arguments, rather than only signed residual edges.
+
 An exact excess-degree identity gives a more focused all-index target. If one vertex \(x\) of a loopless graph \(K\) has degree \(2k+2\), every other vertex has degree \(2k\), and the graph has at least four vertices, then
 
 \[
@@ -245,4 +274,4 @@ There are now finite exact criteria for two- and three-edge partial diagonals. T
 
 ## Continuation state
 
-The research goal remains active. The proposed analytic equivalence, five-twist result, exact \(30/36\) Martin certificate, direct integral proof of its period equality, and local reflection classification are ready for a separately assigned review if Owner chooses one. The most concrete remaining target is the \(31/35\) pointwise weighted-core identity. Star activation and the compressed four-star reflection now give structural guidance beyond increasing a vertex bound. The fixed differential module and reduced five-vertex response kernels remain possible sources of a more general identity mechanism. Regulated or multi-kernel numerical identities remain another route toward the general converse. The finite formal product route is now exhausted across all alphabets of the updated table, subject to the proposed descent argument; numerical period-map relations and unevaluated graphs remain outside that result. The earlier false entrywise recurrence is retained as a failed route in the [initial five-twist note](../work/five-twist.md); its quotient obstruction has been resolved. The task input and repository instructions were not modified.
+The research goal remains active. The proposed analytic equivalence, five-twist result, exact \(30/36\) certificate and direct period proof, local reflection classification, signed convergence lemmas, and infinite product-ordering results are ready for a separately assigned review if Owner chooses one. The most concrete graph target remains \(31/35\). Promising extensions now include chamber-dependent gamma arguments with a Barnes-compatible target change, signed star moves beyond the completed one-auxiliary class, and weighted five-twists after those moves. The explicit product-family reductions show that a general converse must also address numerical arithmetic relations beyond known graph transformations. The fixed differential module and response kernels remain available alternative mechanisms. The finite formal product route is exhausted across all alphabets of the updated table, subject to the proposed descent argument; numerical period-map relations and unevaluated graphs remain outside that result. The earlier false entrywise recurrence is retained in the [initial five-twist note](../work/five-twist.md); its quotient obstruction has been resolved. The task input and repository instructions were not modified.

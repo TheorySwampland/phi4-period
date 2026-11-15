@@ -1,7 +1,8 @@
 """Star/triangle search on an open parameter-ordering cone.
 
-Coordinates are x=a-b, y=b-c, z=c. This is an exact cone-wide identity
-search with factorial potentials, not a specialization or Martin prefix.
+The default coordinates are x=a-b, y=b-c, z=c; dominant and triangle-inequality
+cones are also supported. This is an exact cone-wide identity search with
+factorial potentials, not a specialization or Martin prefix.
 """
 
 import argparse
@@ -22,22 +23,31 @@ HALF=(2,4,6)
 FULL=(4,8,12)
 
 
-def ordered(graph,order=(0,1,2)):
+def transformed_value(value,order,cone):
+    a,b,c=(value[index] for index in order)
+    if cone=='ordered':return (a,a+b,a+b+c)
+    if cone=='dominant':return (a,a+b,a+c)
+    assert cone=='triangle'
+    return (b+c,a+c,a+b)
+
+
+def ordered(graph,order=(0,1,2),cone='ordered'):
     result=graph.copy()
     for u,v in result.edges:
-        value=result[u][v]['weight']
-        a,b,c=(value[index] for index in order)
-        result[u][v]['weight']=(a,a+b,a+b+c)
+        result[u][v]['weight']=transformed_value(result[u][v]['weight'],order,cone)
     return result
 
 
 def search(args):
-    star_triangle_orbit.HALF=HALF
-    star_triangle_orbit.FULL=FULL
     graphs=load_graphs()
     order=tuple(map(int,args.order))
-    initial=ordered(first_reduction(graphs[31],3),order)
-    target=ordered(first_reduction(graphs[35],1),order)
+    r_form=transformed_value((1,1,1),order,args.cone)
+    half=tuple(2*x for x in r_form)
+    full=tuple(4*x for x in r_form)
+    star_triangle_orbit.HALF=half
+    star_triangle_orbit.FULL=full
+    initial=ordered(first_reduction(graphs[31],3),order,args.cone)
+    target=ordered(first_reduction(graphs[35],1),order,args.cone)
     target_key=canonical(target)
     states=[{'graph':initial,'factor':(),'parent':None,'move':None}]
     seen={canonical(initial):0}
@@ -50,7 +60,7 @@ def search(args):
 
     def insert(graph,factor,parent,move):
         nonlocal hit
-        assert all(degree(graph,u)==FULL for u in graph)
+        assert all(degree(graph,u)==full for u in graph)
         assert all(min(data['weight'])>=0 and any(data['weight']) for u,v,data in graph.edges(data=True))
         key=canonical(graph)
         if key in seen:
@@ -98,12 +108,23 @@ def search(args):
         chain.append({'edges':encode(row['graph']),'factor':row['factor'],'move':row['move']})
         cursor=row['parent']
     labels=['abc'[index] for index in order]
-    result={'purpose':('Exact ordered-cone partial-triangle certificate search' if args.partial else 'Exact ordered-cone whole-triangle certificate search'),
+    if args.cone=='ordered':
+        coordinate=[labels[0]+'-'+labels[1],labels[1]+'-'+labels[2],labels[2]]
+        domain='>'.join(labels)+'>0'
+        transform='reorder coefficients by parameter_order, then (A,A+B,A+B+C)'
+    elif args.cone=='dominant':
+        coordinate=[labels[0]+'-'+labels[1]+'-'+labels[2],labels[1],labels[2]]
+        domain=labels[0]+'>'+labels[1]+'+'+labels[2]+'; '+labels[1]+','+labels[2]+'>0'
+        transform='reorder coefficients by parameter_order, then (A,A+B,A+C)'
+    else:
+        coordinate=['('+labels[j]+'+'+labels[k]+'-'+labels[i]+')/2' for i,j,k in ((0,1,2),(1,0,2),(2,0,1))]
+        domain='a,b,c>0; a<b+c; b<a+c; c<a+b'
+        transform='reorder coefficients by parameter_order, then (B+C,A+C,A+B)'
+    result={'purpose':f'Exact {args.cone}-cone '+('partial-triangle' if args.partial else 'whole-triangle')+' certificate search',
             'identity':[31,3,35,1],'original_coordinate':['a','b','c'],
-            'coordinate':[labels[0]+'-'+labels[1],labels[1]+'-'+labels[2],labels[2]],
-            'parameter_domain':'>'.join(labels)+'>0','parameter_order':order,
-            'coefficient_transform':'reorder coefficients by parameter_order, then take prefix sums',
-            'half_degree_form':HALF,'degree_form':FULL,'maximum_vertices':args.max_vertices,'minimum_vertices':4,
+            'coordinate':coordinate,'parameter_domain':domain,'parameter_order':order,'cone':args.cone,
+            'coefficient_transform':transform,
+            'half_degree_form':half,'degree_form':full,'maximum_vertices':args.max_vertices,'minimum_vertices':4,
             'partial_triangle':args.partial,
             'state_limit':args.limit,'time_limit':args.seconds,'state_count':len(states),'processed':processed,
             'queue':list(queue),'exhausted':not queue and hit is None,'stopped':stopped,'hit':hit,
@@ -113,7 +134,7 @@ def search(args):
             'target_mapping':isomorphism(states[hit]['graph'],target) if hit is not None else None,
             'state':[{'edges':encode(row['graph']),**{key:value for key,value in row.items() if key!='graph'}} for row in states]}
     suffix=('-'+args.order if args.order!='012' else '')+('-partial' if args.partial else '')
-    with gzip.open(WORK/f'ordered-cone-star-{args.max_vertices}{suffix}.json.gz','wt') as stream:
+    with gzip.open(WORK/f'{args.cone}-cone-star-{args.max_vertices}{suffix}.json.gz','wt') as stream:
         json.dump(result,stream,separators=(',',':'))
     print(json.dumps({key:value for key,value in result.items() if key not in {'state','chain','queue','factor_conflict'}}),flush=True)
 
@@ -125,4 +146,5 @@ if __name__=='__main__':
     parser.add_argument('--seconds',type=int,default=120)
     parser.add_argument('--order',choices=['012','021','102','120','201','210'],default='012')
     parser.add_argument('--partial',action='store_true')
+    parser.add_argument('--cone',choices=['ordered','dominant','triangle'],default='ordered')
     search(parser.parse_args())
