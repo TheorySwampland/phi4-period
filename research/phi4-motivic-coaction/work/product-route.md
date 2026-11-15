@@ -198,9 +198,9 @@ $$
 \mathbb Q[I_{K_4}^{\mathfrak m},I_{W_4}^{\mathfrak m}]\subseteq V.
 $$
 
-This is an inclusion of the polynomially generated subalgebra; algebraic independence of the two generators is neither claimed nor needed. It also does not identify their canonical amplitudes with $6\zeta^{\mathfrak m}(3)$ and $20\zeta^{\mathfrak m}(5)$.
+This is an inclusion of the polynomially generated subalgebra; algebraic independence of the two generators is neither claimed nor needed. The product argument itself does not evaluate either generator. A subsequent [tetrahedron certificate](tetrahedron-route.md) identifies $I_{K_4}^{\mathfrak m}=6\zeta^{\mathfrak m}(3)$; the corresponding canonical evaluation of $W_4$ remains open in this exploration.
 
-The construction does not apply directly to $K_{3,4}$, whose trivalent vertices form an independent set. It therefore does not discharge the product involving $P_{6,3}$ in [the finite MZV certificate](period-route.md).
+The construction does not apply directly to $K_{3,4}$, whose trivalent vertices form an independent set. This graph is the decompletion of $P_{6,4}$, not $P_{6,3}$. A subsequent source-based construction in [the marked product route](marked-product-route.md) supplies an eligible edge for a fixed $P_{6,3}$ decompletion and therefore realizes the $P_3P_{6,3}$ product occurring in [the finite MZV certificate](period-route.md). Canonical MZV evaluation remains a separate requirement.
 
 Nor does (1) alone reduce the global coaction conjecture to a class of indecomposable graphs. Conjugates of the factors may involve amplitudes without admissible marks, and closure of products of those amplitudes inside $V$ is not established here. A reduction of that kind would require a suitable stable marked family or a broader product-span theorem.
 

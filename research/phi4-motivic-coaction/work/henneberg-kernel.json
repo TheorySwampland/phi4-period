@@ -1,0 +1,31 @@
+{
+  "scope": "Exact symbolic identity; no canonical motivic lift assertion",
+  "edge_assignment": {
+    "u": "ac",
+    "v": "ad",
+    "w": "bc",
+    "s": "bd",
+    "k": "cd",
+    "t": "ab",
+    "x": "a-new",
+    "y": "b-new",
+    "z": "c-new"
+  },
+  "core_polynomial": {
+    "A": "k*s + k*u + k*v + k*w + s*u + s*v + u*w + v*w",
+    "p": "k*s*u + k*u*v + s*u*v + u*v*w",
+    "q": "k*s*w + k*v*w + s*u*w + s*v*w",
+    "r": "k*u*w",
+    "C": "k*s*u*w + k*u*v*w + s*u*v*w"
+  },
+  "check": {
+    "forest_Dodgson_identity": true,
+    "Henneberg_graph_polynomial": true,
+    "smaller_graph_polynomial": true,
+    "elimination_square": true,
+    "log_kernel_derivative": true,
+    "positive_sector_rational_jacobian": true,
+    "positive_sector_log_endpoint": true
+  },
+  "symmetric_kernel_at_A_p_q_r_equal_one": "log(64/27)"
+}

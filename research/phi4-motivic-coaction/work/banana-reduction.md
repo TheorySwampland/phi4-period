@@ -109,7 +109,7 @@ In contrast, Brown's local source §9.3 says the two middle three-edge examples 
 
 The four-edge banana is the first pure parallel family member beyond Brown's explicit three-edge computation. The candidate argument removes it, and all its higher analogues, as sources of new graph-period classes. It also suggests a route to a broader planar-duality comparison by using a common toric refinement, but the necessary comparison for arbitrary graph blowups has not been proved here.
 
-This does not yet upgrade the unconditional bottom-weight result to Hodge weight $7$. Such an upgrade also requires control of more general small graph classes, extension data from the skeleton or affine comparison, and the canonical $\zeta(3)$ frame for the tetrahedron. A classification of ordinary small graph periods alone is insufficient if gluing in the skeleton creates additional relative extension classes.
+This does not yet upgrade the unconditional bottom-weight result to Hodge weight $7$. The canonical tetrahedron frame has subsequently been identified by the [finite rational certificate](tetrahedron-route.md), awaiting review. Control of more general small graph classes and extension data from the skeleton or affine comparison remains necessary. A classification of ordinary small graph periods alone is insufficient if gluing in the skeleton creates additional relative extension classes.
 
 ## Source
 

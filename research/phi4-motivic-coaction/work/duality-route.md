@@ -118,7 +118,7 @@ Together with a Betti-compatible subdivision comparison, this candidate duality 
 
 Even if the candidate duality is accepted, the following tasks remain before asserting the Hodge-weight-$7$ coaction case:
 
-* Control the canonical tetrahedron frame and its identification with a multiple of $\zeta^{\mathfrak m}(3)$.
+* Use the canonical tetrahedron identification now supplied by the [finite rational certificate](tetrahedron-route.md), whose new derivation awaits review.
 * Control relative extension classes produced when the bounded-dimensional skeleton is glued, or supply an adequate affine comparison.
 * Prove that the small-graph reduction controls the needed canonical amplitude conjugates, including all required framed relations.
 

@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "spanning_tree_count": 16,
+  "checks": {
+    "kirchhoff_polynomial": true,
+    "linear_in_a": true,
+    "dodgson_square": true,
+    "b_interval_pullback": true,
+    "coordinate_jacobian_orientation": true,
+    "coordinate_ratio": true,
+    "coordinate_denominator": true,
+    "q_rescaling_ratio": true,
+    "logarithm_path_pullback": true
+  },
+  "scope": "Exact rational identities and Jacobian only; does not independently verify the realization-category interpretation."
+}
