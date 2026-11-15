@@ -1,0 +1,125 @@
+{
+  "source": "alternating-star-exposure-40000.json.gz",
+  "new_record_count": 40001,
+  "new_weighted_graph_count": 39783,
+  "processed_jobs": 28485,
+  "queue_remaining": 11516,
+  "pending_vertex_distribution": {
+    "11": 11516
+  },
+  "lower_state_vertex_distribution": {
+    "10": 510
+  },
+  "pending_lower_count": 0,
+  "gamma_conflict_count": 0,
+  "hit": null,
+  "total_elapsed_seconds": 43.36934433411807,
+  "lower_gamma_profile": [
+    {
+      "gamma": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255
+    },
+    {
+      "gamma": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255
+    }
+  ]
+}

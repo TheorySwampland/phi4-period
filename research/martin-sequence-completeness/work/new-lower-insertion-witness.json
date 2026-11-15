@@ -1,0 +1,456 @@
+{
+  "purpose": "Direct positive-star contraction and inverse-insertion witness for a new lower state",
+  "source": [
+    {
+      "file": "signed-star-period-two_saturated-10.json.gz",
+      "sha256": "73680a86a16a4d5bdee1610b9a425209888eeee76d5ac16628a6b693673c3670"
+    },
+    {
+      "file": "two-star-targeted.json.gz",
+      "sha256": "202f8696653466573f706af52c6f1b29a5d2d094ae7775f24f0aac37e5a5f121"
+    },
+    {
+      "file": "alternating-star-exposure.json.gz",
+      "sha256": "4ad1903bf689b443e3f2262850ceefadd04eaee62aebe1cc60d9754dc0a4333c"
+    }
+  ],
+  "state_index_convention": "base.state + targeted.new_state + alternating.new_state",
+  "known_closed_reduction_states": 5750,
+  "candidate_new_lower_states": 255,
+  "new_lower_states_examined": 1,
+  "positive_contractions_examined": 1,
+  "direct_initial_matches_seen": 1,
+  "witness_found": true,
+  "witness": {
+    "new_lower_global_index": 13627,
+    "new_lower_local_index": 7877,
+    "source_gamma_potential": [
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2,
+          1
+        ],
+        -1
+      ],
+      [
+        [
+          2,
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          1,
+          1
+        ],
+        -1
+      ],
+      [
+        [
+          2,
+          1,
+          2
+        ],
+        -1
+      ]
+    ],
+    "contracted_center": 7,
+    "contraction": {
+      "kind": "star_to_triangle",
+      "center": 7,
+      "triangle": [
+        3,
+        6,
+        11
+      ],
+      "star_weight": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "triangle_weight": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "contracted_to_initial_isomorphism": {
+      "2": 1,
+      "6": 2,
+      "3": 4,
+      "9": 5,
+      "1": 6,
+      "11": 7,
+      "5": 9,
+      "8": 8,
+      "10": 10
+    },
+    "after_contraction_gamma_potential": [],
+    "mapped_neighbor_order": [
+      4,
+      2,
+      7
+    ],
+    "fresh_center_on_initial": 3,
+    "inverse_insertion_triangle": [
+      {
+        "edge": [
+          2,
+          4
+        ],
+        "old_weight": [
+          1,
+          1,
+          1
+        ],
+        "selected_weight": [
+          0,
+          1,
+          1
+        ],
+        "residual_weight": [
+          1,
+          0,
+          0
+        ],
+        "saturated": false
+      },
+      {
+        "edge": [
+          4,
+          7
+        ],
+        "old_weight": [
+          0,
+          0,
+          0
+        ],
+        "selected_weight": [
+          2,
+          0,
+          1
+        ],
+        "residual_weight": [
+          -2,
+          0,
+          -1
+        ],
+        "saturated": false
+      },
+      {
+        "edge": [
+          2,
+          7
+        ],
+        "old_weight": [
+          0,
+          1,
+          0
+        ],
+        "selected_weight": [
+          0,
+          1,
+          0
+        ],
+        "residual_weight": [
+          0,
+          0,
+          0
+        ],
+        "saturated": true
+      }
+    ],
+    "inverse_insertion_star_weight": [
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ]
+    ],
+    "saturation_count": 1,
+    "lower_to_reconstructed_isomorphism": {
+      "2": 1,
+      "6": 2,
+      "3": 4,
+      "9": 5,
+      "1": 6,
+      "11": 7,
+      "5": 9,
+      "8": 8,
+      "10": 10,
+      "7": 3
+    },
+    "reconstructed_edges": [
+      [
+        1,
+        2,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        1,
+        4,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        1,
+        5,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        1,
+        6,
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        1,
+        7,
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        2,
+        3,
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      [
+        2,
+        4,
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        2,
+        6,
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        2,
+        9,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        4,
+        3,
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      [
+        4,
+        7,
+        [
+          -2,
+          0,
+          -1
+        ]
+      ],
+      [
+        4,
+        8,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        4,
+        10,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        5,
+        6,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        5,
+        7,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        5,
+        8,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        6,
+        7,
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        6,
+        9,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        6,
+        10,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        7,
+        3,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        7,
+        9,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        7,
+        10,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        8,
+        10,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        9,
+        8,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ]
+  }
+}
