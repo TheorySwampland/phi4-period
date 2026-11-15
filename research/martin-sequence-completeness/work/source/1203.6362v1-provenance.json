@@ -1,0 +1,14 @@
+{
+  "url": "https://arxiv.org/src/1203.6362v1",
+  "download_sha256": "7c19a38654951c42fcbb1b7d6eba3cd2125292f4cbeda3165ae596a317768d26",
+  "date": "2026-11-15",
+  "tex_member": [
+    "PaperV0-22.tex"
+  ],
+  "tex_sha256": "ef15bfdb48a70821707311c486d79524928506db44dca093caa9f186d589915f",
+  "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "reference_section": [
+    "4.1",
+    "Appendix A"
+  ]
+}

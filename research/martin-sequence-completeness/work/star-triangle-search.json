@@ -313,5 +313,89 @@
     "hit": null,
     "elapsed_seconds": 13.136073000030592,
     "resume_source": null
+  },
+  {
+    "file": "star-triangle-bridge-0-12-150000.json.gz",
+    "uncompressed_sha256": "fb0e99ab2c8273e3361a2c0f249f3e67ad2225edf7f8aa6f0646a8d9f6351766",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 12,
+    "partial_triangle": true,
+    "original_duplication_factor": null,
+    "state_count": 92815,
+    "processed": 58282,
+    "queue": [
+      28448,
+      6085
+    ],
+    "stopped": "state_or_time_limit",
+    "hit": null,
+    "elapsed_seconds": 600.0003839170095,
+    "resume_source": "research/martin-sequence-completeness/work/star-triangle-bridge-0-12-100000.json.gz"
+  },
+  {
+    "file": "star-triangle-bridge-0-12-200000.json.gz",
+    "uncompressed_sha256": "2cfdd644756dced174041e868a409025748610669055310beda66e2ca4acfee4",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 12,
+    "partial_triangle": true,
+    "original_duplication_factor": null,
+    "state_count": 93069,
+    "processed": 64621,
+    "queue": [
+      28448,
+      0
+    ],
+    "stopped": null,
+    "hit": null,
+    "elapsed_seconds": 71.10895191691816,
+    "resume_source": "research/martin-sequence-completeness/work/star-triangle-bridge-0-12-150000.json.gz"
+  },
+  {
+    "file": "star-triangle-rational-31-35-q2-max13.json.gz",
+    "uncompressed_sha256": "fce8c6e4d5c88a472d5d7332050cd85229457642cabe464d4361aa39265468a2",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 13,
+    "partial_triangle": true,
+    "original_duplication_factor": 2,
+    "state_count": 19881,
+    "processed": 11375,
+    "queue": [
+      5401,
+      3105
+    ],
+    "stopped": "state_or_time_limit",
+    "hit": null,
+    "elapsed_seconds": 240.0084415001329,
+    "resume_source": null
   }
 ]

@@ -1,0 +1,98 @@
+[
+  {
+    "file": "ordered-cone-star-11.json.gz",
+    "parameter_domain": "a>b>c>0",
+    "maximum_vertices": 11,
+    "state_count": 36,
+    "processed": 36,
+    "exhausted": true,
+    "hit": null,
+    "move_count": {
+      "twist": 432,
+      "triangle_to_star": 8,
+      "star_to_triangle": 48
+    },
+    "elapsed_seconds": 0.2538803331553936,
+    "partial_triangle": false,
+    "factor_conflict_count": 0,
+    "chamber_only_state_count": 0,
+    "negative_original_coefficient_form_count": 0,
+    "negative_form_example": []
+  },
+  {
+    "file": "ordered-cone-star-11-102.json.gz",
+    "parameter_domain": "b>a>c>0",
+    "maximum_vertices": 11,
+    "state_count": 36,
+    "processed": 36,
+    "exhausted": true,
+    "hit": null,
+    "move_count": {
+      "twist": 432,
+      "triangle_to_star": 8,
+      "star_to_triangle": 48
+    },
+    "elapsed_seconds": 0.4183058750350028,
+    "partial_triangle": false,
+    "factor_conflict_count": 0,
+    "chamber_only_state_count": 0,
+    "negative_original_coefficient_form_count": 0,
+    "negative_form_example": []
+  },
+  {
+    "file": "ordered-cone-star-11-120.json.gz",
+    "parameter_domain": "b>c>a>0",
+    "maximum_vertices": 11,
+    "state_count": 36,
+    "processed": 36,
+    "exhausted": true,
+    "hit": null,
+    "move_count": {
+      "twist": 432,
+      "triangle_to_star": 8,
+      "star_to_triangle": 48
+    },
+    "elapsed_seconds": 0.44052320811897516,
+    "partial_triangle": false,
+    "factor_conflict_count": 0,
+    "chamber_only_state_count": 0,
+    "negative_original_coefficient_form_count": 0,
+    "negative_form_example": []
+  },
+  {
+    "file": "ordered-cone-star-10-partial.json.gz",
+    "parameter_domain": "a>b>c>0",
+    "maximum_vertices": 10,
+    "state_count": 436,
+    "processed": 436,
+    "exhausted": true,
+    "hit": null,
+    "move_count": {
+      "twist": 5642,
+      "triangle_to_star": 676,
+      "star_to_triangle": 432
+    },
+    "elapsed_seconds": 2.588952833088115,
+    "partial_triangle": true,
+    "factor_conflict_count": 0,
+    "chamber_only_state_count": 384,
+    "negative_original_coefficient_form_count": 40,
+    "negative_form_example": [
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        2,
+        -2
+      ],
+      [
+        0,
+        2,
+        -1
+      ]
+    ]
+  }
+]
