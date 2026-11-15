@@ -1,0 +1,221 @@
+{
+  "purpose": "Compact result of the direct one-saturated max10 test",
+  "ordered_selection_count": 138,
+  "unordered_profile_count": 26,
+  "root_census": [
+    {
+      "side": 0,
+      "count": {
+        "saturation_0": 10424,
+        "saturation_1": 1134,
+        "one_active": 328,
+        "one_center_separator": 328,
+        "one_safe_reflection": 328,
+        "one_inactive": 806,
+        "saturation_3": 2,
+        "saturation_2": 32
+      },
+      "active_profiles": [
+        {
+          "index": 7,
+          "beta_multiset": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "ordered_count": 6,
+          "active_placements": 110
+        },
+        {
+          "index": 16,
+          "beta_multiset": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "ordered_count": 6,
+          "active_placements": 110
+        },
+        {
+          "index": 19,
+          "beta_multiset": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "ordered_count": 6,
+          "active_placements": 108
+        }
+      ]
+    },
+    {
+      "side": 1,
+      "count": {
+        "saturation_0": 10552,
+        "saturation_1": 1020,
+        "one_inactive": 704,
+        "saturation_3": 4,
+        "one_active": 316,
+        "one_center_separator": 316,
+        "one_safe_reflection": 316,
+        "saturation_2": 16
+      },
+      "active_profiles": [
+        {
+          "index": 7,
+          "beta_multiset": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "ordered_count": 6,
+          "active_placements": 104
+        },
+        {
+          "index": 16,
+          "beta_multiset": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "ordered_count": 6,
+          "active_placements": 104
+        },
+        {
+          "index": 19,
+          "beta_multiset": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "ordered_count": 6,
+          "active_placements": 108
+        }
+      ]
+    }
+  ],
+  "source_active_placement_provenance": {
+    "signed-star-period-two_saturated-10.json.gz": 328
+  },
+  "origin_vertex_count": [
+    {
+      "side": 0,
+      "vertices": 9,
+      "states": 1
+    },
+    {
+      "side": 0,
+      "vertices": 10,
+      "states": 3113
+    },
+    {
+      "side": 1,
+      "vertices": 9,
+      "states": 1
+    },
+    {
+      "side": 1,
+      "vertices": 10,
+      "states": 1146
+    }
+  ],
+  "new_unique_seed_count": [
+    0,
+    93
+  ],
+  "processed": [
+    0,
+    1147
+  ],
+  "elapsed_seconds": 8.441716792061925,
+  "permutation_check_seconds": 0.8673749170266092,
+  "queue_length": [
+    0,
+    0
+  ],
+  "gamma_conflict_count": 0,
+  "permutation_intersection": {
+    "transformed_target_state_checks": 6882,
+    "equal_gamma_match": [],
+    "unequal_gamma_graph_match": []
+  },
+  "move_count": {
+    "1:twist": 22656,
+    "1:star_to_triangle": 516,
+    "1:signed_four_star_reflection": 3368
+  },
+  "hit": null,
+  "new_reduced_state_index": []
+}

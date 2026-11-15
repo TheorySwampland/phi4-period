@@ -1,0 +1,55 @@
+{
+  "purpose": "Exact coefficient obstruction, not a numerical period test",
+  "shared_three": {
+    "external_triangle_gram": "-(q_ab**2 - 2*q_ab*q_ac - 2*q_ab*q_bc + q_ac**2 - 2*q_ac*q_bc + q_bc**2)/4",
+    "central_square_coefficient_px": "(q_ab**2 - 2*q_ab*q_ac - 2*q_ab*q_bc + q_ac**2 - 2*q_ac*q_bc + q_bc**2)/8",
+    "central_square_coefficient_py": "(q_ab**2 - 2*q_ab*q_ac - 2*q_ab*q_bc + q_ac**2 - 2*q_ac*q_bc + q_bc**2)/8",
+    "both_equal_minus_half_triangle_gram": true,
+    "difference_center_variable_degree": 3,
+    "coefficient_monomial": "q_ax**2*q_by",
+    "coefficient_in_px_minus_py": "-q_bc/8",
+    "coefficient_equals_minus_qbc_over_8": true
+  },
+  "shared_two": {
+    "private_square_variable": "q_cx",
+    "coefficient_in_px": "(q_ab**2 - 2*q_ab*q_ay - 2*q_ab*q_by + q_ay**2 - 2*q_ay*q_by + q_by**2)/8",
+    "py_independent_of_private_variable": true,
+    "six_point_gram_leading_coefficient": "(q_ab**2*q_dy + q_ab*q_ad*q_bd - q_ab*q_ad*q_by - q_ab*q_ad*q_dy - q_ab*q_ay*q_bd + q_ab*q_ay*q_by - q_ab*q_ay*q_dy - q_ab*q_bd*q_dy - q_ab*q_by*q_dy + q_ab*q_dy**2 + q_ad**2*q_by - q_ad*q_ay*q_bd - q_ad*q_ay*q_by + q_ad*q_ay*q_dy - q_ad*q_bd*q_by + q_ad*q_by**2 - q_ad*q_by*q_dy + q_ay**2*q_bd + q_ay*q_bd**2 - q_ay*q_bd*q_by - q_ay*q_bd*q_dy + q_bd*q_by*q_dy)/16",
+    "generic_midpoint_private_square_coefficient": "(q_ab**2 - 2*q_ab*q_ad - 2*q_ab*q_bd + q_ad**2 - 2*q_ad*q_bd + q_bd**2)/32",
+    "generic_midpoint_equals_minus_triangle_abd_over_8": true,
+    "specialization": {
+      "a": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "b": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "c": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "d": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "y": [
+        "0",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "gram_leading_value": "0",
+      "px_private_square_value": "-1/8"
+    }
+  }
+}

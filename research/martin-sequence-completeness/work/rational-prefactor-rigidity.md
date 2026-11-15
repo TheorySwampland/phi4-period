@@ -170,9 +170,9 @@ The argument also identifies the effect of an exponential normalization of the t
 F(s)=C A^s R(s)g(s),\qquad C,A>0,
 \]
 
-where some positive integer power of \(A\) is rational, and the remaining factors satisfy the preceding hypotheses. Enlarge \(q\) so that \(A^q\in\mathbb Q\). The constant \(C\) need not initially be rational.
+where the remaining factors satisfy the preceding hypotheses. Neither \(A\) nor \(C\) needs to be assumed rational or algebraic.
 
-Positive moment transfer still applies: absorb \(A^s\) by rescaling the reciprocal moment variable, and absorb \(C\) into the finite measure. In the product of positive- and negative-index interpolation factors, the two powers of \(A\) cancel. The same saddle argument gives degree zero for \(R\) and \(C_g=1\).
+Positive moment transfer still applies: absorb \(A^s\) by rescaling the reciprocal moment variable, and absorb \(C\) into the finite measure. At negative integer index \(q\), the normalized gamma value \(g(-q)/g(0)\) is a nonzero rational factorial ratio. Pole interpolation therefore forces \(A^q\in\mathbb Q\), since the endpoint Martin ratio and \(R(-q)/R(0)\) are rational. Thus the arithmetic condition needed below follows from the graph endpoints. In the product of positive- and negative-index interpolation factors, the two powers of \(A\) cancel. The same saddle argument gives degree zero for \(R\) and \(C_g=1\).
 
 The normalized graph coefficient ratio is now
 
@@ -191,7 +191,9 @@ M(G_2^{[r]})/M(G_1^{[r]})=A^{-r},
 
 The first index shows \(A\in\mathbb Q_{>0}\). The leading coefficient saddles have the same amplitude and minima related by \(\lambda_2=\lambda_1/A\). Hence the positive Laplace ratio is asymptotic to \(A^s\), forcing \(D=1\). The only remaining multiplier is therefore \(A^s\).
 
-In particular, **if the physical periods agree**, then \(F(1)=1\) forces \(A=1\), and the complete Martin sequences agree. This is a conditional certificate result; it neither claims that nonunit exponential multipliers occur between graphs nor that arbitrary rational shifts of gamma arguments reduce to the displayed class.
+The [first small-Mellin correction](small-mellin-normalization.md) now removes this last exponential without assuming physical equality. Both equal-size graph families have logarithmic derivative \((m-2)\gamma\) at zero, because their Newton vertex coefficients are one. Therefore \(J_2=A^sJ_1\) forces \(\log A=0\). The complete multiplier is one, and the endpoint Martin sequences agree.
+
+This is still a conditional certificate result for the displayed multiplier class. It does not assert that arbitrary rational shifts of gamma arguments reduce to that class, or that an isolated numerical-period equality supplies the required dimensional family.
 
 ## Integer-shift application and limit
 

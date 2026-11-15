@@ -1,0 +1,205 @@
+{
+  "purpose": "Bounded exact proportionality search for rank-two real Gram-determinant periods; no graph-conjecture claim",
+  "bound": 1000,
+  "domain": "1 <= u <= v <= bound, gcd(u,v)=1",
+  "integer_columns": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      "-u",
+      "v"
+    ]
+  ],
+  "opposite_pair_product": [
+    "(u+v)^2",
+    "u^2",
+    "v^2"
+  ],
+  "period": "2*((u+v)*log(u+v)-u*log(u)-v*log(v))/(u*v*(u+v))",
+  "prime_vector": "E_p=(u+v)*v_p(u+v)-u*v_p(u)-v*v_p(v)",
+  "normalization": "Divide the integer prime-valuation vector by the positive gcd of its nonzero entries; preserve signs.",
+  "coprime_ratio_count": 304192,
+  "distinct_normalized_vector_count": 304192,
+  "collision_count": 0,
+  "collision": [],
+  "sample": [
+    {
+      "u": 1,
+      "v": 1,
+      "vector": [
+        [
+          2,
+          2
+        ]
+      ],
+      "gcd": 2,
+      "normalized_vector": [
+        [
+          2,
+          1
+        ]
+      ],
+      "M1": 6
+    },
+    {
+      "u": 1,
+      "v": 2,
+      "vector": [
+        [
+          2,
+          -2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "gcd": 1,
+      "normalized_vector": [
+        [
+          2,
+          -2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "M1": 14
+    },
+    {
+      "u": 1,
+      "v": 3,
+      "vector": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          -3
+        ]
+      ],
+      "gcd": 1,
+      "normalized_vector": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          -3
+        ]
+      ],
+      "M1": 26
+    },
+    {
+      "u": 2,
+      "v": 3,
+      "vector": [
+        [
+          2,
+          -2
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "gcd": 1,
+      "normalized_vector": [
+        [
+          2,
+          -2
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "M1": 38
+    },
+    {
+      "u": 1,
+      "v": 4,
+      "vector": [
+        [
+          2,
+          -8
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "gcd": 1,
+      "normalized_vector": [
+        [
+          2,
+          -8
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "M1": 42
+    },
+    {
+      "u": 3,
+      "v": 4,
+      "vector": [
+        [
+          2,
+          -8
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "gcd": 1,
+      "normalized_vector": [
+        [
+          2,
+          -8
+        ],
+        [
+          3,
+          -3
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "M1": 74
+    }
+  ],
+  "ordered_input_and_normalized_vector_sha256": "f2ee993cb8c83886e89377ddc2671b611c6576aacd20c1c4be4690ba0083f9c2",
+  "elapsed_seconds": 1.189669,
+  "numerical_log_evaluations": 0,
+  "scope": "No collision excludes rationally proportional periods only for distinct reduced ratios inside this bound; it is not an all-size injectivity theorem."
+}

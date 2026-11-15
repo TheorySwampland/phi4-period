@@ -1,0 +1,191 @@
+{
+  "purpose": "Exact nongraph countermodel in the positive integer homogeneous multiaffine half-degree class, with square-form Laurent polynomial and all-index Martin normalization integrality",
+  "status": "Not an admissible phi4 graph counterexample and not a pair of unweighted matroid basis polynomials",
+  "period_equality_method": "Exact one-dimensional integral, Euclidean triangle angles, and Clausen duplication; see weighted-basis-countermodel.md",
+  "common_period": "4*Cl_2(pi/3)/(3*sqrt(3))",
+  "integrality_method": "For every r, M_r=(r!)^2 sum_{u+v+w=r} multinomial(r;u,v,w)^2 A^u B^v C^w",
+  "record": [
+    {
+      "name": "A",
+      "opposite_pair_product": [
+        3,
+        3,
+        3
+      ],
+      "polynomial": [
+        {
+          "exponent": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 3
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 3
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 3
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "support": "all rank-two bases on four elements (U_2,4)",
+      "standard_unweighted_matroid_basis_polynomial": false,
+      "quadratic_Hessian_determinant": -27,
+      "real_stability_method": "Hessian signature (1,3), by principal 3x3 signatures and interlacing; see note",
+      "period": "4*Cl_2(pi/3)/(3*sqrt(3))",
+      "check": [
+        {
+          "r": 1,
+          "diagonal_coefficient": 18,
+          "normalized_M": 9,
+          "closed_formula": 9
+        },
+        {
+          "r": 2,
+          "diagonal_coefficient": 810,
+          "normalized_M": 540,
+          "closed_formula": 540
+        }
+      ],
+      "two_sum_with_U24": {
+        "variables": 6,
+        "degree": 3,
+        "support_size": 18,
+        "period": "16*Cl_2(pi/3)^2/9",
+        "diagonal_coefficient_at_r1": 54,
+        "normalized_M_at_r1": 27
+      }
+    },
+    {
+      "name": "B",
+      "opposite_pair_product": [
+        2,
+        2,
+        6
+      ],
+      "polynomial": [
+        {
+          "exponent": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 2
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 2
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 6
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "support": "all rank-two bases on four elements (U_2,4)",
+      "standard_unweighted_matroid_basis_polynomial": false,
+      "quadratic_Hessian_determinant": -12,
+      "real_stability_method": "Hessian signature (1,3), by principal 3x3 signatures and interlacing; see note",
+      "period": "4*Cl_2(pi/3)/(3*sqrt(3))",
+      "check": [
+        {
+          "r": 1,
+          "diagonal_coefficient": 20,
+          "normalized_M": 10,
+          "closed_formula": 10
+        },
+        {
+          "r": 2,
+          "diagonal_coefficient": 936,
+          "normalized_M": 624,
+          "closed_formula": 624
+        }
+      ],
+      "two_sum_with_U24": {
+        "variables": 6,
+        "degree": 3,
+        "support_size": 18,
+        "period": "16*Cl_2(pi/3)^2/9",
+        "diagonal_coefficient_at_r1": 60,
+        "normalized_M_at_r1": 30
+      }
+    }
+  ]
+}
