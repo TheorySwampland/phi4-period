@@ -1,6 +1,8 @@
 # Five-twist boundary algebra
 
-Research date: 2026-11-15. Status: a proposed local route with a proved obstruction to its simplest implementation. No new all-index five-twist identity is claimed.
+Research date: 2026-11-15. This initial route identified a proved obstruction to a naive boundary-partition recurrence.
+
+Continuation: the obstruction described here has since been resolved in the universal gluing quotient. The [boundary quotient note](boundary-quotient.md) gives a proposed complete all-index proof for unit-weight direct five-twists, and the [integer dimension criterion](dimensional-lift.md) gives a second route through Mellin poles. The failed entrywise recurrence remains false and is retained below to identify the distinction.
 
 ## Source boundary
 

@@ -1,0 +1,92 @@
+{
+  "meaning": "Symbolic first-step Martin reductions, not finite sequence checks",
+  "pairs": [
+    [
+      30,
+      36
+    ],
+    [
+      31,
+      35
+    ]
+  ],
+  "all_vertex_parameter_isomorphism": [],
+  "degree_vector": [
+    4,
+    4,
+    4
+  ],
+  "source": "source/periods-1603.04289v2.txt",
+  "independent_set_count": {
+    "30": {
+      "1": 10,
+      "2": 25,
+      "3": 16,
+      "4": 1,
+      "5": 0
+    },
+    "31": {
+      "1": 10,
+      "2": 25,
+      "3": 17,
+      "4": 4,
+      "5": 0
+    },
+    "35": {
+      "1": 10,
+      "2": 25,
+      "3": 16,
+      "4": 0,
+      "5": 0
+    },
+    "36": {
+      "1": 10,
+      "2": 25,
+      "3": 15,
+      "4": 0,
+      "5": 0
+    }
+  },
+  "simultaneous_independent_reduction": {
+    "2": {
+      "30-36": {
+        "removed_count": 2,
+        "independent_set_count": [
+          25,
+          25
+        ],
+        "specialization_isomorphism": [],
+        "edge_signature_candidate_count": 0
+      },
+      "31-35": {
+        "removed_count": 2,
+        "independent_set_count": [
+          25,
+          25
+        ],
+        "specialization_isomorphism": [],
+        "edge_signature_candidate_count": 0
+      }
+    },
+    "3": {
+      "30-36": {
+        "removed_count": 3,
+        "independent_set_count": [
+          16,
+          15
+        ],
+        "specialization_isomorphism": [],
+        "edge_signature_candidate_count": 0
+      },
+      "31-35": {
+        "removed_count": 3,
+        "independent_set_count": [
+          17,
+          16
+        ],
+        "specialization_isomorphism": [],
+        "edge_signature_candidate_count": 0
+      }
+    }
+  }
+}

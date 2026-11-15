@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15.
 
-The full proposition remains unresolved. This exploration produces a complete **proposed proof of equal Martin sequences implying equal periods**, subject to independent review, and a proof of the full equivalence for pairs of admissible graphs with at most seven vertices. The general converse, numerical period equality implying equality of all Martin terms, remains the central research target.
+The full proposition remains unresolved. This exploration produces a complete **proposed equivalence between the raw Martin sequence and the whole positive Mellin family**, subject to independent review. It implies period recovery and gives an explicit interpolation of Martin values at negative integers. Two approaches also give proposed all-index five-twist invariance. The full equivalence is established for pairs of admissible graphs with at most seven vertices. The general converse, equality of the single physical period implying equality of all Martin terms, remains the central research target.
 
 ## Proposed period recovery theorem
 
@@ -65,6 +65,65 @@ Complete arguments are in [sequence structure](../work/sequence-structure.md), [
 
 The recovered Mellin family also determines the Hepp bound: with the explicit tropical normalization in the graph bridge, \(\mathcal H(H)=\lim_{s\downarrow0}s^d I_H(s)\). This follows by scaling logarithmic coordinates and bounding the positive polynomial between constant multiples of its largest monomial.
 
+## Mellin pole and interpolation
+
+The reverse direction for the *whole family* now has a proposed proof. For any positive Laurent polynomial \(F\) with the origin inside its Newton polytope,
+
+\[
+\lim_{s\to-r}(s+r)^d I_F(s)
+=\mathcal H_F\,\operatorname{CT}F^r
+\qquad(r=0,1,2,\ldots).
+\]
+
+The proof decomposes logarithmic space into rational simplicial cones on which one monomial is maximal. Coordinate Taylor subtraction gives meromorphic continuation. At a nonpositive integer, only the full corner Taylor term contributes to the pole of order \(d\); its coefficient is exactly \(\operatorname{CT}F^r\). Summing the cone factors gives the tropical integral \(\mathcal H_F\).
+
+For an admissible graph, define
+
+\[
+J_H(s)=\frac{\Gamma(2s)}{\Gamma(s)^m}I_H(s).
+\]
+
+The gamma zeros cancel these poles, giving
+
+\[
+J_H(1)=P(H),\qquad
+J_H(0)=\frac{\mathcal H(H)}2,\qquad
+M(G^{[r]})=\frac{J_H(-r)}{J_H(0)}.
+\]
+
+The complete derivation is in [the Mellin converse](../work/mellin-converse.md). Equality of all positive integer samples \(I_H(k)\) already determines the entire family: they are the moments of a finite measure on a compact interval under \(t=1/F_H(e^y)\). Thus the proposed equivalence is
+
+\[
+\text{equal raw Martin sequences}
+\ \Longleftrightarrow\
+\text{equal full Mellin families}
+\ \Longleftrightarrow\
+\text{equal positive integer Mellin samples}.
+\]
+
+The exact pole order at zero determines graph size. No assumption about numerical independence of periods is used in this result.
+
+## All-index five twist
+
+The previously recorded four-star obstruction is resolved in the gluing quotient. The fifteen-partition tree-gluing matrix has rank fourteen, with kernel
+
+\[
+u=(123|4)+(124|3)+(134|2)+(234|1)
+-(12|34)-(13|24)-(14|23).
+\]
+
+Its restriction to the fourteen noncrossing partitions is invertible. The four-star discrepancy lies in this kernel, and the local Prüfer identity gives a recurrence modulo the kernel for every number of forest colors. For planar networks, noncrossing support upgrades the quotient identity to an entrywise tensor identity. Relative planar duality then transports a double transposition to the five-twist reflection. This gives a proposed direct proof that every unit-weight five-twist with admissible four-regular endpoints preserves the entire Martin sequence. See [the boundary quotient](../work/boundary-quotient.md), [the exterior recurrence](../work/boundary-exterior.md), and the [exact matrix calculation](../work/boundary-quotient.json).
+
+A second derivation uses the general-dimensional theorem in the supplied five-twist paper. In dimension \(D=4k\), assign every edge weight \(\nu=k/(2k-1)\). The weighted period is
+
+\[
+P_{4k,\nu}(H)=\frac{\Gamma(2k)}{\Gamma(k)^m}I_H(k).
+\]
+
+The five-twist hypotheses scale uniformly, so the theorem gives equality at every positive integer \(k\). The compact moment argument and Mellin pole formula then give all Martin terms. More generally, equality of these weighted periods in every dimension \(4k\) forces equal graph size by factorial growth and hence equal Martin sequences. The proof is recorded in [the integer dimension criterion](../work/dimensional-lift.md).
+
+These are exploration results pending independent review. Neither asserts that five-twists generate every numerical period equality.
+
 ## Exact finite range
 
 Every admissible graph is either the doubled triangle or a simple graph on at least five vertices. Up to seven vertices, there are exactly five isomorphism types:
@@ -95,10 +154,12 @@ F_1=6Q,\qquad F_2=Q^2.
 
 Both positive integrals equal \(1/6\), whereas \(\operatorname{CT}F_1=12\) and \(\operatorname{CT}F_2=6\). These polynomials do not form an admissible graph counterexample. They show that proving the converse requires further graph-specific structure.
 
-The remaining claim can be expressed precisely as rigidity of the graph Mellin family: does equality of the single value \(I_{H_1}(1)=I_{H_2}(1)\) force equality of their coefficient sequences? Known graph moves cover some equalities, but their completeness for numerical equality is unproved. Equality across different vertex counts would immediately refute the specified proposition, because the raw sequence recovers that count.
+The remaining claim can now be expressed precisely as rigidity of the graph Mellin family: does equality of the single value \(I_{H_1}(1)=I_{H_2}(1)\) force equality of the entire Mellin families? Equivalently, does \(J_{H_1}(1)=J_{H_2}(1)\) force equality of all their integer-dimensional weighted periods? Known graph moves cover some equalities, but their completeness for numerical equality is unproved. Equality across different vertex counts would immediately refute the specified proposition, because the raw sequence recovers that count.
 
-The next concrete route is the five-twist boundary calculation: reduce the exterior by Martin recursion and determine whether the resulting five-boundary tensors satisfy the proposed transformation for every edge multiplicity. A naive entrywise recursion preserving each boundary partition already fails on a four-star: a three-leaf block in one forest cannot survive elimination to a matching. The viable question concerns tensors modulo exterior-tree compatibility relations, rather than entrywise equality. The [five-twist note](../work/five-twist.md) records this obstruction and the remaining route. Success could establish a new family of converse instances or expose a counterexample, although it would still leave arbitrary numerical period equality unresolved.
+The exceptional eight-loop pairs remain a concrete target. They have common seventeen-edge cores, and the Martin recursion gives exact factorial sums valid for every index. Exhaustive structural comparisons exclude termwise graph relabeling after one, two, or three independent vertex eliminations. A small five-vertex replacement connecting \(P_{8,30}\) to \(P_{8,36}\) is not a universal identity: on another admissible background it changes \(M\) from \(78\) to \(86\). A proof must use more of the exceptional background or a nontrivial summation identity. The [pair reduction](../work/exceptional-pair.md) and [geometry calculation](../work/exceptional-geometry.md) retain the formulas and exact obstructions.
+
+A targeted search of newer four-dimensional “magic identities” also produced no direct counterexample. An explicit four-loop identity closes to a rational-multiple relation involving a numerator-weighted graph; its two positive closures are isomorphic to the same zigzag. Promising five-loop pairs retain internal numerator edges that external-only gluing cannot remove. The [magic-identity note](../work/magic-identity.md) records the exact closure and source. Chains through weighted graphs and higher identities remain possible directions.
 
 ## Continuation state
 
-The research goal remains active. The proposed recovery argument and the exact small range are ready for a separately assigned review if Owner chooses one. Continuing exploration should prioritize the general converse and the local identity calculation, with all graph-size normalization retained. The task input and repository instructions were not modified.
+The research goal remains active. The proposed analytic equivalence and five-twist results are ready for a separately assigned review if Owner chooses one. Continuing exploration should prioritize the general single-value converse, the exceptional factorial-sum identities, and genuinely four-dimensional identities that might fail the integer-dimension criterion. The earlier false entrywise recurrence is retained as a failed route in the [initial five-twist note](../work/five-twist.md); its quotient obstruction has now been resolved. The task input and repository instructions were not modified.
