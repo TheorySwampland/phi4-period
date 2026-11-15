@@ -1,0 +1,572 @@
+\providecommand{\href}[2]{#2}\providecommand{\eprintlink}[2]{\href{#1}{#2}}\begingroup\begin{thebibliography}{10}
+
+\bibitem{ArratiaBollobasSorkin:InterlaceNew}
+R.~Arratia, B.~Bollob\'{a}s and G.~B. Sorkin, {\textit{The interlace
+  polynomial: A new graph polynomial}},  in \emph{SODA '00: Proceedings of the
+  Eleventh Annual ACM-SIAM Symposium on Discrete Algorithms}, pp.~237--245,
+  Society for Industrial and Applied Mathematics, Feb., 2000.
+
+\bibitem{BangJensenGabowJordanSzigeti:EdgePartition}
+J.~Bang-Jensen, H.~N. Gabow, T.~Jord{\'a}n and Z.~Szigeti,
+  \href{\detokenize{http://dx.doi.org/10.1137/S0895480197324700}}{\textit{Edge-connectivity
+  augmentation with partition constraints}},
+  \href{\detokenize{http://dx.doi.org/10.1137/S0895480197324700}}{\emph{SIAM J.
+  Discrete Math.} \textbf{12} (1999), no.~2 }pp.~160--207.
+
+\bibitem{BelkaleBrosnan:MatroidsMotives}
+P.~Belkale and P.~Brosnan,
+  \href{\detokenize{http://dx.doi.org/10.1215/S0012-7094-03-11615-4}}{\textit{Matroids,
+  motives, and a conjecture of {K}ontsevich}},
+  \href{\detokenize{http://dx.doi.org/10.1215/S0012-7094-03-11615-4}}{\emph{Duke
+  Math. J.} \textbf{116} (2003), no.~1 }pp.~147--188,
+  \eprintlink{http://arxiv.org/abs/math/0012198}{arXiv:math/0012198}.
+
+\bibitem{BinosiTheussl:JaxoDraw}
+D.~Binosi and L.~Theu{\ss}l,
+  \href{\detokenize{http://dx.doi.org/10.1016/j.cpc.2004.05.001}}{\textit{{JaxoDraw}:
+  {A} graphical user interface for drawing {Feynman} diagrams}},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.cpc.2004.05.001}}{\emph{Comput.
+  Phys. Commun.} \textbf{161} (Aug., 2004) }pp.~76--86,
+  \eprintlink{http://arxiv.org/abs/hep-ph/0309015}{arXiv:hep-ph/0309015}.
+
+\bibitem{BlochEsnaultKreimer:MotivesGraphPolynomials}
+S.~Bloch, H.~Esnault and D.~Kreimer,
+  \href{\detokenize{http://dx.doi.org/10.1007/s00220-006-0040-2}}{\textit{On
+  motives associated to graph polynomials}},
+  \href{\detokenize{http://dx.doi.org/10.1007/s00220-006-0040-2}}{\emph{Commun.
+  Math. Phys.} \textbf{267} (2006), no.~1 }pp.~181--225,
+  \eprintlink{http://arxiv.org/abs/math/0510011}{arXiv:math/0510011}.
+
+\bibitem{Bollobas:EvalCPP}
+B.~Bollob{\'a}s,
+  \href{\detokenize{http://dx.doi.org/10.1006/jctb.2001.2102}}{\textit{Evaluations
+  of the circuit partition polynomial}},
+  \href{\detokenize{http://dx.doi.org/10.1006/jctb.2001.2102}}{\emph{J. Comb.
+  Theory, Ser. B} \textbf{85} (2002), no.~2 }pp.~261--268.
+
+\bibitem{BorinskySchnetz:RecursivePhi3}
+M.~Borinsky and O.~Schnetz,
+  \href{\detokenize{http://dx.doi.org/10.1007/JHEP08(2022)291}}{\textit{Recursive
+  computation of {F}eynman periods}},
+  \href{\detokenize{http://dx.doi.org/10.1007/JHEP08(2022)291}}{\emph{JHEP}
+  \textbf{2022} (Aug., 2022) }p.~291,
+  \eprintlink{http://arxiv.org/abs/2206.10460}{arXiv:2206.10460 [hep-th]}.
+
+\bibitem{BouchetGhier:BetaIso4}
+A.~Bouchet and L.~Ghier,
+  \href{\detokenize{http://dx.doi.org/10.1016/0012-365X(95)00219-M}}{\textit{Connectivity
+  and {$\beta$}-invariants of isotropic systems and 4-regular graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1016/0012-365X(95)00219-M}}{\emph{Discrete
+  Mathematics} \textbf{161} (1996), no.~1 }pp.~25--44.
+
+\bibitem{Broadhurst:5loopsbeyond}
+D.~J. Broadhurst,
+  \href{\detokenize{http://cds.cern.ch/record/164890}}{\textit{Massless scalar
+  {Feynman} diagrams: five loops and beyond}},  Tech. Rep. OUT-4102-18, Open
+  University, Milton Keynes, Dec., 1985,
+  \eprintlink{http://arxiv.org/abs/1604.08027}{arXiv:1604.08027 [hep-th]}.
+
+\bibitem{BroadhurstKreimer:KnotsNumbers}
+D.~J. Broadhurst and D.~Kreimer,
+  \href{\detokenize{http://dx.doi.org/10.1142/S012918319500037X}}{\textit{Knots
+  and numbers in {$\phi^4$} theory to 7 loops and beyond}},
+  \href{\detokenize{http://dx.doi.org/10.1142/S012918319500037X}}{\emph{Int. J.
+  Mod. Phys. C} \textbf{6} (Aug., 1995) }pp.~519--524,
+  \eprintlink{http://arxiv.org/abs/hep-ph/9504352}{arXiv:hep-ph/9504352}.
+
+\bibitem{Brown:PeriodsFeynmanIntegrals}
+F.~C.~S. Brown, \href{\detokenize{http://arxiv.org/abs/0910.0114}}{``On the
+  periods of some {Feynman} integrals.''} preprint, Oct., 2009,
+  \eprintlink{http://arxiv.org/abs/0910.0114}{arXiv:0910.0114 [math.AG]}.
+
+\bibitem{BrownDoryn:FramingsForGraphHypersurfaces}
+F.~C.~S. Brown and D.~Doryn,
+  \href{\detokenize{http://arxiv.org/abs/1301.3056}}{``Framings for graph
+  hypersurfaces.''} preprint, Jan., 2013,
+  \eprintlink{http://arxiv.org/abs/1301.3056}{arXiv:1301.3056 [math.AG]}.
+
+\bibitem{BrownSchnetz:K3phi4}
+F.~C.~S. Brown and O.~Schnetz,
+  \href{\detokenize{http://dx.doi.org/10.1215/00127094-1644201}}{\textit{A {K3}
+  in {$\phi^{4}$}}},
+  \href{\detokenize{http://dx.doi.org/10.1215/00127094-1644201}}{\emph{Duke
+  Math. J.} \textbf{161} (July, 2012) }pp.~1817--1862,
+  \eprintlink{http://arxiv.org/abs/1006.4064}{arXiv:1006.4064 [math.AG]}.
+
+\bibitem{BrownSchnetz:ModularForms}
+F.~C.~S. Brown and O.~Schnetz,
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2013.v7.n2.a3}}{\textit{Modular
+  forms in quantum field theory}},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2013.v7.n2.a3}}{\emph{Commun.
+  Num. Theor. Phys.} \textbf{7} (2013), no.~2 }pp.~293--325,
+  \eprintlink{http://arxiv.org/abs/1304.5342}{arXiv:1304.5342 [math.AG]}.
+
+\bibitem{BrownSchnetz:ZigZag}
+F.~C.~S. Brown and O.~Schnetz,
+  \href{\detokenize{http://dx.doi.org/10.1016/j.jnt.2014.09.007}}{\textit{Single-valued
+  multiple polylogarithms and a proof of the zig-zag conjecture}},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.jnt.2014.09.007}}{\emph{Journal
+  of Number Theory} \textbf{148} (Mar., 2015) }pp.~478--506,
+  \eprintlink{http://arxiv.org/abs/1208.1890}{arXiv:1208.1890 [math.NT]}.
+
+\bibitem{BrownSchnetzYeats:PropertiesC2}
+F.~C.~S. Brown, O.~Schnetz and K.~A. Yeats,
+  \href{\detokenize{http://dx.doi.org/10.4310/ATMP.2014.v18.n2.a2}}{\textit{Properties
+  of {$c_2$} invariants of {Feynman} graphs}},
+  \href{\detokenize{http://dx.doi.org/10.4310/ATMP.2014.v18.n2.a2}}{\emph{Adv.
+  Theor. Math. Phys.} \textbf{18} (Feb., 2014) }pp.~323--362,
+  \eprintlink{http://arxiv.org/abs/1203.0188}{arXiv:1203.0188 [math.AG]}.
+
+\bibitem{BrownYeats:SpanningForestPolynomials}
+F.~C.~S. Brown and K.~A. Yeats,
+  \href{\detokenize{http://dx.doi.org/10.1007/s00220-010-1145-1}}{\textit{Spanning
+  forest polynomials and the transcendental weight of {Feynman} graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1007/s00220-010-1145-1}}{\emph{Commun.
+  Math. Phys.} \textbf{301} (Jan., 2011) }pp.~357--382,
+  \eprintlink{http://arxiv.org/abs/0910.5429}{arXiv:0910.5429 [math-ph]}.
+
+\bibitem{CambieGoedgebeurJokken:MaxConReg}
+S.~Cambie, J.~Goedgebeur and J.~Jooken,
+  \href{\detokenize{http://arxiv.org/abs/2311.00075}}{``The maximum number of
+  connected sets in regular graphs.''} preprint, Oct., 2023,
+  \eprintlink{http://arxiv.org/abs/2311.00075}{arXiv:2311.00075 [math.CO]}.
+
+\bibitem{ChabaudDeshpandeMehraban:QuantPer}
+U.~Chabaud, A.~Deshpande and S.~Mehraban,
+  \href{\detokenize{http://dx.doi.org/10.22331/q-2022-12-19-877}}{\textit{Quantum-inspired
+  permanent identities}},
+  \href{\detokenize{http://dx.doi.org/10.22331/q-2022-12-19-877}}{\emph{Quantum}
+  \textbf{6} (Dec., 2022) }p.~877,
+  \eprintlink{http://arxiv.org/abs/2208.00327}{arXiv:2208.00327 [quant-ph]}.
+
+\bibitem{ChorneyYeats:c2rec}
+W.~Chorney and K.~Yeats,
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/72}}{\textit{{$c_2$}
+  invariants of recursive families of graphs}},
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/72}}{\emph{Ann. Inst. Henri
+  Poincar{\'e} D} \textbf{6} (2019), no.~2 }pp.~289--311,
+  \eprintlink{http://arxiv.org/abs/1701.01208}{arXiv:1701.01208 [math.CO]}.
+
+\bibitem{HoG}
+K.~Coolsaet, S.~{D'hondt} and J.~Goedgebeur,
+  \href{\detokenize{http://dx.doi.org/10.1016/j.dam.2022.10.013}}{\textit{House
+  of {G}raphs 2.0: A database of interesting graphs and more}},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.dam.2022.10.013}}{\emph{Discrete
+  Applied Mathematics} \textbf{325} (2023) }pp.~97--107. Available at
+  \url{https://houseofgraphs.org/}.
+
+\bibitem{Crapo:HigherInvariant}
+H.~H. Crapo,
+  \href{\detokenize{http://dx.doi.org/10.1016/S0021-9800(67)80051-6}}{\textit{A
+  higher invariant for matroids}},
+  \href{\detokenize{http://dx.doi.org/10.1016/S0021-9800(67)80051-6}}{\emph{Journal
+  of Combinatorial Theory} \textbf{2} (1967), no.~4 }pp.~406--417.
+
+\bibitem{Crump:PhD}
+I.~Crump, \href{\detokenize{http://arxiv.org/abs/1704.06350}}{\emph{Graph
+  Invariants with Connections to the Feynman Period in {$\phi^4$} Theory}}.
+\newblock Phd thesis, Simon Fraser University, 2017.
+\newblock \eprintlink{http://arxiv.org/abs/1704.06350}{arXiv:1704.06350
+  [math.CO]}.
+
+\bibitem{Crump:ExtendedPermanent}
+I.~{Crump},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2017.v11.n4.a2}}{\textit{Properties
+  of the extended graph permanent}},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2017.v11.n4.a2}}{\emph{Commun.
+  Num. Theor. Phys.} \textbf{11} (2017), no.~4 }pp.~791--836,
+  \eprintlink{http://arxiv.org/abs/1608.01414}{arXiv:1608.01414 [math.CO]}.
+
+\bibitem{CrumpDeVosYeats:Permanent}
+I.~Crump, M.~{DeVos} and K.~Yeats,
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/35}}{\textit{Period
+  preserving properties of an invariant from the permanent of signed incidence
+  matrices}},
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/35}}{\emph{Ann. Inst. H.
+  Poincar\'{e} D} \textbf{3} (2016), no.~4 }pp.~429--454,
+  \eprintlink{http://arxiv.org/abs/1505.06987}{arXiv:1505.06987 [math.CO]}.
+
+\bibitem{Doryn:CounterKontsevich}
+D.~Doryn,
+  \href{\detokenize{http://dx.doi.org/10.1007/s11005-011-0501-1}}{\textit{On
+  one example and one counterexample in counting rational points on graph
+  hypersurfaces}},
+  \href{\detokenize{http://dx.doi.org/10.1007/s11005-011-0501-1}}{\emph{Letters
+  in Mathematical Physics} \textbf{97} (Sept., 2011) }pp.~303--315,
+  \eprintlink{http://arxiv.org/abs/1006.3533}{arXiv:1006.3533 [math.AG]}.
+
+\bibitem{Doryn:InvariantInvariant}
+D.~Doryn,
+  \href{\detokenize{http://dx.doi.org/10.4310/ATMP.2017.v21.n8.a3}}{\textit{The
+  {$c_2$} invariant is invariant}},
+  \href{\detokenize{http://dx.doi.org/10.4310/ATMP.2017.v21.n8.a3}}{\emph{Advances
+  in Theoretical and Mathematical Physics} \textbf{21} (2017), no.~8
+  }pp.~1953--1989, \eprintlink{http://arxiv.org/abs/1312.7271}{arXiv:1312.7271
+  [math.AG]}.
+
+\bibitem{Doryn:4regularc2}
+D.~{Doryn},
+  \href{\detokenize{http://dx.doi.org/10.1007/s11005-017-0950-2}}{\textit{On
+  {$c_2$} invariants of 4-regular {F}eynman graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1007/s11005-017-0950-2}}{\emph{Letters
+  in Mathematical Physics} \textbf{107} (2017), no.~8 }pp.~1471--1490,
+  \eprintlink{http://arxiv.org/abs/1610.00668}{arXiv:1610.00668 [math.AG]}.
+
+\bibitem{Doryn:4face}
+D.~{Doryn},
+  \href{\detokenize{http://dx.doi.org/10.4310/ATMP.2018.v22.n2.a3}}{\textit{Dual
+  graph polynomials and a 4-face formula}},
+  \href{\detokenize{http://dx.doi.org/10.4310/ATMP.2018.v22.n2.a3}}{\emph{Adv.
+  Theor. Math. Phys.} \textbf{22} (2018), no.~2 }pp.~395--427,
+  \eprintlink{http://arxiv.org/abs/1508.03484}{arXiv:1508.03484 [math.AG]}.
+
+\bibitem{Edmonds:PartitionMatroid}
+J.~Edmonds,
+  \href{\detokenize{http://dx.doi.org/10.6028/jres.069B.004}}{\textit{Minimum
+  partition of a matroid into independent subsets}},
+  \href{\detokenize{http://dx.doi.org/10.6028/jres.069B.004}}{\emph{J. Res.
+  Natl. Bur. Stand., Sect. B} \textbf{69} (1965), no.~1--2 }pp.~67--72.
+
+\bibitem{EllisMonaghan:NewMartin}
+J.~A. {Ellis-Monaghan},
+  \href{\detokenize{http://dx.doi.org/10.1006/jctb.1998.1853}}{\textit{New
+  results for the {M}artin polynomial}},
+  \href{\detokenize{http://dx.doi.org/10.1006/jctb.1998.1853}}{\emph{Journal of
+  Combinatorial Theory, Series B} \textbf{74} (1998), no.~2 }pp.~326--352.
+
+\bibitem{EllisMonaghan:MartinMisc}
+J.~A. Ellis-Monaghan, {\textit{Martin polynomial miscellanea}},  in
+  \emph{Proceedings of the Thirtieth Southeastern International Conference on
+  Combinatorics, Graph Theory, and Computing (Boca Raton, FL, 1999)}, vol.~137,
+  pp.~19--31, 1999.
+
+\bibitem{EllisMonaghan:DiffMartin}
+J.~A. {Ellis-Monaghan}, {\textit{Differentiating the {M}artin polynomial}},  in
+  \emph{Proceedings of the {T}hirty-first {S}outheastern {I}nternational
+  {C}onference on {C}ombinatorics, {G}raph {T}heory and {C}omputing ({B}oca
+  {R}aton, {FL}, 2000)}, vol.~142, pp.~173--183, Utilitas Mathematica
+  Publishing Inc., Winnipeg, 2000.
+
+\bibitem{EllisMonaghan:idCPP}
+J.~A. Ellis-Monaghan,
+  \href{\detokenize{http://dx.doi.org/10.1016/S0196-8858(03)00079-4}}{\textit{Identities
+  for circuit partition polynomials, with applications to the {T}utte
+  polynomial}},
+  \href{\detokenize{http://dx.doi.org/10.1016/S0196-8858(03)00079-4}}{\emph{Adv.
+  Appl. Math.} \textbf{32} (2004), no.~1 }pp.~188--197.
+
+\bibitem{EsipovaYeats:c2powers}
+M.~S. Esipova and K.~Yeats,
+  \href{\detokenize{http://dx.doi.org/10.4153/S0008439523000243}}{\textit{A
+  result on the {$c_2$} invariant for powers of primes}},
+  \href{\detokenize{http://dx.doi.org/10.4153/S0008439523000243}}{\emph{Canad.
+  Math. Bull.} \textbf{66} (2023), no.~4 }pp.~1164--1178,
+  \eprintlink{http://arxiv.org/abs/2206.06835}{arXiv:2206.06835 [math.CO]}.
+
+\bibitem{FleischnerGenestJackson:CC4}
+H.~Fleischner, F.~Genest and B.~Jackson,
+  \href{\detokenize{http://dx.doi.org/10.1002/jgt.20262}}{\textit{Compatible
+  circuit decompositions of 4-regular graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1002/jgt.20262}}{\emph{J. Graph
+  Theory} \textbf{56} (2007), no.~3 }pp.~227--240.
+
+\bibitem{FouquetThuillier:decom3cubic}
+J.~L. Fouquet and H.~Thuillier,
+  \href{\detokenize{http://dx.doi.org/10.1016/0012-365X(93)90365-Z}}{\textit{Decomposition
+  of 3-connected cubic graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1016/0012-365X(93)90365-Z}}{\emph{Discrete
+  Math.} \textbf{114} (1993), no.~1 }pp.~181--198.
+
+\bibitem{Frank:Mader}
+A.~Frank,
+  \href{\detokenize{http://dx.doi.org/10.1016/0012-365X(92)90589-8}}{\textit{On
+  a theorem of {M}ader}},
+  \href{\detokenize{http://dx.doi.org/10.1016/0012-365X(92)90589-8}}{\emph{Discrete
+  Math.} \textbf{101} (1992), no.~1 }pp.~49--57.
+
+\bibitem{Glynn:MatsPointsPrime}
+D.~G. Glynn,
+  \href{\detokenize{http://dx.doi.org/10.1007/s10623-010-9392-x}}{\textit{An
+  invariant for matrices and sets of points in prime characteristic}},
+  \href{\detokenize{http://dx.doi.org/10.1007/s10623-010-9392-x}}{\emph{Des.
+  Codes Cryptography} \textbf{58} (2011), no.~2 }pp.~155--172.
+
+\bibitem{Gusfield:connEdgeST}
+D.~Gusfield,
+  \href{\detokenize{http://dx.doi.org/10.1016/0020-0190(83)90031-5}}{\textit{Connectivity
+  and edge-disjoint spanning trees}},
+  \href{\detokenize{http://dx.doi.org/10.1016/0020-0190(83)90031-5}}{\emph{Inf.
+  Process. Lett.} \textbf{16} (1983) }pp.~87--89.
+
+\bibitem{HuSchnetzShawYeats:Further}
+S.~Hu, O.~Schnetz, J.~Shaw and K.~Yeats,
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/123}}{\textit{Further
+  investigations into the graph theory of {$\phi^4$}-periods and the {$c_2$}
+  invariant}},
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/123}}{\emph{Ann. Inst. H.
+  Poincar\'{e} D} \textbf{9} (2022), no.~3 }pp.~473--524,
+  \eprintlink{http://arxiv.org/abs/1812.08751}{arXiv:1812.08751 [hep-th]}.
+
+\bibitem{HuYeats:c2p2}
+S.~Hu and K.~Yeats,
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2023.v17.n2.a4}}{\textit{Completing
+  the {$c_2$} completion conjecture for {$p=2$}}},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2023.v17.n2.a4}}{\emph{Communications
+  in Number Theory and Physics} \textbf{17} (May, 2023) }pp.~343--384,
+  \eprintlink{http://arxiv.org/abs/2206.07223}{arXiv:2206.07223 [math.CO]}.
+
+\bibitem{Hu:Master}
+S.~S. Hu, \href{\detokenize{http://hdl.handle.net/10012/17843}}{\textit{A
+  combinatorial tale of two scattering amplitudes: See two bijections}},  a
+  thesis for the degree of master of mathematics in combinatorics and
+  optimization, University of Waterloo, 2021.
+\newblock \eprintlink{http://arxiv.org/abs/2206.04749}{arXiv:2206.04749
+  [math.CO]}.
+
+\bibitem{Jaeger:Transition4}
+F.~Jaeger,
+  \href{\detokenize{http://dx.doi.org/10.1007/978-94-009-0517-7_12}}{\textit{On
+  transition polynomials of 4-regular graphs}},  in \emph{Cycles and Rays}
+  (G.~Hahn, G.~Sabidussi and R.~E. Woodrow, eds.), pp.~123--150.
+\newblock Springer Netherlands, Dordrecht, 1990.
+
+\bibitem{KleinertSchulteFrohlinde:CriticalPhi4}
+H.~Kleinert and V.~Schulte-Frohlinde,
+  \href{\detokenize{http://dx.doi.org/10.1142/4733}}{\emph{Critical Properties
+  of {$\varphi^4$}-theories}}.
+\newblock World Scientific, 2001.
+
+\bibitem{KompanietsPanzer:phi4eps6}
+M.~V. {Kompaniets} and E.~{Panzer},
+  \href{\detokenize{http://dx.doi.org/10.1103/PhysRevD.96.036016}}{\textit{Minimally
+  subtracted six loop renormalization of {$O(n)$}-symmetric {$\phi^4$} theory
+  and critical exponents}},
+  \href{\detokenize{http://dx.doi.org/10.1103/PhysRevD.96.036016}}{\emph{Phys.
+  Rev. D} \textbf{96} (Aug., 2017) }p.~036016,
+  \eprintlink{http://arxiv.org/abs/1705.06483}{arXiv:1705.06483 [hep-th]}.
+
+\bibitem{Kundu:BoundsNumST}
+S.~Kundu,
+  \href{\detokenize{http://dx.doi.org/10.1016/0095-8956(74)90087-2}}{\textit{Bounds
+  on the number of disjoint spanning trees}},
+  \href{\detokenize{http://dx.doi.org/10.1016/0095-8956(74)90087-2}}{\emph{J.
+  Combinatorial Theory Ser. B} \textbf{17} (1974), no.~2 }pp.~199--203.
+
+\bibitem{LasVergnas:Martin}
+M.~{Las Vergnas},
+  \href{\detokenize{http://dx.doi.org/10.1016/S0304-0208(08)73415-7}}{\textit{Le
+  polyn{\^o}me de {M}artin d'un graphe {E}ulerien}},  in \emph{Combinatorial
+  Mathematics} (C.~Berge, D.~Bresson, P.~Camion, J.~Maurras and F.~Sterboul,
+  eds.), vol.~75 of \emph{Mathematics Studies}, pp.~397--411.
+\newblock North-Holland, 1983.
+
+\bibitem{Lipshitz:diagDfin}
+L.~Lipshitz,
+  \href{\detokenize{http://dx.doi.org/10.1016/0021-8693(88)90166-4}}{\textit{The
+  diagonal of a {D}-finite power series is {D}-finite}},
+  \href{\detokenize{http://dx.doi.org/10.1016/0021-8693(88)90166-4}}{\emph{J.
+  Algebra} \textbf{113} (1988), no.~2 }pp.~373--378.
+
+\bibitem{Logan:NewCYphi4}
+A.~Logan,
+  \href{\detokenize{http://dx.doi.org/10.1016/j.jnt.2017.08.025}}{\textit{New
+  realizations of modular forms in {Calabi}--{Yau} threefolds arising from
+  {$\phi^4$} theory}},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.jnt.2017.08.025}}{\emph{J.
+  Number Theory} \textbf{184} (2018) }pp.~342--383,
+  \eprintlink{http://arxiv.org/abs/1604.04918}{arXiv:1604.04918 [math.NT]}.
+
+\bibitem{Lovasz:ConnEulerian}
+L.~Lov{\'a}sz,
+  \href{\detokenize{http://dx.doi.org/10.1007/BF01902503}}{\textit{On some
+  connectivity properties of {E}ulerian graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1007/BF01902503}}{\emph{Acta Math.
+  Acad. Sci. Hung.} \textbf{28} (1976) }pp.~129--138.
+
+\bibitem{Mader:ReductionEC}
+W.~Mader,
+  \href{\detokenize{http://dx.doi.org/10.1016/S0167-5060(08)70504-1}}{\textit{A
+  reduction method for edge-connectivity in graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1016/S0167-5060(08)70504-1}}{\emph{Annals
+  of Discrete Mathematics} \textbf{3} (1978) }pp.~145--164.
+
+\bibitem{Martin:EnumerationsEuleriennes}
+P.~Martin,
+  \href{\detokenize{https://tel.archives-ouvertes.fr/tel-00287330}}{\emph{Enum{\'e}rations
+  eul{\'e}riennes dans les multigraphes et invariants de
+  {T}utte-{G}rothendieck}}.
+\newblock PhD thesis, Institut National Polytechnique de Grenoble,
+  Universit{\'e} Joseph-Fourier - Grenoble I, Mar., 1977.
+
+\bibitem{McKayPiperno:II}
+B.~D. {McKay} and A.~{Piperno},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.jsc.2013.09.003}}{\textit{Practical
+  graph isomorphism, {II}}},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.jsc.2013.09.003}}{\emph{J.
+  Symb. Comput.} \textbf{60} (Jan., 2014) }pp.~94--112,
+  \eprintlink{http://arxiv.org/abs/1301.1493}{arXiv:1301.1493 [cs.DM]}. Program
+  website: \url{http://pallini.di.uniroma1.it/}.
+
+\bibitem{MooreRussel:GraphIntegral}
+C.~Moore and A.~Russell,
+  \href{\detokenize{http://dx.doi.org/10.1017/S0963548311000393}}{\textit{A
+  graph integral formulation of the circuit partition polynomial}},
+  \href{\detokenize{http://dx.doi.org/10.1017/S0963548311000393}}{\emph{Comb.
+  Probab. Comput.} \textbf{20} (Nov., 2011) }pp.~911--920.
+
+\bibitem{NashWilliams:EdgeDisjointTrees}
+C.~S.~J.~A. Nash-Williams,
+  \href{\detokenize{http://dx.doi.org/10.1112/jlms/s1-36.1.445}}{\textit{Edge-disjoint
+  spanning trees of finite graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1112/jlms/s1-36.1.445}}{\emph{J. Lond.
+  Math. Soc.} \textbf{36} (1961) }pp.~445--450.
+
+\bibitem{Panzer:HeppBound}
+E.~Panzer,
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/126}}{\textit{{H}epp's
+  bound for {F}eynman graphs and matroids}},
+  \href{\detokenize{http://dx.doi.org/10.4171/AIHPD/126}}{\emph{Ann. Inst. H.
+  Poincar\'{e} D} \textbf{10} (2023), no.~1 }pp.~31--119,
+  \eprintlink{http://arxiv.org/abs/1908.09820}{arXiv:1908.09820 [math-ph]}.
+
+\bibitem{PanzerSchnetz:Phi4Coaction}
+E.~Panzer and O.~Schnetz,
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2017.v11.n3.a3}}{\textit{The
+  {G}alois coaction on {$\phi^4$} periods}},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2017.v11.n3.a3}}{\emph{Commun.
+  Num. Theor. Phys.} \textbf{11} (2017), no.~3 }pp.~657--705,
+  \eprintlink{http://arxiv.org/abs/1603.04289}{arXiv:1603.04289 [hep-th]}.
+
+\bibitem{Pruefer:Permutationen}
+H.~Pr{\"u}fer, {\textit{Neuer {B}eweis eines {S}atzes {\"u}ber
+  {P}ermutationen}},  {\emph{Archiv der Mathematik und Physik} \textbf{27}
+  (1918) }pp.~142--144.
+
+\bibitem{Schnetz:Census}
+O.~Schnetz,
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2010.v4.n1.a1}}{\textit{Quantum
+  periods: {A} {Census} of {$\phi^4$}-transcendentals}},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2010.v4.n1.a1}}{\emph{Commun.
+  Num. Theor. Phys.} \textbf{4} (2010), no.~1 }pp.~1--47,
+  \eprintlink{http://arxiv.org/abs/0801.2856}{arXiv:0801.2856 [hep-th]}.
+
+\bibitem{Schnetz:Fq}
+O.~Schnetz, \href{\detokenize{http://arxiv.org/abs/0909.0905}}{\textit{Quantum
+  field theory over {$\mathbb{F}_q$}}},
+  \href{\detokenize{http://arxiv.org/abs/0909.0905}}{\emph{Electron. J.
+  Combin.} \textbf{18} (May, 2011) }p.~P102,
+  \eprintlink{http://arxiv.org/abs/0909.0905}{arXiv:0909.0905 [math.CO]}.
+
+\bibitem{Schnetz:GeometriesPQFT}
+O.~Schnetz,
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2021.v15.n4.a2}}{\textit{Geometries
+  in perturbative quantum field theory}},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2021.v15.n4.a2}}{\emph{Communications
+  in Number Theory and Physics} \textbf{15} (2021), no.~4 }pp.~743--791,
+  \eprintlink{http://arxiv.org/abs/1905.08083}{arXiv:1905.08083 [math-ph]}.
+
+\bibitem{SchnetzYeats:hourglass}
+O.~Schnetz and K.~Yeats,
+  \href{\detokenize{http://dx.doi.org/10.3842/SIGMA.2021.100}}{\textit{{$c_2$}
+  invariants of hourglass chains via quadratic denominator reduction}},
+  \href{\detokenize{http://dx.doi.org/10.3842/SIGMA.2021.100}}{\emph{SIGMA,
+  Symmetry Integrability Geom. Methods Appl.} \textbf{17} (2021) }p.~100,
+  \eprintlink{http://arxiv.org/abs/2102.12383}{arXiv:2102.12383 [math-ph]}.
+
+\bibitem{ShapiraWiese:ExactLERW}
+A.~Shapira and K.~J. Wiese,
+  \href{\detokenize{http://dx.doi.org/10.21468/SciPostPhys.9.5.063}}{\textit{An
+  exact mapping between loop-erased random walks and an interacting field
+  theory with two fermions and one boson}},
+  \href{\detokenize{http://dx.doi.org/10.21468/SciPostPhys.9.5.063}}{\emph{SciPost
+  Phys.} \textbf{9} (2020) }p.~063,
+  \eprintlink{http://arxiv.org/abs/2006.07899}{arXiv:2006.07899
+  [cond-mat.stat-mech]}.
+
+\bibitem{Stanley:DiffFinPow}
+R.~P. Stanley,
+  \href{\detokenize{http://dx.doi.org/10.1016/S0195-6698(80)80051-5}}{\textit{Differentiably
+  finite power series}},
+  \href{\detokenize{http://dx.doi.org/10.1016/S0195-6698(80)80051-5}}{\emph{Eur.
+  J. Comb.} \textbf{1} (1980), no.~2 }pp.~175--188.
+
+\bibitem{Stanley:SpanningTrees}
+R.~P. Stanley,
+  \href{\detokenize{http://dx.doi.org/10.1007/BF01608530}}{\textit{Spanning
+  trees and a conjecture of {K}ontsevich}},
+  \href{\detokenize{http://dx.doi.org/10.1007/BF01608530}}{\emph{Ann. Comb.}
+  \textbf{2} (1998), no.~4 }pp.~351--363,
+  \eprintlink{http://arxiv.org/abs/math/9806055}{arXiv:math/9806055}.
+
+\bibitem{Stembridge:CountingPoints}
+J.~R. Stembridge,
+  \href{\detokenize{http://dx.doi.org/10.1007/BF01608531}}{\textit{Counting
+  points on varieties over finite fields related to a conjecture of
+  {K}ontsevich}},
+  \href{\detokenize{http://dx.doi.org/10.1007/BF01608531}}{\emph{Ann. Comb.}
+  \textbf{2} (1998), no.~4 }pp.~365--385.
+
+\bibitem{Traldi:TransitionMatroidIntroduction}
+L.~Traldi,
+  \href{\detokenize{http://dx.doi.org/10.1016/j.ejc.2015.03.016}}{\textit{The
+  transition matroid of a 4-regular graph: An introduction}},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.ejc.2015.03.016}}{\emph{European
+  Journal of Combinatorics} \textbf{50} (2015) }pp.~180--207. Combinatorial
+  Geometries: Matroids, Oriented Matroids and Applications. Special Issue in
+  Memory of Michel Las Vergnas.
+
+\bibitem{Tutte:IntoFactors}
+W.~T. Tutte,
+  \href{\detokenize{http://dx.doi.org/10.1112/jlms/s1-36.1.221}}{\textit{On the
+  problem of decomposing a graph into {$n$} connected factors}},
+  \href{\detokenize{http://dx.doi.org/10.1112/jlms/s1-36.1.221}}{\emph{J. Lond.
+  Math. Soc.} \textbf{36} (1961) }pp.~221--230.
+
+\bibitem{Vermaseren:NewFORM}
+J.~A.~M. Vermaseren,
+  \href{\detokenize{http://arxiv.org/abs/math-ph/0010025}}{``New features of
+  {FORM}.''} Website: \url{https://www.nikhef.nl/~form/}, Oct., 2000,
+  \eprintlink{http://arxiv.org/abs/math-ph/0010025}{arXiv:math-ph/0010025}.
+
+\bibitem{WieseFedorenko:FieldErasedRW}
+K.~J. Wiese and A.~A. Fedorenko,
+  \href{\detokenize{http://dx.doi.org/10.1016/j.nuclphysb.2019.114696}}{\textit{Field
+  theories for loop-erased random walks}},
+  \href{\detokenize{http://dx.doi.org/10.1016/j.nuclphysb.2019.114696}}{\emph{Nuclear
+  Physics B} (Sept., 2019) }p.~114696,
+  \eprintlink{http://arxiv.org/abs/1802.08830}{arXiv:1802.08830
+  [cond-mat.stat-mech]}.
+
+\bibitem{Wormald:Cyclically4cubic}
+N.~C. Wormald,
+  \href{\detokenize{http://dx.doi.org/10.1002/jgt.3190090418}}{\textit{Enumeration
+  of cyclically 4-connected cubic graphs}},
+  \href{\detokenize{http://dx.doi.org/10.1002/jgt.3190090418}}{\emph{Journal of
+  Graph Theory} \textbf{9} (1985), no.~4 }pp.~563--573.
+
+\bibitem{Yeats:c2circulants}
+K.~{Yeats},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2016.v10.n1.a3}}{\textit{A
+  few {$c_2$} invariants of circulant graphs}},
+  \href{\detokenize{http://dx.doi.org/10.4310/CNTP.2016.v10.n1.a3}}{\emph{Commun.
+  Num. Theor. Phys.} \textbf{10} (2016), no.~1 }pp.~63--86,
+  \eprintlink{http://arxiv.org/abs/1507.06974}{arXiv:1507.06974 [math.CO]}.
+
+\bibitem{Yeats:SpecialCaseCompletion}
+K.~{Yeats},
+  \href{\detokenize{http://dx.doi.org/10.4153/CJM-2018-006-5}}{\textit{A
+  special case of completion invariance for the {$c_2$} invariant of a graph}},
+   \href{\detokenize{http://dx.doi.org/10.4153/CJM-2018-006-5}}{\emph{Can. J.
+  Math.} \textbf{70} (2018), no.~6 }pp.~1416--1435,
+  \eprintlink{http://arxiv.org/abs/1706.08857}{arXiv:1706.08857 [math.CO]}.
+
+\bibitem{Yeats:prefixes}
+K.~Yeats, \href{\detokenize{http://dx.doi.org/10.4171/205-1/7}}{\textit{A study
+  on prefixes of {$c_2$} invariants}},  in \emph{Algebraic combinatorics,
+  resurgence, moulds and applications (CARMA). Volume 2}, IRMA Lectures in
+  Mathematics and Theoretical Physics, pp.~367--383.
+\newblock European Mathematical Society, 2020.
+\newblock \eprintlink{http://arxiv.org/abs/1805.11735}{arXiv:1805.11735
+  [math.CO]}.
+
+\end{thebibliography}\endgroup
