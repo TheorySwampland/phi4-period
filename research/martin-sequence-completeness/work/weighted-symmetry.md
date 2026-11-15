@@ -1,6 +1,6 @@
 # Weighted symmetry of the exceptional transition cores
 
-Research date: 2026-11-15. This exploration excludes a termwise proof of the exceptional identities by compensated twists and the indicated direct factorizations. It also identifies three surviving representative candidates for a stronger symmetrized-core identity and records a precise failure of a simple edge-slide telescoping shortcut. No exceptional all-index identity is proved.
+Research date: 2026-11-15. This exploration excludes a termwise proof of the exceptional identities by compensated twists on the fixed vertex set and the indicated direct factorizations. It also identifies three surviving representative candidates for a stronger symmetrized-core identity and records a precise failure of a simple edge-slide telescoping shortcut. **Continuation:** the later [star–triangle certificate](star-triangle-certificate.md) proves both pointwise \(30/36\) candidates and the corresponding all-index identity by temporarily adding a vertex. The fixed-vertex exclusions below remain valid; statements about unproved candidates record the earlier stage.
 
 ## Compensated twist
 

@@ -1,0 +1,341 @@
+{
+  "purpose": "Discriminating fully distinct orbit for pointwise weighted-core candidates",
+  "triple": [
+    2,
+    1,
+    0
+  ],
+  "complete": true,
+  "case": [
+    {
+      "pair": [
+        31,
+        35
+      ],
+      "removed": [
+        3,
+        1
+      ],
+      "right_parameter_order": [
+        0,
+        1,
+        2
+      ],
+      "orbit": [
+        {
+          "left_parameter": [
+            2,
+            1,
+            0
+          ],
+          "right_parameter": [
+            2,
+            1,
+            0
+          ],
+          "left_value": 101892492386618572800,
+          "right_value": 101892492386618572800,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            2,
+            0,
+            1
+          ],
+          "right_parameter": [
+            2,
+            0,
+            1
+          ],
+          "left_value": 101892492386618572800,
+          "right_value": 101892492386618572800,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            1,
+            2,
+            0
+          ],
+          "right_parameter": [
+            1,
+            2,
+            0
+          ],
+          "left_value": 232527988865957363712,
+          "right_value": 232527988865957363712,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            1,
+            0,
+            2
+          ],
+          "right_parameter": [
+            1,
+            0,
+            2
+          ],
+          "left_value": 232527988865957363712,
+          "right_value": 232527988865957363712,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            0,
+            2,
+            1
+          ],
+          "right_parameter": [
+            0,
+            2,
+            1
+          ],
+          "left_value": 339750114566782058496,
+          "right_value": 339750114566782058496,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            0,
+            1,
+            2
+          ],
+          "right_parameter": [
+            0,
+            1,
+            2
+          ],
+          "left_value": 339750114566782058496,
+          "right_value": 339750114566782058496,
+          "difference": 0
+        }
+      ],
+      "pointwise_equal": true,
+      "symmetrized_difference": 0
+    },
+    {
+      "pair": [
+        30,
+        36
+      ],
+      "removed": [
+        3,
+        1
+      ],
+      "right_parameter_order": [
+        0,
+        2,
+        1
+      ],
+      "orbit": [
+        {
+          "left_parameter": [
+            2,
+            1,
+            0
+          ],
+          "right_parameter": [
+            2,
+            0,
+            1
+          ],
+          "left_value": 90343224547083878400,
+          "right_value": 90343224547083878400,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            2,
+            0,
+            1
+          ],
+          "right_parameter": [
+            2,
+            1,
+            0
+          ],
+          "left_value": 91720661934351974400,
+          "right_value": 91720661934351974400,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            1,
+            2,
+            0
+          ],
+          "right_parameter": [
+            1,
+            0,
+            2
+          ],
+          "left_value": 194927878400167378944,
+          "right_value": 194927878400167378944,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            1,
+            0,
+            2
+          ],
+          "right_parameter": [
+            1,
+            2,
+            0
+          ],
+          "left_value": 215322121457056088064,
+          "right_value": 215322121457056088064,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            0,
+            2,
+            1
+          ],
+          "right_parameter": [
+            0,
+            1,
+            2
+          ],
+          "left_value": 282764307296176865280,
+          "right_value": 282764307296176865280,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            0,
+            1,
+            2
+          ],
+          "right_parameter": [
+            0,
+            2,
+            1
+          ],
+          "left_value": 308940953087090294784,
+          "right_value": 308940953087090294784,
+          "difference": 0
+        }
+      ],
+      "pointwise_equal": true,
+      "symmetrized_difference": 0
+    },
+    {
+      "pair": [
+        30,
+        36
+      ],
+      "removed": [
+        5,
+        2
+      ],
+      "right_parameter_order": [
+        2,
+        0,
+        1
+      ],
+      "orbit": [
+        {
+          "left_parameter": [
+            2,
+            1,
+            0
+          ],
+          "right_parameter": [
+            0,
+            2,
+            1
+          ],
+          "left_value": 241421237505492811776,
+          "right_value": 241421237505492811776,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            2,
+            0,
+            1
+          ],
+          "right_parameter": [
+            1,
+            2,
+            0
+          ],
+          "left_value": 211383828551826800640,
+          "right_value": 211383828551826800640,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            1,
+            2,
+            0
+          ],
+          "right_parameter": [
+            0,
+            1,
+            2
+          ],
+          "left_value": 228932029724510158848,
+          "right_value": 228932029724510158848,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            1,
+            0,
+            2
+          ],
+          "right_parameter": [
+            2,
+            1,
+            0
+          ],
+          "left_value": 144210267700995686400,
+          "right_value": 144210267700995686400,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            0,
+            2,
+            1
+          ],
+          "right_parameter": [
+            1,
+            0,
+            2
+          ],
+          "left_value": 195955372985219481600,
+          "right_value": 195955372985219481600,
+          "difference": 0
+        },
+        {
+          "left_parameter": [
+            0,
+            1,
+            2
+          ],
+          "right_parameter": [
+            2,
+            0,
+            1
+          ],
+          "left_value": 141408096235219353600,
+          "right_value": 141408096235219353600,
+          "difference": 0
+        }
+      ],
+      "pointwise_equal": true,
+      "symmetrized_difference": 0
+    }
+  ],
+  "cached_states": 1345,
+  "calls": 6845,
+  "elapsed_seconds": 0.2338202919345349
+}

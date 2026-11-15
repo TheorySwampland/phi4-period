@@ -2,7 +2,7 @@
 
 Research date: 2026-11-15.
 
-The full proposition remains unresolved. This exploration produces a complete **proposed equivalence between the raw Martin sequence and the whole positive Mellin family**, subject to independent review. It implies period recovery and gives an explicit interpolation of Martin values at negative integers. Two approaches also give proposed all-index five-twist invariance. The full equivalence is established for pairs of admissible graphs with at most seven vertices. The general converse, equality of the single physical period implying equality of all Martin terms, remains the central research target.
+The full proposition remains unresolved. This exploration produces a complete **proposed equivalence between the raw Martin sequence and the whole positive Mellin family**, subject to independent review. It implies period recovery and gives an explicit interpolation of Martin values at negative integers. A new exact symbolic certificate proves the previously unexplained all-index identity for \(P_{8,30}\) and \(P_{8,36}\), using star insertion, weighted twists, and star contraction. Together with recovery, it gives a proposed proof of their period equality. Two approaches also give proposed all-index five-twist invariance. The full equivalence is established for pairs of admissible graphs with at most seven vertices. The general converse, equality of the single physical period implying equality of all Martin terms, remains the central research target.
 
 ## Proposed period recovery theorem
 
@@ -103,6 +103,8 @@ The complete derivation is in [the Mellin converse](../work/mellin-converse.md).
 
 The exact pole order at zero determines graph size. No assumption about numerical independence of periods is used in this result.
 
+A further [sparse-index consequence](../work/sequence-rigidity.md) is that equality at infinitely many Martin indices already forces equality at every index. The size growth fixes the common normalization; the first differing saddle coefficient would force an eventual strict sign, contradicting an unbounded set of coincidences. Equal density germs then give the full Mellin family and all coefficients. Thus distinct admissible Martin sequences are eventually strictly ordered. This provides no finite-prefix cutoff, but it permits a certificate on a single infinite arithmetic progression, including direct graph transformations with rational parameter weights that become integral there.
+
 ## All-index five twist
 
 The previously recorded four-star obstruction is resolved in the gluing quotient. The fifteen-partition tree-gluing matrix has rank fourteen, with kernel
@@ -123,6 +125,30 @@ P_{4k,\nu}(H)=\frac{\Gamma(2k)}{\Gamma(k)^m}I_H(k).
 The five-twist hypotheses scale uniformly, so the theorem gives equality at every positive integer \(k\). The compact moment argument and Mellin pole formula then give all Martin terms. More generally, equality of these weighted periods in every dimension \(4k\) forces equal graph size by factorial growth and hence equal Martin sequences. The proof is recorded in [the integer dimension criterion](../work/dimensional-lift.md).
 
 These are exploration results pending independent review. Neither asserts that five-twists generate every numerical period equality.
+
+## Exceptional all-index certificate
+
+Let \(K_{G,u}(a,b,c)\) be the first-transition core: remove \(u\), put \(r=a+b+c\) copies on every surviving old edge, and add the three opposite-pair matchings of the four sorted neighbors with multiplicities \(a,b,c\). Exact symbolic chains establish
+
+\[
+\begin{aligned}
+M(K_{P_{8,30},3}(a,b,c))&=M(K_{P_{8,36},1}(a,c,b)),\\
+M(K_{P_{8,30},5}(a,b,c))&=M(K_{P_{8,36},2}(c,a,b)).
+\end{aligned}
+\]
+
+Both hold for every nonnegative integer triple with \(a+b+c\geq1\). One star insertion, seven or six compensated twists, and one contraction suffice. The star–triangle identity is a direct consequence of the Martin recursion: for a triangle with selected bundle multiplicities summing to half the regular degree, its replacement star multiplies \(M\) by the ratio of the three star-weight factorials to the three triangle-weight factorials. The insertion and contraction factors cancel exactly in both chains.
+
+The first-transition formula
+
+\[
+M(G^{[r]})=(r!)^4\sum_{a+b+c=r}
+\frac{M(K_{G,u}(a,b,c))}{(a!b!c!)^2}
+\]
+
+then proves \(M(P_{8,30}^{[r]})=M(P_{8,36}^{[r]})\) for every \(r\geq1\), since its weights are symmetric in the parameters. The [complete derivation](../work/star-triangle-certificate.md) includes a readable move table; the [compact certificate](../work/star-triangle-certificate.json) contains every intermediate edge form and final vertex relabeling. Its [standalone replay](../work/star_triangle_certificate.py) passes exact degree, separator, nonnegativity, factorial, and isomorphism checks without sampling parameters or rerunning the search.
+
+This combinatorial certificate is independent of the proposed analytic recovery theorem. Applying recovery gives the corresponding proposed period equality. The results remain subject to independent review, and no novelty claim is made. The other exceptional pair \(P_{8,31}/P_{8,35}\) is still unresolved.
 
 ## Exact finite range
 
@@ -160,9 +186,9 @@ Both positive integrals equal \(1/6\), whereas \(\operatorname{CT}F_1=12\) and \
 
 The remaining claim can now be expressed precisely as rigidity of the graph Mellin family: does equality of the single value \(I_{H_1}(1)=I_{H_2}(1)\) force equality of the entire Mellin families? Equivalently, does \(J_{H_1}(1)=J_{H_2}(1)\) force equality of all their integer-dimensional weighted periods? Known graph moves cover some equalities, but their completeness for numerical equality is unproved. Equality across different vertex counts would immediately refute the specified proposition, because the raw sequence recovers that count.
 
-The exceptional eight-loop pairs remain a concrete target. They have common seventeen-edge cores, and the Martin recursion gives exact factorial sums valid for every index. Exhaustive structural comparisons exclude termwise graph relabeling after one, two, or three independent vertex eliminations. A small five-vertex replacement connecting \(P_{8,30}\) to \(P_{8,36}\) is not a universal identity: on another admissible background it changes \(M\) from \(78\) to \(86\). A proof must use more of the exceptional background or a nontrivial summation identity. The [pair reduction](../work/exceptional-pair.md) and [geometry calculation](../work/exceptional-geometry.md) retain the formulas and exact obstructions.
+The remaining exceptional eight-loop pair \(P_{8,31}/P_{8,35}\) is a concrete target. Both original exceptional pairs have common seventeen-edge cores, and the Martin recursion gives exact factorial sums valid for every index. Exhaustive structural comparisons exclude termwise graph relabeling after one, two, or three independent vertex eliminations. A small five-vertex replacement connecting \(P_{8,30}\) to \(P_{8,36}\) is not a universal identity: on another admissible background it changes \(M\) from \(78\) to \(86\). The new star–triangle certificate uses the specific exceptional background. The [pair reduction](../work/exceptional-pair.md) and [geometry calculation](../work/exceptional-geometry.md) retain the formulas and valid restricted obstructions.
 
-This exclusion now extends to chains of compensated weighted twists: the generic target transition cores are twist-rigid, have no three-vertex product cut, and admit no uniform nontrivial edge-cut factorization. Three representative symmetrized-core candidates survive the first corner and interior tests, but remain unproved. See [weighted symmetry](../work/weighted-symmetry.md) and [cut rigidity](../work/weighted-core-cut.md).
+The fixed-vertex exclusion extends to chains of compensated weighted twists: the generic target transition cores are twist-rigid, have no three-vertex product cut, and admit no uniform nontrivial edge-cut factorization. Star insertion escapes that restricted class and resolves two of the three previously surviving pointwise candidates. The \(31/35\) candidate remains unproved. See [weighted symmetry](../work/weighted-symmetry.md), [cut rigidity](../work/weighted-core-cut.md), and [the new certificate](../work/star-triangle-certificate.md).
 
 An exact excess-degree identity gives a more focused all-index target. If one vertex \(x\) of a loopless graph \(K\) has degree \(2k+2\), every other vertex has degree \(2k\), and the graph has at least four vertices, then
 
@@ -178,9 +204,9 @@ M(G_{30}^{[r]})-M(G_{36}^{[r]})
 \frac{\binom{r+1}{t+1}}{r+1}\,E_t.
 \]
 
-The [four-dimensional note](../work/four-dimensional.md) defines the auxiliary graph sums \(E_t\) and derives the formula. Exact tests disprove both separate auxiliary parities and combined pointwise reflection antisymmetry; the remaining target is the binomial-weighted total cancellation. This formula is an exact reduction, not a proof that the sum vanishes.
+The [four-dimensional note](../work/four-dimensional.md) defines the auxiliary graph sums \(E_t\) and derives the formula. Exact tests disprove both separate auxiliary parities and combined pointwise reflection antisymmetry. The new star–triangle certificate now implies vanishing of this binomial-weighted total sum through equality of its endpoints; a direct cancellation mechanism within these auxiliary sums has not been obtained.
 
-The [polynomial certificate formulation](../work/telescoping-module.md) replaces an unrestricted weighted-graph search by 360 fixed differential operators on 45 edge variables. It gives an explicit cubic attachment identity and the precise background term still needing cancellation. The operators suffice for a certificate but are not proved to generate every Martin relation at ten vertices. Their fixed-degree quotient has dimension one for four vertices at every degree; a generic orthogonal reduction at larger size has explicit polynomial torsion that cannot be ignored. The first asymmetric interior calculation also supports three stronger **pointwise** weighted-core identities under fixed parameter permutations. Those identities remain conjectural.
+The [polynomial certificate formulation](../work/telescoping-module.md) replaces an unrestricted weighted-graph search by 360 fixed differential operators on 45 edge variables. It gives an explicit cubic attachment identity and a background term whose Martin evaluation now vanishes by the new exceptional identity, though an explicit certificate within this fixed module remains unavailable. The operators are not proved to generate every Martin relation at ten vertices. Their fixed-degree quotient has dimension one for four vertices at every degree; a generic orthogonal reduction at larger size has explicit polynomial torsion that cannot be ignored. Of the three stronger **pointwise** weighted-core candidates, the two involving \(30/36\) now have exact star–triangle certificates; the one involving \(31/35\) remains conjectural.
 
 Transformations preserving the full circuit polynomial or the Tutte polynomial alone cannot connect the exceptional graphs: both invariants differ, and spanning-tree counts are disjoint across all fixed decompletions. The [Brauer response reduction](../work/brauer-jet.md) instead isolates the derivative at the critical dimension. It expresses the \(30/36\) comparison using two explicit five-vertex unicyclic response matrices and a finite coefficient sum with \(O(r^4)\) summands. The coefficient extraction in each summand remains nontrivial; the needed derivative orthogonality is unproved. A simple common closure gives Martin values \(6\) and \(4\), so a universal equality of the two open responses is false; the specific exceptional exterior is essential. See also [rotor symmetry](../work/rotor-symmetry.md).
 
@@ -194,4 +220,4 @@ There are now finite exact criteria for two- and three-edge partial diagonals. T
 
 ## Continuation state
 
-The research goal remains active. The proposed analytic equivalence, five-twist result, and additional lemmas are ready for a separately assigned review if Owner chooses one. The most concrete remaining targets are a certificate for a pointwise exceptional weighted-core identity, cancellation of the explicit differential background obstruction, or an identity between the reduced five-vertex response kernels. Regulated or multi-kernel numerical identities remain another route. The finite formal product route is now exhausted across all alphabets of the updated table, subject to the proposed descent argument; numerical period-map relations and unevaluated graphs remain outside that result. The earlier false entrywise recurrence is retained as a failed route in the [initial five-twist note](../work/five-twist.md); its quotient obstruction has been resolved. The task input and repository instructions were not modified.
+The research goal remains active. The proposed analytic equivalence, five-twist result, exact \(30/36\) certificate, and additional lemmas are ready for a separately assigned review if Owner chooses one. The most concrete remaining target is the \(31/35\) pointwise weighted-core identity. Star insertion creates a useful enlarged move class, including insertion into proper triangle sub-bundles; its bounded search results are retained with the certificate note. The fixed differential module and reduced five-vertex response kernels remain possible sources of a more general identity mechanism. Regulated or multi-kernel numerical identities remain another route toward the general converse. The finite formal product route is now exhausted across all alphabets of the updated table, subject to the proposed descent argument; numerical period-map relations and unevaluated graphs remain outside that result. The earlier false entrywise recurrence is retained as a failed route in the [initial five-twist note](../work/five-twist.md); its quotient obstruction has been resolved. The task input and repository instructions were not modified.

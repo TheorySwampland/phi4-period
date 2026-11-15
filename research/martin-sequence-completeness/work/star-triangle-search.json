@@ -1,0 +1,317 @@
+[
+  {
+    "file": "star-triangle-orbit-0-10-partial-min4.json.gz",
+    "uncompressed_sha256": "28a9d5c257821fe49b688c30366b92a811e5f639fc9317d7ec7350a335242c75",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 10,
+    "state_count": 52,
+    "queue_remaining": 0,
+    "exhausted": true,
+    "stopped": null,
+    "hit": null,
+    "hit_factor_is_one": false,
+    "elapsed_seconds": 0.2681304579600692
+  },
+  {
+    "file": "star-triangle-orbit-0-10.json.gz",
+    "uncompressed_sha256": "4e0927d51f5885a661e5921a785f2a47739403d04eb04e07906546d9e7b06904",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 10,
+    "state_count": 6,
+    "queue_remaining": 0,
+    "exhausted": true,
+    "stopped": null,
+    "hit": null,
+    "hit_factor_is_one": false,
+    "elapsed_seconds": 0.027988375164568424
+  },
+  {
+    "file": "star-triangle-orbit-0-11-partial-min4.json.gz",
+    "uncompressed_sha256": "1262ccbc4516f2ef26a6363f0c8d0277122ca55795cc56f474c54abce591ccaf",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 11,
+    "state_count": 1954,
+    "queue_remaining": 0,
+    "exhausted": true,
+    "stopped": null,
+    "hit": null,
+    "hit_factor_is_one": false,
+    "elapsed_seconds": 15.992764041991904
+  },
+  {
+    "file": "star-triangle-orbit-0-11.json.gz",
+    "uncompressed_sha256": "c4360ae48ef44c8c1af62e1682f78b345112a452d4086db6970bea5e7be6c810",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 11,
+    "state_count": 36,
+    "queue_remaining": 0,
+    "exhausted": true,
+    "stopped": null,
+    "hit": null,
+    "hit_factor_is_one": false,
+    "elapsed_seconds": 0.294664166867733
+  },
+  {
+    "file": "star-triangle-orbit-0-12.json.gz",
+    "uncompressed_sha256": "46fb87bad23e656029d3e4dd906585bcdfa0d07afe14768530abf874fb937dee",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 12,
+    "state_count": 227,
+    "queue_remaining": 0,
+    "exhausted": true,
+    "stopped": null,
+    "hit": null,
+    "hit_factor_is_one": false,
+    "elapsed_seconds": 2.420725000090897
+  },
+  {
+    "file": "star-triangle-orbit-0-13.json.gz",
+    "uncompressed_sha256": "a2ee5a871912389cb0a1996dd627f63f86a915e7f9c3f4856eadf05e747d4b99",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 13,
+    "state_count": 10001,
+    "queue_remaining": 321,
+    "exhausted": false,
+    "stopped": "state_or_time_limit",
+    "hit": null,
+    "hit_factor_is_one": false,
+    "elapsed_seconds": 163.47290454199538
+  },
+  {
+    "file": "star-triangle-orbit-1-11.json.gz",
+    "uncompressed_sha256": "3d42fc0937aeedacb8451de40037f5185ab98ae1b739f1f6df650b952b62067e",
+    "case": [
+      30,
+      3,
+      36,
+      1,
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "maximum_vertices": 11,
+    "state_count": 352,
+    "queue_remaining": 68,
+    "exhausted": false,
+    "stopped": null,
+    "hit": 351,
+    "hit_factor_is_one": true,
+    "elapsed_seconds": 2.1130307498387992
+  },
+  {
+    "file": "star-triangle-orbit-2-11.json.gz",
+    "uncompressed_sha256": "b3e18198b007222bdee62cba6b7119c95aee7ea87f083f4d26456fe10860ca91",
+    "case": [
+      30,
+      5,
+      36,
+      2,
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "maximum_vertices": 11,
+    "state_count": 1725,
+    "queue_remaining": 634,
+    "exhausted": false,
+    "stopped": null,
+    "hit": 1724,
+    "hit_factor_is_one": true,
+    "elapsed_seconds": 7.845349666895345
+  },
+  {
+    "file": "star-triangle-bridge-0-12-100000.json.gz",
+    "uncompressed_sha256": "4b62d1d892fb5788709cc8d08e18a1be059b419fe2debc5493786cdc89dfad2b",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 12,
+    "partial_triangle": true,
+    "state_count": 62820,
+    "queue": [
+      28448,
+      25457
+    ],
+    "stopped": "state_or_time_limit",
+    "hit": null,
+    "elapsed_seconds": 120.00881770788692,
+    "resume_source": "research/martin-sequence-completeness/work/star-triangle-bridge-0-12.json.gz"
+  },
+  {
+    "file": "star-triangle-bridge-0-12.json.gz",
+    "uncompressed_sha256": "f965c267b343085e67b5ea24b1cf8b7ddef2be97379e552ad02bdead736b2ba2",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 12,
+    "partial_triangle": true,
+    "state_count": 15002,
+    "queue": [
+      7298,
+      7306
+    ],
+    "stopped": "state_or_time_limit",
+    "hit": null,
+    "elapsed_seconds": 6.323089333018288
+  },
+  {
+    "file": "star-triangle-orbit-0-10-partial-min4-degenerate.json.gz",
+    "uncompressed_sha256": "be57faab102a616da62938cfd3096c6588fb908e24f5d3f6ef245439eea4bac1",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 10,
+    "partial_triangle": true,
+    "minimum_vertices": 4,
+    "zero_triangle_bundle": true,
+    "state_count": 69,
+    "queue_remaining": 0,
+    "exhausted": true,
+    "stopped": null,
+    "hit": null,
+    "hit_factor_is_one": false,
+    "elapsed_seconds": 0.3868559589609504
+  },
+  {
+    "file": "star-triangle-rational-31-35-q2-max12.json.gz",
+    "uncompressed_sha256": "3ca82610959a05cfe9fd9cc69a5823c81fd7c09f60b693ff1e03f8715c53872c",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 12,
+    "partial_triangle": true,
+    "original_duplication_factor": 2,
+    "state_count": 477,
+    "queue": [
+      155,
+      0
+    ],
+    "stopped": null,
+    "hit": null,
+    "elapsed_seconds": 4.808315624948591,
+    "resume_source": null
+  },
+  {
+    "file": "star-triangle-rational-31-35-q3-max12.json.gz",
+    "uncompressed_sha256": "8a6b4ea1c15b528454a3efce07296c683a9e0f739cade6687b524021344f15b6",
+    "case": [
+      31,
+      3,
+      35,
+      1,
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "maximum_vertices": 12,
+    "partial_triangle": true,
+    "original_duplication_factor": 3,
+    "state_count": 1517,
+    "queue": [
+      550,
+      0
+    ],
+    "stopped": null,
+    "hit": null,
+    "elapsed_seconds": 13.136073000030592,
+    "resume_source": null
+  }
+]
