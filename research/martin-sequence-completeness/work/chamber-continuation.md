@@ -51,6 +51,36 @@ The [integer dimension criterion](dimensional-lift.md) gives the full positive M
 
 The last Martin implication invokes the proposed Mellin-pole argument from that criterion, but does not assume the original numerical-period converse. The stronger input is an identity in every positive integer dimension.
 
+## Larger initial-core convergence tube
+
+The initial weighted cores converge on a larger domain than the positive transition simplex. For fixed \(k>0\), define
+
+\[
+\mathcal V_k=\{a+b+c=k:
+\Re(a+b)>0,\ \Re(a+c)>0,\ \Re(b+c)>0\}.
+\tag{2}
+\]
+
+Equivalently, \(\Re a,\Re b,\Re c<k\). This is a connected convex tube containing the positive-real-part tube, and it allows one parameter to be negative.
+
+The original cut proof still applies. After replacing a cut by its complement, it contains zero, one, or two neighbors of the removed vertex. In the first two cases its exponent is at least \(6k\). In the last case its exponent is at least \(4k+2(k-z)\), where \(z\) is one of \(a,b,c\). Condition (2) makes the real part of \(k-z\) positive. Individual transition edges may therefore be numerators, while every nontrivial completed cut remains strict. The core period is holomorphic on \(\mathcal V_k\).
+
+Consequently a gamma-one fixed-target identity proved on any nonempty real open part of \(\mathcal V_k\), for every positive integer \(k\), extends to the positive Barnes tube and proves the original period and Martin identities. The starting chamber need not have \(a,b,c>0\).
+
+One useful fresh cone is
+
+\[
+a=-x,\qquad b=x+y,\qquad c=x+z,\qquad x,y,z>0.
+\]
+
+Here \(r=a+b+c=x+y+z\), and an old edge coefficient triple transforms as
+
+\[
+(A,B,C)\longmapsto(-A+B+C,\ B,\ C).
+\]
+
+The regular and half-degree forms remain \((4,4,4)\) and \((2,2,2)\). This permits a new search starting from the transformed initial core with gamma potential zero. It does not automatically validate old paths whose star arguments or intermediate cuts required \(a>0\).
+
 ## Search consequence
 
 Earlier symbolic searches required all edge forms to be nonnegative on the full cone \(a,b,c\geq0\). This can be unnecessarily restrictive. For the ordered chamber \(a>b>c>0\), introduce
@@ -70,7 +100,7 @@ A coefficient triple \((A,B,C)\) in \(a,b,c\) becomes
 
 \[
 (A,\ A+B,\ A+B+C)
-\tag{2}
+\tag{3}
 \]
 
 in \(x,y,z\). Thus nonnegative triples in the new coordinates allow some old forms with negative coefficients, such as \(a-b\), while retaining positivity throughout the chamber. The regular degree vector becomes \((4,8,12)\), and the half-degree vector for star–triangle operations becomes \((2,4,6)\).
@@ -83,7 +113,9 @@ The initial [bounded experiment](ordered-cone-search.md) applies this coordinate
 
 ## Boundary distinction
 
-The chamber principle proves the all-index identity of the **original completed graphs**. It does not by itself prove a pointwise Martin identity for every boundary core triple with \(abc=0\). Such core periods may diverge even though their combinatorial Martin invariants remain well defined. No limiting argument from positive real parameters to those integer combinatorial values has been supplied.
+The chamber principle proves the all-index identity of the **original completed graphs**. The larger tube also covers a triple with exactly one zero parameter and the other two positive: every pair sum is still positive. A fixed-target core identity continued to this point, followed by the even-degree criterion below, proves its pointwise Martin identity when the remaining parameters are integers.
+
+Triples with two zero parameters can fall outside the strict convergence domain, even though their combinatorial Martin invariants remain well defined. No general limiting argument for those potentially divergent corners has been supplied. A particular corner whose core is independently known to satisfy the strict cut criterion can instead be treated directly.
 
 This distinction does not obstruct the original objective. Barnes reconstruction uses strictly positive real parts, and the original graphs satisfy the strict convergence hypotheses needed by the integer dimension criterion. It avoids any need to infer missing boundary terms of the first-transition sum individually.
 
@@ -111,12 +143,12 @@ A sufficient core identity for equality of the original periods is
 =|\det T|\,
 \frac{W_k(T\alpha)}{W_k(\alpha)}
 \mathcal C_2^{(k)}(T\alpha)
-\tag{3}
+\tag{4}
 \]
 
 on that open cone, for every positive integer \(k\), with all local integral steps justified there.
 
-To prove this, extend (3) holomorphically to the intersection tube \(\Re\alpha>0,\ T\Re\alpha>0\). Choose a Barnes contour through any real point \(\sigma\) of this intersection with sum \(k\). The four-star formula and its absolute-interchange proof work on any such positive contour, not only on the symmetric one. The linear map \(T\) takes the complete imaginary two-plane onto itself and sends this contour to the contour through \(T\sigma\). Its two-dimensional absolute Jacobian is \(|\det T|\): the third direction, the sum coordinate, is fixed. Substituting (3) therefore turns the first Barnes integral exactly into the second.
+To prove this, extend (4) holomorphically to the intersection tube \(\Re\alpha>0,\ T\Re\alpha>0\). Choose a Barnes contour through any real point \(\sigma\) of this intersection with sum \(k\). The four-star formula and its absolute-interchange proof work on any such positive contour, not only on the symmetric one. The linear map \(T\) takes the complete imaginary two-plane onto itself and sends this contour to the contour through \(T\sigma\). Its two-dimensional absolute Jacobian is \(|\det T|\): the third direction, the sum coordinate, is fixed. Substituting (4) therefore turns the first Barnes integral exactly into the second.
 
 Equality in every integer dimension again gives the full original Martin identity by the integer-dimension criterion. No bijection of the finite integer transition simplex is required.
 
@@ -133,7 +165,7 @@ In a search whose stored gamma potential satisfies \(\mathcal P_{\rm state}=F(\a
 \[
 F(\alpha)=
 \frac{W_k(\alpha)}{|\det T|\,W_k(T\alpha)}.
-\tag{4}
+\tag{5}
 \]
 
 For unimodular \(T\), the target gamma counter is twice the multiset of old parameter forms minus twice the multiset of new parameter forms. Requiring an empty counter only tests the permutation special case.
@@ -154,7 +186,7 @@ There is an additional restriction in the original full positive cone with direc
 
 ## Even-degree extension
 
-For completeness, the integer dimension criterion extends to primitive even-regular graphs. This explains what can also be concluded about strictly positive integer core triples.
+For completeness, the integer dimension criterion extends to primitive even-regular graphs. This explains what can also be concluded about nonnegative integer core triples with all three pair sums positive.
 
 Let \(Q\) be a loopless \(2h\)-regular multigraph with \(n\) vertices, \(h\geq2\), and every nontrivial edge cut larger than \(2h\). Keep its parallel edges distinct. Its decompletion has
 
@@ -170,7 +202,7 @@ edges. In dimension \(D=2hs\), give each edge exponent \(s\). For positive integ
 \mathcal I_Q(s),\qquad
 \mathcal I_Q(s)=
 \int\Omega\,\frac{\prod_e x_e^{(h-1)s-1}}{\Psi_{Q\setminus v}^{hs}}.
-\tag{5}
+\tag{6}
 \]
 
 In the gauge \(x_{e_0}=1\), this is the Mellin integral of the positive Laurent polynomial
@@ -186,12 +218,12 @@ Convergence at \(s=1\) puts the origin inside its Newton polytope; thus \(\mathc
 \[
 M(Q^{[r]})
 =\frac{(r!)^m}{(hr)!}\operatorname{CT}\mathcal F_Q^r.
-\tag{6}
+\tag{7}
 \]
 
-Indeed, the tree polynomial of the \(r\)-fold edge duplication is obtained by replacing each edge variable by the sum of its \(r\) copies. Extracting one copy of every duplicated edge introduces \((r!)^m\). Complementing tree monomials converts the target powers \(r\) to \((h-1)r\), which are precisely the constant-term condition in (6). This is the general \(2h\)-regular version of the supplied Panzer–Yeats coefficient theorem.
+Indeed, the tree polynomial of the \(r\)-fold edge duplication is obtained by replacing each edge variable by the sum of its \(r\) copies. Extracting one copy of every duplicated edge introduces \((r!)^m\). Complementing tree monomials converts the target powers \(r\) to \((h-1)r\), which are precisely the constant-term condition in (7). This is the general \(2h\)-regular version of the supplied Panzer–Yeats coefficient theorem.
 
-For two such graphs of the same \(h\) and \(n\), equality of \(\mathcal J_Q(s)\) at every positive integer \(s\) cancels the common gamma prefactor in (5). Compact moment determinacy then gives equality of the whole \(\mathcal I_Q\) families. The proposed Mellin-pole formula and (6) give equality of all Martin terms.
+For two such graphs of the same \(h\) and \(n\), equality of \(\mathcal J_Q(s)\) at every positive integer \(s\) cancels the common gamma prefactor in (6). Compact moment determinacy then gives equality of the whole \(\mathcal I_Q\) families. The proposed Mellin-pole formula and (7) give equality of all Martin terms.
 
 The corresponding signed interpolation is
 
@@ -200,9 +232,9 @@ The corresponding signed interpolation is
 M(Q^{[r]})
 =(-1)^{(h+m)r}
 \frac{\mathcal J_Q(-r)}{\mathcal J_Q(0)}.
-\tag{7}
+\tag{8}
 \]
 
 The sign follows from \(\Gamma(-hr+h\epsilon)\) and \(\Gamma(-r+\epsilon)^{-m}\). It is always positive in the four-regular case \(h=2\), and also for the transition cores below, where \(h\) is even.
 
-In particular, fix strictly positive integers \(a,b,c\) with sum \(r_0\). Each core \(K_{G,u}(a,b,c)\) is a primitive \(4r_0\)-regular multigraph by the positive-core lemma, so take \(h=2r_0\). A continued core identity evaluated at \((sa,sb,sc)\) in dimension \(4r_0s\) supplies exactly the integer-dimensional hypothesis for these two fixed multigraphs. Hence, when the cores have the same vertex count, it proves their pointwise Martin equality as well as all their duplication identities. Boundary triples remain outside this argument.
+In particular, fix nonnegative integers \(a,b,c\) with all three pair sums positive and sum \(r_0\). Each core \(K_{G,u}(a,b,c)\) is a primitive \(4r_0\)-regular multigraph by the larger-tube lemma, so take \(h=2r_0\). Omit any zero edge bundles. A continued core identity evaluated at \((sa,sb,sc)\) in dimension \(4r_0s\) supplies exactly the integer-dimensional hypothesis for these two fixed multigraphs. Hence, when the cores have the same vertex count, it proves their pointwise Martin equality as well as all their duplication identities. Potentially divergent corner triples remain outside this argument.

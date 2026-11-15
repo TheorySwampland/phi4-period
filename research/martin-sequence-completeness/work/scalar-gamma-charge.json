@@ -1,0 +1,5285 @@
+{
+  "purpose": "Scalar Gamma algebra and formal move lattice; no graph certificate or counterexample is claimed",
+  "normalization": {
+    "dimension": "D=4*q*t",
+    "endpoint_edge_exponent": "q*t",
+    "gamma_counter": "F(t)=product Gamma(j*t)^e_j",
+    "formal_Martin_multiplier": "product (j*r/q)!^(-e_j) when each argument is integral"
+  },
+  "scan": [
+    {
+      "q": 2,
+      "column_j": [],
+      "rational_factor": [],
+      "row_prime_or_charge": [],
+      "matrix": [],
+      "rank": 0,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 3,
+      "column_j": [
+        1
+      ],
+      "rational_factor": [
+        "9/2"
+      ],
+      "row_prime_or_charge": [
+        "charge",
+        "2",
+        "3"
+      ],
+      "matrix": [
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          2
+        ]
+      ],
+      "rank": 1,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 4,
+      "column_j": [
+        1
+      ],
+      "rational_factor": [
+        "4/3"
+      ],
+      "row_prime_or_charge": [
+        "2",
+        "3"
+      ],
+      "matrix": [
+        [
+          2
+        ],
+        [
+          -1
+        ]
+      ],
+      "rank": 1,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 5,
+      "column_j": [
+        1,
+        2
+      ],
+      "rational_factor": [
+        "25/4",
+        "25/6"
+      ],
+      "row_prime_or_charge": [
+        "charge",
+        "2",
+        "3",
+        "5"
+      ],
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          -2,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "rank": 2,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 6,
+      "column_j": [
+        1,
+        2
+      ],
+      "rational_factor": [
+        "9/5",
+        "9/8"
+      ],
+      "row_prime_or_charge": [
+        "2",
+        "3",
+        "5"
+      ],
+      "matrix": [
+        [
+          0,
+          -3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "rank": 2,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 7,
+      "column_j": [
+        1,
+        2,
+        3
+      ],
+      "rational_factor": [
+        "49/6",
+        "49/10",
+        "49/12"
+      ],
+      "row_prime_or_charge": [
+        "charge",
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "matrix": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -2
+        ],
+        [
+          -1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "rank": 3,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 8,
+      "column_j": [
+        1,
+        2,
+        3
+      ],
+      "rational_factor": [
+        "16/7",
+        "4/3",
+        "16/15"
+      ],
+      "row_prime_or_charge": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "matrix": [
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "rank": 3,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 9,
+      "column_j": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rational_factor": [
+        "81/8",
+        "81/14",
+        "9/2",
+        "81/20"
+      ],
+      "row_prime_or_charge": [
+        "charge",
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -2
+        ],
+        [
+          4,
+          4,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "rank": 4,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 10,
+      "column_j": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rational_factor": [
+        "25/9",
+        "25/16",
+        "25/21",
+        "25/24"
+      ],
+      "row_prime_or_charge": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "matrix": [
+        [
+          0,
+          -4,
+          0,
+          -3
+        ],
+        [
+          -2,
+          0,
+          -1,
+          -1
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "rank": 4,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 11,
+      "column_j": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rational_factor": [
+        "121/10",
+        "121/18",
+        "121/24",
+        "121/28",
+        "121/30"
+      ],
+      "row_prime_or_charge": [
+        "charge",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11"
+      ],
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -3,
+          -2,
+          -1
+        ],
+        [
+          0,
+          -2,
+          -1,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "rank": 5,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 12,
+      "column_j": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rational_factor": [
+        "36/11",
+        "9/5",
+        "4/3",
+        "9/8",
+        "36/35"
+      ],
+      "row_prime_or_charge": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "11"
+      ],
+      "matrix": [
+        [
+          2,
+          0,
+          2,
+          -3,
+          2
+        ],
+        [
+          2,
+          2,
+          -1,
+          2,
+          2
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 5,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 13,
+      "column_j": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rational_factor": [
+        "169/12",
+        "169/22",
+        "169/30",
+        "169/36",
+        "169/40",
+        "169/42"
+      ],
+      "row_prime_or_charge": [
+        "charge",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -2,
+          -1,
+          -1,
+          -2,
+          -3,
+          -1
+        ],
+        [
+          -1,
+          0,
+          -1,
+          -2,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "rank": 6,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 14,
+      "column_j": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rational_factor": [
+        "49/13",
+        "49/24",
+        "49/33",
+        "49/40",
+        "49/45",
+        "49/48"
+      ],
+      "row_prime_or_charge": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "matrix": [
+        [
+          0,
+          -3,
+          0,
+          -3,
+          0,
+          -4
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          -2,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 6,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 15,
+      "column_j": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rational_factor": [
+        "225/14",
+        "225/26",
+        "25/4",
+        "225/44",
+        "9/2",
+        "25/6",
+        "225/56"
+      ],
+      "row_prime_or_charge": [
+        "charge",
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -2,
+          -2,
+          -1,
+          -1,
+          -3
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          -1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 7,
+      "nullity": 0,
+      "primitive_integer_basis_of_rational_kernel": [],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    },
+    {
+      "q": 16,
+      "column_j": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rational_factor": [
+        "64/15",
+        "16/7",
+        "64/39",
+        "4/3",
+        "64/55",
+        "16/15",
+        "64/63"
+      ],
+      "row_prime_or_charge": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ],
+      "matrix": [
+        [
+          6,
+          4,
+          6,
+          2,
+          6,
+          4,
+          6
+        ],
+        [
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          -1,
+          -2
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 6,
+      "nullity": 1,
+      "primitive_integer_basis_of_rational_kernel": [
+        [
+          1,
+          -1,
+          0,
+          -2,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "scope": "paired recurrence family only; no assertion about every rational Gamma relation"
+    }
+  ],
+  "first_nonzero_kernel_in_scan": 16,
+  "gauss_scan": [
+    {
+      "q": 2,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [],
+      "column": [
+        "e1"
+      ],
+      "row": [
+        "log_prime_2",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "rank": 1,
+      "joint_nullity": 0,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": []
+    },
+    {
+      "q": 3,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [],
+      "column": [
+        "e1",
+        "e2"
+      ],
+      "row": [
+        "G1",
+        "log_prime_2",
+        "log_prime_3",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "0"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "2",
+          "1"
+        ]
+      ],
+      "rank": 2,
+      "joint_nullity": 0,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": []
+    },
+    {
+      "q": 4,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [],
+      "column": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "row": [
+        "G1",
+        "log_prime_2",
+        "log_prime_3",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "-1"
+        ],
+        [
+          "2",
+          "1",
+          "2"
+        ],
+        [
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "rank": 3,
+      "joint_nullity": 0,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": []
+    },
+    {
+      "q": 5,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "-2",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "4",
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "rank": 4,
+      "joint_nullity": 0,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": []
+    },
+    {
+      "q": 6,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 2,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -2
+          ],
+          "log_m_coefficient": "1/3"
+        },
+        {
+          "m": 2,
+          "a": 2,
+          "gamma_coefficient": [
+            -1,
+            2
+          ],
+          "log_m_coefficient": "-1/3"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "relation_0",
+        "relation_1"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0",
+          "2",
+          "-2"
+        ],
+        [
+          "1",
+          "-1",
+          "1",
+          "0",
+          "1",
+          "1/3",
+          "-1/3"
+        ],
+        [
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 6,
+      "joint_nullity": 1,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "q": 7,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "-2",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "rank": 6,
+      "joint_nullity": 0,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": []
+    },
+    {
+      "q": 8,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 2,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            -1
+          ],
+          "log_m_coefficient": "1/2"
+        },
+        {
+          "m": 2,
+          "a": 3,
+          "gamma_coefficient": [
+            -1,
+            1,
+            1
+          ],
+          "log_m_coefficient": "-1/2"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "relation_0",
+        "relation_1"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "3",
+          "2",
+          "3",
+          "1",
+          "3",
+          "2",
+          "3",
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 8,
+      "joint_nullity": 1,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "q": 9,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 3,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "log_m_coefficient": "1/3"
+        },
+        {
+          "m": 3,
+          "a": 2,
+          "gamma_coefficient": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "log_m_coefficient": "-1/3"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "relation_0",
+        "relation_1"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1"
+        ],
+        [
+          "-3",
+          "0",
+          "-1",
+          "0",
+          "-2",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1/3",
+          "-1/3"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 9,
+      "joint_nullity": 1,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "q": 10,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 2,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "3/5"
+        },
+        {
+          "m": 2,
+          "a": 2,
+          "gamma_coefficient": [
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "log_m_coefficient": "1/5"
+        },
+        {
+          "m": 2,
+          "a": 3,
+          "gamma_coefficient": [
+            0,
+            -1,
+            1,
+            1
+          ],
+          "log_m_coefficient": "-1/5"
+        },
+        {
+          "m": 2,
+          "a": 4,
+          "gamma_coefficient": [
+            -1,
+            1,
+            0,
+            1
+          ],
+          "log_m_coefficient": "-3/5"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "relation_0",
+        "relation_1",
+        "relation_2",
+        "relation_3"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "-1",
+          "-1"
+        ],
+        [
+          "1",
+          "-2",
+          "1",
+          "0",
+          "1",
+          "-1",
+          "1",
+          "0",
+          "1",
+          "3/5",
+          "1/5",
+          "-1/5",
+          "-3/5"
+        ],
+        [
+          "-2",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 9,
+      "joint_nullity": 4,
+      "gamma_counter_projection_rank": 2,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          2,
+          -3,
+          0,
+          -4,
+          0,
+          6,
+          0,
+          7,
+          -8,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -4,
+          0,
+          8,
+          0,
+          -2,
+          -10,
+          6,
+          1,
+          0,
+          -10,
+          0,
+          0
+        ],
+        [
+          1,
+          -4,
+          0,
+          8,
+          0,
+          -2,
+          -10,
+          6,
+          1,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          2,
+          -3,
+          0,
+          -4,
+          0,
+          6,
+          0,
+          7,
+          -8,
+          0,
+          0,
+          0,
+          -10
+        ]
+      ]
+    },
+    {
+      "q": 11,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "log_prime_11",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "-3",
+          "0",
+          "-1",
+          "0",
+          "-2",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "-2",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "10",
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "rank": 10,
+      "joint_nullity": 0,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": []
+    },
+    {
+      "q": 12,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 2,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "2/3"
+        },
+        {
+          "m": 2,
+          "a": 2,
+          "gamma_coefficient": [
+            0,
+            1,
+            0,
+            -2,
+            0
+          ],
+          "log_m_coefficient": "1/3"
+        },
+        {
+          "m": 2,
+          "a": 4,
+          "gamma_coefficient": [
+            0,
+            -1,
+            0,
+            2,
+            0
+          ],
+          "log_m_coefficient": "-1/3"
+        },
+        {
+          "m": 2,
+          "a": 5,
+          "gamma_coefficient": [
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "log_m_coefficient": "-2/3"
+        },
+        {
+          "m": 3,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            0,
+            -2,
+            0,
+            1
+          ],
+          "log_m_coefficient": "1/2"
+        },
+        {
+          "m": 3,
+          "a": 3,
+          "gamma_coefficient": [
+            -1,
+            0,
+            2,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "-1/2"
+        },
+        {
+          "m": 4,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "1/3"
+        },
+        {
+          "m": 4,
+          "a": 2,
+          "gamma_coefficient": [
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "log_m_coefficient": "-1/3"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "relation_0",
+        "relation_1",
+        "relation_2",
+        "relation_3",
+        "relation_4",
+        "relation_5",
+        "relation_6",
+        "relation_7"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "log_prime_11",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "1",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "-2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "-2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "1",
+          "1",
+          "-1"
+        ],
+        [
+          "2",
+          "1",
+          "2",
+          "-1",
+          "2",
+          "1",
+          "2",
+          "0",
+          "2",
+          "1",
+          "2",
+          "2/3",
+          "1/3",
+          "-1/3",
+          "-2/3",
+          "0",
+          "0",
+          "2/3",
+          "-2/3"
+        ],
+        [
+          "1",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/2",
+          "-1/2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "11",
+          "10",
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 11,
+      "joint_nullity": 8,
+      "gamma_counter_projection_rank": 3,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          0,
+          3,
+          -5,
+          -4,
+          0,
+          15,
+          -3,
+          -4,
+          -5,
+          0,
+          3,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          -3,
+          0,
+          5,
+          1,
+          -3,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          -3,
+          0,
+          5,
+          1,
+          -3,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          -5,
+          -4,
+          0,
+          15,
+          -3,
+          -4,
+          -5,
+          0,
+          3,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          -3,
+          -2,
+          0,
+          6,
+          -2,
+          -2,
+          1,
+          2,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          -3,
+          -2,
+          0,
+          6,
+          -2,
+          -2,
+          1,
+          2,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          -5,
+          -4,
+          0,
+          15,
+          -3,
+          -4,
+          -5,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0
+        ],
+        [
+          0,
+          3,
+          -5,
+          -4,
+          0,
+          15,
+          -3,
+          -4,
+          -5,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "q": 13,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "log_prime_11",
+        "log_prime_13",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-2",
+          "0",
+          "-1",
+          "0",
+          "-3",
+          "0",
+          "-1",
+          "0",
+          "-2",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "-2",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "12",
+          "11",
+          "10",
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "rank": 12,
+      "joint_nullity": 0,
+      "gamma_counter_projection_rank": 0,
+      "joint_primitive_basis_of_rational_kernel": []
+    },
+    {
+      "q": 14,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 2,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "5/7"
+        },
+        {
+          "m": 2,
+          "a": 2,
+          "gamma_coefficient": [
+            0,
+            1,
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "log_m_coefficient": "3/7"
+        },
+        {
+          "m": 2,
+          "a": 3,
+          "gamma_coefficient": [
+            0,
+            0,
+            1,
+            -1,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "1/7"
+        },
+        {
+          "m": 2,
+          "a": 4,
+          "gamma_coefficient": [
+            0,
+            0,
+            -1,
+            1,
+            0,
+            1
+          ],
+          "log_m_coefficient": "-1/7"
+        },
+        {
+          "m": 2,
+          "a": 5,
+          "gamma_coefficient": [
+            0,
+            -1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "log_m_coefficient": "-3/7"
+        },
+        {
+          "m": 2,
+          "a": 6,
+          "gamma_coefficient": [
+            -1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "log_m_coefficient": "-5/7"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "relation_0",
+        "relation_1",
+        "relation_2",
+        "relation_3",
+        "relation_4",
+        "relation_5"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "log_prime_11",
+        "log_prime_13",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "-1",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "-1",
+          "1",
+          "0",
+          "1",
+          "-2",
+          "1",
+          "0",
+          "1",
+          "-1",
+          "1",
+          "0",
+          "1",
+          "5/7",
+          "3/7",
+          "1/7",
+          "-1/7",
+          "-3/7",
+          "-5/7"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-2",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "13",
+          "12",
+          "11",
+          "10",
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 13,
+      "joint_nullity": 6,
+      "gamma_counter_projection_rank": 3,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          0,
+          1,
+          0,
+          7,
+          -7,
+          -15,
+          0,
+          13,
+          -7,
+          7,
+          0,
+          29,
+          -28,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          -21,
+          -7,
+          5,
+          0,
+          5,
+          21,
+          7,
+          0,
+          -19,
+          0,
+          0,
+          28,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          -7,
+          7,
+          -17,
+          0,
+          11,
+          7,
+          21,
+          -28,
+          3,
+          0,
+          0,
+          0,
+          28,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          -7,
+          7,
+          -17,
+          0,
+          11,
+          7,
+          21,
+          -28,
+          3,
+          0,
+          0,
+          0,
+          0,
+          -28,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          -21,
+          -7,
+          5,
+          0,
+          5,
+          21,
+          7,
+          0,
+          -19,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -28,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          7,
+          -7,
+          -15,
+          0,
+          13,
+          -7,
+          7,
+          0,
+          29,
+          -28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -28
+        ]
+      ]
+    },
+    {
+      "q": 15,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 3,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            0,
+            -1,
+            -1,
+            0,
+            1,
+            0
+          ],
+          "log_m_coefficient": "3/5"
+        },
+        {
+          "m": 3,
+          "a": 2,
+          "gamma_coefficient": [
+            0,
+            1,
+            -1,
+            0,
+            0,
+            -1,
+            1
+          ],
+          "log_m_coefficient": "1/5"
+        },
+        {
+          "m": 3,
+          "a": 3,
+          "gamma_coefficient": [
+            0,
+            -1,
+            1,
+            0,
+            0,
+            1,
+            -1
+          ],
+          "log_m_coefficient": "-1/5"
+        },
+        {
+          "m": 3,
+          "a": 4,
+          "gamma_coefficient": [
+            -1,
+            0,
+            1,
+            1,
+            0,
+            -1,
+            0
+          ],
+          "log_m_coefficient": "-3/5"
+        },
+        {
+          "m": 5,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            0,
+            1,
+            -2,
+            0,
+            1
+          ],
+          "log_m_coefficient": "1/3"
+        },
+        {
+          "m": 5,
+          "a": 2,
+          "gamma_coefficient": [
+            -1,
+            1,
+            0,
+            -1,
+            2,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "-1/3"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "relation_0",
+        "relation_1",
+        "relation_2",
+        "relation_3",
+        "relation_4",
+        "relation_5"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "log_prime_11",
+        "log_prime_13",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "1",
+          "-1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "-2"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "-1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0",
+          "-1",
+          "1"
+        ],
+        [
+          "-1",
+          "0",
+          "-2",
+          "0",
+          "-1",
+          "0",
+          "-3",
+          "0",
+          "-1",
+          "0",
+          "-2",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "-1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "3/5",
+          "1/5",
+          "-1/5",
+          "-3/5",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1/3",
+          "-1/3"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "14",
+          "13",
+          "12",
+          "11",
+          "10",
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 14,
+      "joint_nullity": 6,
+      "gamma_counter_projection_rank": 3,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          1,
+          0,
+          -3,
+          0,
+          0,
+          3,
+          -1,
+          -1,
+          -2,
+          0,
+          5,
+          2,
+          0,
+          -4,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          -6,
+          0,
+          0,
+          1,
+          3,
+          -2,
+          6,
+          0,
+          0,
+          -1,
+          -5,
+          2,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          -6,
+          0,
+          0,
+          1,
+          3,
+          -2,
+          6,
+          0,
+          0,
+          -1,
+          -5,
+          2,
+          0,
+          0,
+          -5,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -3,
+          0,
+          0,
+          3,
+          -1,
+          -1,
+          -2,
+          0,
+          5,
+          2,
+          0,
+          -4,
+          0,
+          0,
+          0,
+          -5,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          -6,
+          0,
+          -10,
+          4,
+          9,
+          -3,
+          4,
+          14,
+          -12,
+          -6,
+          12,
+          -9,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          3,
+          0,
+          -6,
+          0,
+          -10,
+          4,
+          9,
+          -3,
+          4,
+          14,
+          -12,
+          -6,
+          12,
+          -9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -12
+        ]
+      ]
+    },
+    {
+      "q": 16,
+      "scope": "relation module generated by recurrence and Gauss multiplication; not a completeness assertion about rational Gamma identities",
+      "relation": [
+        {
+          "m": 2,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "3/4"
+        },
+        {
+          "m": 2,
+          "a": 2,
+          "gamma_coefficient": [
+            0,
+            1,
+            0,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          "log_m_coefficient": "1/2"
+        },
+        {
+          "m": 2,
+          "a": 3,
+          "gamma_coefficient": [
+            0,
+            0,
+            1,
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "log_m_coefficient": "1/4"
+        },
+        {
+          "m": 2,
+          "a": 5,
+          "gamma_coefficient": [
+            0,
+            0,
+            -1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "log_m_coefficient": "-1/4"
+        },
+        {
+          "m": 2,
+          "a": 6,
+          "gamma_coefficient": [
+            0,
+            -1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "log_m_coefficient": "-1/2"
+        },
+        {
+          "m": 2,
+          "a": 7,
+          "gamma_coefficient": [
+            -1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "log_m_coefficient": "-3/4"
+        },
+        {
+          "m": 4,
+          "a": 1,
+          "gamma_coefficient": [
+            1,
+            0,
+            -1,
+            -1,
+            1,
+            0,
+            -1
+          ],
+          "log_m_coefficient": "1/2"
+        },
+        {
+          "m": 4,
+          "a": 3,
+          "gamma_coefficient": [
+            -1,
+            0,
+            1,
+            1,
+            -1,
+            0,
+            1
+          ],
+          "log_m_coefficient": "-1/2"
+        }
+      ],
+      "column": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "relation_0",
+        "relation_1",
+        "relation_2",
+        "relation_3",
+        "relation_4",
+        "relation_5",
+        "relation_6",
+        "relation_7"
+      ],
+      "row": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7",
+        "log_prime_2",
+        "log_prime_3",
+        "log_prime_5",
+        "log_prime_7",
+        "log_prime_11",
+        "log_prime_13",
+        "charge"
+      ],
+      "matrix": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "-1",
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "-1"
+        ],
+        [
+          "4",
+          "3",
+          "4",
+          "2",
+          "4",
+          "3",
+          "4",
+          "1",
+          "4",
+          "3",
+          "4",
+          "2",
+          "4",
+          "3",
+          "4",
+          "3/4",
+          "1/2",
+          "1/4",
+          "-1/4",
+          "-1/2",
+          "-3/4",
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-2",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "15",
+          "14",
+          "13",
+          "12",
+          "11",
+          "10",
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 14,
+      "joint_nullity": 9,
+      "gamma_counter_projection_rank": 4,
+      "joint_primitive_basis_of_rational_kernel": [
+        [
+          1,
+          -1,
+          0,
+          -2,
+          0,
+          -1,
+          1,
+          4,
+          1,
+          -1,
+          0,
+          -2,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          -11,
+          0,
+          -6,
+          0,
+          -8,
+          3,
+          20,
+          11,
+          -8,
+          0,
+          -6,
+          0,
+          -3,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -2,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          4,
+          0,
+          2,
+          0,
+          -3,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -6,
+          0,
+          8,
+          -1,
+          4,
+          -1,
+          0,
+          -8,
+          -6,
+          8,
+          1,
+          0,
+          0,
+          0,
+          -8,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -6,
+          0,
+          8,
+          -1,
+          4,
+          -1,
+          0,
+          -8,
+          -6,
+          8,
+          1,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -2,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          4,
+          0,
+          2,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -4,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          -11,
+          0,
+          -6,
+          0,
+          -8,
+          3,
+          20,
+          11,
+          -8,
+          0,
+          -6,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -8,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          -1,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          -1,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    }
+  ],
+  "first_nonzero_Gamma_projection_in_gauss_scan": 10,
+  "candidate_q10": {
+    "C": {
+      "lower_counter_e1_to_e9": [
+        1,
+        -2,
+        0,
+        0,
+        0,
+        2,
+        -2,
+        4,
+        -3
+      ],
+      "counter_e_j": {
+        "1": 1,
+        "2": -2,
+        "6": 2,
+        "7": -2,
+        "8": 4,
+        "9": -3,
+        "11": 3,
+        "12": -4,
+        "13": 2,
+        "14": -2,
+        "18": 2,
+        "19": -1
+      },
+      "q10_duplication_relation_coefficient": [
+        4,
+        -2
+      ],
+      "Gamma_residual_factor": "4",
+      "recurrence_rational_factor": "1/4",
+      "physical_D4_factor": "1",
+      "D40_factor": "20825/34606",
+      "F_at_zero_limit": "3695139/3599024",
+      "formal_Martin_multiplier_at_r10_prime_valuation": {
+        "2": -3,
+        "3": 4,
+        "5": -2,
+        "7": 2,
+        "13": -1,
+        "17": -1,
+        "19": 1
+      },
+      "negative_dimension_r10_ratio": "75411/44200",
+      "endpoint_parity_filter": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0
+      },
+      "small_index_ratio": [
+        {
+          "r": 1,
+          "rational_factor": "1",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 2,
+          "rational_factor": "6722800/41067",
+          "A_exponent": -6,
+          "B_exponent": 8,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 3,
+          "rational_factor": "202379310848/181001754983",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 4,
+          "rational_factor": "167133645333769863937500/220907829190836403",
+          "A_exponent": -8,
+          "B_exponent": -6,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 5,
+          "rational_factor": "3453125/8083152",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "49/144",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 6,
+          "rational_factor": "4219047987928129091441556224/2026525071204170953570928681578125",
+          "A_exponent": 8,
+          "B_exponent": 6,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 7,
+          "rational_factor": "7670600072037169211014577936/5454773239440893424717023001",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 8,
+          "rational_factor": "141772630446410157313895147356036578487646971/14791505187407523388534183968345090469609580400",
+          "A_exponent": 6,
+          "B_exponent": -8,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 9,
+          "rational_factor": "1723344924056861731054276550874954101/1096085742564285893847149859242422661",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 10,
+          "rational_factor": "75411/44200",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "3695139/3599024",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        }
+      ],
+      "uniform_endpoint_obstruction": "Every nonzero combination of C and D is excluded by rationality at r=2,4, Gamma reflection, and the Grinspan-Vasilev theorem, conditional on Gamma-period transfer and Mellin-pole interpolation. See scalar-gamma-charge.md.",
+      "graph_realization": null
+    },
+    "D": {
+      "lower_counter_e1_to_e9": [
+        0,
+        1,
+        0,
+        -4,
+        0,
+        2,
+        4,
+        -1,
+        -2
+      ],
+      "counter_e_j": {
+        "2": 1,
+        "4": -4,
+        "6": 2,
+        "7": 4,
+        "8": -1,
+        "9": -2,
+        "11": 2,
+        "12": 1,
+        "13": -4,
+        "14": -2,
+        "16": 4,
+        "18": -1
+      },
+      "q10_duplication_relation_coefficient": [
+        2,
+        4
+      ],
+      "Gamma_residual_factor": "4",
+      "recurrence_rational_factor": "1/4",
+      "physical_D4_factor": "1",
+      "D40_factor": "203125/263296",
+      "F_at_zero_limit": "771147/758912",
+      "formal_Martin_multiplier_at_r10_prime_valuation": {
+        "3": 3,
+        "5": -6,
+        "7": -2,
+        "13": 3,
+        "17": 1
+      },
+      "negative_dimension_r10_ratio": "1008423/765625",
+      "endpoint_parity_filter": {
+        "1": 0,
+        "2": 0,
+        "5": 0,
+        "10": 0
+      },
+      "small_index_ratio": [
+        {
+          "r": 1,
+          "rational_factor": "1",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 2,
+          "rational_factor": "67392000000/102487",
+          "A_exponent": -8,
+          "B_exponent": -6,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 3,
+          "rational_factor": "3474871553/3272791808",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 4,
+          "rational_factor": "47151929775808/6689375443281825",
+          "A_exponent": 6,
+          "B_exponent": -8,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 5,
+          "rational_factor": "15065589/104857600",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "49/384",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 6,
+          "rational_factor": "1212727709227977948722765924343475/6745631177358407638968450379164",
+          "A_exponent": -6,
+          "B_exponent": 8,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 7,
+          "rational_factor": "367365703554619290055381337271/308208626537919759147404886016",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 8,
+          "rational_factor": "8945834715351517526224139995573172944352512/4658480882622760306780573275093912277039570359375",
+          "A_exponent": 8,
+          "B_exponent": 6,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": false
+        },
+        {
+          "r": 9,
+          "rational_factor": "1584645650198981576330147945345681399/1257003203328325927158998112973881344",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "1",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        },
+        {
+          "r": 10,
+          "rational_factor": "1008423/765625",
+          "A_exponent": 0,
+          "B_exponent": 0,
+          "Gamma_pole_slope_factor": "771147/758912",
+          "finite": true,
+          "positive": true,
+          "rationality_certified_by_recurrence_and_duplication": true
+        }
+      ],
+      "uniform_endpoint_obstruction": "Every nonzero combination of C and D is excluded by rationality at r=2,4, Gamma reflection, and the Grinspan-Vasilev theorem, conditional on Gamma-period transfer and Mellin-pole interpolation. See scalar-gamma-charge.md.",
+      "graph_realization": null
+    }
+  },
+  "cross_size_candidate_q10": {
+    "purpose": "New unequal-size algebraic potential supplied by root; no graph certificate",
+    "q": 10,
+    "vertex_change": -1,
+    "lower_counter_e1_to_e9": [
+      1,
+      1,
+      0,
+      -2,
+      -2,
+      -2,
+      0,
+      1,
+      1
+    ],
+    "counter_e_j": {
+      "1": 1,
+      "2": 1,
+      "4": -2,
+      "5": -2,
+      "6": -2,
+      "8": 1,
+      "9": 1,
+      "11": -1,
+      "12": -1,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "18": -1,
+      "19": -1
+    },
+    "charge_C": -10,
+    "sum_j_e_j": 20,
+    "F_at_zero_limit": "627/1568",
+    "endpoint_parity_filter": {
+      "1": 0,
+      "2": 0,
+      "5": 0,
+      "10": 0
+    },
+    "index": [
+      {
+        "r": 1,
+        "positive_D4r_multiplier": "1",
+        "normalized_negative_dimension_ratio": "1",
+        "ratio_prime_valuation": {}
+      },
+      {
+        "r": 2,
+        "positive_D4r_multiplier": "13068/637",
+        "normalized_negative_dimension_ratio": "637/117612",
+        "ratio_prime_valuation": {
+          "2": -2,
+          "3": -5,
+          "7": 2,
+          "11": -2,
+          "13": 1
+        }
+      },
+      {
+        "r": 3,
+        "positive_D4r_multiplier": "137294942400/114911381",
+        "normalized_negative_dimension_ratio": "114911381/137294942400",
+        "ratio_prime_valuation": {
+          "2": -6,
+          "3": -2,
+          "5": -2,
+          "7": -4,
+          "11": -1,
+          "13": 2,
+          "17": 1,
+          "19": -2,
+          "23": 1,
+          "37": 1,
+          "47": 1
+        }
+      },
+      {
+        "r": 4,
+        "positive_D4r_multiplier": "195650769600/1414189",
+        "normalized_negative_dimension_ratio": "1414189/1760856926400",
+        "ratio_prime_valuation": {
+          "2": -6,
+          "3": -9,
+          "5": -2,
+          "7": 4,
+          "11": -1,
+          "13": -1,
+          "17": -1,
+          "19": 1,
+          "23": -1,
+          "31": 1
+        }
+      },
+      {
+        "r": 5,
+        "positive_D4r_multiplier": "454053600/17",
+        "normalized_negative_dimension_ratio": "51/8789580800",
+        "ratio_prime_valuation": {
+          "2": -10,
+          "3": 1,
+          "5": -2,
+          "7": -4,
+          "11": -1,
+          "13": -1,
+          "17": 1
+        }
+      },
+      {
+        "r": 6,
+        "positive_D4r_multiplier": "65417917262351385600/8447515531",
+        "normalized_negative_dimension_ratio": "8447515531/588761255361162470400",
+        "ratio_prime_valuation": {
+          "2": -10,
+          "3": -9,
+          "5": -2,
+          "7": 1,
+          "11": -2,
+          "13": 4,
+          "17": -1,
+          "19": -2,
+          "23": -1,
+          "29": 1,
+          "31": 1,
+          "37": -1,
+          "43": -2,
+          "47": 1
+        }
+      },
+      {
+        "r": 7,
+        "positive_D4r_multiplier": "2180462759224507088618216529600/692846543426194999",
+        "normalized_negative_dimension_ratio": "692846543426194999/2180462759224507088618216529600",
+        "ratio_prime_valuation": {
+          "2": -6,
+          "3": -4,
+          "5": -2,
+          "7": -2,
+          "11": -2,
+          "13": -6,
+          "17": -4,
+          "19": -2,
+          "23": -2,
+          "29": -1,
+          "31": -1,
+          "37": 2,
+          "41": -1,
+          "43": 1,
+          "47": 1,
+          "53": 1,
+          "67": 1,
+          "73": 1,
+          "83": 1,
+          "103": 1,
+          "113": 1
+        }
+      },
+      {
+        "r": 8,
+        "positive_D4r_multiplier": "254038801830828696394352640000/148830460963411",
+        "normalized_negative_dimension_ratio": "148830460963411/2286349216477458267549173760000",
+        "ratio_prime_valuation": {
+          "2": -14,
+          "3": -13,
+          "5": -4,
+          "7": -4,
+          "11": -2,
+          "13": -1,
+          "17": -2,
+          "19": 3,
+          "29": -1,
+          "31": -1,
+          "37": 1,
+          "41": -1,
+          "43": 1,
+          "47": 1,
+          "59": -2,
+          "61": 1,
+          "67": 1,
+          "71": 1
+        }
+      },
+      {
+        "r": 9,
+        "positive_D4r_multiplier": "8589802800383401408779802558464000000/7211188477555124671",
+        "normalized_negative_dimension_ratio": "7211188477555124671/8589802800383401408779802558464000000",
+        "ratio_prime_valuation": {
+          "2": -20,
+          "3": -8,
+          "5": -6,
+          "7": 2,
+          "13": -1,
+          "19": -3,
+          "23": -1,
+          "31": -2,
+          "37": -1,
+          "41": 1,
+          "43": -2,
+          "47": -1,
+          "53": -2,
+          "59": 1,
+          "61": 1,
+          "67": -2,
+          "71": 1,
+          "79": 1,
+          "89": 1,
+          "101": 1,
+          "131": 1,
+          "151": 1
+        }
+      },
+      {
+        "r": 10,
+        "positive_D4r_multiplier": "300475937717785589760000/289",
+        "normalized_negative_dimension_ratio": "5491/14277159707317812264960000",
+        "ratio_prime_valuation": {
+          "2": -19,
+          "3": -7,
+          "5": -4,
+          "7": -8,
+          "11": -2,
+          "13": -4,
+          "17": 2,
+          "19": 1
+        }
+      }
+    ],
+    "transfer_scope": "Interpreting negative-dimension ratios as Martin ratios requires the unequal-size Gamma-period transfer theorem and Mellin-pole interpolation.",
+    "uniform_endpoint_obstruction": "Excluded at every graph size by gamma-asymptotic-obstruction.md because F(0)=627/1568 is not one, conditional on the proposed Gamma-period transfer and saddle theorem.",
+    "graph_realization": null
+  },
+  "candidate_q16": {
+    "paired_exponent_u_j_for_j1_to_7": [
+      -1,
+      1,
+      0,
+      2,
+      0,
+      1,
+      -1
+    ],
+    "midpoint_e8": -4,
+    "counter_e_j": {
+      "1": -1,
+      "2": 1,
+      "4": 2,
+      "6": 1,
+      "7": -1,
+      "8": -4,
+      "9": -1,
+      "10": 1,
+      "12": 2,
+      "14": 1,
+      "15": -1,
+      "17": 1,
+      "18": -1,
+      "20": -2,
+      "22": -1,
+      "23": 1,
+      "24": 4,
+      "25": 1,
+      "26": -1,
+      "28": -2,
+      "30": -1,
+      "31": 1
+    },
+    "antisymmetric": true,
+    "size_charge_sum_j_e_j": 0,
+    "dimension_factor_at_D4k": {
+      "1": "1",
+      "2": "6256/5775",
+      "3": "2461661565125/2077334179349",
+      "4": "45874075/35323904",
+      "16": "85195979/22624875"
+    },
+    "F_at_zero_limit": "35035/36363",
+    "formal_Martin_multiplier_at_r16_prime_valuation": {
+      "3": 1,
+      "5": 4,
+      "7": 3,
+      "11": -4,
+      "13": 3,
+      "23": -3,
+      "31": -1
+    },
+    "formal_Martin_multiplier_at_r16_31_adic_valuation": -1,
+    "normalized_negative_dimension_value_F_minus_r_over_q_over_F_zero": {
+      "1": {
+        "rational": "1",
+        "prime_valuation": {}
+      },
+      "2": {
+        "rational": "1925/168912",
+        "prime_valuation": {
+          "2": -4,
+          "3": -3,
+          "5": 2,
+          "7": 1,
+          "11": 1,
+          "17": -1,
+          "23": -1
+        }
+      },
+      "3": {
+        "rational": "2077334179349/2461661565125",
+        "prime_valuation": {
+          "5": -3,
+          "7": -4,
+          "11": 2,
+          "13": 2,
+          "17": 3,
+          "23": 1,
+          "29": 1,
+          "31": 1,
+          "43": -1,
+          "53": -1,
+          "59": -1,
+          "61": -1
+        }
+      },
+      "4": {
+        "rational": "1730871296/1337688027",
+        "prime_valuation": {
+          "2": 16,
+          "3": -6,
+          "7": 4,
+          "11": 1,
+          "13": -1,
+          "17": -1,
+          "19": -2,
+          "23": -1
+        }
+      },
+      "16": {
+        "rational": "1412945625/5522248457",
+        "prime_valuation": {
+          "3": 1,
+          "5": 4,
+          "7": 3,
+          "11": -4,
+          "13": 3,
+          "23": -3,
+          "31": -1
+        }
+      }
+    },
+    "negative_dimension_scope": "These are Gamma-algebra values only. Interpreting them as endpoint Martin ratios requires an actual graph identity and the proposed Mellin-pole interpolation theorem.",
+    "graph_realization": null,
+    "endpoint_parity_filter": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0
+    },
+    "uniform_endpoint_obstruction": "Excluded at every graph size by gamma-asymptotic-obstruction.md because F(0)=35035/36363 is not one, conditional on the proposed Gamma-period transfer and saddle theorem."
+  }
+}

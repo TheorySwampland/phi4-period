@@ -1,0 +1,214 @@
+{
+  "purpose": "Formal scalar Gamma identity and move decomposition; no common graph path",
+  "q": 10,
+  "original_A": [
+    2,
+    -3,
+    0,
+    -4,
+    0,
+    6,
+    0,
+    7,
+    -8
+  ],
+  "original_B": [
+    1,
+    -4,
+    0,
+    8,
+    0,
+    -2,
+    -10,
+    6,
+    1
+  ],
+  "saturated_basis": {
+    "C": {
+      "counter": [
+        1,
+        -2,
+        0,
+        0,
+        0,
+        2,
+        -2,
+        4,
+        -3
+      ],
+      "reflection": [
+        [
+          1,
+          10,
+          11,
+          18
+        ],
+        [
+          6,
+          6,
+          10,
+          18
+        ],
+        [
+          8,
+          8,
+          11,
+          13
+        ],
+        [
+          8,
+          8,
+          11,
+          13
+        ]
+      ],
+      "insertion": [
+        [
+          1,
+          1,
+          18
+        ],
+        [
+          1,
+          8,
+          11
+        ],
+        [
+          6,
+          6,
+          8
+        ]
+      ],
+      "contraction": [
+        [
+          1,
+          7,
+          12
+        ],
+        [
+          1,
+          7,
+          12
+        ],
+        [
+          2,
+          9,
+          9
+        ]
+      ],
+      "duplication_relation_power": [
+        4,
+        -2
+      ],
+      "lower_l1": 14,
+      "physical_recurrence_factor": "1/4",
+      "physical_gamma_factor": 4,
+      "physical_multiplier": "1",
+      "minimum_formal_reflection_count": 4,
+      "minimum_formal_star_count": 6
+    },
+    "D": {
+      "counter": [
+        0,
+        1,
+        0,
+        -4,
+        0,
+        2,
+        4,
+        -1,
+        -2
+      ],
+      "reflection": [
+        [
+          2,
+          11,
+          11,
+          16
+        ],
+        [
+          6,
+          6,
+          12,
+          16
+        ],
+        [
+          7,
+          7,
+          10,
+          16
+        ],
+        [
+          7,
+          7,
+          10,
+          16
+        ]
+      ],
+      "insertion": [
+        [
+          2,
+          2,
+          16
+        ],
+        [
+          6,
+          7,
+          7
+        ],
+        [
+          6,
+          7,
+          7
+        ]
+      ],
+      "contraction": [
+        [
+          2,
+          9,
+          9
+        ],
+        [
+          4,
+          4,
+          12
+        ],
+        [
+          4,
+          8,
+          8
+        ]
+      ],
+      "duplication_relation_power": [
+        2,
+        4
+      ],
+      "lower_l1": 14,
+      "physical_recurrence_factor": "1/4",
+      "physical_gamma_factor": 4,
+      "physical_multiplier": "1",
+      "minimum_formal_reflection_count": 4,
+      "minimum_formal_star_count": 6
+    }
+  },
+  "smallest_nonzero_lower_l1_in_integer_span": 14,
+  "shortest_basis_coefficient": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "minimum_count_reason": "Full l1 is 28; reflection adds at most 8, star at most 6, and stars have equal insertion/contraction counts"
+}

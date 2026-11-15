@@ -1,0 +1,422 @@
+{
+  "purpose": "Exact scalar Gamma necessary filter, conditional on Gamma-period transfer and saddle nonoscillation; no graph certificate",
+  "condition": "For every proper divisor d of q: product_{1<=j<q, gcd(q,j)=d} ((2q-j)/j)^e_j = 1, and the stratum sum of e_j is even.",
+  "parity_handling": "Prime-valuation conditions already kill the combined rational kernel in this range; no parity relaxation can restore a counter. Periodic-only kernel dimensions omit parity, which does not change rational rank.",
+  "scope": "Recurrence-plus-Gauss generated physical-unit module only; no completeness assertion about rational Gamma identities. At q16 the periodic filter alone has zero kernel.",
+  "record": [
+    {
+      "q": 17,
+      "periodic_condition_only_counter_dimension": 6,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 18,
+      "periodic_condition_only_counter_dimension": 0,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 19,
+      "periodic_condition_only_counter_dimension": 7,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 20,
+      "periodic_condition_only_counter_dimension": 1,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 21,
+      "periodic_condition_only_counter_dimension": 2,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 22,
+      "periodic_condition_only_counter_dimension": 3,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 23,
+      "periodic_condition_only_counter_dimension": 9,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 24,
+      "periodic_condition_only_counter_dimension": 0,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 25,
+      "periodic_condition_only_counter_dimension": 7,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 26,
+      "periodic_condition_only_counter_dimension": 5,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 27,
+      "periodic_condition_only_counter_dimension": 3,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 28,
+      "periodic_condition_only_counter_dimension": 1,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 29,
+      "periodic_condition_only_counter_dimension": 13,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 30,
+      "periodic_condition_only_counter_dimension": 1,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 31,
+      "periodic_condition_only_counter_dimension": 13,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 32,
+      "periodic_condition_only_counter_dimension": 1,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 33,
+      "periodic_condition_only_counter_dimension": 7,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 34,
+      "periodic_condition_only_counter_dimension": 7,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 35,
+      "periodic_condition_only_counter_dimension": 9,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 36,
+      "periodic_condition_only_counter_dimension": 0,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 37,
+      "periodic_condition_only_counter_dimension": 16,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 38,
+      "periodic_condition_only_counter_dimension": 8,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 39,
+      "periodic_condition_only_counter_dimension": 9,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 40,
+      "periodic_condition_only_counter_dimension": 1,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 41,
+      "periodic_condition_only_counter_dimension": 19,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 42,
+      "periodic_condition_only_counter_dimension": 2,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 43,
+      "periodic_condition_only_counter_dimension": 20,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 44,
+      "periodic_condition_only_counter_dimension": 4,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 45,
+      "periodic_condition_only_counter_dimension": 3,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 46,
+      "periodic_condition_only_counter_dimension": 11,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 47,
+      "periodic_condition_only_counter_dimension": 23,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 48,
+      "periodic_condition_only_counter_dimension": 0,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 49,
+      "periodic_condition_only_counter_dimension": 19,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 50,
+      "periodic_condition_only_counter_dimension": 8,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 51,
+      "periodic_condition_only_counter_dimension": 14,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 52,
+      "periodic_condition_only_counter_dimension": 6,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 53,
+      "periodic_condition_only_counter_dimension": 26,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 54,
+      "periodic_condition_only_counter_dimension": 3,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 55,
+      "periodic_condition_only_counter_dimension": 17,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 56,
+      "periodic_condition_only_counter_dimension": 2,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 57,
+      "periodic_condition_only_counter_dimension": 15,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 58,
+      "periodic_condition_only_counter_dimension": 14,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 59,
+      "periodic_condition_only_counter_dimension": 29,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 60,
+      "periodic_condition_only_counter_dimension": 1,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 61,
+      "periodic_condition_only_counter_dimension": 31,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 62,
+      "periodic_condition_only_counter_dimension": 16,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 63,
+      "periodic_condition_only_counter_dimension": 10,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 64,
+      "periodic_condition_only_counter_dimension": 4,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 65,
+      "periodic_condition_only_counter_dimension": 24,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 66,
+      "periodic_condition_only_counter_dimension": 7,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 67,
+      "periodic_condition_only_counter_dimension": 35,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 68,
+      "periodic_condition_only_counter_dimension": 12,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 69,
+      "periodic_condition_only_counter_dimension": 22,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 70,
+      "periodic_condition_only_counter_dimension": 9,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 71,
+      "periodic_condition_only_counter_dimension": 37,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 72,
+      "periodic_condition_only_counter_dimension": 0,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 73,
+      "periodic_condition_only_counter_dimension": 39,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 74,
+      "periodic_condition_only_counter_dimension": 21,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 75,
+      "periodic_condition_only_counter_dimension": 14,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 76,
+      "periodic_condition_only_counter_dimension": 12,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 77,
+      "periodic_condition_only_counter_dimension": 30,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 78,
+      "periodic_condition_only_counter_dimension": 10,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 79,
+      "periodic_condition_only_counter_dimension": 42,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    },
+    {
+      "q": 80,
+      "periodic_condition_only_counter_dimension": 2,
+      "equal_size_projection_rank": 0,
+      "unrestricted_size_projection_rank": 0
+    }
+  ],
+  "nonzero_periodic_only_example": {
+    "q": 5,
+    "lower_counter": [
+      5,
+      -5,
+      0,
+      -10
+    ],
+    "charge": -5,
+    "vertex_change": -1,
+    "factor_identity": "9^5 * 4^(-5) * (3/2)^(-10) = 1",
+    "sum_lower_counter": -10,
+    "physical_unit_claim": false
+  },
+  "larger_denominator_existence_by_dimension_only": {
+    "q": 701,
+    "q_is_prime": true,
+    "paired_variable_count": 350,
+    "pi_q": 126,
+    "pi_2q": 222,
+    "physical_prime_row_bound": 126,
+    "charge_row_bound": 0,
+    "charge_reason": "The physical q-adic row is twice sum(u), so a separate charge row is redundant.",
+    "periodic_prime_row_bound": 221,
+    "periodic_prime_reason": "Prime q divides no periodic rational factor.",
+    "total_row_upper_bound": 347,
+    "guaranteed_kernel_dimension_at_least": 3,
+    "scope": "Existence of nonzero formal paired physical-unit counters satisfying all periodic constraints; no matrix computation at q701, no explicit witness and no graph realization."
+  },
+  "first_witness": null
+}

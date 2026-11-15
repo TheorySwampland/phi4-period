@@ -1,0 +1,132 @@
+{
+  "purpose": "Formal local counter lattice only; no common graph or uniform endpoint is constructed",
+  "q": 16,
+  "lower_counter": [
+    -1,
+    1,
+    0,
+    2,
+    0,
+    1,
+    -1,
+    -4,
+    -1,
+    1,
+    0,
+    2,
+    0,
+    1,
+    -1
+  ],
+  "charge": 0,
+  "basis_coefficient": [
+    -1,
+    0,
+    0,
+    2,
+    2,
+    3,
+    2,
+    -2,
+    -3,
+    -2,
+    -2,
+    0,
+    0,
+    1
+  ],
+  "reflection_spoke": [
+    [
+      2,
+      6,
+      25,
+      31
+    ],
+    [
+      4,
+      12,
+      24,
+      24
+    ],
+    [
+      4,
+      12,
+      24,
+      24
+    ],
+    [
+      10,
+      14,
+      17,
+      23
+    ]
+  ],
+  "minimum_formal_reflection_count": 4,
+  "reflection_lower_bound_method": "Full counter has l1 norm 32; a reflection contributes at most 8",
+  "star_insertion_selected_triangle": [
+    [
+      2,
+      14,
+      16
+    ],
+    [
+      4,
+      4,
+      24
+    ],
+    [
+      6,
+      12,
+      14
+    ],
+    [
+      10,
+      10,
+      12
+    ]
+  ],
+  "star_contraction_selected_triangle": [
+    [
+      1,
+      10,
+      21
+    ],
+    [
+      7,
+      11,
+      14
+    ],
+    [
+      8,
+      8,
+      16
+    ],
+    [
+      8,
+      9,
+      15
+    ]
+  ],
+  "distinct_star_counter_count": 85,
+  "star_exclusion": [
+    {
+      "insertions": 1,
+      "contractions": 1,
+      "distinct_sums": 85,
+      "candidate_realized": false
+    },
+    {
+      "insertions": 2,
+      "contractions": 2,
+      "distinct_sums": 3280,
+      "candidate_realized": false
+    },
+    {
+      "insertions": 3,
+      "contractions": 3,
+      "distinct_sums": 75311,
+      "candidate_realized": false
+    }
+  ],
+  "minimum_formal_star_count": 8
+}

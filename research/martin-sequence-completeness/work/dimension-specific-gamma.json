@@ -1,0 +1,138 @@
+{
+  "purpose": "Gamma quotient example only; no graph identity or counterexample is claimed",
+  "gamma_potential": [
+    [
+      [
+        2,
+        1,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        3,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        0,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      -1
+    ],
+    [
+      [
+        0,
+        2,
+        0
+      ],
+      -1
+    ],
+    [
+      [
+        3,
+        1,
+        1
+      ],
+      -1
+    ],
+    [
+      [
+        1,
+        2,
+        1
+      ],
+      -1
+    ]
+  ],
+  "four_dimension": {
+    "method": "integer gamma shifts and exact affine-factor cancellation",
+    "total_form": [
+      1,
+      1,
+      1
+    ],
+    "total": "1",
+    "rational_constant": "1",
+    "gamma_factor": [],
+    "polynomial_factor": [],
+    "certified_one": true,
+    "fully_reduced_to_rational_function": true
+  },
+  "eight_dimension": {
+    "method": "integer gamma shifts and exact affine-factor cancellation",
+    "total_form": [
+      1,
+      1,
+      1
+    ],
+    "total": "2",
+    "rational_constant": "1",
+    "gamma_factor": [],
+    "polynomial_factor": [
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        -1
+      ],
+      [
+        [
+          0,
+          2,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          0,
+          1
+        ],
+        -1
+      ]
+    ],
+    "certified_one": false,
+    "fully_reduced_to_rational_function": true
+  },
+  "eight_dimension_point": {
+    "a": "1/2",
+    "b": "3/4",
+    "c": "3/4",
+    "value": "15/14"
+  },
+  "star_move_complement_antisymmetric": false,
+  "scope": "This gamma-function example fails a necessary star-move complement symmetry and is not an admissible graph-certificate potential."
+}

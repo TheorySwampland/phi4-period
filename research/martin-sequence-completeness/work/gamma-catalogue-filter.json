@@ -1,0 +1,170 @@
+{
+  "purpose": "Exact endpoint exclusion for specified Gamma potentials; no new sequence prefix",
+  "source": "martin4-2304.05299v2.txt.gz",
+  "uncompressed_sha256": "6dd3580ff5253c785b688ea0e2df296a6fdab0849224c0294455813e87977023",
+  "catalogue_graph_records": 10119,
+  "maximum_loop_order": 11,
+  "scope": "Published three-cut-irreducible factors plus an overapproximation of every grade-bounded product",
+  "grade_count": [
+    {
+      "grade": 0,
+      "source_graphs": 1,
+      "source_signature_count": 1,
+      "all_product_signature_count": 1
+    },
+    {
+      "grade": 1,
+      "source_graphs": 0,
+      "source_signature_count": 0,
+      "all_product_signature_count": 0
+    },
+    {
+      "grade": 2,
+      "source_graphs": 1,
+      "source_signature_count": 1,
+      "all_product_signature_count": 1
+    },
+    {
+      "grade": 3,
+      "source_graphs": 1,
+      "source_signature_count": 1,
+      "all_product_signature_count": 1
+    },
+    {
+      "grade": 4,
+      "source_graphs": 1,
+      "source_signature_count": 1,
+      "all_product_signature_count": 2
+    },
+    {
+      "grade": 5,
+      "source_graphs": 4,
+      "source_signature_count": 4,
+      "all_product_signature_count": 5
+    },
+    {
+      "grade": 6,
+      "source_graphs": 11,
+      "source_signature_count": 9,
+      "all_product_signature_count": 12
+    },
+    {
+      "grade": 7,
+      "source_graphs": 41,
+      "source_signature_count": 29,
+      "all_product_signature_count": 35
+    },
+    {
+      "grade": 8,
+      "source_graphs": 190,
+      "source_signature_count": 129,
+      "all_product_signature_count": 146
+    },
+    {
+      "grade": 9,
+      "source_graphs": 1182,
+      "source_signature_count": 776,
+      "all_product_signature_count": 825
+    },
+    {
+      "grade": 10,
+      "source_graphs": 8687,
+      "source_signature_count": 6030,
+      "all_product_signature_count": 6225
+    }
+  ],
+  "q10_cross_size": [
+    {
+      "potential_power": 1,
+      "expected_second_ratio": "637/117612",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 2,
+      "expected_second_ratio": "405769/13832582544",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 3,
+      "expected_second_ratio": "258474853/1626877698164928",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 4,
+      "expected_second_ratio": "164648481361/191340339836573511936",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 5,
+      "expected_second_ratio": "104881082626957/22503920048859083885816832",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 6,
+      "expected_second_ratio": "66809249633371609/2646731044786414573978689245184",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 7,
+      "expected_second_ratio": "42557492016457714933/311287331639419790874781599504580608",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 8,
+      "expected_second_ratio": "27109122414483564412321/36611125648775440444364813480932734468096",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 9,
+      "expected_second_ratio": "17268510978026030530648477/4305907709803777101542634443119460766261706752",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    },
+    {
+      "potential_power": 10,
+      "expected_second_ratio": "11000041493002581448023079849/506426417565441832466632322124166019641571854516224",
+      "shared_first_groups": 0,
+      "minimum_possible_second_ratio": null,
+      "lower_bound_witness": null,
+      "match": []
+    }
+  ],
+  "q16_same_size": {
+    "expected_second_ratio": "1925/168912",
+    "minimum_possible_second_ratio": "203742243/263453998",
+    "lower_bound_witness": {
+      "grade": 10,
+      "first_Martin": 11664,
+      "lower_second": 92292145716658176,
+      "higher_second": 119340665023758336
+    },
+    "all_nonzero_integer_powers_excluded_by_bound": true
+  },
+  "any_cross_size_match": false
+}

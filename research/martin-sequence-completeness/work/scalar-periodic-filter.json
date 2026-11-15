@@ -1,0 +1,5140 @@
+{
+  "purpose": "Exact scalar Gamma necessary filter, conditional on Gamma-period transfer and saddle nonoscillation; no graph certificate",
+  "condition": "For every proper divisor d of q: product_{1<=j<q, gcd(q,j)=d} ((2q-j)/j)^e_j = 1, and the stratum sum of e_j is even.",
+  "parity_handling": "Prime-valuation conditions already kill the combined rational kernel in this range; no parity relaxation can restore a counter. Periodic-only kernel dimensions omit parity, which does not change rational rank.",
+  "scope": "Recurrence-plus-Gauss generated physical-unit module only; no completeness assertion about rational Gamma identities. At q16 the periodic filter alone has zero kernel.",
+  "record": [
+    {
+      "q": 2,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          1
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 1,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 1,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        }
+      }
+    },
+    {
+      "q": 3,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            2
+          ],
+          "rational_factor": [
+            "5",
+            "2"
+          ],
+          "row_prime": [
+            2,
+            5
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 2,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 2,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        }
+      }
+    },
+    {
+      "q": 4,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            3
+          ],
+          "rational_factor": [
+            "7",
+            "5/3"
+          ],
+          "row_prime": [
+            3,
+            5,
+            7
+          ],
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 2,
+          "column_j": [
+            2
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 3,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 3,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        }
+      }
+    },
+    {
+      "q": 5,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rational_factor": [
+            "9",
+            "4",
+            "7/3",
+            "3/2"
+          ],
+          "row_prime": [
+            2,
+            3,
+            7
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              0,
+              -1
+            ],
+            [
+              2,
+              0,
+              -1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "rank": 3,
+          "nullity": 1,
+          "primitive_basis_of_rational_kernel": [
+            [
+              1,
+              -1,
+              0,
+              -2
+            ]
+          ]
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 1,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          2,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 4,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 4,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        }
+      }
+    },
+    {
+      "q": 6,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            5
+          ],
+          "rational_factor": [
+            "11",
+            "7/5"
+          ],
+          "row_prime": [
+            5,
+            7,
+            11
+          ],
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 2,
+          "column_j": [
+            2,
+            4
+          ],
+          "rational_factor": [
+            "5",
+            "2"
+          ],
+          "row_prime": [
+            2,
+            5
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 3,
+          "column_j": [
+            3
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 6,
+          "joint_kernel_dimension_including_relation_redundancy": 1,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 6,
+          "joint_kernel_dimension_including_relation_redundancy": 1,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 7,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "rational_factor": [
+            "13",
+            "6",
+            "11/3",
+            "5/2",
+            "9/5",
+            "4/3"
+          ],
+          "row_prime": [
+            2,
+            3,
+            5,
+            11,
+            13
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              -1,
+              0,
+              2,
+              -1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 5,
+          "nullity": 1,
+          "primitive_basis_of_rational_kernel": [
+            [
+              0,
+              1,
+              0,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 1,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          2,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 6,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 6,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        }
+      }
+    },
+    {
+      "q": 8,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            3,
+            5,
+            7
+          ],
+          "rational_factor": [
+            "15",
+            "13/3",
+            "11/5",
+            "9/7"
+          ],
+          "row_prime": [
+            3,
+            5,
+            7,
+            11,
+            13
+          ],
+          "matrix": [
+            [
+              1,
+              -1,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "rank": 4,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 2,
+          "column_j": [
+            2,
+            6
+          ],
+          "rational_factor": [
+            "7",
+            "5/3"
+          ],
+          "row_prime": [
+            3,
+            5,
+            7
+          ],
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 4,
+          "column_j": [
+            4
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 8,
+          "joint_kernel_dimension_including_relation_redundancy": 1,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 8,
+          "joint_kernel_dimension_including_relation_redundancy": 1,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 9,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            8
+          ],
+          "rational_factor": [
+            "17",
+            "8",
+            "7/2",
+            "13/5",
+            "11/7",
+            "5/4"
+          ],
+          "row_prime": [
+            2,
+            5,
+            7,
+            11,
+            13,
+            17
+          ],
+          "matrix": [
+            [
+              0,
+              3,
+              -1,
+              0,
+              0,
+              -2
+            ],
+            [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 6,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 3,
+          "column_j": [
+            3,
+            6
+          ],
+          "rational_factor": [
+            "5",
+            "2"
+          ],
+          "row_prime": [
+            2,
+            5
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          3,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 9,
+          "joint_kernel_dimension_including_relation_redundancy": 1,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 9,
+          "joint_kernel_dimension_including_relation_redundancy": 1,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 10,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            3,
+            7,
+            9
+          ],
+          "rational_factor": [
+            "19",
+            "17/3",
+            "13/7",
+            "11/9"
+          ],
+          "row_prime": [
+            3,
+            7,
+            11,
+            13,
+            17,
+            19
+          ],
+          "matrix": [
+            [
+              0,
+              -1,
+              0,
+              -2
+            ],
+            [
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 4,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 2,
+          "column_j": [
+            2,
+            4,
+            6,
+            8
+          ],
+          "rational_factor": [
+            "9",
+            "4",
+            "7/3",
+            "3/2"
+          ],
+          "row_prime": [
+            2,
+            3,
+            7
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              0,
+              -1
+            ],
+            [
+              2,
+              0,
+              -1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "rank": 3,
+          "nullity": 1,
+          "primitive_basis_of_rational_kernel": [
+            [
+              1,
+              -1,
+              0,
+              -2
+            ]
+          ]
+        },
+        {
+          "gcd_divisor": 5,
+          "column_j": [
+            5
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 1,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 11,
+          "joint_kernel_dimension_including_relation_redundancy": 2,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 11,
+          "joint_kernel_dimension_including_relation_redundancy": 2,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 11,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "rational_factor": [
+            "21",
+            "10",
+            "19/3",
+            "9/2",
+            "17/5",
+            "8/3",
+            "15/7",
+            "7/4",
+            "13/9",
+            "6/5"
+          ],
+          "row_prime": [
+            2,
+            3,
+            5,
+            7,
+            13,
+            17,
+            19
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              3,
+              0,
+              -2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              2,
+              0,
+              -1,
+              1,
+              0,
+              -2,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 7,
+          "nullity": 3,
+          "primitive_basis_of_rational_kernel": [
+            [
+              1,
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              -1,
+              0,
+              -1,
+              0,
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 3,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          3,
+          0,
+          -2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          -1,
+          2,
+          0,
+          -1,
+          1,
+          0,
+          -2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 10,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 10,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        }
+      }
+    },
+    {
+      "q": 12,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            5,
+            7,
+            11
+          ],
+          "rational_factor": [
+            "23",
+            "19/5",
+            "17/7",
+            "13/11"
+          ],
+          "row_prime": [
+            5,
+            7,
+            11,
+            13,
+            17,
+            19,
+            23
+          ],
+          "matrix": [
+            [
+              0,
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 4,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 2,
+          "column_j": [
+            2,
+            10
+          ],
+          "rational_factor": [
+            "11",
+            "7/5"
+          ],
+          "row_prime": [
+            5,
+            7,
+            11
+          ],
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 3,
+          "column_j": [
+            3,
+            9
+          ],
+          "rational_factor": [
+            "7",
+            "5/3"
+          ],
+          "row_prime": [
+            3,
+            5,
+            7
+          ],
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 4,
+          "column_j": [
+            4,
+            8
+          ],
+          "rational_factor": [
+            "5",
+            "2"
+          ],
+          "row_prime": [
+            2,
+            5
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 6,
+          "column_j": [
+            6
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 14,
+          "joint_kernel_dimension_including_relation_redundancy": 5,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 14,
+          "joint_kernel_dimension_including_relation_redundancy": 5,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 13,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "rational_factor": [
+            "25",
+            "12",
+            "23/3",
+            "11/2",
+            "21/5",
+            "10/3",
+            "19/7",
+            "9/4",
+            "17/9",
+            "8/5",
+            "15/11",
+            "7/6"
+          ],
+          "row_prime": [
+            2,
+            3,
+            5,
+            7,
+            11,
+            17,
+            19,
+            23
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              0,
+              -1,
+              0,
+              1,
+              0,
+              -2,
+              0,
+              3,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              -1,
+              0,
+              1,
+              -1,
+              0,
+              2,
+              -2,
+              0,
+              1,
+              -1
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 8,
+          "nullity": 4,
+          "primitive_basis_of_rational_kernel": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              -2,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              -1,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              -1,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 4,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          2,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          -2,
+          0,
+          3,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          2,
+          -2,
+          0,
+          1,
+          -1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 12,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 12,
+          "joint_kernel_dimension_including_relation_redundancy": 0,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": []
+        }
+      }
+    },
+    {
+      "q": 14,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            3,
+            5,
+            9,
+            11,
+            13
+          ],
+          "rational_factor": [
+            "27",
+            "25/3",
+            "23/5",
+            "19/9",
+            "17/11",
+            "15/13"
+          ],
+          "row_prime": [
+            3,
+            5,
+            11,
+            13,
+            17,
+            19,
+            23
+          ],
+          "matrix": [
+            [
+              3,
+              -1,
+              0,
+              -2,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 6,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 2,
+          "column_j": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12
+          ],
+          "rational_factor": [
+            "13",
+            "6",
+            "11/3",
+            "5/2",
+            "9/5",
+            "4/3"
+          ],
+          "row_prime": [
+            2,
+            3,
+            5,
+            11,
+            13
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              -1,
+              0,
+              2,
+              -1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 5,
+          "nullity": 1,
+          "primitive_basis_of_rational_kernel": [
+            [
+              0,
+              1,
+              0,
+              -1,
+              -1,
+              -1
+            ]
+          ]
+        },
+        {
+          "gcd_divisor": 7,
+          "column_j": [
+            7
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 1,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          3,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 16,
+          "joint_kernel_dimension_including_relation_redundancy": 3,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 16,
+          "joint_kernel_dimension_including_relation_redundancy": 3,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 15,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            11,
+            13,
+            14
+          ],
+          "rational_factor": [
+            "29",
+            "14",
+            "13/2",
+            "23/7",
+            "11/4",
+            "19/11",
+            "17/13",
+            "8/7"
+          ],
+          "row_prime": [
+            2,
+            7,
+            11,
+            13,
+            17,
+            19,
+            23,
+            29
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              -1,
+              0,
+              -2,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 8,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 3,
+          "column_j": [
+            3,
+            6,
+            9,
+            12
+          ],
+          "rational_factor": [
+            "9",
+            "4",
+            "7/3",
+            "3/2"
+          ],
+          "row_prime": [
+            2,
+            3,
+            7
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              0,
+              -1
+            ],
+            [
+              2,
+              0,
+              -1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "rank": 3,
+          "nullity": 1,
+          "primitive_basis_of_rational_kernel": [
+            [
+              1,
+              -1,
+              0,
+              -2
+            ]
+          ]
+        },
+        {
+          "gcd_divisor": 5,
+          "column_j": [
+            5,
+            10
+          ],
+          "rational_factor": [
+            "5",
+            "2"
+          ],
+          "row_prime": [
+            2,
+            5
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 1,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 17,
+          "joint_kernel_dimension_including_relation_redundancy": 3,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 17,
+          "joint_kernel_dimension_including_relation_redundancy": 3,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "q": 16,
+      "stratum": [
+        {
+          "gcd_divisor": 1,
+          "column_j": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15
+          ],
+          "rational_factor": [
+            "31",
+            "29/3",
+            "27/5",
+            "25/7",
+            "23/9",
+            "21/11",
+            "19/13",
+            "17/15"
+          ],
+          "row_prime": [
+            3,
+            5,
+            7,
+            11,
+            13,
+            17,
+            19,
+            23,
+            29,
+            31
+          ],
+          "matrix": [
+            [
+              0,
+              -1,
+              3,
+              0,
+              -2,
+              1,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              -1,
+              2,
+              0,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "rank": 8,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 2,
+          "column_j": [
+            2,
+            6,
+            10,
+            14
+          ],
+          "rational_factor": [
+            "15",
+            "13/3",
+            "11/5",
+            "9/7"
+          ],
+          "row_prime": [
+            3,
+            5,
+            7,
+            11,
+            13
+          ],
+          "matrix": [
+            [
+              1,
+              -1,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "rank": 4,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 4,
+          "column_j": [
+            4,
+            12
+          ],
+          "rational_factor": [
+            "7",
+            "5/3"
+          ],
+          "row_prime": [
+            3,
+            5,
+            7
+          ],
+          "matrix": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "rank": 2,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        },
+        {
+          "gcd_divisor": 8,
+          "column_j": [
+            8
+          ],
+          "rational_factor": [
+            "3"
+          ],
+          "row_prime": [
+            3
+          ],
+          "matrix": [
+            [
+              1
+            ]
+          ],
+          "rank": 1,
+          "nullity": 0,
+          "primitive_basis_of_rational_kernel": []
+        }
+      ],
+      "periodic_condition_only_counter_dimension": 0,
+      "additional_row_in_Gauss_matrix_coordinate": [
+        [
+          0,
+          0,
+          -1,
+          0,
+          3,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "physical_unit_and_periodic_filter": {
+        "equal_size": {
+          "joint_matrix_rank": 18,
+          "joint_kernel_dimension_including_relation_redundancy": 5,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "unrestricted_size": {
+          "joint_matrix_rank": 18,
+          "joint_kernel_dimension_including_relation_redundancy": 5,
+          "Gamma_counter_projection_rank": 0,
+          "joint_primitive_basis_of_rational_kernel": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "nonzero_periodic_only_example": {
+    "q": 5,
+    "lower_counter": [
+      5,
+      -5,
+      0,
+      -10
+    ],
+    "charge": -5,
+    "vertex_change": -1,
+    "factor_identity": "9^5 * 4^(-5) * (3/2)^(-10) = 1",
+    "sum_lower_counter": -10,
+    "physical_unit_claim": false
+  },
+  "larger_denominator_existence_by_dimension_only": {
+    "q": 701,
+    "q_is_prime": true,
+    "paired_variable_count": 350,
+    "pi_q": 126,
+    "pi_2q": 222,
+    "physical_prime_row_bound": 126,
+    "charge_row_bound": 0,
+    "charge_reason": "The physical q-adic row is twice sum(u), so a separate charge row is redundant.",
+    "periodic_prime_row_bound": 221,
+    "periodic_prime_reason": "Prime q divides no periodic rational factor.",
+    "total_row_upper_bound": 347,
+    "guaranteed_kernel_dimension_at_least": 3,
+    "scope": "Existence of nonzero formal paired physical-unit counters satisfying all periodic constraints; no matrix computation at q701, no explicit witness and no graph realization."
+  }
+}
