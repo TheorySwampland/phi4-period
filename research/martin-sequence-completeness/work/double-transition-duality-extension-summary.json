@@ -1,0 +1,104 @@
+{
+  "purpose": "Final bounded static-duality extension without replaying old orbits",
+  "branch_A_rank_certificate": {
+    "anchor14_edge_form_rank": 3,
+    "anchor14_span_generators": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "target_orbit_rank": [
+      {
+        "pair": [
+          1,
+          6
+        ],
+        "rank": 5
+      },
+      {
+        "pair": [
+          1,
+          10
+        ],
+        "rank": 5
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "rank": 5
+      },
+      {
+        "pair": [
+          2,
+          7
+        ],
+        "rank": 5
+      }
+    ],
+    "branch_A_graph_search": "not run; excluded at every length by inherited edge-form span",
+    "scope": "whole triangles and inherited-form twists, reflections, contractions, compressed duality; fresh partial profiles excluded from this obstruction",
+    "target_parameter_core_count": 117,
+    "all_targets_rank_five": true
+  },
+  "branch_B_source": "double-transition-duality.json.gz",
+  "branch_B_output": 10,
+  "central_point": [
+    3,
+    1,
+    1,
+    1,
+    1
+  ],
+  "branch_B_moves": [
+    "signed compensated twists",
+    "safe four-star reflections",
+    "positive three-star contractions"
+  ],
+  "branch_B_no_insertions": true,
+  "maximum_vertices": 10,
+  "target_frames": 117,
+  "known_lower_frames": 684,
+  "gamma_convention": "P(state)=product Gamma(form)^count P(original two-transition core)",
+  "shared_time_limit_seconds": 60,
+  "shared_new_state_limit": 10000,
+  "state_count": 10001,
+  "new_state_count": 10000,
+  "processed": 1056,
+  "partial_expansion": 1056,
+  "exhausted": false,
+  "stopped": "new_state_or_time_limit",
+  "outcome": null,
+  "target_nonzero_gamma": [],
+  "move_count": {
+    "twist": 24196,
+    "four_star_reflection": 4005,
+    "star_to_triangle": 717
+  },
+  "vertex_count_distribution": {
+    "8": 1,
+    "9": 150,
+    "10": 9850
+  },
+  "elapsed_seconds": 6.938336499966681,
+  "queue_remaining": 8944
+}

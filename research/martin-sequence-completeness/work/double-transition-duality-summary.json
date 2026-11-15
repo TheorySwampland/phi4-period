@@ -1,0 +1,2834 @@
+{
+  "purpose": "One static planar-duality scan of the stored 3593-state two-transition closure",
+  "source": "double-transition-star-initial.json.gz",
+  "source_sha256": "0820129c4b45ddebe6cbe3e6c7e8f8bf3e6be9683f97bf90fb8b6223e963f3c3",
+  "source_state_count": 3593,
+  "source_states_scanned": 3593,
+  "coordinate": [
+    "r",
+    "a",
+    "b",
+    "d",
+    "e"
+  ],
+  "central_ray": [
+    3,
+    1,
+    1,
+    1,
+    1
+  ],
+  "eligibility": "0<alpha_e<2r at the central ray after deletion; connected planar decompletion",
+  "embedding_scope": "one NetworkX embedding per eligible decompletion; not all embeddings",
+  "constructed_dual_vertex_cap": 10,
+  "counter_update": "formal factorial counter += [2r-alpha]-[alpha]; signed outputs use period bookkeeping only",
+  "count": {
+    "vertex_deletion": 35402,
+    "positive_decompletion_at_center": 35402,
+    "positive_nonplanar_decompletion": 34425,
+    "positive_planar_decompletion": 977,
+    "eligible_dual_vertices_10": 39,
+    "eligible_dual_vertices_11": 353,
+    "eligible_dual_above_size_cap": 919,
+    "eligible_dual_vertices_9": 16,
+    "eligible_dual_vertices_8": 3,
+    "eligible_dual_vertices_12": 444,
+    "eligible_dual_vertices_13": 114,
+    "eligible_dual_vertices_14": 8
+  },
+  "distinct_output_count": 29,
+  "outputs_cut_checked": 29,
+  "time_limit_seconds": 60,
+  "elapsed_seconds": 4.826955750118941,
+  "stopped": null,
+  "larger_dual_example": [
+    {
+      "source_state": 0,
+      "deleted": 9,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 9,
+      "deleted": 10,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 13,
+      "deleted": 10,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 14,
+      "deleted": 5,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 40,
+      "deleted": 10,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 41,
+      "deleted": 10,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 42,
+      "deleted": 10,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 49,
+      "deleted": 10,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 51,
+      "deleted": 5,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 51,
+      "deleted": 9,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 52,
+      "deleted": 9,
+      "dual_vertices": 11
+    },
+    {
+      "source_state": 53,
+      "deleted": 5,
+      "dual_vertices": 11
+    }
+  ],
+  "output_overview": [
+    {
+      "output": 0,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 1,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          2
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 2,
+      "vertices": 9,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 246,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 3,
+      "vertices": 9,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 246,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 4,
+      "vertices": 9,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "Martin multiplier",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": true,
+      "all_edges_nonnegative_at_center": true,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": [
+        {
+          "state": 45,
+          "same_potential": true
+        }
+      ],
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 246,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 5,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 6,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 7,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 8,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 9,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 10,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "Martin multiplier",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": true,
+      "all_edges_nonnegative_at_center": true,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 11,
+      "vertices": 8,
+      "factorial_potential": [],
+      "factorial_interpretation": "Martin multiplier",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": true,
+      "all_edges_nonnegative_at_center": true,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": [
+        {
+          "state": 12,
+          "same_potential": true
+        }
+      ],
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 119,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 6,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 12,
+      "vertices": 9,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 246,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 13,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          2
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 14,
+      "vertices": 8,
+      "factorial_potential": [],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 119,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 6,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 15,
+      "vertices": 9,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 246,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 16,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          2
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 17,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 18,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 19,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          2
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 20,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          2
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 21,
+      "vertices": 9,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 246,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 22,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          2
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 23,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            0,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1,
+            0,
+            -1
+          ],
+          2
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 4,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 24,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 25,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 26,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 27,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    },
+    {
+      "output": 28,
+      "vertices": 10,
+      "factorial_potential": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "factorial_interpretation": "inverse period-gamma bookkeeping only",
+      "degree_regular": true,
+      "all_edges_nonnegative_on_product_cone": false,
+      "all_edges_nonnegative_at_center": false,
+      "raw_beta_nonnegative_on_product_cone": true,
+      "known_source_match": null,
+      "target_match": null,
+      "cut_check": {
+        "nontrivial_cuts_checked": 501,
+        "strict_at_central_ray": true,
+        "minimum_central_margin": 2,
+        "bad_central_cut": [],
+        "strict_in_positive_product_interior": true,
+        "bad_full_cone_cut_count": 0,
+        "first_bad_full_cone_cut": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "purpose": "Exact nonzero minor proving generic obstruction after full six-point Gram reduction",
+  "external_frame": {
+    "a": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "b": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "c": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "d": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "variable_order": [
+    "q_xy",
+    "q_ax",
+    "q_bx",
+    "q_cx",
+    "q_dx",
+    "q_ay",
+    "q_by",
+    "q_cy",
+    "q_dy"
+  ],
+  "barycentric_c_of_y": "q_ay/2 - q_cy/2 + 1/2",
+  "barycentric_d_of_x": "q_ax/2 - q_dx/2 + 1/2",
+  "gram_relation_degree_in_joined": 2,
+  "gram_relation_leading_coefficient": "1",
+  "remainder_degree_in_joined": [
+    1,
+    1
+  ],
+  "remainder_total_degree": [
+    6,
+    6
+  ],
+  "remainder_monomial_count": [
+    302,
+    302
+  ],
+  "bad_monomial_count": 367,
+  "bad_coefficient_rank": 2,
+  "witness_monomial": [
+    "q_cy**3",
+    "q_dx**3"
+  ],
+  "witness_matrix": [
+    [
+      "0",
+      "-1/8"
+    ],
+    [
+      "-1/8",
+      "0"
+    ]
+  ],
+  "witness_determinant": "-1/64",
+  "candidate_kernel": []
+}

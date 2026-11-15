@@ -314,6 +314,8 @@ as follows from the exact minima in [the monotonicity note](monotonicity-limit.m
 
 The note does not produce a pair of unweighted matroid basis polynomials with the same property. At rank two on four elements there is only one convergent unweighted candidate: any parallel class of size at least two makes the barycenter lie on or outside a rank-one face, causing divergence; excluding loops and parallel pairs leaves \(U_{2,4}\). The construction establishes that positivity, multiaffinity, half-degree homogeneity, square-form Laurent structure, full lattice, real stability, and integer normalized sequences still do not suffice for injectivity of a single period evaluation. Any proof for actual graphs must use further restrictions.
 
+The subsequent [coefficient-one rank-three classification](rank3-matroid-classification.md) exhausts the convergent six-element matroid class. Its six isomorphism classes have strictly ordered periods, and indeed strictly ordered positive Mellin families. Thus these weighted examples cannot shed their coefficient weights within that entire next small matroid class either.
+
 The [script](weighted_basis_countermodel.py) records the polynomials and checks the first two diagonal coefficients directly against (6). Its [JSON record](weighted-basis-countermodel.json) stores the exact expressions. The proof of equality is (4)–(5), and the all-index integrality proof is (6)–(7).
 
     uv run research/martin-sequence-completeness/work/weighted_basis_countermodel.py

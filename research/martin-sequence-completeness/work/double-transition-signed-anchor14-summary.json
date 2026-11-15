@@ -1,0 +1,50 @@
+{
+  "purpose": "Signed PERIOD closure from new gamma-zero eight-vertex dual anchor; no Martin assignment to signed states",
+  "source": "double-transition-duality.json.gz",
+  "source_output": 14,
+  "initial_cut_check": {
+    "nontrivial_cuts_checked": 119,
+    "strict_at_central_ray": true,
+    "minimum_central_margin": 6,
+    "bad_central_cut": [],
+    "strict_in_positive_product_interior": true,
+    "bad_full_cone_cut_count": 0,
+    "first_bad_full_cone_cut": []
+  },
+  "central_point": [
+    3,
+    1,
+    1,
+    1,
+    1
+  ],
+  "move_domain": "strict local Gamma positivity at central point; arbitrary exact signed residuals",
+  "move_class": [
+    "signed compensated twist",
+    "safe four-star reflection",
+    "positive three-star contraction"
+  ],
+  "no_insertions": true,
+  "maximum_vertices": 8,
+  "minimum_vertices": 3,
+  "gamma_convention": "P(state)=product Gamma(form)^count P(anchor)",
+  "new_state_limit": 5000,
+  "seconds_limit": 60,
+  "target_parameter_core_count": 117,
+  "state_count": 2,
+  "new_state_count": 1,
+  "processed": 2,
+  "exhausted": true,
+  "stopped": null,
+  "hit": null,
+  "target_nonzero_gamma": [],
+  "target": null,
+  "move_count": {
+    "signed_twist": 17
+  },
+  "vertex_count_distribution": {
+    "8": 2
+  },
+  "elapsed_seconds": 0.05586720909923315,
+  "queue_remaining": 0
+}

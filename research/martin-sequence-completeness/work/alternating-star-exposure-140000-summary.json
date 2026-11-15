@@ -1,0 +1,673 @@
+{
+  "source": "alternating-star-exposure-40000.json.gz",
+  "checkpoint": "alternating-star-exposure-140000.json.gz",
+  "known_closed_reduction_states": 5750,
+  "new_record_count": 140000,
+  "total_record_count": 145750,
+  "new_weighted_graph_count": 139764,
+  "processed_jobs": 138065,
+  "continuation_processed_jobs": 109580,
+  "continuation_added_records": 99999,
+  "queue_length": 1935,
+  "queue_kind": [
+    {
+      "vertices": 11,
+      "kind": "reduction",
+      "count": 1935
+    }
+  ],
+  "new_lower_state_count": 2563,
+  "continuation_added_lower_states": 2053,
+  "unprocessed_lower_state_count": 0,
+  "lower_gamma_profile": [
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 13627
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 24218
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 55704
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 61584
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 62148
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 68069
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 68509
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 93193
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          -1
+        ]
+      ],
+      "state_count": 255,
+      "representative_index": 103132
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "state_count": 4,
+      "representative_index": 108364
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          -2
+        ]
+      ],
+      "state_count": 132,
+      "representative_index": 144991
+    },
+    {
+      "gamma_potential": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -2
+        ]
+      ],
+      "state_count": 132,
+      "representative_index": 145613
+    }
+  ],
+  "gamma_conflict_count": 0,
+  "hit": null,
+  "new_reduced_core": null,
+  "elapsed_seconds": 141.70341000007465,
+  "total_elapsed_seconds": 185.07275533420034,
+  "move_count": {
+    "stage1_twist_output": 1116,
+    "stage1_separator": 324,
+    "stage1_formal_twist": 1116,
+    "star_contraction": 69872,
+    "stage2_twist_output": 1008,
+    "stage2_separator": 336,
+    "stage2_formal_twist": 1008,
+    "safe_four_star_reflection": 846294,
+    "lower_vertex_signed_twist": 72848
+  },
+  "continuation_move_count": {
+    "stage1_twist_output": 0,
+    "stage1_separator": 0,
+    "stage1_formal_twist": 0,
+    "star_contraction": 48808,
+    "stage2_twist_output": 0,
+    "stage2_separator": 0,
+    "stage2_formal_twist": 0,
+    "safe_four_star_reflection": 669624,
+    "lower_vertex_signed_twist": 58334
+  },
+  "stopped": "new_state_or_time_limit",
+  "new_record_limit": 140000,
+  "time_limit": 180,
+  "stage1_rule": "contains exactly one ordered marked role",
+  "stage2_rule": "contains the other role; it may also contain the first",
+  "reduction_rule": "contractions first; safe reflections; signed twists only at <=10 vertices; no insertion"
+}

@@ -1,0 +1,258 @@
+{
+  "purpose": "Exact finite classification and invariant data for convergent coefficient-one rank-three matroid basis periods on six elements; no numerical integral comparisons",
+  "classification_criterion": "No loops or parallel pairs and no rank-two flat of size at least four; equivalently bases are all triples except a family whose distinct triples intersect in at most one element.",
+  "labeled_linear_triple_family_count": 271,
+  "isomorphism_class_count": 6,
+  "maximum_forbidden_triple_count": 4,
+  "class": [
+    {
+      "class": "uniform",
+      "forbidden_triple": [],
+      "basis": [
+        "123",
+        "124",
+        "125",
+        "126",
+        "134",
+        "135",
+        "136",
+        "145",
+        "146",
+        "156",
+        "234",
+        "235",
+        "236",
+        "245",
+        "246",
+        "256",
+        "345",
+        "346",
+        "356",
+        "456"
+      ],
+      "basis_count": 20,
+      "labeled_count": 1,
+      "basis_exchange_verified": true,
+      "minimum_strict_rank_slack": 1,
+      "dual_class": "uniform",
+      "diagonal_coefficient": {
+        "1": 20,
+        "2": 1860
+      },
+      "normalized_Martin": {
+        "1": 10,
+        "2": 4960
+      }
+    },
+    {
+      "class": "one_line",
+      "forbidden_triple": [
+        "123"
+      ],
+      "basis": [
+        "124",
+        "125",
+        "126",
+        "134",
+        "135",
+        "136",
+        "145",
+        "146",
+        "156",
+        "234",
+        "235",
+        "236",
+        "245",
+        "246",
+        "256",
+        "345",
+        "346",
+        "356",
+        "456"
+      ],
+      "basis_count": 19,
+      "labeled_count": 20,
+      "basis_exchange_verified": true,
+      "minimum_strict_rank_slack": 1,
+      "dual_class": "one_line",
+      "diagonal_coefficient": {
+        "1": 18,
+        "2": 1494
+      },
+      "normalized_Martin": {
+        "1": 9,
+        "2": 3984
+      }
+    },
+    {
+      "class": "two_disjoint",
+      "forbidden_triple": [
+        "123",
+        "456"
+      ],
+      "basis": [
+        "124",
+        "125",
+        "126",
+        "134",
+        "135",
+        "136",
+        "145",
+        "146",
+        "156",
+        "234",
+        "235",
+        "236",
+        "245",
+        "246",
+        "256",
+        "345",
+        "346",
+        "356"
+      ],
+      "basis_count": 18,
+      "labeled_count": 10,
+      "basis_exchange_verified": true,
+      "minimum_strict_rank_slack": 1,
+      "dual_class": "two_disjoint",
+      "diagonal_coefficient": {
+        "1": 18,
+        "2": 1350
+      },
+      "normalized_Martin": {
+        "1": 9,
+        "2": 3600
+      }
+    },
+    {
+      "class": "two_intersecting",
+      "forbidden_triple": [
+        "123",
+        "145"
+      ],
+      "basis": [
+        "124",
+        "125",
+        "126",
+        "134",
+        "135",
+        "136",
+        "146",
+        "156",
+        "234",
+        "235",
+        "236",
+        "245",
+        "246",
+        "256",
+        "345",
+        "346",
+        "356",
+        "456"
+      ],
+      "basis_count": 18,
+      "labeled_count": 90,
+      "basis_exchange_verified": true,
+      "minimum_strict_rank_slack": 1,
+      "dual_class": "two_intersecting",
+      "diagonal_coefficient": {
+        "1": 16,
+        "2": 1200
+      },
+      "normalized_Martin": {
+        "1": 8,
+        "2": 3200
+      }
+    },
+    {
+      "class": "three_line",
+      "forbidden_triple": [
+        "123",
+        "145",
+        "246"
+      ],
+      "basis": [
+        "124",
+        "125",
+        "126",
+        "134",
+        "135",
+        "136",
+        "146",
+        "156",
+        "234",
+        "235",
+        "236",
+        "245",
+        "256",
+        "345",
+        "346",
+        "356",
+        "456"
+      ],
+      "basis_count": 17,
+      "labeled_count": 120,
+      "basis_exchange_verified": true,
+      "minimum_strict_rank_slack": 1,
+      "dual_class": "three_line",
+      "diagonal_coefficient": {
+        "1": 14,
+        "2": 954
+      },
+      "normalized_Martin": {
+        "1": 7,
+        "2": 2544
+      }
+    },
+    {
+      "class": "pasch",
+      "forbidden_triple": [
+        "123",
+        "145",
+        "246",
+        "356"
+      ],
+      "basis": [
+        "124",
+        "125",
+        "126",
+        "134",
+        "135",
+        "136",
+        "146",
+        "156",
+        "234",
+        "235",
+        "236",
+        "245",
+        "256",
+        "345",
+        "346",
+        "456"
+      ],
+      "basis_count": 16,
+      "labeled_count": 30,
+      "basis_exchange_verified": true,
+      "minimum_strict_rank_slack": 1,
+      "dual_class": "pasch",
+      "diagonal_coefficient": {
+        "1": 12,
+        "2": 756
+      },
+      "normalized_Martin": {
+        "1": 6,
+        "2": 2016
+      }
+    }
+  ],
+  "exact_period_order": [
+    "uniform",
+    "one_line",
+    "two_disjoint",
+    "two_intersecting",
+    "three_line",
+    "pasch"
+  ],
+  "period_order_method": "Strict monomial inclusion plus the two-variable integrated inequality in rank3-period-order.md",
+  "numerical_period_evaluations": 0
+}

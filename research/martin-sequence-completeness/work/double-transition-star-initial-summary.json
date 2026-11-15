@@ -1,0 +1,101 @@
+{
+  "coordinate": [
+    "r",
+    "a",
+    "b",
+    "d",
+    "e"
+  ],
+  "corners": [
+    [
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "domain": "r>=0; a,b>=0,a+b<=r; d,e>=0,d+e<=r; c=r-a-b,f=r-d-e",
+  "class": "whole nonnegative triangle insertion with sum2r; compensated integer twists; safe contractions",
+  "initial_core_count": 14,
+  "target_parameter_core_count": 117,
+  "maximum_vertices": 10,
+  "minimum_vertices": 4,
+  "limit": 15000,
+  "seconds_limit": 180,
+  "state_count": 3593,
+  "processed_count": 3593,
+  "queue_remaining": 0,
+  "exhausted": true,
+  "stopped": null,
+  "hit": null,
+  "target_nonzero_factor": [],
+  "move_count": {
+    "twist": 17245,
+    "insert": 1182,
+    "contract": 4589
+  },
+  "elapsed_seconds": 17.290664416970685,
+  "vertex_count_distribution": {
+    "8": 23,
+    "9": 482,
+    "10": 3088
+  },
+  "target": null
+}

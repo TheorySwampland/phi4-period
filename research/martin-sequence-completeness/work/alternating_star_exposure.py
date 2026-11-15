@@ -103,7 +103,7 @@ def main(args):
         reduction_seen[(key,potential)]=index;graph_gamma[key]=potential;known_graphs.add(key)
     contracted=set(reduction_seen)
     marked_seen={};heap=[];new_graphs=set();new_lower=[];conflicts=[]
-    counts=Counter();processed=0;hit=None;hit_match=None;stopped=None
+    counts=Counter();processed=0;hit=None;hit_match=None;stopped=None;reduced_hit=None;partial_job=None
     previous=None
     if args.resume is not None:
         with gzip.open(args.resume,'rt') as stream:previous=json.load(stream)
@@ -152,7 +152,9 @@ def main(args):
         return key
 
     def add_reduction(graph,potential,parent,move):
-        nonlocal hit,hit_match
+        nonlocal hit,hit_match,stopped,reduced_hit
+        if args.total_record_limit is not None and len(states)>=args.total_record_limit:
+            stopped='total_record_limit';return None
         key=check_graph(graph,potential,parent,move)
         if key is None:return None
         rkey=(key,potential)
@@ -165,6 +167,8 @@ def main(args):
         heapq.heappush(heap,(priority,-stars,index,'reduction'))
         if len(graph)<=10:
             new_lower.append(index)
+            if len(graph)<=9 and args.stop_on_new_core:
+                reduced_hit=index;stopped='new_reduced_core'
             if len(graph)<=9 or potential not in announced_profiles:
                 announced_profiles.add(potential)
                 print(json.dumps({'event':'new_lower_profile','index':index,'vertices':len(graph),
@@ -181,6 +185,9 @@ def main(args):
         return index
 
     def add_marked(graph,potential,parent,move,roles,first_role):
+        nonlocal stopped
+        if args.total_record_limit is not None and len(states)>=args.total_record_limit:
+            stopped='total_record_limit';return None
         key=check_graph(graph,potential,parent,move)
         if key is None:return None
         mkey=(marked_canonical(graph,roles),potential,first_role)
@@ -232,7 +239,8 @@ def main(args):
     while heap and hit is None and stopped is None:
         if len(states)-source_count>=args.limit or time.monotonic()-started>=args.seconds:
             stopped='new_state_or_time_limit';break
-        _,_,index,kind=heapq.heappop(heap)
+        current_job=heapq.heappop(heap)
+        _,_,index,kind=current_job
         row=states[index];graph=row['graph'];potential=row['gamma_potential']
         contract_once(index)
         if kind=='marked':
@@ -251,18 +259,22 @@ def main(args):
                 for updated,move in symmetry.compensated_twists(graph):
                     counts['lower_vertex_signed_twist']+=1
                     add_reduction(updated,potential,index,{'kind':'twist',**move})
+        if stopped=='total_record_limit':
+            # A future resume repeats this partially processed job; graph/gamma
+            # deduplication retains its accepted outputs without losing work.
+            heapq.heappush(heap,current_job);partial_job=current_job;break
         processed+=1
         if processed%500==0:
             print(json.dumps({'processed_jobs':processed,'new_records':len(states)-source_count,
                               'new_weighted_graphs':len(new_graphs),'new_lower_states':len(new_lower),
                               'queue':len(heap),'seconds':time.monotonic()-started}),flush=True)
-    chain=[];cursor=hit
+    chain=[];cursor=hit if hit is not None else reduced_hit
     while cursor is not None:
         row=states[cursor]
         chain.append({'edges':symmetry.encode(row['graph']),'gamma_potential':row['gamma_potential'],'move':row['move']})
         cursor=row['parent']
     chain.reverse()
-    readback=cut_readback(chain,{'witness':['1/3','1/3','1/3']}) if hit is not None else None
+    readback=cut_readback(chain,{'witness':['1/3','1/3','1/3']}) if chain else None
     result={'purpose':'At most two alternating marked twist exposures followed by restricted reduction',
             'resume_source':args.resume.name if args.resume else None,
             'base_source':BASE.name,'base_sha256':sha256(base_raw).hexdigest(),
@@ -275,8 +287,10 @@ def main(args):
             'new_weighted_graph_count':len(new_graphs),'processed_jobs':processed,'queue':heap,
             'new_lower_state_index':new_lower,'move_count':dict(counts),'gamma_conflict':conflicts,
             'stopped':stopped,'new_record_limit':args.limit,'time_limit':args.seconds,'elapsed_seconds':time.monotonic()-started,
+            'total_record_limit':args.total_record_limit,'partial_job':partial_job,
             'total_elapsed_seconds':(previous.get('total_elapsed_seconds',previous['elapsed_seconds']) if previous else 0)+time.monotonic()-started,
-            'hit':hit,'hit_match':hit_match,'cut_readback':readback,'chain':chain,
+            'hit':hit,'hit_match':hit_match,'new_reduced_core':reduced_hit,
+            'stop_on_new_core':args.stop_on_new_core,'cut_readback':readback,'chain':chain,
             'new_state':[{'edges':symmetry.encode(row['graph']),**{key:value for key,value in row.items() if key!='graph'}}
                          for row in states[source_count:]]}
     suffix=f'-{args.limit}' if previous else ''
@@ -292,4 +306,6 @@ if __name__=='__main__':
     parser.add_argument('--limit',type=int,default=15000)
     parser.add_argument('--seconds',type=int,default=150)
     parser.add_argument('--resume',type=Path)
+    parser.add_argument('--stop-on-new-core',action='store_true')
+    parser.add_argument('--total-record-limit',type=int)
     main(parser.parse_args())

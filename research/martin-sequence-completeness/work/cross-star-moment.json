@@ -1,0 +1,31 @@
+{
+  "purpose": "Exact algebraic obstruction for the specified cross-dependent ansatz",
+  "ansatz": "alpha*q_xd*P_x + beta*q_yc*P_y",
+  "coefficient_domain": "external-only; a,b,c,d affinely independent",
+  "y_midpoint": {
+    "position": "(a+d)/2",
+    "restricted_shared_distance": "-q_ad/4 + q_ax/2 + q_dx/2",
+    "selected_monomial": "q_cx**2*q_dx",
+    "coefficient": "alpha*(q_ab**2 - 2*q_ab*q_ad - 2*q_ab*q_bd + q_ad**2 - 2*q_ad*q_bd + q_bd**2)/32",
+    "equals_minus_alpha_delta_abd_over_8": true
+  },
+  "x_midpoint": {
+    "position": "(a+c)/2",
+    "restricted_shared_distance": "-q_ac/4 + q_ay/2 + q_cy/2",
+    "selected_monomial": "q_cy*q_dy**2",
+    "coefficient": "beta*(q_ab**2 - 2*q_ab*q_ac - 2*q_ab*q_bc + q_ac**2 - 2*q_ac*q_bc + q_bc**2)/32",
+    "equals_minus_beta_delta_abc_over_8": true
+  },
+  "separating_functional_matrix": [
+    [
+      "(q_ab**2 - 2*q_ab*q_ad - 2*q_ab*q_bd + q_ad**2 - 2*q_ad*q_bd + q_bd**2)/32",
+      "0"
+    ],
+    [
+      "0",
+      "(q_ab**2 - 2*q_ab*q_ac - 2*q_ab*q_bc + q_ac**2 - 2*q_ac*q_bc + q_bc**2)/32"
+    ]
+  ],
+  "determinant": "(q_ab**2 - 2*q_ab*q_ac - 2*q_ab*q_bc + q_ac**2 - 2*q_ac*q_bc + q_bc**2)*(q_ab**2 - 2*q_ab*q_ad - 2*q_ab*q_bd + q_ad**2 - 2*q_ad*q_bd + q_bd**2)/1024",
+  "determinant_equals_delta_product_over_64": true
+}
