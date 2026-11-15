@@ -1,0 +1,1488 @@
+{
+  "scope": "Exact graph classification; canonical interpretation depends on the recorded completion and two-sum arguments",
+  "source": "graph-enumeration.json",
+  "networkx": "3.7",
+  "loop": [
+    {
+      "loop": 3,
+      "completion_count": 1,
+      "product_count": 0,
+      "no_three_vertex_separator_count": 1,
+      "completion": [
+        {
+          "completion_graph6": "D~{",
+          "factorization": null
+        }
+      ]
+    },
+    {
+      "loop": 4,
+      "completion_count": 1,
+      "product_count": 0,
+      "no_three_vertex_separator_count": 1,
+      "completion": [
+        {
+          "completion_graph6": "E}lw",
+          "factorization": null
+        }
+      ]
+    },
+    {
+      "loop": 5,
+      "completion_count": 2,
+      "product_count": 1,
+      "no_three_vertex_separator_count": 1,
+      "completion": [
+        {
+          "completion_graph6": "F}hXw",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "F}oxw",
+          "factorization": {
+            "separator": [
+              2,
+              3,
+              4
+            ],
+            "deleted_vertex": 2,
+            "factor": [
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    3,
+                    4
+                  ]
+                ]
+              },
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    5,
+                    6
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "loop": 6,
+      "completion_count": 5,
+      "product_count": 1,
+      "no_three_vertex_separator_count": 4,
+      "completion": [
+        {
+          "completion_graph6": "Gs`zro",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "G}_xq[",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "G}hHg{",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "G}hPW{",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "G}h_w{",
+          "factorization": {
+            "separator": [
+              3,
+              4,
+              5
+            ],
+            "deleted_vertex": 3,
+            "factor": [
+              {
+                "loop": 4,
+                "completion_graph6": "E}lw",
+                "decompletion_edge": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              },
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    4,
+                    7
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    6,
+                    7
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "loop": 7,
+      "completion_count": 14,
+      "product_count": 3,
+      "no_three_vertex_separator_count": 11,
+      "completion": [
+        {
+          "completion_graph6": "Hs`yppb",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H{_yqgj",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H{`Xqgj",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H{`XrOV",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H{`Ypgj",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H{`rOwZ",
+          "factorization": {
+            "separator": [
+              0,
+              5,
+              6
+            ],
+            "deleted_vertex": 0,
+            "factor": [
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    5,
+                    6
+                  ]
+                ]
+              },
+              {
+                "loop": 5,
+                "completion_graph6": "F}hXw",
+                "decompletion_edge": [
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    3,
+                    7
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    4,
+                    7
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "H{dQXgj",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H{dX`TF",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H{dahWZ",
+          "factorization": {
+            "separator": [
+              0,
+              6,
+              7
+            ],
+            "deleted_vertex": 0,
+            "factor": [
+              {
+                "loop": 4,
+                "completion_graph6": "E}lw",
+                "decompletion_edge": [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    2,
+                    7
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    6,
+                    7
+                  ]
+                ]
+              },
+              {
+                "loop": 4,
+                "completion_graph6": "E}lw",
+                "decompletion_edge": [
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    4,
+                    7
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "H{db?{]",
+          "factorization": {
+            "separator": [
+              0,
+              5,
+              6
+            ],
+            "deleted_vertex": 0,
+            "factor": [
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    5,
+                    6
+                  ]
+                ]
+              },
+              {
+                "loop": 5,
+                "completion_graph6": "F}oxw",
+                "decompletion_edge": [
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    7
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    4,
+                    7
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "H|ogqKV",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H|pGpKV",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H}gWqKf",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "H}hPOkN",
+          "factorization": null
+        }
+      ]
+    },
+    {
+      "loop": 8,
+      "completion_count": 49,
+      "product_count": 8,
+      "no_three_vertex_separator_count": 41,
+      "completion": [
+        {
+          "completion_graph6": "Is_BjX[N?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Is_JJd[N?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Is`@W|s]?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Is`aiWyMO",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Is`b?{]]?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscIPle\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscIZCt\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscOZLe]?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscOZLsY_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscQXXb\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Isc_yXb\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Isc`Q\\U\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscaP\\U\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscaXXT[_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IscbBK]V?",
+          "factorization": {
+            "separator": [
+              0,
+              8,
+              9
+            ],
+            "deleted_vertex": 0,
+            "factor": [
+              {
+                "loop": 6,
+                "completion_graph6": "G}hHg{",
+                "decompletion_edge": [
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    2,
+                    5
+                  ],
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    2,
+                    7
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    8,
+                    9
+                  ]
+                ]
+              },
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    8,
+                    9
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "Isd@P\\U\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Isd@XXR\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IsdbHPRFO",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IskAI[u\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IskAIkm\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IskAXlcTG",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IskIIKr\\?",
+          "factorization": {
+            "separator": [
+              1,
+              5,
+              8
+            ],
+            "deleted_vertex": 1,
+            "factor": [
+              {
+                "loop": 6,
+                "completion_graph6": "G}_xq[",
+                "decompletion_edge": [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    2,
+                    9
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    5,
+                    9
+                  ]
+                ]
+              },
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "IskOa\\eX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IskPIXRX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IskQIWrX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Isk_i\\cSg",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IskaIXRL_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IslAH\\QLG",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Is{?JLUL_",
+          "factorization": {
+            "separator": [
+              1,
+              2,
+              3
+            ],
+            "deleted_vertex": 1,
+            "factor": [
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    3,
+                    4
+                  ]
+                ]
+              },
+              {
+                "loop": 6,
+                "completion_graph6": "G}h_w{",
+                "decompletion_edge": [
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    2,
+                    7
+                  ],
+                  [
+                    2,
+                    9
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    6,
+                    9
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "ItoHGlJ\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Itp?W[r\\?",
+          "factorization": {
+            "separator": [
+              0,
+              8,
+              9
+            ],
+            "deleted_vertex": 0,
+            "factor": [
+              {
+                "loop": 6,
+                "completion_graph6": "G}h_w{",
+                "decompletion_edge": [
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    4,
+                    7
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ],
+                  [
+                    8,
+                    9
+                  ]
+                ]
+              },
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    2,
+                    9
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    8,
+                    9
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "Itp?XKZ\\?",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "ItsI@KfT_",
+          "factorization": {
+            "separator": [
+              2,
+              5,
+              6
+            ],
+            "deleted_vertex": 2,
+            "factor": [
+              {
+                "loop": 6,
+                "completion_graph6": "G}hHg{",
+                "decompletion_edge": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    9
+                  ]
+                ]
+              },
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "Its_QKVX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IugGXdTX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IugGhXbT_",
+          "factorization": {
+            "separator": [
+              0,
+              5,
+              8
+            ],
+            "deleted_vertex": 0,
+            "factor": [
+              {
+                "loop": 5,
+                "completion_graph6": "F}hXw",
+                "decompletion_edge": [
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    8
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    6,
+                    9
+                  ]
+                ]
+              },
+              {
+                "loop": 4,
+                "completion_graph6": "E}lw",
+                "decompletion_edge": [
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    2,
+                    7
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    4,
+                    7
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "IugOXhJX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "Iuk?JLeF_",
+          "factorization": {
+            "separator": [
+              1,
+              2,
+              9
+            ],
+            "deleted_vertex": 1,
+            "factor": [
+              {
+                "loop": 4,
+                "completion_graph6": "E}lw",
+                "decompletion_edge": [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    2,
+                    9
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    9
+                  ]
+                ]
+              },
+              {
+                "loop": 5,
+                "completion_graph6": "F}oxw",
+                "decompletion_edge": [
+                  [
+                    2,
+                    7
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    2,
+                    9
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    6,
+                    9
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "Iuk?g\\dX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IukAHLLL_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IukAHLTJ_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IukAHLUJO",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IukGaKfX_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IukH@LFT_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "IukI@KfT_",
+          "factorization": {
+            "separator": [
+              2,
+              5,
+              6
+            ],
+            "deleted_vertex": 2,
+            "factor": [
+              {
+                "loop": 6,
+                "completion_graph6": "G}hPW{",
+                "decompletion_edge": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    9
+                  ]
+                ]
+              },
+              {
+                "loop": 3,
+                "completion_graph6": "D~{",
+                "decompletion_edge": [
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "completion_graph6": "Iuk`?\\FT_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "I{cAiWtJ_",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "I{cBIkkFG",
+          "factorization": null
+        },
+        {
+          "completion_graph6": "I{cGYgrX_",
+          "factorization": null
+        }
+      ]
+    }
+  ]
+}

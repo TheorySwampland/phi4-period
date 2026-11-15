@@ -1,0 +1,75 @@
+{
+  "scope": "Exact rational identities used in wheel-four-route.md. The relative Stokes and framed-period argument is in the note.",
+  "check_count": 17,
+  "checks": {
+    "triangle_jacobian": {
+      "passed": true,
+      "residual": "0"
+    },
+    "triangle_measure": {
+      "passed": true,
+      "residual": "0"
+    },
+    "triangle_dilog_argument": {
+      "passed": true,
+      "residual": "0"
+    },
+    "kernel_partial_fraction": {
+      "passed": true,
+      "residual": "0"
+    },
+    "outer_dilog_path_pullback": {
+      "passed": true,
+      "residual": "0"
+    },
+    "inner_dilog_path_pullback": {
+      "passed": true,
+      "residual": "0"
+    },
+    "logarithm_argument_factorization": {
+      "passed": true,
+      "residual": "0"
+    },
+    "compact_logarithm_pullback": {
+      "passed": true,
+      "residual": "0"
+    },
+    "compact_signed_measure": {
+      "passed": true,
+      "residual": "0"
+    },
+    "mobius_involution": {
+      "passed": true,
+      "residual": "0"
+    },
+    "mobius_logarithm_argument": {
+      "passed": true,
+      "residual": "0"
+    },
+    "mobius_form_pullback": {
+      "passed": true,
+      "residual": "0"
+    },
+    "first_kernel_final_pullback": {
+      "passed": true,
+      "residual": "0"
+    },
+    "outer_final_pullback": {
+      "passed": true,
+      "residual": "0"
+    },
+    "normalized_dilog_path_form": {
+      "passed": true,
+      "residual": "0"
+    },
+    "collapsed_dilog_endpoint": {
+      "passed": true,
+      "residual": "0"
+    },
+    "regular_dilog_unit_square": {
+      "passed": true,
+      "residual": "0"
+    }
+  },
+  "all_passed": true
+}

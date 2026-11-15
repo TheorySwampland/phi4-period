@@ -232,7 +232,7 @@ At all five core parameters equal to one,
 (A,p,q,r,C)=(8,4,4,1,3),\quad AC=D=24.
 \]
 
-Equations (1) and (2) then give \(\Psi_{K_4}(1)=16\) and \(\Psi_{W_4}(1)=45\). The example supplies a fully explicit logarithmic relative model for the wheel amplitude. Evaluating its remaining core integral is not part of this calculation, and no zeta-value identity is assumed.
+Equations (1) and (2) then give \(\Psi_{K_4}(1)=16\) and \(\Psi_{W_4}(1)=45\). The example supplies a fully explicit logarithmic relative model for the wheel amplitude. Its remaining core integral is subsequently evaluated canonically in [wheel-four-route.md](wheel-four-route.md); no zeta-value identity is assumed in deriving the Henneberg formula itself.
 
 ## Computation
 

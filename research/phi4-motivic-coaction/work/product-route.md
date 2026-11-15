@@ -198,7 +198,7 @@ $$
 \mathbb Q[I_{K_4}^{\mathfrak m},I_{W_4}^{\mathfrak m}]\subseteq V.
 $$
 
-This is an inclusion of the polynomially generated subalgebra; algebraic independence of the two generators is neither claimed nor needed. The product argument itself does not evaluate either generator. A subsequent [tetrahedron certificate](tetrahedron-route.md) identifies $I_{K_4}^{\mathfrak m}=6\zeta^{\mathfrak m}(3)$; the corresponding canonical evaluation of $W_4$ remains open in this exploration.
+This is an inclusion of the polynomially generated subalgebra; algebraic independence of the two generators is neither claimed nor needed. The product argument itself does not evaluate either generator. Subsequent [tetrahedron](tetrahedron-route.md) and [wheel](wheel-four-route.md) certificates identify $I_{K_4}^{\mathfrak m}=6\zeta^{\mathfrak m}(3)$ and $I_{W_4}^{\mathfrak m}=20\zeta^{\mathfrak m}(5)$, giving a full-coaction-stable subalgebra inside $V$. These new derivations await review.
 
 The construction does not apply directly to $K_{3,4}$, whose trivalent vertices form an independent set. This graph is the decompletion of $P_{6,4}$, not $P_{6,3}$. A subsequent source-based construction in [the marked product route](marked-product-route.md) supplies an eligible edge for a fixed $P_{6,3}$ decompletion and therefore realizes the $P_3P_{6,3}$ product occurring in [the finite MZV certificate](period-route.md). Canonical MZV evaluation remains a separate requirement.
 

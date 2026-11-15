@@ -1,0 +1,359 @@
+# Henneberg coefficient mechanism
+
+Date: 2026-11-15. The entry and current status were reread before this batch.
+
+This note extracts the universal coefficient system in the [Henneberg identity](henneberg-route.md), identifies an exact cancellation selected by the physical integrand, and gives a concrete boundary obstruction to reading off the integrated coaction from the fiber coaction. The general closure conjecture remains open.
+
+## Notation
+
+Retain the core \(K=H\setminus ab\) and
+
+\[
+A=\Psi_K,\quad p=\Phi_K^{a|bc},\quad q=\Phi_K^{b|ac},\quad
+r=\Phi_K^{c|ab},\quad C=\Phi_K^{a|b|c},\quad D=AC=pq+pr+qr.
+\]
+
+Write
+
+\[
+R_p=\frac{(p+q)(p+r)}D,\quad
+R_q=\frac{(p+q)(q+r)}D,\quad
+R_r=\frac{(p+r)(q+r)}D.
+\]
+
+The canonical identity established in the previous batch expresses \(I_G^{\mathfrak m}\) as the sum of three generalized periods with forms \(\Omega_K/(Ap)\), \(\Omega_K/(Aq)\), \(\Omega_K/(Ar)\), respectively, and moving logarithmic intervals \([1,R_p]\), \([1,R_q]\), \([1,R_r]\). It is an identity in the ambient realization-period ring; individual summands are not automatically \(C_{0,0}\)-representations.
+
+## Quotient graph
+
+The four forest expressions occurring in the logarithmic arguments have ordinary graph-polynomial interpretations:
+
+\[
+\begin{aligned}
+p+q&=\Psi_{K/(a=b)},&
+p+r&=\Psi_{K/(a=c)},\\
+q+r&=\Psi_{K/(b=c)},&
+C&=\Psi_{K/(a=b=c)}.
+\end{aligned} \tag{1}
+\]
+
+Terminal identification retains all resulting loops and parallel edges. A spanning tree after identifying two terminals pulls back to a spanning two-forest separating them; identifying all three gives the three-forest polynomial. This proves (1) directly from the complement-monomial convention.
+
+Thus, for example,
+
+\[
+R_p=
+\frac{\Psi_{K/(a=b)}\Psi_{K/(a=c)}}
+{\Psi_K\Psi_{K/(a=b=c)}}. \tag{2}
+\]
+
+These are ordinary subquotients of the star graph, obtainable by deleting or contracting spokes. They need not be motic descendants in Brown's more restricted sense, and they need not be primitive \(\phi^4\) graphs. In particular, identifying terminals can increase vertex degrees. Formula (2) locates the extra divisors without proving their coefficient periods belong to \(V\).
+
+## Universal logarithmic arrangement
+
+Set
+
+\[
+x=1/p,\quad y=1/q,\quad z=1/r,\quad S=x+y+z.
+\]
+
+Then
+
+\[
+R_p=\frac{(x+y)(x+z)}{xS},\quad
+R_q=\frac{(x+y)(y+z)}{yS},\quad
+R_r=\frac{(x+z)(y+z)}{zS}. \tag{3}
+\]
+
+The universal logarithmic alphabet is therefore the seven linear forms
+
+\[
+x,\ y,\ z,\ x+y,\ x+z,\ y+z,\ x+y+z. \tag{4}
+\]
+
+On the open projective space where these forms do not vanish, the local decoration is a rational hyperplane-arrangement problem. Its cohomology is mixed Tate by deletion-restriction for hyperplane arrangements. This does not imply the graph-core pullback is mixed Tate: the rational map \(\alpha\mapsto[1/p:1/q:1/r]\) has fibers and boundary intersections of unrestricted complexity.
+
+There is a second useful moduli description. Before additionally removing \(pqr=0\), the space
+
+\[
+\mathbb P^2_{[p:q:r]}
+\setminus\{D(p+q)(p+r)(q+r)=0\}
+\]
+
+is the unordered configuration space of two distinct points of \(\mathbb P^1\setminus\{0,1,\infty\}\), namely \(\mathcal M_{0,5}/S_2\). Indeed, the polynomial
+
+\[
+(p+q)t^2-2qt+(q+r)
+\]
+
+has discriminant \(-4D\); its two roots avoid \(0,1,\infty\) exactly when the three displayed linear factors are nonzero. The invertible linear correspondence between its coefficients and \(p,q,r\) proves the description. The seven-line model (4) is the rational reciprocal-coordinate model on the smaller open used for the physical forms, and requires no square-root extension.
+
+## Physical cancellation
+
+Put \(\ell_p=\log R_p\), cyclically, and
+
+\[
+F(p,q,r)=\frac{\ell_p}{p}+\frac{\ell_q}{q}+\frac{\ell_r}{r}.
+\]
+
+The physical fiber kernel is \(F/A\). Its coefficients satisfy the exact differential identity
+
+\[
+\boxed{\frac1p\,d\log R_p+\frac1q\,d\log R_q+\frac1r\,d\log R_r=0.} \tag{5}
+\]
+
+For a direct proof, the coefficient of \(d\log(p+q)\) in the left side is \(1/p+1/q=(p+q)/(pq)\), and similarly for the other two pair sums. The coefficient of \(-d\log D\) is \(1/p+1/q+1/r=D/(pqr)\). Expanding the resulting ordinary differentials gives zero coefficient for each of \(dp,dq,dr\).
+
+Consequently
+
+\[
+dF=-\frac{\ell_p}{p^2}\,dp-\frac{\ell_q}{q^2}\,dq-\frac{\ell_r}{r^2}\,dr. \tag{6}
+\]
+
+This is a Gauss–Manin differential identity, not a proof of constant cosmic Galois stability.
+
+In reciprocal coordinates, the same function is the homogeneous entropy expression
+
+\[
+\boxed{
+F=(x+y)\log(x+y)+(x+z)\log(x+z)+(y+z)\log(y+z)
+-x\log x-y\log y-z\log z-S\log S.} \tag{7}
+\]
+
+The scale-dependent logarithms cancel because their linear coefficients sum to zero. Differentiating gives
+
+\[
+\partial_xF=\ell_p,\qquad \partial_yF=\ell_q,\qquad
+\partial_zF=\ell_r. \tag{8}
+\]
+
+Thus the cancellation does not eliminate the logarithmic coefficient system. Over the universal function field the differential module generated by \(F\) is generically the entire four-dimensional span
+
+\[
+\langle1,\ell_p,\ell_q,\ell_r\rangle.
+\]
+
+The three logarithms are independent modulo constants: in the alphabet order (4), their exponent matrix is
+
+\[
+\begin{pmatrix}
+-1&0&0&1&1&0&-1\\
+0&-1&0&1&0&1&-1\\
+0&0&-1&0&1&1&-1
+\end{pmatrix},
+\]
+
+which has rank three. Monodromy around the first three hyperplanes proves independence over the rational function field as well. Equation (8) recovers all three logarithms from \(F\), and a second derivative, such as
+
+\[
+\partial_x^2F=\frac1{x+y}+\frac1{x+z}-\frac1x-\frac1S,
+\]
+
+is a nonzero rational function and hence recovers \(1\).
+
+## Box model
+
+The entropy expression has a positive geometric origin:
+
+\[
+\boxed{
+F(x,y,z)=
+\int_0^x\int_0^y\int_0^z
+\frac{du\,dv\,dw}{(u+v+w)^2}.} \tag{9}
+\]
+
+To derive it from the graph integral, start with the shifted spokes \(X=x_{\rm spoke}+p/A\), cyclically, and invert each shifted spoke. The factor \((XY+XZ+YZ)^{-2}\) becomes \((u+v+w)^{-2}\) after its Jacobian cancels the reciprocal monomials. Rescaling all three new variables by \(A\) leaves the prefactor \(1/A\) and the upper bounds \(1/p,1/q,1/r\).
+
+Alternatively, (9) follows from
+
+\[
+\partial_x\partial_y\partial_zF=S^{-2}
+\]
+
+and the fact that \(F\) vanishes when any upper bound is zero. The singular corner at \(u=v=w=0\) is integrable; blowing up that corner gives a radial density of order zero.
+
+The seven letters in (4) are exactly the nonzero corner sums of this box. If \(\ell_I=\sum_{i\in I}x_i\), then
+
+\[
+F=\sum_{\varnothing\neq I\subseteq\{1,2,3\}}
+(-1)^{|I|}\ell_I\log\ell_I. \tag{10}
+\]
+
+Around a generic point of the hyperplane \(\ell_I=0\), its monodromy is
+
+\[
+(-1)^{|I|}\ell_I\,2\pi i.
+\]
+
+The coefficient vanishes on that hyperplane. In the original coordinates, the \(p+q\) branch coefficient in the physical kernel is \((p+q)/(Apq)\), and the \(AC\) branch coefficient is \(-C/(pqr)\). In particular, cancellation of the leading logarithmic singularity on \(p+q=0\) is genuinely a relation between the \(p\)- and \(q\)-sectors. A single sector lacks it.
+
+The box supplies a finite cubical face arrangement for investigating this cancellation geometrically. Its individual corner terms are not separately projectively homogeneous; their sum is. They should therefore not be promoted separately to physical amplitudes.
+
+## Kummer coaction
+
+On a clean open set with \(R,R-1\) invertible, the relative Kummer variation is
+
+\[
+\mathcal K_R=H^1(\mathbb G_m,\{1,R\}),\qquad
+0\longrightarrow\mathbb Q(0)\longrightarrow\mathcal K_R
+\longrightarrow\mathbb Q(-1)\longrightarrow0.
+\tag{11}
+\]
+
+In a de Rham basis with path periods \(1,\log R\),
+
+\[
+\nabla e_0=0,\qquad \nabla e_1=e_0\,d\log R.
+\]
+
+Brown gives this family and its full coaction in [*Notes on motivic periods*, §10.6.1](https://arxiv.org/html/1512.06410v3#S10.SS6.SSS1). Flipping his right convention gives
+
+\[
+\boxed{
+\Delta_L\log^{\mathfrak m}R
+=\log^{dR}R\otimes1+\mathbb L^{dR}\otimes\log^{\mathfrak m}R.}
+\tag{12}
+\]
+
+The Tate character must be retained.
+
+Taking the three Kummer variations and identifying their lower unit subobjects gives a rank-four variation
+
+\[
+0\longrightarrow\mathbb Q(0)\longrightarrow\mathcal E
+\longrightarrow\mathbb Q(-1)^{\oplus3}\longrightarrow0,
+\tag{13}
+\]
+
+with basis \(e_0,e_p,e_q,e_r\) and \(\nabla e_u=e_0\,d\log R_u\). The sum of the three interval functionals descends through this identification because each pairs to \(1\) on its unit class. Hence the physical sum can be analyzed with this common rank-four coefficient system rather than three unrelated rank-two systems.
+
+For a clean relative base pair \((U,B)\), its cohomology has the exact-sequence segment
+
+\[
+\begin{aligned}
+H^{d-1}(U,B)(-1)^{\oplus3}
+&\xrightarrow{\delta} H^d(U,B)
+\longrightarrow H^d(U,B;\mathcal E)\\
+&\longrightarrow H^d(U,B)(-1)^{\oplus3}
+\xrightarrow{\delta}H^{d+1}(U,B),
+\end{aligned} \tag{14}
+\]
+
+where
+
+\[
+\delta(\eta_p,\eta_q,\eta_r)
+=\sum_u[d\log R_u\wedge\eta_u],
+\]
+
+up to the conventional common sign in the total complex. The one-row relative Leray description places the integrated logarithmic period in the middle group when the base pair is clean.
+
+This is an exact description of the coefficient extension. It is not yet the physical global compactification. The positive core chain meets endpoint collisions and polar divisors, where (14) must be replaced by the corresponding resolved relative or nearby-cycle complex.
+
+## Boundary obstruction
+
+One cannot pull (12) outside the core integral as though \(\log^{dR}R(\alpha)\) were constant. Moreover, even the prospective scalar coefficient obtained by replacing the logarithm with \(1\) can diverge.
+
+For the tetrahedron core of the previous note, choose a gauge on an edge other than \(ac=u\), and send \(u\to0^+\) with the remaining edge parameters positive. Then
+
+\[
+A=A_0+O(u),\quad p=uP_0,\quad C=uC_0,
+\]
+
+where
+
+\[
+\begin{aligned}
+A_0&=ks+kv+kw+sv+vw,\\
+P_0&=ks+kv+sv+vw,\\
+C_0&=w(ks+kv+sv).
+\end{aligned}
+\]
+
+Thus
+
+\[
+\frac{\Omega_K}{Ap}\sim\frac{du}{uA_0P_0}
+\wedge(\text{remaining measure}),
+\]
+
+which is logarithmically divergent, whereas
+
+\[
+\log R_p=\frac{uP_0^2}{A_0C_0}+O(u^2)
+\]
+
+restores convergence. This is a concrete obstruction to identifying coaction coefficients with the unregularized bare integral.
+
+There is also a topological rank issue at an endpoint collision. If \(Z=\{R=1\}\) is retained while \(R\neq0,\infty\), the two sections in \(\{1,R\}\) merge. With \(j:U\setminus Z\hookrightarrow U\), the relative-family sheaf has lower piece \(j_!\mathbb Q(0)\), not the unchanged constant sheaf:
+
+\[
+0\longrightarrow j_!\mathbb Q(0)
+\longrightarrow R^1p_*(\mathbb G_m\times U,\{1\}\cup\{R\})
+\longrightarrow\mathbb Q_U(-1)\longrightarrow0.
+\tag{15}
+\]
+
+This follows by taking the quotient of the functions on the two sections by the diagonal constant function: it has rank one off \(Z\) and zero on \(Z\). Accordingly the lower layer after base integration has relative condition \(B\cup Z\). When the form also has a pole along \(Z\), further blowups of the polar center are necessary.
+
+## Fixed-interval resolution
+
+The rational substitution
+
+\[
+w=1+s\frac{p^2}{D},\qquad 0\leq s\leq1
+\]
+
+straightens the moving logarithmic boundary and gives
+
+\[
+\boxed{
+J_{K,p}^{\mathfrak m}
+=\left[
+\int_{\sigma_K\times[0,1]}
+\frac{p\,\Omega_K\,ds}{A(D+sp^2)}
+\right]^{\mathfrak m}.} \tag{16}
+\]
+
+Here the bracket denotes the explicitly framed rational integral, not an inference from equality of numerical values. The substitution is rational on the common open locus and compatible with the formal-period relations used in the preceding certificate.
+
+The pole pencil has factored endpoints
+
+\[
+D+0p^2=AC,\qquad D+1p^2=(p+q)(p+r). \tag{17}
+\]
+
+The apparent \(1/p\) coefficient has disappeared. In the tetrahedron boundary above, the integrand coefficient in (16) has finite limit
+
+\[
+\frac{P_0}{A_0^2C_0},
+\]
+
+uniformly for \(s\in[0,1]\). Locally this is the same cancellation as the blowup coordinate \(w-1=ut\), which transforms \(du/u\wedge dw/w\) into \(du\wedge dt/(1+ut)\).
+
+Equations (16)–(17) provide a concrete family of pairs with fixed interval endpoints for the next geometric calculation. Its endpoint divisors are products of ordinary quotient-graph polynomials; its interior pencil is not automatically the Kirchhoff polynomial of a primitive graph.
+
+## Sufficient reconstruction criterion
+
+The preceding calculation narrows a geometric proof attempt to a structured family, without redefining the target span.
+
+For each core \(K\), use either the fixed-interval pencil (16) or the box pair (9), and resolve it together with all inherited core faces. Keep the total three-sector framing. A sufficient route to closure is then:
+
+* Compute the scalar relative cohomology of the resolved core strata together with the rank-four extension matrix \(d\log R_p,d\log R_q,d\log R_r\), including the collision condition (15).
+* Construct canonical primitive-graph realizations of the resulting coefficient classes that are visible to the original simplex framing, with the same relative boundary maps.
+* Construct compatible graph realizations of the extension lifts, not just the weight-graded scalar pieces.
+
+If these maps intertwine the de Rham coaction and reproduce the original framed sum, their images give \(\Delta_LI_G^{\mathfrak m}\in\mathcal O(C_{0,0})\otimes V\). The coefficient system is explicitly finite for each fixed core, and its universal logarithmic part is the four-dimensional system above. No uniform finite list of graph-core cohomology classes across all loops is claimed.
+
+The first and third points are distinct: realizing only scalar pieces does not determine extension periods. Conversely, realizing each sector as a \(C_{0,0}\)-module is stronger than necessary; cancellation in the total framing may remove the additional sector objects. Same-loop auxiliary graphs remain permitted throughout.
+
+The present batch proves the universal algebra and the local boundary obstruction. It does not construct the required graph realizations. The most concrete next calculation is the relative nearby-cycle/face diagram of the pencil \(D+sp^2\), retaining the common \(p,q,r\) framing so that the vanishing-monodromy coefficients from (10) survive.
+
+## Exact calculation
+
+[henneberg_coaction.py](henneberg_coaction.py) verifies the weighted connection identity, entropy gradients, cube derivative and zero-face conditions, rank-three logarithm exponent matrix, fixed-interval transformation, quotient-graph identities in the tetrahedron core, and its resolved boundary limit. It reads the unchanged polynomial data from the preceding kernel certificate and does not rerun that certificate.
+
+```sh
+uv run --no-project --with sympy==1.14.0 research/phi4-motivic-coaction/work/henneberg_coaction.py
+```
+
+The command completed successfully and wrote [henneberg-coaction.json](henneberg-coaction.json). All eight recorded algebraic checks passed. The global geometric conclusions and proposed reconstruction criterion have not received a separate independent review.

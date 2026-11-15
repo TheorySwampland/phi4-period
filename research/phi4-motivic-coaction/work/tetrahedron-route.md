@@ -168,7 +168,7 @@ Since rational linear combinations are allowed in the definition of $V$, every p
 
 Every right factor belongs to the same family. This proves the full-coaction stability asserted in (2), including the Tate factor.
 
-No canonical evaluation of $W_4$ is inferred from the present calculation. Nor does this establish the multiplicative closure of all of $V$: the product construction is restricted to graphs with appropriate marked edges.
+No canonical evaluation of $W_4$ is inferred from the tetrahedron calculation alone. The subsequent [wheel certificate](wheel-four-route.md) supplies its separate finite proof and enlarges the stable algebra to $\mathbb Q[\zeta^{\mathfrak m}(3),\zeta^{\mathfrak m}(5)]$. This still does not establish multiplicative closure of all of $V$: the product construction is restricted to graphs with appropriate marked edges.
 
 ## Evidence and remaining target
 

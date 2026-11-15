@@ -1,0 +1,22 @@
+[
+  {
+    "paper": "brown-schnetz",
+    "version": "1006.4064v5",
+    "url": "https://arxiv.org/src/1006.4064v5",
+    "source_member": "K3inphifourFINAL2.tex",
+    "source_path": "brown-schnetz-1006.4064v5.tex",
+    "source_sha256": "28d5ef62a3051a1002d72c9c825daf8b5e1ec2f391c4c78ab677f9c601cdc50e",
+    "download_sha256": "67afaefc6ac0cc5294ab1c08e257b39375d0f66f5cbafad0a61e492734e6eaec",
+    "retrieved": "2026-11-15"
+  },
+  {
+    "paper": "brown-doryn",
+    "version": "1301.3056v1",
+    "url": "https://arxiv.org/src/1301.3056v1",
+    "source_member": "Framings11.tex",
+    "source_path": "brown-doryn-1301.3056v1.tex",
+    "source_sha256": "f6a926ae484b1fe7c85270cfbd79ba84e59d015b777836278f5644175fc7a986",
+    "download_sha256": "282a551e473891e68f093a95d67fabd68a417e3324e1a98bc955147331ddcf8b",
+    "retrieved": "2026-11-15"
+  }
+]

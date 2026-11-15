@@ -1,0 +1,27 @@
+{
+  "status": "all exact rational checks passed",
+  "check": {
+    "schur_determinant": true,
+    "left_measure": true,
+    "right_measure": true,
+    "R_transform": true,
+    "A_transform": true,
+    "B_transform": true,
+    "rho_split_measure": true,
+    "column_jacobian": true,
+    "column_E": true,
+    "column_log_factor": true,
+    "endpoint_discriminant_square": true,
+    "Jp_rectangle_measure": true,
+    "Jp_log_argument": true,
+    "F_rectangle_path": true,
+    "F_mobius_log_form": true,
+    "F_mobius_endpoint_ratio": true,
+    "Jp_cube_jacobian": true,
+    "Jp_cube_form": true
+  },
+  "kirchhoff_polynomial": "a*b*c*d + a*b*c*w + a*b*c*x + a*b*d*w + a*b*d*z + a*b*w*x + a*b*w*z + a*b*x*z + a*c*d*y + a*c*d*z + a*c*w*y + a*c*w*z + a*c*x*y + a*c*x*z + a*d*w*y + a*d*w*z + a*d*y*z + a*w*x*y + a*w*x*z + a*w*y*z + a*x*y*z + b*c*d*x + b*c*d*y + b*c*w*x + b*c*w*y + b*c*x*y + b*d*w*x + b*d*w*y + b*d*x*z + b*d*y*z + b*w*x*y + b*w*x*z + b*w*y*z + b*x*y*z + c*d*x*y + c*d*x*z + c*d*y*z + c*w*x*y + c*w*x*z + c*w*y*z + c*x*y*z + d*w*x*y + d*w*x*z + d*w*y*z + d*x*y*z",
+  "column_kernel": "X**2*Y**2 - X**2*Y - X**2*q**2*s*t - X**2*q*s - X*Y**2 + 2*X*Y*q**2*s*t - 2*X*Y*q*s*t + X*Y + X*q*s*t + X*q*s - Y**2*q**2*s*t + 2*Y**2*q*s*t + Y**2*q*s - Y**2*s*t - Y**2*s - Y*q*s*t - Y*q*s + Y*s*t + Y*s",
+  "column_discriminant": "s*(X - Y)**2*(4*X**2*Y**2*t - 4*X**2*Y*t + X**2*s - 4*X*Y**2*t + 4*X*Y*s*t + 2*X*Y*s + 4*X*Y*t - 2*X*s*t - 2*X*s + Y**2*s - 2*Y*s*t - 2*Y*s + s*t**2 + 2*s*t + s)",
+  "scope": "Rational reduction only; no evaluation to 20 zeta(5) asserted."
+}

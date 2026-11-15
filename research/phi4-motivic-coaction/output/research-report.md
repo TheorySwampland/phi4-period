@@ -2,31 +2,36 @@
 
 Updated: 2026-11-15. The general proposition remains unresolved. [ENTRY.md](../ENTRY.md) has been read in full at each resumption. The exact scope of [Physics Atlas #8](../input/08-phi4-motivic-coaction.md) is preserved: the rational linear span of canonical primitive φ⁴ amplitudes, acted on by Brown's full constant cosmic Galois group.
 
-The strongest new result is a finite rational-integral certificate for the canonical tetrahedron identity \(I_{K_4}^{\mathfrak m}=6\zeta^{\mathfrak m}(3)\). Combined with the canonical two-sum product construction, it yields the full-coaction-stable subalgebra \(\mathbb Q[\zeta^{\mathfrak m}(3)]\subseteq V\). The new arguments await independent review. The work also gives an exact Henneberg logarithmic reduction and enlarges the family of products represented by primitive amplitudes; it does not settle closure of the whole span.
+The recorded canonical evaluations now include \(I_{K_4}^{\mathfrak m}=6\zeta^{\mathfrak m}(3)\) and \(I_{W_4}^{\mathfrak m}=20\zeta^{\mathfrak m}(5)\). With the two-sum construction, they give the full-coaction-stable subalgebra \(\mathbb Q[\zeta^{\mathfrak m}(3),\zeta^{\mathfrak m}(5)]\subseteq V\). A separate algebraic position-space comparison supplies canonical completion and balanced twist identities. These new derivations await independent review. The remaining general problem is to realize the coaction coefficients and extension classes of arbitrary physical amplitudes inside the same linear span, including the non-Tate sector.
 
 ## Result and evidence
 
 | Result | Evidence | Status |
 | --- | --- | --- |
-| Canonical tetrahedron identity and \(\mathbb Q[\zeta^{\mathfrak m}(3)]\subseteq V\), stable under the full group | [Finite rational certificate](../work/tetrahedron-integral.md), [realization and coaction argument](../work/tetrahedron-route.md), and the two-sum construction | Complete recorded argument, awaiting review; no numerical period injectivity assumed |
+| Canonical tetrahedron and four-spoke-wheel evaluations; \(\mathbb Q[\zeta^{\mathfrak m}(3),\zeta^{\mathfrak m}(5)]\subseteq V\), stable under the full group | [Tetrahedron certificate](../work/tetrahedron-route.md), [wheel certificate](../work/wheel-four-route.md), and two-sum construction | Complete recorded arguments, awaiting review; no numerical period injectivity assumed |
 | Every conjugate of Hodge weight at most two already lies in the target span | Brown's theorem gives \(W_2\mathcal H^{\mathfrak m}_{0,0}=\mathbb Q\); the canonical bubble amplitude is \(1\) | Unconditional consequence of the supplied source |
 | Apart from the bubble, the graph class is exactly the maximum-degree-four Laman circuit class | Direct sparsity proof; Berg–Jordán admissible-node theorem; direct two-separator proof | Complete graph-theoretic derivation |
 | Every such graph reduces to copies of \(K_4\) by inverse Henneberg II moves and two-sum splitting, staying inside the graph class | [Graph reduction](../work/graph-route.md) | Graph theorem; motivic inheritance is a separate problem |
-| There are 248 admissible graph isomorphism classes at eight loops, forming 49 completion classes | Exact nauty enumeration and cut test; [dataset](../work/graph-enumeration.json) | All distinct decompletions retained; no completion identity assumed |
+| The 248 eight-loop graph candidates reduce canonically to 49 completion classes; eight classes have product splittings | [Original census](../work/graph-enumeration.json), [completion comparison](../work/position-space-route.md), and [factorization record](../work/completion-reduction.md) | Exact graph counts; canonical consequences use the new recorded proofs; the 41 remaining classes are not asserted independent |
 | The first mixed-weight example splits into weights 10 and 11, and a 16-dimensional MZV model is stable under the full mixed-Tate action | Explicit rational derivation and [calculation output](../work/period-weight-split.json) | Conditional on the chosen tabulated MZV model; canonical graph-lift transfer remains open |
 | Canonical amplitudes multiply under a two-sum; suitable marked edges keep the result in the φ⁴ class | Explicit rational substitution and relative-cohomology comparison in the [product argument](../work/product-route.md) | Complete recorded argument, awaiting independent review |
+| Canonical completion and balanced four-port twist identities | [Position-space comparison](../work/position-space-route.md), [quadric comparison](../work/quadric-comparison.md), and [twist calculation](../work/twist-route.md) | Explicit algebraic framing transport for physical amplitudes; no assertion about all de Rham classes |
 | All canonical zigzag monomials and their products with up to two copies of a selected \(P_{6,3}\) amplitude lie in \(V\) | [Marked-family proof](../work/marked-product-route.md), exact source edge lists, and explicit product graphs | Complete recorded deduction from the product identity; no general zigzag zeta lift asserted |
-| Henneberg reduction has an explicit three-term logarithmic core formula | [Forest-polynomial and sector calculation](../work/henneberg-route.md) | Explicit reduction; the new logarithmic classes are not yet reconstructed as physical amplitudes |
+| Henneberg reduction has a universal rank-four Kummer system and a physical coefficient cancellation | [Logarithmic reduction](../work/henneberg-route.md) and [coefficient mechanism](../work/henneberg-coaction-route.md) | Boundary and extension classes still need physical graph realizations |
+| The affine three-edge banana contains canonical \(\zeta^{\mathfrak m}(2)\), outside its ordinary graph-period space | [Explicit form, residue and localization criterion](../work/low-weight-route.md) | Obstructs a naive affine-to-projective low-weight argument; not a counterexample to the target |
+| The first modular reduction has an explicit Kummer interval and K3 residue | [Reduced differential and exact algebra](../work/modular-framing-route.md) | Original simplex transport through the earlier reductions remains unresolved |
 | A common toric model gives a candidate framed planar-duality comparison | [Duality derivation](../work/duality-route.md), including a proper relative-modification lemma | Candidate pending review; a localized source discrepancy remains |
 | Edge subdivision has a genuine motivic comparison theorem | Tapušković, Proposition 3.3 and Corollary 3.4, catalogued in the [literature record](../work/literature-route.md) | Published bridge; subdivision leaves the target primitive graph class |
 
 Hodge weights in Brown's bottom-weight theorem are twice the usual MZV weights. The MZV-model calculation and subdivision theorem cannot be combined into a proof by treating evaluated numbers as canonical motivic amplitudes.
 
-## Canonical tetrahedron and an infinite stable family
+## Canonical evaluation and an infinite stable family
 
 The [tetrahedron certificate](../work/tetrahedron-integral.md) starts with the exact Kirchhoff polynomial and the canonical positive projective simplex. It uses rational substitutions to extract unit interval factors, writes every logarithm as an explicit rational path integral, and uses finite shuffle decompositions. The final form and chain are the standard convergent iterated integral for \(6\zeta^{\mathfrak m}(3)\). No infinite-series evaluation or endpoint regularization is needed. The [source note](../work/canonical-lift-source.md) explains why these finite formal-period relations map to Brown's realization category.
 
-Iterated two-sums of \(a\) tetrahedra represent \((I_{K_4}^{\mathfrak m})^a\) by a primitive φ⁴ graph at loop order \(2a+1\); the bubble supplies the constant. The full odd-zeta coaction has only \(1\) and \(\zeta^{\mathfrak m}(3)\) on the motivic side, so its polynomial algebra is stable. This establishes an infinite family of the specified full-realization closure statement, subject to later review of the recorded proof. It does not classify other graph amplitudes or imply the conjecture at every bounded weight.
+The [wheel certificate](../work/wheel-four-route.md) splits the amplitude into two equal rim sectors and a central sector. Explicit rational paths give the central sector \(2\zeta^{\mathfrak m}(5)\); a finite logarithmic kernel calculation gives each rim sector \(9\zeta^{\mathfrak m}(5)\). Its one compact Stokes step has an explicitly zero endpoint form. Convergent cubical identities finish the weight-five reduction.
+
+Iterated marked two-sums represent \((I_{K_4}^{\mathfrak m})^a(I_{W_4}^{\mathfrak m})^b=6^a20^b(\zeta^{\mathfrak m}(3))^a(\zeta^{\mathfrak m}(5))^b\) by primitive graphs at loop order \(2a+3b+1\); the bubble supplies the constant. Both single-zeta coactions retain their full Tate characters and have only the same zeta and the unit on the motivic side. Their polynomial algebra is therefore stable. The complete canonical amplitude span through four loops is also stable. These results do not classify all bounded-weight graph periods or settle the all-loop conjecture.
 
 ## Exact obstruction to the simplest induction
 
@@ -49,6 +54,8 @@ The complementary [star-triangle calculation](../work/star-triangle-route.md) re
 \]
 
 The extra linear polar divisor and changed logarithmic power count explain why this rational graph transformation alone does not return a standard physical amplitude.
+
+The [coefficient calculation](../work/henneberg-coaction-route.md) identifies the exact cancellation \(p^{-1}d\log R_p+q^{-1}d\log R_q+r^{-1}d\log R_r=0\), with \(R_p=(p+q)(p+r)/(AC)\), cyclically. The universal decoration is a rank-four Kummer system over seven linear divisors in reciprocal coordinates. Its positive box model has logarithmic monodromy coefficients vanishing on the corresponding branch hyperplanes. This does not determine the integrated Galois action: a concrete core boundary makes the bare coefficient \(\int\Omega_K/(Ap)\) diverge. The fixed-interval pencil \(p\Omega_K\,ds/[A(AC+sp^2)]\) retains the cancellation and specifies the next relative-boundary calculation.
 
 ## Explicit mixed-weight calculation
 
@@ -73,7 +80,13 @@ The subscripts give their weights. Matching all first-letter derivations uniquel
 +\frac{758}{441}P_3P_5.
 \]
 
-This isolates the new eight-loop direction and explains why the failure of loop-lowering does not itself refute full coaction closure. The [period route](../work/period-route.md) constructs the complete 16-dimensional certificate, including the weight-torus action. The marked construction now represents every product type used in that certificate by actual canonical amplitudes for the chosen graph representatives. Its remaining transfer gap is the canonical MZV evaluation of the generators other than the tetrahedron.
+This isolates the new eight-loop direction and explains why the failure of loop-lowering does not itself refute full coaction closure. The [period route](../work/period-route.md) constructs the complete 16-dimensional certificate, including the weight-torus action. Every selected product type now has a canonical graph realization. The tetrahedron and wheel evaluations transfer eight directions within the recorded proofs: \(1,\zeta_3,\zeta_5,\zeta_3^2,\zeta_3\zeta_5,\zeta_3^3,\zeta_5^2,\zeta_3^2\zeta_5\), where \(\zeta_n=\zeta^{\mathfrak m}(n)\). The other generator evaluations remain open here; this is not an exhaustive weight classification.
+
+## Canonical graph relation
+
+The [position-space bridge](../work/position-space-route.md) proves the framed identity \(I_G^{\mathfrak m}=\mathbb T^{-(h-1)}P_G^{\mathrm{pos},\mathfrak m}\), with \(\mathbb T=-(\mathbb L^{\mathfrak m})^2/4\). It uses a rational Feynman-parameter simplex map, a finite algebraic cover for quadratic congruence, a constant Tate quadric period, and a rational quaternion slice. Collision blowups have positive form valuation by primitivity and supply compact pole-avoiding chains. Conformal inversion then transports canonical amplitudes between all decompletions of a completed primitive graph. A balanced quaternion map on a four-port piece gives the [twist identity](../work/twist-route.md).
+
+Completion exposes a three-vertex separator as a two-vertex product splitting in a suitable decompletion. The [exact census reduction](../work/completion-reduction.md) leaves 41 eight-loop completion classes without such a separator, after eight of the 49 classes factor. This does not prove arbitrary products of their conjugates belong to \(V\), nor that those 41 amplitudes are independent.
 
 ## Canonical product result
 
@@ -101,13 +114,21 @@ The first modular graph \(P_{8,37}\) is a concrete next target because its absol
 
 The [non-Tate route](../work/non-tate-route.md) gives a conditional rank obstruction: a stable amplitude span with nonzero image in an irreducible representation must span that entire representation. A rank deficit at finitely many loops would only disprove finite-loop closure; the original proposition allows amplitudes at every loop order.
 
+The [modular calculation](../work/modular-framing-route.md) now supplies an explicit local target. The reduced differential has kernel \(\log(1+J/D)/J\), with \(J=b(a+c)(ac+b)-a(b+c)(c+1)\); logarithmic monodromy exposes the K3 two-form. The positive reduced domain lies away from the residue divisor. The missing task is transporting the original relative simplex through the first eleven denominator reductions. Exact discrepancies in source displays are recorded with a corrected symbolic substitution, without re-auditing the cited Hodge theorem.
+
+## Low-weight obstruction
+
+The [low-weight calculation](../work/low-weight-route.md) gives an affine banana form equal to canonical \(\zeta^{\mathfrak m}(2)\), although its ordinary graph-period space is rational. Its nonzero iterated residue occurs on newly removed affine hyperplanes. Higher relative cohomology of small graph strata also contributes Tate classes invisible in their ordinary top-degree graph motives.
+
+Classifying small ordinary graph periods therefore does not by itself prove the proposed weight-four or weight-seven bounds. The note gives the exact localization-kernel condition after quotienting Betti-invisible classes. The remaining task is to make it compatible with the incidence maps when small faces assemble into a large graph's skeleton.
+
 ## Continuation
 
 The strongest directions from this batch are geometric rather than a larger numerical census:
 
-1. Extend the finite canonical evaluation method beyond the tetrahedron, especially to the four-spoke wheel and the six-loop generators needed by the finite certificate.
-2. Use the exact Henneberg logarithmic formula to reconstruct its additional framed classes by primitive amplitudes or identify a mechanism forcing their coaction contributions to cancel. Preserve the known failure of strict loop-lowering.
-3. Develop the [candidate planar-duality comparison](../work/duality-route.md) and its relation to the new subdivision theorem. The [banana calculation](../work/banana-reduction.md) records an explicit disagreement with one parenthetical full-motive statement in the supplied Brown source; that disagreement remains localized and unresolved. No weight-seven theorem is claimed.
-4. Compute a non-Tate cyclic representation and candidate amplitude realizations of its same-weight conjugates.
+1. Use the finite path method and canonical position-space relations to evaluate the depth-two six-loop generators, including the signed relation involving \(P_{6,4}\) and \(P_{6,3}\), or the next zigzag generator.
+2. Construct the relative face or nearby-cycle diagram for the Henneberg pencil \(AC+sp^2\), retaining the total three-sector frame. Realize both scalar boundary classes and extension lifts by primitive graphs, allowing same-loop conjugates.
+3. Construct an incidence-compatible weight-four localization map that removes the affine \(\zeta^{\mathfrak m}(2)\) direction after skeletal gluing. No weight-seven theorem is claimed.
+4. Transport the modular graph's original simplex to its explicit Kummer/K3 model and determine the actual Betti-visible orbit.
 
 The literature search located no proof or counterexample to the selected proposition. This is a search outcome, not an exhaustive open-status theorem. The full goal remains active.

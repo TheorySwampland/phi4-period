@@ -1,0 +1,16 @@
+{
+  "scope": "Finite symbolic identities only; no independent boundary or realization verification",
+  "sympy": "1.14.0",
+  "check": {
+    "quaternion_left_determinant": true,
+    "quaternion_norm_multiplication": true,
+    "quaternion_inverse": true,
+    "inversion_jacobian": true,
+    "inversion_distance": true,
+    "simplex_jacobian_N3": true,
+    "simplex_inverse_N3": true,
+    "LDL_identity_h2": true,
+    "four_copy_congruence_determinant_h2": true
+  },
+  "normalization": "T=-L^2/4; J_projective=T^h I_parametric=T P_position"
+}

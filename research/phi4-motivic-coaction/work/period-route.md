@@ -119,7 +119,7 @@ Its asserted dimension can also be read from the derivatives. At weight 8 the de
 
 This certificate is stronger than unipotent-only closure for this finite MZV model, but does not prove that $S$ is contained in the target canonical amplitude span. The required transfer conditions are:
 
-* Prove the tabulated lift equals the canonical framed graph amplitude for each graph used. The $P_3$ case is now supplied by [the finite tetrahedron certificate](tetrahedron-route.md), awaiting review; the other required generator evaluations remain open here.
+* Prove the tabulated lift equals the canonical framed graph amplitude for each graph used. The $P_3$ and $P_4$ cases are supplied by the finite [tetrahedron](tetrahedron-route.md) and [wheel](wheel-four-route.md) certificates, awaiting review. Their monomials transfer eight of the displayed directions; the other required generator evaluations remain open here.
 * Represent each product by canonical primitive amplitudes. This step has subsequently been supplied for explicit selected graph representatives by [the canonical two-sum identity](product-route.md) and [its marked-family application](marked-product-route.md), including $P_3P_{6,3}$. It does not remove the preceding canonical MZV-evaluation requirement.
 * Preserve the full realization action in the transfer. In the MZV sector this is the mixed-Tate action just described. Cyclotomic periods may additionally require Artin descent data, so the $P_{7,11}$ formula has deliberately not been appended to this full-action certificate.
 

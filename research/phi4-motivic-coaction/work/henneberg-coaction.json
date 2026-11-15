@@ -1,0 +1,81 @@
+{
+  "scope": "Universal logarithmic-family algebra and new quotient/boundary calculation; no global coaction closure claim",
+  "connection_matrix_coordinate": [
+    "p",
+    "q",
+    "r"
+  ],
+  "connection_matrix": [
+    [
+      "p*(p*q + p*r + 2*q*r)/((p + q)*(p + r)*(p*q + p*r + q*r))",
+      "-p**2/((p + q)*(p*q + p*r + q*r))",
+      "-p**2/((p + r)*(p*q + p*r + q*r))"
+    ],
+    [
+      "-q**2/((p + q)*(p*q + p*r + q*r))",
+      "q*(p*q + 2*p*r + q*r)/((p + q)*(q + r)*(p*q + p*r + q*r))",
+      "-q**2/((q + r)*(p*q + p*r + q*r))"
+    ],
+    [
+      "-r**2/((p + r)*(p*q + p*r + q*r))",
+      "-r**2/((q + r)*(p*q + p*r + q*r))",
+      "r*(2*p*q + p*r + q*r)/((p + r)*(q + r)*(p*q + p*r + q*r))"
+    ]
+  ],
+  "reciprocal_alphabet": [
+    "x",
+    "y",
+    "z",
+    "x+y",
+    "x+z",
+    "y+z",
+    "x+y+z"
+  ],
+  "logarithm_exponent_matrix": [
+    [
+      -1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      -1
+    ]
+  ],
+  "exponent_rank": 3,
+  "tetrahedron_boundary_at_u_zero": {
+    "A0": "k*s + k*v + k*w + s*v + v*w",
+    "p_over_u": "k*s + k*v + s*v + v*w",
+    "C_over_u": "w*(k*s + k*v + s*v)",
+    "bare_form_du_over_u_coefficient": "1/((k*s + k*v + s*v + v*w)*(k*s + k*v + k*w + s*v + v*w))",
+    "fixed_interval_regular_limit": "(k*s + k*v + s*v + v*w)/(w*(k*s + k*v + s*v)*(k*s + k*v + k*w + s*v + v*w)**2)"
+  },
+  "check": {
+    "weighted_connection_cancellation": true,
+    "entropy_gradient": true,
+    "cube_mixed_derivative": true,
+    "cube_zero_face": true,
+    "logarithm_independence": true,
+    "fixed_interval_pencil": true,
+    "quotient_graph_polynomial": true,
+    "pinch_resolution_limit": true
+  }
+}

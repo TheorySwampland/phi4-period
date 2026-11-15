@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "checks": {
+    "core_p_over_r": true,
+    "core_q_over_r": true,
+    "core_C_over_r": true,
+    "core_A": true,
+    "core_measure": true,
+    "core_log_endpoint": true,
+    "ordered_product_U": true,
+    "ordered_product_R": true,
+    "ordered_logarithmic_jacobian": true,
+    "first_cubical_stuffle": true,
+    "second_cubical_stuffle": true,
+    "word_duality": true,
+    "finite_mzv_reduction": true,
+    "zeta2_zeta3_shuffle_count": true,
+    "auxiliary_A_ordered_chain": true,
+    "auxiliary_A_word_duality": true,
+    "auxiliary_A_reduction": true
+  },
+  "ascending_words": {
+    "10000": [
+      5
+    ],
+    "10010": [
+      2,
+      3
+    ],
+    "11000": [
+      4,
+      1
+    ],
+    "11010": [
+      2,
+      2,
+      1
+    ]
+  },
+  "central_sector": "J_r^m = 2 zeta^m(5)",
+  "zeta2_zeta3_shuffle": {
+    "10100": 3,
+    "11000": 6,
+    "10010": 1
+  },
+  "auxiliary_A_words": {
+    "11100": 6,
+    "11010": 2
+  },
+  "auxiliary_A": "A^m = zeta^m(5)",
+  "scope": "Rational identities, Jacobians, and finite word algebra only. The remaining wheel sectors are handled in the separate wheel-four route."
+}
