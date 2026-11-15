@@ -55,6 +55,8 @@ For the rational differential form with denominator $\prod_e x_e-t\Psi_G^2$, int
 
 ## Search boundary
 
+The [updated-reference note](reference-update.md) records HyperlogProcedures v0.8 and the later primary review [Graphical Functions by Examples, arXiv:2604.25739v2](https://arxiv.org/html/2604.25739v2). Section 8.7 of that review still treats the exceptional eight-loop pairs as conjectural. The package adds 368 symbolic graph evaluations relative to the older ancillary table, while retaining Monte Carlo values separately for unevaluated graphs. Those additions support the expanded formal product calculation, not a general resolution.
+
 The later targeted [magic-identity exploration](magic-identity.md) examined [He, Jiang, Liu and Zhang, arXiv:2502.08871v2](https://arxiv.org/html/2502.08871v2). Its new four-dimensional identities motivate a possible counterexample route because they need not follow solely from dimension-uniform turning symmetries. The explicit low-loop closures investigated here retain numerator-weighted graphs or give the same admissible zigzag on both positive sides, so they do not refute the stated proposition.
 
 Queries combined the exact phrase “Martin sequence” with Feynman, Brown, Panzer, recovery, proof, Apéry, 2026, and five-twist; further searches followed self-duality and the Sato–Tasaka title. Primary source pages, both Schnetz revisions, Panzer's personal/institutional pages, workshop abstracts, and the Mainz slides were inspected. Secondary summaries were used only as discovery aids. No email or other contact was sent to researchers. The pinned input was left unchanged.

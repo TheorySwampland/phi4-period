@@ -1,0 +1,521 @@
+{
+  "purpose": "Exact auxiliary symmetrized-core test at (a,b,c)=(2,0,0), not a main-sequence prefix",
+  "corner": [
+    2,
+    0,
+    0
+  ],
+  "complete": true,
+  "graph": {
+    "30": [
+      {
+        "removed_vertex": 1,
+        "three_corner_values": [
+          5220827136,
+          4438278144,
+          12764307456
+        ],
+        "corner_sum": 22423412736,
+        "S3_symmetrized_value": 44846825472
+      },
+      {
+        "removed_vertex": 2,
+        "three_corner_values": [
+          4438278144,
+          5220827136,
+          12764307456
+        ],
+        "corner_sum": 22423412736,
+        "S3_symmetrized_value": 44846825472
+      },
+      {
+        "removed_vertex": 3,
+        "three_corner_values": [
+          2168487936,
+          10053328896,
+          11999969280
+        ],
+        "corner_sum": 24221786112,
+        "S3_symmetrized_value": 48443572224
+      },
+      {
+        "removed_vertex": 4,
+        "three_corner_values": [
+          2168487936,
+          10053328896,
+          11999969280
+        ],
+        "corner_sum": 24221786112,
+        "S3_symmetrized_value": 48443572224
+      },
+      {
+        "removed_vertex": 5,
+        "three_corner_values": [
+          9477734400,
+          8535121920,
+          4438278144
+        ],
+        "corner_sum": 22451134464,
+        "S3_symmetrized_value": 44902268928
+      },
+      {
+        "removed_vertex": 6,
+        "three_corner_values": [
+          7746822144,
+          10556227584,
+          4438278144
+        ],
+        "corner_sum": 22741327872,
+        "S3_symmetrized_value": 45482655744
+      },
+      {
+        "removed_vertex": 7,
+        "three_corner_values": [
+          9477734400,
+          10053328896,
+          3626090496
+        ],
+        "corner_sum": 23157153792,
+        "S3_symmetrized_value": 46314307584
+      },
+      {
+        "removed_vertex": 8,
+        "three_corner_values": [
+          3626090496,
+          10053328896,
+          9477734400
+        ],
+        "corner_sum": 23157153792,
+        "S3_symmetrized_value": 46314307584
+      },
+      {
+        "removed_vertex": 9,
+        "three_corner_values": [
+          4438278144,
+          10556227584,
+          7746822144
+        ],
+        "corner_sum": 22741327872,
+        "S3_symmetrized_value": 45482655744
+      },
+      {
+        "removed_vertex": 10,
+        "three_corner_values": [
+          4438278144,
+          8535121920,
+          9477734400
+        ],
+        "corner_sum": 22451134464,
+        "S3_symmetrized_value": 44902268928
+      }
+    ],
+    "36": [
+      {
+        "removed_vertex": 1,
+        "three_corner_values": [
+          2168487936,
+          11999969280,
+          10053328896
+        ],
+        "corner_sum": 24221786112,
+        "S3_symmetrized_value": 48443572224
+      },
+      {
+        "removed_vertex": 2,
+        "three_corner_values": [
+          4438278144,
+          9477734400,
+          8535121920
+        ],
+        "corner_sum": 22451134464,
+        "S3_symmetrized_value": 44902268928
+      },
+      {
+        "removed_vertex": 3,
+        "three_corner_values": [
+          2168487936,
+          10053328896,
+          11999969280
+        ],
+        "corner_sum": 24221786112,
+        "S3_symmetrized_value": 48443572224
+      },
+      {
+        "removed_vertex": 4,
+        "three_corner_values": [
+          4438278144,
+          9477734400,
+          8535121920
+        ],
+        "corner_sum": 22451134464,
+        "S3_symmetrized_value": 44902268928
+      },
+      {
+        "removed_vertex": 5,
+        "three_corner_values": [
+          2168487936,
+          10053328896,
+          11999969280
+        ],
+        "corner_sum": 24221786112,
+        "S3_symmetrized_value": 48443572224
+      },
+      {
+        "removed_vertex": 6,
+        "three_corner_values": [
+          4438278144,
+          8535121920,
+          9477734400
+        ],
+        "corner_sum": 22451134464,
+        "S3_symmetrized_value": 44902268928
+      },
+      {
+        "removed_vertex": 7,
+        "three_corner_values": [
+          8535121920,
+          9477734400,
+          4438278144
+        ],
+        "corner_sum": 22451134464,
+        "S3_symmetrized_value": 44902268928
+      },
+      {
+        "removed_vertex": 8,
+        "three_corner_values": [
+          8535121920,
+          4438278144,
+          9477734400
+        ],
+        "corner_sum": 22451134464,
+        "S3_symmetrized_value": 44902268928
+      },
+      {
+        "removed_vertex": 9,
+        "three_corner_values": [
+          10053328896,
+          2168487936,
+          11999969280
+        ],
+        "corner_sum": 24221786112,
+        "S3_symmetrized_value": 48443572224
+      },
+      {
+        "removed_vertex": 10,
+        "three_corner_values": [
+          10053328896,
+          2168487936,
+          11999969280
+        ],
+        "corner_sum": 24221786112,
+        "S3_symmetrized_value": 48443572224
+      }
+    ],
+    "31": [
+      {
+        "removed_vertex": 1,
+        "three_corner_values": [
+          5220827136,
+          5220827136,
+          13757054976
+        ],
+        "corner_sum": 24198709248,
+        "S3_symmetrized_value": 48397418496
+      },
+      {
+        "removed_vertex": 2,
+        "three_corner_values": [
+          5220827136,
+          5220827136,
+          13757054976
+        ],
+        "corner_sum": 24198709248,
+        "S3_symmetrized_value": 48397418496
+      },
+      {
+        "removed_vertex": 3,
+        "three_corner_values": [
+          2341011456,
+          11999969280,
+          11999969280
+        ],
+        "corner_sum": 26340950016,
+        "S3_symmetrized_value": 52681900032
+      },
+      {
+        "removed_vertex": 4,
+        "three_corner_values": [
+          1162543104,
+          13757054976,
+          13757054976
+        ],
+        "corner_sum": 28676653056,
+        "S3_symmetrized_value": 57353306112
+      },
+      {
+        "removed_vertex": 5,
+        "three_corner_values": [
+          8535121920,
+          8535121920,
+          7589707776
+        ],
+        "corner_sum": 24659951616,
+        "S3_symmetrized_value": 49319903232
+      },
+      {
+        "removed_vertex": 6,
+        "three_corner_values": [
+          7746822144,
+          7746822144,
+          9477734400
+        ],
+        "corner_sum": 24971378688,
+        "S3_symmetrized_value": 49942757376
+      },
+      {
+        "removed_vertex": 7,
+        "three_corner_values": [
+          7746822144,
+          7746822144,
+          9477734400
+        ],
+        "corner_sum": 24971378688,
+        "S3_symmetrized_value": 49942757376
+      },
+      {
+        "removed_vertex": 8,
+        "three_corner_values": [
+          9477734400,
+          9477734400,
+          5220827136
+        ],
+        "corner_sum": 24176295936,
+        "S3_symmetrized_value": 48352591872
+      },
+      {
+        "removed_vertex": 9,
+        "three_corner_values": [
+          8535121920,
+          8535121920,
+          7589707776
+        ],
+        "corner_sum": 24659951616,
+        "S3_symmetrized_value": 49319903232
+      },
+      {
+        "removed_vertex": 10,
+        "three_corner_values": [
+          10556227584,
+          10556227584,
+          4068900864
+        ],
+        "corner_sum": 25181356032,
+        "S3_symmetrized_value": 50362712064
+      }
+    ],
+    "35": [
+      {
+        "removed_vertex": 1,
+        "three_corner_values": [
+          2341011456,
+          11999969280,
+          11999969280
+        ],
+        "corner_sum": 26340950016,
+        "S3_symmetrized_value": 52681900032
+      },
+      {
+        "removed_vertex": 2,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 3,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 4,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 5,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 6,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 7,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 8,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 9,
+        "three_corner_values": [
+          4438278144,
+          10053328896,
+          10053328896
+        ],
+        "corner_sum": 24544935936,
+        "S3_symmetrized_value": 49089871872
+      },
+      {
+        "removed_vertex": 10,
+        "three_corner_values": [
+          2341011456,
+          11999969280,
+          11999969280
+        ],
+        "corner_sum": 26340950016,
+        "S3_symmetrized_value": 52681900032
+      }
+    ]
+  },
+  "pair": {
+    "30-36": {
+      "matching_removed_vertices": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ]
+      ]
+    },
+    "31-35": {
+      "matching_removed_vertices": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          10
+        ]
+      ]
+    }
+  },
+  "cached_states": 153,
+  "calls": 597,
+  "factor_cut_count": 53,
+  "elapsed_seconds": 0.023985832929611206
+}

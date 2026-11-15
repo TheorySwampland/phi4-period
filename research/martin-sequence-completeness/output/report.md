@@ -142,6 +142,10 @@ Elementary bounds separate all five period values; no conjectural independence o
 
 A reproducible finite screen of the version-locked Panzer–Schnetz ancillary data used 852 numerical graph periods, grouped into 299 distinct numerical values. It found no cross-loop collision, no nontrivial collision among 44,850 pair products, and no rational-ratio candidate within the stated denominator and precision bounds. These negative numerical findings are search evidence only. The [script](../work/screen_period_product.py), [result](../work/period-product-screen.json), and [source provenance](../work/counterexample.md#numerical-product-screen) are retained.
 
+The [updated author table](../work/reference-update.md) adds 368 symbolic evaluations, giving 1,220 records and 434 canonical expression classes. No class mixes loop orders or exact Hepp bounds. All other decimal entries in that table are Monte Carlo estimates and were excluded from exact-equality checks.
+
+An exact shuffle-algebra calculation goes beyond the earlier pair-product screen. Its 404 distinct nonunit ordinary-MZV expressions are irreducible and pairwise nonassociate as Lyndon-generator polynomials. Unique factorization therefore excludes formal product relations of any length among those expressions, even up to a rational factor. Separate extensions cover ordinary plus alternating expressions and ordinary plus sixth-root expressions. This does **not** prove numerical independence or Martin equality within an expression class; products mixing the two ramified alphabets are also outside the calculation. The [product-relation note](../work/product-relation.md) gives the precise algebra, source qualification, and reproducible certificates.
+
 The [literature search](../work/literature.md) found no general public resolution. The newer 2026 self-duality examples and the five-twist v2 direct identities within \(\phi^4\) through eleven loops reduce to ordinary twists, so they do not supply counterexamples. Five-twist independence can involve intermediate graphs outside this class. The supplied five-twist paper explicitly leaves the conjectural eight-loop pairs \(P_{8,30},P_{8,36}\) and \(P_{8,31},P_{8,35}\) unexplained.
 
 ## Remaining converse
@@ -158,8 +162,30 @@ The remaining claim can now be expressed precisely as rigidity of the graph Mell
 
 The exceptional eight-loop pairs remain a concrete target. They have common seventeen-edge cores, and the Martin recursion gives exact factorial sums valid for every index. Exhaustive structural comparisons exclude termwise graph relabeling after one, two, or three independent vertex eliminations. A small five-vertex replacement connecting \(P_{8,30}\) to \(P_{8,36}\) is not a universal identity: on another admissible background it changes \(M\) from \(78\) to \(86\). A proof must use more of the exceptional background or a nontrivial summation identity. The [pair reduction](../work/exceptional-pair.md) and [geometry calculation](../work/exceptional-geometry.md) retain the formulas and exact obstructions.
 
+This exclusion now extends to chains of compensated weighted twists: the generic target transition cores are twist-rigid, have no three-vertex product cut, and admit no uniform nontrivial edge-cut factorization. Three representative symmetrized-core candidates survive the first corner and interior tests, but remain unproved. See [weighted symmetry](../work/weighted-symmetry.md) and [cut rigidity](../work/weighted-core-cut.md).
+
+An exact excess-degree identity gives a more focused all-index target. If one vertex \(x\) of a loopless graph \(K\) has degree \(2k+2\), every other vertex has degree \(2k\), and the graph has at least four vertices, then
+
+\[
+\sum_{j\ne i}m_j M(K-xi-xj+ij)
+\]
+
+is independent of the chosen neighbor \(i\), where \(m_j\) is the multiplicity of \(xj\). Fixing one half-edge and summing over its partner enumerates every full pairing at \(x\) exactly once. Applied to the exceptional edge slide, this yields
+
+\[
+M(G_{30}^{[r]})-M(G_{36}^{[r]})
+=-\frac12\sum_{t=0}^{r-1}
+\frac{\binom{r+1}{t+1}}{r+1}\,E_t.
+\]
+
+The [four-dimensional note](../work/four-dimensional.md) defines the auxiliary graph sums \(E_t\) and derives the formula. Exact tests disprove both separate auxiliary parities and combined pointwise reflection antisymmetry; the remaining target is the binomial-weighted total cancellation. This formula is an exact reduction, not a proof that the sum vanishes.
+
 A targeted search of newer four-dimensional “magic identities” also produced no direct counterexample. An explicit four-loop identity closes to a rational-multiple relation involving a numerator-weighted graph; its two positive closures are isomorphic to the same zigzag. Promising five-loop pairs retain internal numerator edges that external-only gluing cannot remove. The [magic-identity note](../work/magic-identity.md) records the exact closure and source. Chains through weighted graphs and higher identities remain possible directions.
+
+Further concrete exclusions are recorded in [the four-dimensional exploration](../work/four-dimensional.md) and [the Gram-identity note](../work/gram-identity.md): bare electrical transformations preserve logarithmic volume, unit-exponent uniqueness reductions are divergent, and direct completed integration-by-parts terms require a common regulator.
+
+A proposed [Dodgson-ratio rigidity lemma](../work/dodgson-ratio.md) also closes the logarithmic power-substitution route. If \(\Psi=axy+bx+cy+d\), multiaffinity and \(bc-ad=\Delta^2\) force the nonconstant ratio \(ad/(bc)\) to have no proper rational power representation, even up to a constant. Comparing logarithmic monodromy then shows that a rational-prefactor identity between two nondegenerate graph kernels can only preserve or invert that ratio, allowing birational background changes. Further integration, sums of kernels, and compensating variable rescalings remain outside this result.
 
 ## Continuation state
 
-The research goal remains active. The proposed analytic equivalence and five-twist results are ready for a separately assigned review if Owner chooses one. Continuing exploration should prioritize the general single-value converse, the exceptional factorial-sum identities, and genuinely four-dimensional identities that might fail the integer-dimension criterion. The earlier false entrywise recurrence is retained as a failed route in the [initial five-twist note](../work/five-twist.md); its quotient obstruction has now been resolved. The task input and repository instructions were not modified.
+The research goal remains active. The proposed analytic equivalence, five-twist result, and additional lemmas are ready for a separately assigned review if Owner chooses one. The most concrete remaining targets are the exceptional weighted-core sum or binomial telescoping identity, and regulated or multi-kernel identities that evade the stated four-dimensional obstructions. The finite formal product route is exhausted in the ordinary and separately ramified sectors of the updated table; this leaves numerical period-map relations and mixed-alphabet products open. The earlier false entrywise recurrence is retained as a failed route in the [initial five-twist note](../work/five-twist.md); its quotient obstruction has been resolved. The task input and repository instructions were not modified.

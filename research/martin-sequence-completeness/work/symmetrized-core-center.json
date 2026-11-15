@@ -1,0 +1,62 @@
+{
+  "purpose": "Auxiliary symmetrized-core interior test, not a main-sequence prefix",
+  "triple": [
+    1,
+    1,
+    1
+  ],
+  "state_limit": 200000,
+  "runtime_limit_seconds": 180,
+  "complete": true,
+  "case": [
+    {
+      "pair": [
+        31,
+        35
+      ],
+      "removed": [
+        3,
+        1
+      ],
+      "Martin_value": [
+        249727462177010614272,
+        249727462177010614272
+      ],
+      "equal": true
+    },
+    {
+      "pair": [
+        30,
+        36
+      ],
+      "removed": [
+        3,
+        1
+      ],
+      "Martin_value": [
+        220401032912144695296,
+        220401032912144695296
+      ],
+      "equal": true
+    },
+    {
+      "pair": [
+        30,
+        36
+      ],
+      "removed": [
+        5,
+        2
+      ],
+      "Martin_value": [
+        228257243639410360320,
+        228257243639410360320
+      ],
+      "equal": true
+    }
+  ],
+  "cached_states": 762,
+  "calls": 3909,
+  "factor_cut_count": 130,
+  "elapsed_seconds": 0.12861208408139646
+}

@@ -1,0 +1,21 @@
+{
+  "purpose": "Discriminating test of interior slide reflection, not an endpoint-sequence prefix",
+  "r": 3,
+  "interior": [
+    {
+      "t": 1,
+      "M": 1112823071722567620034560
+    },
+    {
+      "t": 2,
+      "M": 1114255782291164924805120
+    }
+  ],
+  "complete": true,
+  "state_limit": 200000,
+  "runtime_limit_seconds": 180,
+  "equal": false,
+  "difference": -1432710568597304770560,
+  "cached_states": 1235,
+  "elapsed_seconds": 0.27759825019165874
+}
