@@ -1,0 +1,74 @@
+{
+  "purpose": "Exact residue-isolation certificate for a theorem; no graph search or q701 Gamma vector construction",
+  "scope": "Same-size primitive uniform phi4 endpoints, paired odd-prime-denominator scalar Gamma potential, physical multiplier one; graph exclusion uses proposed Gamma transfer and saddle theorem plus elementary graph Lucas congruences and Dirichlet's theorem",
+  "record": {
+    "q": 701,
+    "isolating_prime": 709,
+    "q_and_isolating_prime_verified_prime_by_trial_division": true,
+    "target_count": 350,
+    "residue_count": 350,
+    "formula": "c_j=-1-(ell-q)/j mod q; primes p are taken in residue class c_j^(-1) mod q",
+    "row_factor": "(i+[c_j*i]_q)*(2*q-i-[c_j*i]_q)/q^2",
+    "verified_ell_valuation_in_each_row": "Exactly one nonzero coefficient, +1 at its target j",
+    "witness_column": [
+      "target_j",
+      "c_j",
+      "prime_residue_p_mod_q"
+    ],
+    "first_witness": [
+      [
+        1,
+        692,
+        623
+      ],
+      [
+        2,
+        696,
+        140
+      ],
+      [
+        3,
+        230,
+        637
+      ],
+      [
+        4,
+        698,
+        467
+      ],
+      [
+        5,
+        418,
+        431
+      ]
+    ],
+    "last_witness": [
+      [
+        346,
+        546,
+        502
+      ],
+      [
+        347,
+        502,
+        546
+      ],
+      [
+        348,
+        563,
+        574
+      ],
+      [
+        349,
+        238,
+        162
+      ],
+      [
+        350,
+        15,
+        187
+      ]
+    ],
+    "sha256_of_all_witness_rows_compact_json": "56a7b68aae203e5395013e070177104026269652de767af540e9d295572b77c8"
+  }
+}

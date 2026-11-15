@@ -121,6 +121,8 @@ This distinction does not obstruct the original objective. Barnes reconstruction
 
 ## Barnes-compatible parameter change
 
+**Subsequent restriction.** The [endpoint-domain theorem](core-gamma-domain.md) shows that an actual Barnes-compatible linear identity between these standard first-transition cores forces the parameter map to be a permutation. The formal calculation below remains a sufficient change-of-variables criterion, but its nonpermutation examples cannot be realized by the stated positive core periods. The obstruction uses the larger tube's finite positive values on a single-zero face.
+
 The target parameter map need not be a permutation. Let \(T\) be an invertible real \(3\times3\) matrix preserving the parameter sum,
 
 \[
@@ -170,7 +172,7 @@ F(\alpha)=
 
 For unimodular \(T\), the target gamma counter is twice the multiset of old parameter forms minus twice the multiset of new parameter forms. Requiring an empty counter only tests the permutation special case.
 
-This enlarges the certificate target as well as the allowed intermediate chamber. No nonpermutation target certificate for the remaining exceptional pair has yet been produced.
+This formally enlarges the algebraic target. The subsequent endpoint-domain theorem proves that no nonpermutation instance can be an actual identity for these standard core endpoints.
 
 Within the integer-form search class, the gamma potential gives a finite target filter without guessing matrices \(T\). In a chosen independent coordinate basis, let \(O_L\) count occurrences of a form \(L\) among the three old parameters, and let \(F_L\) be the stored gamma exponent of \(L\). Define
 

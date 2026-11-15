@@ -80,4 +80,4 @@ The [exact result](gamma-catalogue-filter.json) records every grade count, all c
 
 ## Remaining scope
 
-This finite filter alone does not exclude higher-loop realizations. The later saddle theorem does exclude the two specific potentials at all sizes, because their zero-limits are not one. Neither result excludes other gamma potentials satisfying all the new conditions, nonhomogeneous analytic transformations, or period equalities not represented by the studied move class.
+This finite filter alone does not exclude higher-loop realizations. The later saddle theorem excludes the two specific potentials at all sizes, because their zero-limits are not one. The still stronger [scalar gamma rigidity theorem](scalar-gamma-rigidity.md) now forces every actual homogeneous rational scalar counter in the stated local move class to vanish. The finite first-value size separation above remains an independent fact about the exact catalogue. Nonhomogeneous analytic transformations and period equalities not represented by that move class remain outside these conclusions.

@@ -1,0 +1,228 @@
+{
+  "purpose": "Targeted exact checks of equations (8)-(10) in scalar-gamma-rigidity.md; not a graph search or an independent theorem review",
+  "counter_count": 5,
+  "congruence_count": 20,
+  "all_equal": true,
+  "check": [
+    {
+      "counter": "unpaired_q3",
+      "q": 3,
+      "h": 1,
+      "p": 19,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 3,
+      "right_unit": 3,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q3",
+      "q": 3,
+      "h": 1,
+      "p": 31,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 15,
+      "right_unit": 15,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q3",
+      "q": 3,
+      "h": 2,
+      "p": 37,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 7,
+      "right_unit": 7,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q3",
+      "q": 3,
+      "h": 2,
+      "p": 43,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 15,
+      "right_unit": 15,
+      "equal": true
+    },
+    {
+      "counter": "paired_q5",
+      "q": 5,
+      "h": 1,
+      "p": 61,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 39,
+      "right_unit": 39,
+      "equal": true
+    },
+    {
+      "counter": "paired_q5",
+      "q": 5,
+      "h": 1,
+      "p": 71,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 42,
+      "right_unit": 42,
+      "equal": true
+    },
+    {
+      "counter": "paired_q5",
+      "q": 5,
+      "h": 2,
+      "p": 101,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 89,
+      "right_unit": 89,
+      "equal": true
+    },
+    {
+      "counter": "paired_q5",
+      "q": 5,
+      "h": 2,
+      "p": 131,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 40,
+      "right_unit": 40,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q5_different_size",
+      "q": 5,
+      "h": 1,
+      "p": 61,
+      "S": -2,
+      "total_p_valuation": 0,
+      "left_unit": 18,
+      "right_unit": 18,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q5_different_size",
+      "q": 5,
+      "h": 1,
+      "p": 71,
+      "S": -2,
+      "total_p_valuation": 0,
+      "left_unit": 69,
+      "right_unit": 69,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q5_different_size",
+      "q": 5,
+      "h": 2,
+      "p": 101,
+      "S": -2,
+      "total_p_valuation": 0,
+      "left_unit": 80,
+      "right_unit": 80,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q5_different_size",
+      "q": 5,
+      "h": 2,
+      "p": 131,
+      "S": -2,
+      "total_p_valuation": 0,
+      "left_unit": 58,
+      "right_unit": 58,
+      "equal": true
+    },
+    {
+      "counter": "midpoint_q6_different_size",
+      "q": 6,
+      "h": 1,
+      "p": 73,
+      "S": 2,
+      "total_p_valuation": 0,
+      "left_unit": 36,
+      "right_unit": 36,
+      "equal": true
+    },
+    {
+      "counter": "midpoint_q6_different_size",
+      "q": 6,
+      "h": 1,
+      "p": 79,
+      "S": 2,
+      "total_p_valuation": 0,
+      "left_unit": 26,
+      "right_unit": 26,
+      "equal": true
+    },
+    {
+      "counter": "midpoint_q6_different_size",
+      "q": 6,
+      "h": 2,
+      "p": 151,
+      "S": 2,
+      "total_p_valuation": 0,
+      "left_unit": 11,
+      "right_unit": 11,
+      "equal": true
+    },
+    {
+      "counter": "midpoint_q6_different_size",
+      "q": 6,
+      "h": 2,
+      "p": 157,
+      "S": 2,
+      "total_p_valuation": 0,
+      "left_unit": 118,
+      "right_unit": 118,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q7",
+      "q": 7,
+      "h": 1,
+      "p": 113,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 61,
+      "right_unit": 61,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q7",
+      "q": 7,
+      "h": 1,
+      "p": 127,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 83,
+      "right_unit": 83,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q7",
+      "q": 7,
+      "h": 2,
+      "p": 197,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 31,
+      "right_unit": 31,
+      "equal": true
+    },
+    {
+      "counter": "unpaired_q7",
+      "q": 7,
+      "h": 2,
+      "p": 211,
+      "S": 0,
+      "total_p_valuation": 0,
+      "left_unit": 198,
+      "right_unit": 198,
+      "equal": true
+    }
+  ]
+}

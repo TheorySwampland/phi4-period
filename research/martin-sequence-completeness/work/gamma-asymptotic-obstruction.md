@@ -2,6 +2,8 @@
 
 Research date: 2026-11-15. This strengthens the endpoint restrictions from [gamma-period transfer](gamma-period-transfer.md). It excludes both previously surviving scalar candidates at every graph size, not just in the published catalogue. It uses the proposed graph saddle and Mellin-pole arguments, whose independent review remains pending. No general completeness theorem or graph counterexample is claimed.
 
+The later [scalar gamma rigidity theorem](scalar-gamma-rigidity.md) combines this result with graph Lucas congruences and forces the entire complementary scalar counter to vanish, at every rational denominator and across all endpoint sizes. The periodic obstruction proved here is an essential step of that stronger theorem.
+
 ## The periodic factor
 
 Let a homogeneous convergent star/twist/reflection certificate connect two admissible four-regular graphs \(G_1,G_2\), with possibly different vertex counts. Every original edge has exponent \(s\) in dimension \(4s\). Suppose its multiplier is
@@ -105,7 +107,7 @@ The condition can be imposed before any graph search. For every divisor \(d\mid 
 
 Möbius inversion on the divisor lattice makes the product constraints equivalent to one product identity in each exact \(\gcd(q,j)\) stratum. Prime valuations turn them into a finite integer linear system. These are necessary conditions, not a realization theorem.
 
-The [exact stratum calculation](scalar-periodic-filter.md) finds no nonzero counter satisfying both these conditions and the recurrence-plus-Gauss-generated physical-unit relations for any denominator from 2 through 80, even without imposing the size charge. At denominator 16 the stratum conditions alone have full column rank. Conversely a dimension count proves that nonzero paired formal candidates satisfying every condition exist at denominator 701. Their graph realization remains open.
+The [exact stratum calculation](scalar-periodic-filter.md) finds no nonzero counter satisfying both these conditions and the recurrence-plus-Gauss-generated physical-unit relations for any denominator from 2 through 80, even without imposing the size charge. At denominator 16 the stratum conditions alone have full column rank. Conversely a dimension count proves that nonzero paired formal candidates satisfying these conditions exist at denominator 701. The later Lucas theorem excludes their graph realization through an additional graph-specific constraint.
 
 ## Consequence for the earlier candidates
 

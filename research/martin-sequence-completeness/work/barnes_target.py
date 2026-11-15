@@ -5,6 +5,8 @@ The caller must justify the local period identities and their continuation to
 a common positive domain for the old/new parameter forms. This module proves
 neither of those.
 It only performs the exact normalization, lattice, and graph-matching checks.
+For standard first-transition-core periods, core-gamma-domain.md now proves
+that any actual Barnes-compatible linear target must be a permutation.
 """
 
 from collections import Counter

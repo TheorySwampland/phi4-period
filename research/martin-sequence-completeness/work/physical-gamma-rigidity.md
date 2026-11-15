@@ -70,6 +70,8 @@ However, (2) fails the complement anti-symmetry required in (1). Some of its arg
 
 The [scalar gamma analysis](scalar-gamma-charge.md) instead imposes complement symmetry and the appropriate degree charge before testing rational arguments. Those candidates belong to a different class: at the physical dimension the arguments are fixed rational numbers, so the meromorphic two-variable pole argument above does not apply.
 
+The later [scalar gamma rigidity theorem](scalar-gamma-rigidity.md) excludes every nonzero direct rational scalar counter between primitive uniform four-regular endpoints using graph Lucas congruences. That result is separate from the parameter-dependent theorem here.
+
 ## Search consequence
 
-A physical-unit counterexample search must retain the local move restrictions as well as gamma identities. The present full-cone integer search can safely demand an empty counter for a pointwise core identity. A broader search may use chamber-dependent arguments, rational scalar weights, or a [Barnes-compatible target change](chamber-continuation.md), but then needs its own convergence and normalization certificate.
+A physical-unit counterexample search must retain the local move restrictions as well as gamma identities. The present full-cone integer search can safely demand an empty counter for a pointwise core identity. The later [endpoint-domain lemma](core-gamma-domain.md) extends this conclusion to integer-form counters first justified only on a smaller chamber: every surviving argument must actually be positive on the whole endpoint cone. The same note rules out nonpermutation Barnes-compatible linear targets for standard cores. Rational parameter-dependent arguments and more general endpoint functions require separate arguments; they are not settled by the twelve-pair theorem alone.

@@ -4,6 +4,8 @@ Research date: 2026-11-15. This is an exact algebraic exploration of which Gamma
 
 **Subsequent endpoint restriction:** the [Gamma saddle obstruction](gamma-asymptotic-obstruction.md) excludes the denominator-sixteen counter below from primitive uniform graph endpoints at every size because its zero-limit is not one. The denominator-ten charge-zero family is excluded by the separate rationality argument recorded below. These exclusions use the proposed transfer theorem; they do not invalidate any formal local-move decomposition in this note. The [stratum filter](scalar-periodic-filter.md) records both the finite exclusion through denominator eighty in the stated Gauss relation module and the remaining larger-denominator formal possibility.
 
+The later [scalar Gamma rigidity theorem](scalar-gamma-rigidity.md) strengthens this to every nonzero complementary rational scalar counter in a direct homogeneous certificate between primitive uniform endpoints. The formal move lattice is therefore strictly larger than the counter set realizable between those endpoints, conditional on the transfer and saddle premises.
+
 ## Charge convention
 
 Put \(D=4qt\), \(h=2qt\), and write

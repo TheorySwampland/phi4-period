@@ -2,6 +2,8 @@
 
 Research date: 2026-11-15. The exact scalar calculation produces nonzero Gamma potentials whose multiplier is one in dimension four and is not identically one. At equal endpoint sizes, the smallest denominator in the recurrence-plus-Gauss relation calculation below is ten; the more restrictive paired recurrence family first has a kernel at denominator sixteen. The rationality obstruction below excludes the entire charge-zero denominator-ten family. **Subsequent result:** the [Gamma saddle obstruction](gamma-asymptotic-obstruction.md) also excludes the denominator-sixteen potential and the unequal-size denominator-ten potential at every graph size, because each has \(F(0)\ne1\). The [stratum calculation](scalar-periodic-filter.md) records the stronger necessary condition and the remaining larger-denominator formal possibility. These graph-endpoint implications use the proposed transfer and Mellin-pole argument and retain its pending-review status. The exact Gamma algebra recorded here remains valid; none of these counters is a graph certificate.
 
+**Further continuation:** the [scalar Gamma rigidity theorem](scalar-gamma-rigidity.md) now excludes every nonzero complementary rational scalar counter from the direct homogeneous graph-certificate class, including the larger-denominator formal vectors. It adds graph Lucas congruences to the transfer and saddle premises; it does not settle arbitrary equality of numerical periods.
+
 ## Local restriction
 
 Use the scalar convention

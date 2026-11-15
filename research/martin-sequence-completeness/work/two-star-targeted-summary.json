@@ -1,0 +1,41 @@
+{
+  "source": "signed-star-period-two_saturated-10.json.gz",
+  "source_sha256": "73680a86a16a4d5bdee1610b9a425209888eeee76d5ac16628a6b693673c3670",
+  "corrected_result": "two-star-targeted.json.gz",
+  "seed_count": 38,
+  "marked_separator_count": 0,
+  "formal_marked_twist_count": 0,
+  "new_state_count": 3146,
+  "processed_new": 3146,
+  "queue_remaining": 0,
+  "new_vertex_distribution": {
+    "11": 3146
+  },
+  "gamma_conflict_count": 0,
+  "new_reduced_count": 0,
+  "hit": null,
+  "selected_triangle_profile": [
+    {
+      "forms": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "count": 38
+    }
+  ],
+  "elapsed_seconds": 3.456658500013873,
+  "superseded_record": "two-star-targeted-superseded.json.gz"
+}

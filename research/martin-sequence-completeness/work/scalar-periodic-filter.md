@@ -2,6 +2,8 @@
 
 Research date: 2026-11-15. This develops the algebraic consequence of the [Gamma saddle obstruction](gamma-asymptotic-obstruction.md). The implication from actual graph endpoints uses that proposed result and the Gamma-period transfer theorem. The finite prime-valuation calculations and the larger-denominator dimension bound are exact algebraic statements. No graph certificate or conjecture counterexample is supplied.
 
+**Stronger continuation:** [scalar Gamma rigidity](scalar-gamma-rigidity.md) adds graph Lucas congruences and excludes every nonzero complementary rational scalar counter from the direct homogeneous certificate class. In particular, the denominator-701 formal vectors proved to exist below are now excluded from graph realization. Their algebraic existence and every finite rank calculation remain valid.
+
 ## Exact characterization
 
 Use the convention of [scalar Gamma charge](scalar-gamma-charge.md):
@@ -134,7 +136,7 @@ The exact elementary prime count at \(q=701\) gives
 
 Thus at most 347 rows constrain 350 variables, leaving a kernel of dimension at least three. Nonzero formal physical-unit counters satisfying every periodic stratum condition **must exist** at denominator 701. This is an existence proof from matrix dimensions, not a computation of that larger matrix or an explicit witness. It does not establish graph realizability. It also explains why the finite zero-kernel result cannot be promoted to an all-denominator theorem merely by extrapolation.
 
-Every such paired vector gives positive rational \(F(r/q)\) at all positive integers \(r\), by the same finite Gamma recurrence used earlier. Its periodic condition gives \(F(0)=1\) and \(R_r=1/F(r/q)\), so all proposed Martin ratios are positive rational numbers as required. A nonzero vector cannot have \(F(t)\equiv1\), by [homogeneous Gamma uniqueness](signed-period-move.md). More strongly, it cannot have \(F(k)=1\) for every positive integer \(k\): taking consecutive-integer ratios produces a rational function, and the largest nonzero argument index has an uncancellable root. Thus some \(R_{qk}\ne1\). These formal vectors meet the algebraic physical-unit, rationality, positivity, and periodic tests while still predicting a higher-index distinction. The missing condition is an actual graph realization.
+Every such paired vector gives positive rational \(F(r/q)\) at all positive integers \(r\), by the same finite Gamma recurrence used earlier. Its periodic condition gives \(F(0)=1\) and \(R_r=1/F(r/q)\), so all proposed Martin ratios are positive rational numbers as required. A nonzero vector cannot have \(F(t)\equiv1\), by [homogeneous Gamma uniqueness](signed-period-move.md). More strongly, it cannot have \(F(k)=1\) for every positive integer \(k\): taking consecutive-integer ratios produces a rational function, and the largest nonzero argument index has an uncancellable root. Thus some \(R_{qk}\ne1\). These formal vectors meet the algebraic physical-unit, rationality, positivity, and periodic tests while still predicting a higher-index distinction. The later [scalar Gamma rigidity theorem](scalar-gamma-rigidity.md) shows that they fail the additional graph Lucas identities and cannot be realized by the specified direct homogeneous graph certificates.
 
 ## Prime-congruence comparison
 
