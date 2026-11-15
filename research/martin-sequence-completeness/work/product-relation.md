@@ -78,7 +78,7 @@ The expanded table has seventeen distinct alternating expressions and twelve dis
 
 The complete differences are stored in the [expanded alternating certificate](product-relation-v08-alternating.json) and [expanded sixth-root certificate](product-relation-v08-sixth-root.json). Thus the formal product exclusion extends jointly to ordinary plus alternating expressions, giving 421 nonunit generators, and separately to ordinary plus sixth-root expressions, giving 416. The cross-loop pair in the second row does not have proportional full expressions.
 
-These two extensions do not assert a compatible joint presentation mixing the alternating and sixth-root alphabets. A relation involving both ramified sectors is not excluded here. None of the formal exclusions is an unconditional numerical independence statement.
+These two computations do not assert a compatible joint presentation mixing the alternating and sixth-root alphabets. A subsequent [ramification argument](mixed-alphabet.md) avoids such a presentation and proposes a proof that the two formal fraction fields intersect in the ordinary-MZV field after common Tate and algebraic extensions. Combined with the certificates above, it excludes products mixing both ramified sectors as well. That additional argument is pending independent review. None of these formal exclusions is an unconditional numerical independence statement.
 
 ## Equality-class counterexample check
 
@@ -109,4 +109,4 @@ For the expanded ordinary table, reusing the earlier factorization cache:
 
 Use the same source and output-prefix arguments with the modes \(\texttt{--alternating-only}\), \(\texttt{--sixth-root-only}\), and \(\texttt{--hepp-only}\) for the corresponding smaller certificates.
 
-The source hash is retained in every result. The ordinary conversion was calculated exactly, without numerical zeta values or a conjectural weight-independence assumption. Its proper conclusion is that product identities visible in the supplied shuffle expressions do not produce a counterexample. Period-map injectivity, unknown period evaluations, new graph identities, and mixed-alphabet relations remain outside this exclusion.
+The source hash is retained in every result. The ordinary conversion was calculated exactly, without numerical zeta values or a conjectural weight-independence assumption. Together with the proposed mixed-alphabet descent, its proper conclusion is that product identities visible in the supplied motivic expressions do not produce a counterexample. Period-map injectivity, unknown period evaluations, and equality of Martin sequences within an expression class remain outside this exclusion.

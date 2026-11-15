@@ -1,0 +1,98 @@
+{
+  "purpose": "Finite pointed-operator rank certificates, not an all-r exceptional identity",
+  "modulus": 1000003,
+  "per_case_seconds_cap": 30,
+  "record": "Initial run scanned beyond maximal rank in the small cases; the retained script stops immediately when codimension one is certified.",
+  "case": [
+    {
+      "n": 4,
+      "k": 1,
+      "dim": 6,
+      "rank": 5,
+      "rows": 36,
+      "seconds": 0.000286334,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "dim": 15,
+      "rank": 14,
+      "rows": 120,
+      "seconds": 0.001152125,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "dim": 28,
+      "rank": 27,
+      "rows": 252,
+      "seconds": 0.002776041,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 4,
+      "k": 4,
+      "dim": 45,
+      "rank": 44,
+      "rows": 432,
+      "seconds": 0.006076708,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 5,
+      "k": 1,
+      "dim": 22,
+      "rank": 21,
+      "rows": 300,
+      "seconds": 0.002409834,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 5,
+      "k": 2,
+      "dim": 158,
+      "rank": 157,
+      "rows": 3030,
+      "seconds": 0.079630958,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 5,
+      "k": 3,
+      "dim": 654,
+      "rank": 653,
+      "rows": 14370,
+      "seconds": 1.97478475,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "dim": 130,
+      "rank": 129,
+      "rows": 2760,
+      "seconds": 0.039265958,
+      "complete": true,
+      "rank_certified": true
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "dim": 3355,
+      "rank": 3354,
+      "rows": 33431,
+      "seconds": 30.000793083,
+      "complete": false,
+      "rank_certified": true
+    }
+  ]
+}

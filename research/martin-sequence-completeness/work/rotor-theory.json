@@ -1,0 +1,432 @@
+{
+  "purpose": "Exact virtual rotor tensor obstruction, not a single-graph period counterexample",
+  "partition_orbit_summary": [
+    {
+      "boundary_size": 3,
+      "partition_count": 5,
+      "chiral_partition_count": 0
+    },
+    {
+      "boundary_size": 4,
+      "partition_count": 15,
+      "chiral_partition_count": 0
+    },
+    {
+      "boundary_size": 5,
+      "partition_count": 52,
+      "chiral_partition_count": 0
+    },
+    {
+      "boundary_size": 6,
+      "partition_count": 203,
+      "chiral_partition_count": 72
+    }
+  ],
+  "orbit_summary": [
+    {
+      "boundary_size": 5,
+      "degree": 2,
+      "state_count": 22,
+      "chiral_state_count": 0,
+      "orbit": [
+        {
+          "edge_multiplicity": [
+            [
+              1,
+              5,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ]
+          ],
+          "size": 5,
+          "reflection_rotation": 1
+        },
+        {
+          "edge_multiplicity": [
+            [
+              1,
+              4,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              2,
+              5,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ]
+          ],
+          "size": 5,
+          "reflection_rotation": 1
+        },
+        {
+          "edge_multiplicity": [
+            [
+              1,
+              4,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              3,
+              5,
+              1
+            ]
+          ],
+          "size": 5,
+          "reflection_rotation": 4
+        },
+        {
+          "edge_multiplicity": [
+            [
+              1,
+              4,
+              2
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              2,
+              5,
+              1
+            ],
+            [
+              3,
+              5,
+              1
+            ]
+          ],
+          "size": 5,
+          "reflection_rotation": 2
+        },
+        {
+          "edge_multiplicity": [
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              2,
+              5,
+              1
+            ],
+            [
+              3,
+              5,
+              1
+            ]
+          ],
+          "size": 1,
+          "reflection_rotation": 0
+        },
+        {
+          "edge_multiplicity": [
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              5,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ]
+          ],
+          "size": 1,
+          "reflection_rotation": 0
+        }
+      ]
+    },
+    {
+      "boundary_size": 5,
+      "degree": 4,
+      "state_count": 158,
+      "chiral_state_count": 60,
+      "orbit": null
+    },
+    {
+      "boundary_size": 6,
+      "degree": 2,
+      "state_count": 130,
+      "chiral_state_count": 30,
+      "orbit": null
+    }
+  ],
+  "five_boundary_witness": {
+    "boundary_size": 5,
+    "color_count": 4,
+    "edge_multiplicity": [
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        5,
+        3
+      ],
+      [
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        5,
+        1
+      ]
+    ],
+    "exterior_partition": [
+      [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ]
+    ],
+    "cyclic_pairing_by_rotation": [
+      144,
+      192,
+      624,
+      0,
+      384
+    ],
+    "reflected_pairing_by_rotation": [
+      336,
+      0,
+      576,
+      144,
+      192
+    ],
+    "cyclic_pairing": 1344,
+    "reflected_pairing": 1248,
+    "difference": 96
+  },
+  "six_boundary_witness": {
+    "boundary_size": 6,
+    "color_count": 2,
+    "edge_multiplicity": [
+      [
+        1,
+        5,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        2,
+        4,
+        1
+      ],
+      [
+        2,
+        5,
+        1
+      ],
+      [
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        6,
+        1
+      ]
+    ],
+    "exterior_partition": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ]
+    ],
+    "cyclic_pairing_by_rotation": [
+      4,
+      0,
+      4,
+      4,
+      0,
+      4
+    ],
+    "reflected_pairing_by_rotation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cyclic_pairing": 16,
+    "reflected_pairing": 0,
+    "difference": 16
+  },
+  "chiral_network": {
+    "boundary_size": 5,
+    "internal_vertex_count": 10,
+    "edge_count": 25,
+    "possible_reflection_extensions_checked": 32,
+    "actual_reflection_extensions": []
+  }
+}

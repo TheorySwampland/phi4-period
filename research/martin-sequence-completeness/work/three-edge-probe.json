@@ -1,0 +1,132 @@
+{
+  "purpose": "Necessary all-parameter trilinear certificate test at unit background",
+  "source": "source/periods-1603.04289v2.txt",
+  "graph_hyperdeterminant_checks": 8960,
+  "decompletion": {
+    "30": [
+      {
+        "decompletion_vertex": 1,
+        "edge_count": 16,
+        "spanning_tree_count": 3800,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 3,
+        "edge_count": 16,
+        "spanning_tree_count": 3616,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 5,
+        "edge_count": 16,
+        "spanning_tree_count": 3665,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 6,
+        "edge_count": 16,
+        "spanning_tree_count": 3707,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 7,
+        "edge_count": 16,
+        "spanning_tree_count": 3698,
+        "triple_count": 560
+      }
+    ],
+    "31": [
+      {
+        "decompletion_vertex": 1,
+        "edge_count": 16,
+        "spanning_tree_count": 3832,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 3,
+        "edge_count": 16,
+        "spanning_tree_count": 3735,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 4,
+        "edge_count": 16,
+        "spanning_tree_count": 3720,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 5,
+        "edge_count": 16,
+        "spanning_tree_count": 3651,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 6,
+        "edge_count": 16,
+        "spanning_tree_count": 3724,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 8,
+        "edge_count": 16,
+        "spanning_tree_count": 3808,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 10,
+        "edge_count": 16,
+        "spanning_tree_count": 3762,
+        "triple_count": 560
+      }
+    ],
+    "35": [
+      {
+        "decompletion_vertex": 1,
+        "edge_count": 16,
+        "spanning_tree_count": 3888,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 2,
+        "edge_count": 16,
+        "spanning_tree_count": 3700,
+        "triple_count": 560
+      }
+    ],
+    "36": [
+      {
+        "decompletion_vertex": 1,
+        "edge_count": 16,
+        "spanning_tree_count": 3696,
+        "triple_count": 560
+      },
+      {
+        "decompletion_vertex": 2,
+        "edge_count": 16,
+        "spanning_tree_count": 3591,
+        "triple_count": 560
+      }
+    ]
+  },
+  "pair_result": [
+    {
+      "pair": [
+        30,
+        36
+      ],
+      "common_fingerprint_count": 0,
+      "candidate_pair_count": 0,
+      "candidate": []
+    },
+    {
+      "pair": [
+        31,
+        35
+      ],
+      "common_fingerprint_count": 0,
+      "candidate_pair_count": 0,
+      "candidate": []
+    }
+  ],
+  "elapsed_seconds": 0.28089229203760624
+}

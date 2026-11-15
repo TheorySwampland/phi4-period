@@ -1,0 +1,28 @@
+{
+  "purpose": "Exact principal-minor identity and first four graph partial diagonals",
+  "symmetric_matrix_variable": [
+    "p",
+    "q",
+    "t",
+    "u",
+    "v",
+    "w"
+  ],
+  "coefficient": [
+    "1",
+    "p",
+    "q",
+    "p*q - u**2",
+    "t",
+    "p*t - v**2",
+    "q*t - w**2",
+    "p*q*t - p*w**2 - q*v**2 - t*u**2 + 2*u*v*w"
+  ],
+  "hyperdeterminant": "0",
+  "graph_diagonal_formula": {
+    "1": "2*e1",
+    "2": "36*e2",
+    "3": "-70*e1**3 + 480*e1*e2 + 240*e3",
+    "4": "-1225*e1**4/2 + 2100*e1**2*e2 + 4200*e1*e3 + 6300*e2**2 + 4200*e4"
+  }
+}
