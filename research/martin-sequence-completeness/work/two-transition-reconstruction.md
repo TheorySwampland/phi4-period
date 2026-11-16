@@ -1,5 +1,7 @@
 # Reconstruction after two independent vertex transitions
 
+**Application update.** These reconstruction formulas remain valid. For the specific \(31/35\) pair, the [common-good-corner obstruction](independent-transition-good-martin.md) excludes all 4,032 standard double-core and 25,920 triple-core complementary homogeneous Gamma-multiplied pointwise identities, even with nonconstant multipliers, under the recorded counter and analytic premises. The [finite real-chain extension](corner-mixture-gamma-rigidity.md) applies under its ordinary convergence hypotheses. Additive identities and identities holding only after summation or Barnes integration remain outside that exclusion.
+
 Research date: 2026-11-15. This supplies the normalization and convergence domain for a new two-transition search on the remaining exceptional pair. It is a proposed extension of the established one-transition formulas, pending independent review. The two removed vertices must be nonadjacent. No endpoint certificate is claimed here.
 
 ## Core and coefficient formula

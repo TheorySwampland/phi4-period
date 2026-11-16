@@ -1,5 +1,7 @@
 # Static planar duality on two-transition states
 
+**Subsequent target status.** The [common-good-corner obstruction](independent-transition-good-martin.md) now excludes all 4,032 standard double-core and 25,920 triple-core complementary homogeneous Gamma-multiplied pointwise identities, including nonconstant multipliers, under its stated counter and analytic premises. The [finite real-chain extension](corner-mixture-gamma-rigidity.md) applies under its ordinary convergence hypotheses. The duality identities and exact states below remain valid; further expansion toward those excluded endpoints is unnecessary.
+
 Research date: 2026-11-15. The static scan finds applicable compressed weighted planar duals that were absent from the earlier one-transition anchor scan. It produces one new nonnegative ten-vertex state and a new signed eight-vertex state with gamma factor one. It gives no direct \(31/35\) target. A subsequent, separately bounded no-insertion continuation from the signed eight-vertex state exhausts in two states.
 
 ## Scan domain

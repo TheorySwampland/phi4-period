@@ -1,6 +1,6 @@
 # Exceptional eight-loop pair reduction
 
-Research date: 2026-11-15. The identities for \(P_{8,30},P_{8,36}\) and \(P_{8,31},P_{8,35}\) remain unproved for all sequence indices. This exploration isolates exact local replacements, derives a parameter-dependent Martin sum, and excludes several simple ways to identify its summands. None of the calculations below is an additional check of a finite Martin-sequence prefix.
+Research date: 2026-11-15. This note records the original reduction of the two exceptional pairs. The all-index identity for \(P_{8,30},P_{8,36}\) was subsequently proved by the [star–triangle certificate](star-triangle-certificate.md); \(P_{8,31},P_{8,35}\) remains unresolved. The local replacements, parameter-dependent Martin sum, and restricted obstructions below remain valid. None of these calculations is an additional check of a finite Martin-sequence prefix.
 
 ## Source
 
@@ -106,4 +106,4 @@ The matching-replacement descriptions instead expose six boundary terminals. The
 
 ## Remaining target
 
-The exploration has reduced the search space without establishing the exceptional equalities. A useful next calculation is a nontrivial identity between the symmetrized weighted-core invariants in (2), or a transformation of the factorial sums in (1) or (3). A proof cannot rely only on graph relabeling of these cores, on a universal five-vertex edge slide, or on direct cofacial planar duality of the common six-terminal core: each of those routes has the explicit obstruction above.
+For the still-open \(31/35\) pair, a useful target is a nontrivial identity between the weighted-core invariants in (2), or a transformation of the factorial sums in (1) or (3). A proof cannot rely only on graph relabeling of these cores, on a universal five-vertex edge slide, or on direct cofacial planar duality of the common six-terminal core: each of those restricted routes has the explicit obstruction above. The later \(30/36\) certificate uses additional weighted graph moves and does not contradict these obstructions.

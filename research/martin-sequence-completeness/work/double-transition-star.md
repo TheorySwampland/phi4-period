@@ -1,5 +1,7 @@
 # Two-transition star search for the remaining exceptional pair
 
+**Subsequent target status.** The [common-good-corner obstruction](independent-transition-good-martin.md) now excludes all 4,032 standard double-core and 25,920 triple-core complementary homogeneous Gamma-multiplied pointwise identities, including nonconstant multipliers, under its stated counter and analytic premises. The [finite real-chain extension](corner-mixture-gamma-rigidity.md) applies under its ordinary convergence hypotheses. This record preserves the earlier finite move class and computations; a larger orbit cannot repair the endpoint invariant mismatch.
+
 Research date: 2026-11-15. This finite search excludes the specified whole-triangle, full-product-cone move class for \(P_{8,31}/P_{8,35}\) with at most ten vertices. The search exhausted its queue in 17.29 seconds; its conclusion is not a timeout or state-limit observation. It does not settle the exceptional identity or exclude partial triangle insertion, signed weights, a smaller parameter chamber, or a larger vertex cap.
 
 ## Parameter domain

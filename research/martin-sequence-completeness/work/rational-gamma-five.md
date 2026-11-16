@@ -140,7 +140,7 @@ The zero-charge condition in (1) forces \(t=0\), completing the proof. ∎
 
 ## Scope and record
 
-The exact finite step examines one coefficient denominator, five. It does not extrapolate to other denominators, and it does not claim that residue tests alone are sufficient. The nonphysical zero-charge counter \(C_aC_bC_c/C_r\) explicitly demonstrates why the physical divisor condition matters.
+The exact finite step examines one coefficient denominator, five. It does not extrapolate to other denominators, and it does not claim that residue tests alone are sufficient. The nonphysical zero-charge counter \(C_aC_bC_c/C_r\) explicitly demonstrates why the physical divisor condition matters. For actual covered core identities, the subsequent [colored constant-term theorem](multivariate-core-gamma-rigidity.md) removes the denominator bound using additional Lucas congruences from the graph family; this finite classification remains a separate exact control.
 
 For a genuine all-dimensional fixed-coordinate standard-core identity in this class, the theorem makes its Gamma multiplier identically one; the usual Barnes reconstruction can then recover equality of the original full families. A factor present only inside a Barnes integral, an additive identity, or an isolated equality at \(r=1\) does not supply the pointwise homogeneous identity needed to derive (2).
 

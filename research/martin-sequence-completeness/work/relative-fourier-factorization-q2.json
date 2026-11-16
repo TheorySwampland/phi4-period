@@ -1,0 +1,1378 @@
+{
+  "scope": "One deterministic local q2 word; no dataset scan or graph orbit",
+  "coordinate": [
+    "p",
+    "q"
+  ],
+  "domain": "p,q>0; r=p+q; D=4r",
+  "helper_embedding": {
+    "p": [
+      1,
+      0,
+      0
+    ],
+    "q": [
+      0,
+      1,
+      1
+    ],
+    "r": [
+      1,
+      1,
+      1
+    ],
+    "projection": "(x,y,y) maps to (x,y); no helper globals mutated"
+  },
+  "vertex_name": {
+    "0": "A",
+    "1": "x1",
+    "2": "x2",
+    "3": "x3",
+    "4": "u",
+    "5": "v"
+  },
+  "fixed_unintegrated_boundary": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "forward_word": [
+    "insert v in (u,x2,x3), beta=(q,r,p)",
+    "reflect u at (A,x2)|(x1,v), delta=+q",
+    "twist {u,v} at (A,x1,x2,x3), t=q,z=0"
+  ],
+  "gamma_factor": [
+    [
+      [
+        0,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      -1
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      -1
+    ]
+  ],
+  "gamma_formula": "Gamma(p)Gamma(q)/(Gamma(r+p)Gamma(r+q))",
+  "reflection_and_twist_gamma_factor_one": true,
+  "target_labeled_edges_exact": true,
+  "boundary_degrees_preserved": true,
+  "marked_boundary_never_integrated_or_relabelled": true,
+  "all_local_star_arguments_strictly_between_zero_and_2r": true,
+  "all_forward_collision_margins_positive": true,
+  "reverse_recovers_source_and_zero_counter": true,
+  "protected_file_sha256": {
+    "relative_fourier_factorization.py": "bc862636874e11269d38984c90d48cbd76c77e054cc9dcc411ffa787bda9c76a",
+    "relative-fourier-factorization.json": "bb8e6ccabbf47a45dc0140162126f1b6facf7163a8383e0d20fbb366889d8ae1",
+    "relative-fourier-inverse.json.gz": "7583d6811b00f2bdab9b7ed87cadb5484b44c90f67af1bf4da1402e4e2cbdfe6"
+  },
+  "protected_files_unchanged": true,
+  "helper_globals_unchanged": true,
+  "forward": [
+    {
+      "edges": [
+        [
+          0,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "gamma_output_over_source": [],
+      "move": null,
+      "collision_margin": [
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 0,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 1,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 3,
+          "margin": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "edges": [
+        [
+          0,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          2,
+          5,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          3,
+          5,
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          4,
+          5,
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "gamma_output_over_source": [
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "move": {
+        "kind": "star_insertion",
+        "triangle": [
+          4,
+          2,
+          3
+        ],
+        "beta": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "center": 5,
+        "alpha": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "collision_margin": [
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 0,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 1,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            2
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 3,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 0,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 1,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 3,
+          "margin": [
+            0,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": null,
+          "margin": [
+            1,
+            0
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 0,
+          "margin": [
+            2,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 1,
+          "margin": [
+            2,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 3,
+          "margin": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "edges": [
+        [
+          0,
+          2,
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          0,
+          4,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          1,
+          5,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          2,
+          5,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          3,
+          5,
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          4,
+          5,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "gamma_output_over_source": [
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "move": {
+        "kind": "four_star_reflection",
+        "center": 4,
+        "order": [
+          0,
+          2,
+          1,
+          5
+        ],
+        "delta": [
+          0,
+          1
+        ],
+        "old": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "new": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "collision_margin": [
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 0,
+          "margin": [
+            1,
+            0
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 1,
+          "margin": [
+            1,
+            2
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 3,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 0,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 1,
+          "margin": [
+            2,
+            1
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 3,
+          "margin": [
+            0,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": null,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 0,
+          "margin": [
+            2,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 1,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 3,
+          "margin": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "edges": [
+        [
+          0,
+          4,
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          0,
+          5,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          3,
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          2,
+          5,
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          3,
+          5,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          4,
+          5,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "gamma_output_over_source": [
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "move": {
+        "kind": "compensated_twist",
+        "interior": [
+          4,
+          5
+        ],
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "charges": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "t": [
+          0,
+          1
+        ],
+        "z": [
+          0,
+          0
+        ]
+      },
+      "collision_margin": [
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 0,
+          "margin": [
+            1,
+            2
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 1,
+          "margin": [
+            1,
+            0
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 2,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            4
+          ],
+          "boundary": 3,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 0,
+          "margin": [
+            2,
+            1
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 1,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 2,
+          "margin": [
+            0,
+            1
+          ]
+        },
+        {
+          "interior": [
+            5
+          ],
+          "boundary": 3,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": null,
+          "margin": [
+            1,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 0,
+          "margin": [
+            2,
+            2
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 1,
+          "margin": [
+            2,
+            1
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 2,
+          "margin": [
+            1,
+            2
+          ]
+        },
+        {
+          "interior": [
+            4,
+            5
+          ],
+          "boundary": 3,
+          "margin": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "reverse": [
+    {
+      "move": {
+        "kind": "compensated_twist",
+        "interior": [
+          4,
+          5
+        ],
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "charges": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "t": [
+          0,
+          -1
+        ],
+        "z": [
+          0,
+          0
+        ]
+      },
+      "matches_forward_state": 2,
+      "edges": [
+        [
+          0,
+          2,
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          0,
+          4,
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          1,
+          5,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          2,
+          5,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          3,
+          5,
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          4,
+          5,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "gamma_output_over_source": [
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "collision_certificate": "forward[2]"
+    },
+    {
+      "move": {
+        "kind": "four_star_reflection",
+        "center": 4,
+        "order": [
+          0,
+          2,
+          1,
+          5
+        ],
+        "delta": [
+          0,
+          -1
+        ],
+        "old": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "new": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "matches_forward_state": 1,
+      "edges": [
+        [
+          0,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            -1,
+            0
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          2,
+          5,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          3,
+          5,
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          4,
+          5,
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "gamma_output_over_source": [
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          -1
+        ]
+      ],
+      "collision_certificate": "forward[1]"
+    },
+    {
+      "move": {
+        "kind": "star_contraction",
+        "center": 5,
+        "neighbors": [
+          2,
+          3,
+          4
+        ],
+        "alpha": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "beta": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "matches_forward_state": 0,
+      "edges": [
+        [
+          0,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          1,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          2,
+          4,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "gamma_output_over_source": [],
+      "collision_certificate": "forward[0]"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Central projection and parameter transport of the dual frontier
 
+**Subsequent target status.** The [common-good-corner obstruction](independent-transition-good-martin.md) now excludes all 4,032 standard double-core and 25,920 triple-core complementary homogeneous Gamma-multiplied pointwise identities, including nonconstant multipliers, under its stated counter and analytic premises. The [finite real-chain extension](corner-mixture-gamma-rigidity.md) applies under its ordinary convergence hypotheses. The saved queue remains historical weighted-identity data; it need not be exhausted for those excluded endpoints.
+
 Research date: 2026-11-15. The saved output-10 frontier contains many repeated central graphs, but these repeats do not justify merging arbitrary symbolic states. The concrete reduction found here is a proved two-element symmetry of both the source graph and its gamma counter. It reduces the pending search by roughly one quarter. No infinite-order parameter transport has been found, and no finite-component claim follows from the bounded central weights.
 
 ## Source and diagnostic

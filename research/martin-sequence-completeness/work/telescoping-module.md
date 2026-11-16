@@ -1,6 +1,6 @@
 # Polynomial certificate for the exceptional Martin identity
 
-Research date: 2026-11-15. This exploration replaces an unrestricted search among weighted graphs by a fixed polynomial differential-operator certificate problem. It does not prove the exceptional all-index identity. It also strengthens the surviving weighted-core candidate from a symmetrized sum to a pointwise equality under a fixed permutation of its three parameters.
+Research date: 2026-11-15. This exploration replaces an unrestricted search among weighted graphs by a fixed polynomial differential-operator certificate problem. The module construction does not itself prove an exceptional all-index identity. The two \(30/36\) pointwise candidates below were subsequently proved by the [star–triangle certificate](star-triangle-certificate.md); the \(31/35\) pointwise candidate and a certificate within this polynomial module remain unresolved.
 
 ## Pointwise candidate
 
@@ -25,7 +25,9 @@ Each parameter permutation in (1) agrees with the already recorded corner data a
 | \(30,3\) and \(36,1\) | \(1452869966543090530911919276032000\) |
 | \(30,5\) and \(36,2\) | \(1493215752728990901760847511552000\) |
 
-The individual values, not just their sums, are retained in the result. The calculation used 5,728 cached states and approximately 1.5 seconds, below its stated 200,000-state and 180-second limits. It tests a proposed auxiliary identity, not another prefix of the original Martin sequences. None of the equalities in (1) is proved for arbitrary parameters.
+The individual values, not just their sums, are retained in the result. The calculation used 5,728 cached states and approximately 1.5 seconds, below its stated 200,000-state and 180-second limits. It tests auxiliary identities, not another prefix of the original Martin sequences. The second and third equalities in (1) now have exact certificates for arbitrary nonnegative integer parameters; the first remains a conjectural auxiliary identity.
+
+A later [fully distinct test](telescoping-core-distinct.md) treats only the remaining \(31/35\) candidate on all six permutations of \((3,2,1)\). Every same-assignment difference is zero. This covers a six-element parameter orbit, whereas \((2,1,1)\) still has two equal entries. The new test retains the pointwise candidate but does not prove an all-parameter identity.
 
 If any candidate (1) is established for all nonnegative integers \(a,b,c\), the exact first-transition factorial sum immediately proves the corresponding exceptional Martin-sequence equality. Thus a pointwise weighted-core certificate remains a viable and more focused target despite the previously proved absence of termwise weighted graph isomorphisms and twists.
 
@@ -221,7 +223,7 @@ The polynomial presentation also makes one continuous shortcut impossible. For \
 
 The Bernstein basis is linearly independent, so this would be constant in \(u\) only if all the interpolation values \(M(G_t)\) were equal. Their recorded \(r=2\) values disprove that. A continuous-flow certificate must therefore use additional auxiliary monomials, or the proof must retain a genuinely discrete cancellation; linear mixing of the two endpoint graph monomials cannot suffice.
 
-The useful next step is either a certificate for one of the pointwise candidates (1), or a mixed-vertex operator cancellation of the explicit obstruction \(B_r\). The previous reflection parities remain false. No all-index exceptional equality, and no resolution of the original single-period converse, follows from the present batch.
+The useful next step within this module is a certificate for the remaining \(31/35\) pointwise candidate, or a mixed-vertex operator cancellation of the explicit \(B_r\) for \(30/36\). The latter now has zero Martin evaluation by the separate graph certificate, but its displayed operator decomposition is still unavailable. The previous reflection parities remain false. This module work does not resolve the original single-period converse.
 
 The asymmetric probe is reproducible with:
 

@@ -1,0 +1,2052 @@
+{
+  "purpose": "Unit-corner Martin invariant needed for pointwise double-core identity; no original-graph prefix or higher corner index",
+  "corner_graph_count": 162,
+  "template_count": 18,
+  "relative_frame_count": 72,
+  "case_count": 4032,
+  "surviving_case_count": 0,
+  "eliminated_case_count": 4032,
+  "distinct_eliminated_matrix_pair_count": 1638,
+  "normalization": "unordered partitions of12 labeled decompletion edges into two6-edge spanning trees",
+  "elapsed_seconds": 0.08515645796433091,
+  "source_canonical_matrix_class": [
+    {
+      "values": [
+        48,
+        68,
+        68,
+        68,
+        48,
+        68,
+        86,
+        86,
+        84
+      ],
+      "templates": [
+        "31:1,6"
+      ]
+    },
+    {
+      "values": [
+        56,
+        56,
+        72,
+        56,
+        72,
+        56,
+        72,
+        92,
+        92
+      ],
+      "templates": [
+        "31:1,8"
+      ]
+    },
+    {
+      "values": [
+        48,
+        68,
+        68,
+        72,
+        56,
+        56,
+        84,
+        86,
+        86
+      ],
+      "templates": [
+        "31:1,9"
+      ]
+    },
+    {
+      "values": [
+        48,
+        48,
+        72,
+        68,
+        68,
+        92,
+        68,
+        68,
+        92
+      ],
+      "templates": [
+        "31:1,10"
+      ]
+    },
+    {
+      "values": [
+        0,
+        56,
+        56,
+        72,
+        92,
+        92,
+        72,
+        92,
+        92
+      ],
+      "templates": [
+        "31:3,4"
+      ]
+    },
+    {
+      "values": [
+        32,
+        56,
+        56,
+        86,
+        68,
+        86,
+        86,
+        86,
+        68
+      ],
+      "templates": [
+        "31:3,5"
+      ]
+    },
+    {
+      "values": [
+        48,
+        48,
+        48,
+        68,
+        86,
+        86,
+        68,
+        86,
+        86
+      ],
+      "templates": [
+        "31:3,8"
+      ]
+    },
+    {
+      "values": [
+        32,
+        56,
+        56,
+        68,
+        86,
+        86,
+        68,
+        86,
+        86
+      ],
+      "templates": [
+        "31:3,10"
+      ]
+    },
+    {
+      "values": [
+        32,
+        32,
+        48,
+        86,
+        86,
+        84,
+        92,
+        92,
+        72
+      ],
+      "templates": [
+        "31:4,5"
+      ]
+    },
+    {
+      "values": [
+        32,
+        32,
+        48,
+        84,
+        86,
+        86,
+        86,
+        84,
+        86
+      ],
+      "templates": [
+        "31:4,6"
+      ]
+    },
+    {
+      "values": [
+        48,
+        78,
+        78,
+        78,
+        48,
+        84,
+        78,
+        84,
+        48
+      ],
+      "templates": [
+        "31:5,9"
+      ]
+    },
+    {
+      "values": [
+        32,
+        68,
+        68,
+        86,
+        56,
+        86,
+        86,
+        86,
+        56
+      ],
+      "templates": [
+        "31:5,10"
+      ]
+    },
+    {
+      "values": [
+        32,
+        84,
+        86,
+        84,
+        32,
+        86,
+        86,
+        86,
+        48
+      ],
+      "templates": [
+        "31:6,7"
+      ]
+    },
+    {
+      "values": [
+        48,
+        68,
+        68,
+        86,
+        56,
+        78,
+        86,
+        78,
+        56
+      ],
+      "templates": [
+        "31:6,8"
+      ]
+    }
+  ],
+  "target_canonical_matrix_class": [
+    {
+      "values": [
+        48,
+        48,
+        48,
+        56,
+        92,
+        92,
+        68,
+        86,
+        86
+      ],
+      "templates": [
+        "35:1,6"
+      ]
+    },
+    {
+      "values": [
+        32,
+        56,
+        56,
+        56,
+        92,
+        92,
+        56,
+        92,
+        92
+      ],
+      "templates": [
+        "35:1,10"
+      ]
+    },
+    {
+      "values": [
+        48,
+        56,
+        68,
+        56,
+        84,
+        86,
+        68,
+        86,
+        72
+      ],
+      "templates": [
+        "35:2,4"
+      ]
+    },
+    {
+      "values": [
+        32,
+        68,
+        72,
+        68,
+        72,
+        86,
+        72,
+        86,
+        68
+      ],
+      "templates": [
+        "35:2,7"
+      ]
+    }
+  ],
+  "shared_canonical_matrix": [],
+  "surviving_case": [],
+  "pair_summary": [
+    {
+      "source": "31:1,6",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,6",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,6",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,6",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,8",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,8",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,8",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,8",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,9",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,9",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,9",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,9",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,10",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,10",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,10",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:1,10",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,4",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,4",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,4",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,4",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,5",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,5",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,5",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,5",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,8",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,8",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,8",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,8",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,10",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,10",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,10",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:3,10",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,5",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,5",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,5",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,5",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,6",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,6",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,6",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:4,6",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,9",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,9",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,9",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,9",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,10",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,10",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,10",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:5,10",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,7",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,7",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,7",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,7",
+      "target": "35:2,7",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,8",
+      "target": "35:1,6",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,8",
+      "target": "35:1,10",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,8",
+      "target": "35:2,4",
+      "eliminated": 72
+    },
+    {
+      "source": "31:6,8",
+      "target": "35:2,7",
+      "eliminated": 72
+    }
+  ],
+  "template_matrices": [
+    {
+      "key": "31:1,6",
+      "removed_pair": [
+        1,
+        6
+      ],
+      "matrix": [
+        [
+          68,
+          48,
+          68
+        ],
+        [
+          48,
+          68,
+          68
+        ],
+        [
+          86,
+          86,
+          84
+        ]
+      ],
+      "canonical_values": [
+        48,
+        68,
+        68,
+        68,
+        48,
+        68,
+        86,
+        86,
+        84
+      ]
+    },
+    {
+      "key": "31:1,8",
+      "removed_pair": [
+        1,
+        8
+      ],
+      "matrix": [
+        [
+          56,
+          72,
+          56
+        ],
+        [
+          72,
+          56,
+          56
+        ],
+        [
+          92,
+          92,
+          72
+        ]
+      ],
+      "canonical_values": [
+        56,
+        56,
+        72,
+        56,
+        72,
+        56,
+        72,
+        92,
+        92
+      ]
+    },
+    {
+      "key": "31:1,9",
+      "removed_pair": [
+        1,
+        9
+      ],
+      "matrix": [
+        [
+          56,
+          56,
+          72
+        ],
+        [
+          68,
+          68,
+          48
+        ],
+        [
+          86,
+          86,
+          84
+        ]
+      ],
+      "canonical_values": [
+        48,
+        68,
+        68,
+        72,
+        56,
+        56,
+        84,
+        86,
+        86
+      ]
+    },
+    {
+      "key": "31:1,10",
+      "removed_pair": [
+        1,
+        10
+      ],
+      "matrix": [
+        [
+          68,
+          68,
+          48
+        ],
+        [
+          68,
+          68,
+          48
+        ],
+        [
+          92,
+          92,
+          72
+        ]
+      ],
+      "canonical_values": [
+        48,
+        48,
+        72,
+        68,
+        68,
+        92,
+        68,
+        68,
+        92
+      ]
+    },
+    {
+      "key": "31:3,4",
+      "removed_pair": [
+        3,
+        4
+      ],
+      "matrix": [
+        [
+          0,
+          72,
+          72
+        ],
+        [
+          56,
+          92,
+          92
+        ],
+        [
+          56,
+          92,
+          92
+        ]
+      ],
+      "canonical_values": [
+        0,
+        56,
+        56,
+        72,
+        92,
+        92,
+        72,
+        92,
+        92
+      ]
+    },
+    {
+      "key": "31:3,5",
+      "removed_pair": [
+        3,
+        5
+      ],
+      "matrix": [
+        [
+          56,
+          56,
+          32
+        ],
+        [
+          68,
+          86,
+          86
+        ],
+        [
+          86,
+          68,
+          86
+        ]
+      ],
+      "canonical_values": [
+        32,
+        56,
+        56,
+        86,
+        68,
+        86,
+        86,
+        86,
+        68
+      ]
+    },
+    {
+      "key": "31:3,8",
+      "removed_pair": [
+        3,
+        8
+      ],
+      "matrix": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          86,
+          86,
+          68
+        ],
+        [
+          86,
+          86,
+          68
+        ]
+      ],
+      "canonical_values": [
+        48,
+        48,
+        48,
+        68,
+        86,
+        86,
+        68,
+        86,
+        86
+      ]
+    },
+    {
+      "key": "31:3,10",
+      "removed_pair": [
+        3,
+        10
+      ],
+      "matrix": [
+        [
+          56,
+          56,
+          32
+        ],
+        [
+          86,
+          86,
+          68
+        ],
+        [
+          86,
+          86,
+          68
+        ]
+      ],
+      "canonical_values": [
+        32,
+        56,
+        56,
+        68,
+        86,
+        86,
+        68,
+        86,
+        86
+      ]
+    },
+    {
+      "key": "31:4,5",
+      "removed_pair": [
+        4,
+        5
+      ],
+      "matrix": [
+        [
+          32,
+          32,
+          48
+        ],
+        [
+          92,
+          92,
+          72
+        ],
+        [
+          86,
+          86,
+          84
+        ]
+      ],
+      "canonical_values": [
+        32,
+        32,
+        48,
+        86,
+        86,
+        84,
+        92,
+        92,
+        72
+      ]
+    },
+    {
+      "key": "31:4,6",
+      "removed_pair": [
+        4,
+        6
+      ],
+      "matrix": [
+        [
+          32,
+          32,
+          48
+        ],
+        [
+          84,
+          86,
+          86
+        ],
+        [
+          86,
+          84,
+          86
+        ]
+      ],
+      "canonical_values": [
+        32,
+        32,
+        48,
+        84,
+        86,
+        86,
+        86,
+        84,
+        86
+      ]
+    },
+    {
+      "key": "31:5,9",
+      "removed_pair": [
+        5,
+        9
+      ],
+      "matrix": [
+        [
+          48,
+          84,
+          78
+        ],
+        [
+          84,
+          48,
+          78
+        ],
+        [
+          78,
+          78,
+          48
+        ]
+      ],
+      "canonical_values": [
+        48,
+        78,
+        78,
+        78,
+        48,
+        84,
+        78,
+        84,
+        48
+      ]
+    },
+    {
+      "key": "31:5,10",
+      "removed_pair": [
+        5,
+        10
+      ],
+      "matrix": [
+        [
+          56,
+          86,
+          68
+        ],
+        [
+          86,
+          56,
+          68
+        ],
+        [
+          86,
+          86,
+          32
+        ]
+      ],
+      "canonical_values": [
+        32,
+        68,
+        68,
+        86,
+        56,
+        86,
+        86,
+        86,
+        56
+      ]
+    },
+    {
+      "key": "31:6,7",
+      "removed_pair": [
+        6,
+        7
+      ],
+      "matrix": [
+        [
+          32,
+          84,
+          86
+        ],
+        [
+          84,
+          32,
+          86
+        ],
+        [
+          86,
+          86,
+          48
+        ]
+      ],
+      "canonical_values": [
+        32,
+        84,
+        86,
+        84,
+        32,
+        86,
+        86,
+        86,
+        48
+      ]
+    },
+    {
+      "key": "31:6,8",
+      "removed_pair": [
+        6,
+        8
+      ],
+      "matrix": [
+        [
+          56,
+          78,
+          68
+        ],
+        [
+          78,
+          56,
+          68
+        ],
+        [
+          86,
+          86,
+          48
+        ]
+      ],
+      "canonical_values": [
+        48,
+        68,
+        68,
+        86,
+        56,
+        78,
+        86,
+        78,
+        56
+      ]
+    },
+    {
+      "key": "35:1,6",
+      "removed_pair": [
+        1,
+        6
+      ],
+      "matrix": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          56,
+          92,
+          92
+        ],
+        [
+          68,
+          86,
+          86
+        ]
+      ],
+      "canonical_values": [
+        48,
+        48,
+        48,
+        56,
+        92,
+        92,
+        68,
+        86,
+        86
+      ]
+    },
+    {
+      "key": "35:1,10",
+      "removed_pair": [
+        1,
+        10
+      ],
+      "matrix": [
+        [
+          32,
+          56,
+          56
+        ],
+        [
+          56,
+          92,
+          92
+        ],
+        [
+          56,
+          92,
+          92
+        ]
+      ],
+      "canonical_values": [
+        32,
+        56,
+        56,
+        56,
+        92,
+        92,
+        56,
+        92,
+        92
+      ]
+    },
+    {
+      "key": "35:2,4",
+      "removed_pair": [
+        2,
+        4
+      ],
+      "matrix": [
+        [
+          48,
+          68,
+          56
+        ],
+        [
+          68,
+          72,
+          86
+        ],
+        [
+          56,
+          86,
+          84
+        ]
+      ],
+      "canonical_values": [
+        48,
+        56,
+        68,
+        56,
+        84,
+        86,
+        68,
+        86,
+        72
+      ]
+    },
+    {
+      "key": "35:2,7",
+      "removed_pair": [
+        2,
+        7
+      ],
+      "matrix": [
+        [
+          32,
+          72,
+          68
+        ],
+        [
+          68,
+          86,
+          72
+        ],
+        [
+          72,
+          68,
+          86
+        ]
+      ],
+      "canonical_values": [
+        32,
+        68,
+        72,
+        68,
+        72,
+        86,
+        72,
+        86,
+        68
+      ]
+    }
+  ],
+  "elementary_obstruction": {
+    "template_pair_count": 56,
+    "eliminated_by_entry_multiset": 55,
+    "remaining_eliminated_by_row_column_sum_profile": [
+      {
+        "source": "31:1,9",
+        "target": "35:2,4",
+        "source_row_column_sum_profile": [
+          [
+            184,
+            184,
+            256
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ],
+        "target_row_column_sum_profile": [
+          [
+            172,
+            226,
+            226
+          ],
+          [
+            172,
+            226,
+            226
+          ]
+        ]
+      }
+    ]
+  },
+  "marginal_obstruction": {
+    "invariant": "unordered pair of sorted row sums and sorted column sums",
+    "U": [
+      144,
+      240,
+      240
+    ],
+    "V": [
+      172,
+      226,
+      226
+    ],
+    "source_contains_V": false,
+    "source_contains_pair_U_U": false,
+    "shared_profile": [],
+    "template_profile": [
+      {
+        "template": "31:1,6",
+        "first_vertex": 1,
+        "second_vertex": 6,
+        "sorted_row_sums": [
+          184,
+          184,
+          256
+        ],
+        "sorted_column_sums": [
+          202,
+          202,
+          220
+        ],
+        "profile": [
+          [
+            184,
+            184,
+            256
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ]
+      },
+      {
+        "template": "31:1,8",
+        "first_vertex": 1,
+        "second_vertex": 8,
+        "sorted_row_sums": [
+          184,
+          184,
+          256
+        ],
+        "sorted_column_sums": [
+          184,
+          220,
+          220
+        ],
+        "profile": [
+          [
+            184,
+            184,
+            256
+          ],
+          [
+            184,
+            220,
+            220
+          ]
+        ]
+      },
+      {
+        "template": "31:1,9",
+        "first_vertex": 1,
+        "second_vertex": 9,
+        "sorted_row_sums": [
+          184,
+          184,
+          256
+        ],
+        "sorted_column_sums": [
+          204,
+          210,
+          210
+        ],
+        "profile": [
+          [
+            184,
+            184,
+            256
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ]
+      },
+      {
+        "template": "31:1,10",
+        "first_vertex": 1,
+        "second_vertex": 10,
+        "sorted_row_sums": [
+          184,
+          184,
+          256
+        ],
+        "sorted_column_sums": [
+          168,
+          228,
+          228
+        ],
+        "profile": [
+          [
+            168,
+            228,
+            228
+          ],
+          [
+            184,
+            184,
+            256
+          ]
+        ]
+      },
+      {
+        "template": "31:3,4",
+        "first_vertex": 3,
+        "second_vertex": 4,
+        "sorted_row_sums": [
+          144,
+          240,
+          240
+        ],
+        "sorted_column_sums": [
+          112,
+          256,
+          256
+        ],
+        "profile": [
+          [
+            112,
+            256,
+            256
+          ],
+          [
+            144,
+            240,
+            240
+          ]
+        ]
+      },
+      {
+        "template": "31:3,5",
+        "first_vertex": 3,
+        "second_vertex": 5,
+        "sorted_row_sums": [
+          144,
+          240,
+          240
+        ],
+        "sorted_column_sums": [
+          204,
+          210,
+          210
+        ],
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ]
+      },
+      {
+        "template": "31:3,8",
+        "first_vertex": 3,
+        "second_vertex": 8,
+        "sorted_row_sums": [
+          144,
+          240,
+          240
+        ],
+        "sorted_column_sums": [
+          184,
+          220,
+          220
+        ],
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            184,
+            220,
+            220
+          ]
+        ]
+      },
+      {
+        "template": "31:3,10",
+        "first_vertex": 3,
+        "second_vertex": 10,
+        "sorted_row_sums": [
+          144,
+          240,
+          240
+        ],
+        "sorted_column_sums": [
+          168,
+          228,
+          228
+        ],
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            168,
+            228,
+            228
+          ]
+        ]
+      },
+      {
+        "template": "31:4,5",
+        "first_vertex": 4,
+        "second_vertex": 5,
+        "sorted_row_sums": [
+          112,
+          256,
+          256
+        ],
+        "sorted_column_sums": [
+          204,
+          210,
+          210
+        ],
+        "profile": [
+          [
+            112,
+            256,
+            256
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ]
+      },
+      {
+        "template": "31:4,6",
+        "first_vertex": 4,
+        "second_vertex": 6,
+        "sorted_row_sums": [
+          112,
+          256,
+          256
+        ],
+        "sorted_column_sums": [
+          202,
+          202,
+          220
+        ],
+        "profile": [
+          [
+            112,
+            256,
+            256
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ]
+      },
+      {
+        "template": "31:5,9",
+        "first_vertex": 5,
+        "second_vertex": 9,
+        "sorted_row_sums": [
+          204,
+          210,
+          210
+        ],
+        "sorted_column_sums": [
+          204,
+          210,
+          210
+        ],
+        "profile": [
+          [
+            204,
+            210,
+            210
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ]
+      },
+      {
+        "template": "31:5,10",
+        "first_vertex": 5,
+        "second_vertex": 10,
+        "sorted_row_sums": [
+          204,
+          210,
+          210
+        ],
+        "sorted_column_sums": [
+          168,
+          228,
+          228
+        ],
+        "profile": [
+          [
+            168,
+            228,
+            228
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ]
+      },
+      {
+        "template": "31:6,7",
+        "first_vertex": 6,
+        "second_vertex": 7,
+        "sorted_row_sums": [
+          202,
+          202,
+          220
+        ],
+        "sorted_column_sums": [
+          202,
+          202,
+          220
+        ],
+        "profile": [
+          [
+            202,
+            202,
+            220
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ]
+      },
+      {
+        "template": "31:6,8",
+        "first_vertex": 6,
+        "second_vertex": 8,
+        "sorted_row_sums": [
+          202,
+          202,
+          220
+        ],
+        "sorted_column_sums": [
+          184,
+          220,
+          220
+        ],
+        "profile": [
+          [
+            184,
+            220,
+            220
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ]
+      },
+      {
+        "template": "35:1,6",
+        "first_vertex": 1,
+        "second_vertex": 6,
+        "sorted_row_sums": [
+          144,
+          240,
+          240
+        ],
+        "sorted_column_sums": [
+          172,
+          226,
+          226
+        ],
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            172,
+            226,
+            226
+          ]
+        ]
+      },
+      {
+        "template": "35:1,10",
+        "first_vertex": 1,
+        "second_vertex": 10,
+        "sorted_row_sums": [
+          144,
+          240,
+          240
+        ],
+        "sorted_column_sums": [
+          144,
+          240,
+          240
+        ],
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            144,
+            240,
+            240
+          ]
+        ]
+      },
+      {
+        "template": "35:2,4",
+        "first_vertex": 2,
+        "second_vertex": 4,
+        "sorted_row_sums": [
+          172,
+          226,
+          226
+        ],
+        "sorted_column_sums": [
+          172,
+          226,
+          226
+        ],
+        "profile": [
+          [
+            172,
+            226,
+            226
+          ],
+          [
+            172,
+            226,
+            226
+          ]
+        ]
+      },
+      {
+        "template": "35:2,7",
+        "first_vertex": 2,
+        "second_vertex": 7,
+        "sorted_row_sums": [
+          172,
+          226,
+          226
+        ],
+        "sorted_column_sums": [
+          172,
+          226,
+          226
+        ],
+        "profile": [
+          [
+            172,
+            226,
+            226
+          ],
+          [
+            172,
+            226,
+            226
+          ]
+        ]
+      }
+    ],
+    "source_profile_class": [
+      {
+        "profile": [
+          [
+            184,
+            184,
+            256
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ],
+        "templates": [
+          "31:1,6"
+        ]
+      },
+      {
+        "profile": [
+          [
+            184,
+            184,
+            256
+          ],
+          [
+            184,
+            220,
+            220
+          ]
+        ],
+        "templates": [
+          "31:1,8"
+        ]
+      },
+      {
+        "profile": [
+          [
+            184,
+            184,
+            256
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ],
+        "templates": [
+          "31:1,9"
+        ]
+      },
+      {
+        "profile": [
+          [
+            168,
+            228,
+            228
+          ],
+          [
+            184,
+            184,
+            256
+          ]
+        ],
+        "templates": [
+          "31:1,10"
+        ]
+      },
+      {
+        "profile": [
+          [
+            112,
+            256,
+            256
+          ],
+          [
+            144,
+            240,
+            240
+          ]
+        ],
+        "templates": [
+          "31:3,4"
+        ]
+      },
+      {
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ],
+        "templates": [
+          "31:3,5"
+        ]
+      },
+      {
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            184,
+            220,
+            220
+          ]
+        ],
+        "templates": [
+          "31:3,8"
+        ]
+      },
+      {
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            168,
+            228,
+            228
+          ]
+        ],
+        "templates": [
+          "31:3,10"
+        ]
+      },
+      {
+        "profile": [
+          [
+            112,
+            256,
+            256
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ],
+        "templates": [
+          "31:4,5"
+        ]
+      },
+      {
+        "profile": [
+          [
+            112,
+            256,
+            256
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ],
+        "templates": [
+          "31:4,6"
+        ]
+      },
+      {
+        "profile": [
+          [
+            204,
+            210,
+            210
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ],
+        "templates": [
+          "31:5,9"
+        ]
+      },
+      {
+        "profile": [
+          [
+            168,
+            228,
+            228
+          ],
+          [
+            204,
+            210,
+            210
+          ]
+        ],
+        "templates": [
+          "31:5,10"
+        ]
+      },
+      {
+        "profile": [
+          [
+            202,
+            202,
+            220
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ],
+        "templates": [
+          "31:6,7"
+        ]
+      },
+      {
+        "profile": [
+          [
+            184,
+            220,
+            220
+          ],
+          [
+            202,
+            202,
+            220
+          ]
+        ],
+        "templates": [
+          "31:6,8"
+        ]
+      }
+    ],
+    "target_profile_class": [
+      {
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            172,
+            226,
+            226
+          ]
+        ],
+        "templates": [
+          "35:1,6"
+        ]
+      },
+      {
+        "profile": [
+          [
+            144,
+            240,
+            240
+          ],
+          [
+            144,
+            240,
+            240
+          ]
+        ],
+        "templates": [
+          "35:1,10"
+        ]
+      },
+      {
+        "profile": [
+          [
+            172,
+            226,
+            226
+          ],
+          [
+            172,
+            226,
+            226
+          ]
+        ],
+        "templates": [
+          "35:2,4",
+          "35:2,7"
+        ]
+      }
+    ]
+  }
+}
