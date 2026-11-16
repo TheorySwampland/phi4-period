@@ -1,0 +1,23 @@
+{
+  "meaning": "CT Phi(q)^2/product(s), ordered complementary forest-pair lookup; only degree-two auxiliary polynomial, no Martin prefix",
+  "source_record": "first-exterior-polynomial.json",
+  "result": {
+    "31": {
+      "01*01": 12,
+      "01*0z": 60,
+      "01*1z": 60,
+      "0z*0z": 24,
+      "0z*1z": 96,
+      "1z*1z": 24
+    },
+    "35": {
+      "01*01": 12,
+      "01*0z": 60,
+      "01*1z": 60,
+      "0z*0z": 24,
+      "0z*1z": 96,
+      "1z*1z": 24
+    }
+  },
+  "equal": true
+}

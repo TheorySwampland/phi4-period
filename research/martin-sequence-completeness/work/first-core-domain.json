@@ -1,0 +1,5364 @@
+{
+  "meaning": "Exact maximal strict completed-cut cone, allowing signed edges",
+  "facets_positive": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      1
+    ]
+  ],
+  "normalized_vertices": [
+    [
+      -3,
+      2,
+      2
+    ],
+    [
+      1,
+      -2,
+      2
+    ],
+    [
+      1,
+      2,
+      -2
+    ]
+  ],
+  "source_sha256": "093d458994903b3b397f3ce3cd5cc9578221c065e5a6b3fb0947abf1b2ddce19",
+  "script_sha256": "64a578e5917776eae4917e625fc227a85be23db8d3ddab448569083d77c8ddfc",
+  "records": [
+    {
+      "label": 31,
+      "removed_vertex": 3,
+      "cut_count_mod_complement": 246,
+      "primitive_cut_forms": [
+        {
+          "form": [
+            0,
+            1,
+            1
+          ],
+          "nonnegative_facet_coordinates": [
+            "1",
+            "0",
+            "0"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            1,
+            1,
+            1
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/4",
+            "1/4",
+            "1/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                5,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                5,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                1,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 10
+            },
+            {
+              "shore": [
+                2,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 10
+            },
+            {
+              "shore": [
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 10
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 10
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 10
+            },
+            {
+              "shore": [
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                2,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            1,
+            2,
+            2
+          ],
+          "nonnegative_facet_coordinates": [
+            "5/4",
+            "1/4",
+            "1/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            2,
+            1,
+            2
+          ],
+          "nonnegative_facet_coordinates": [
+            "0",
+            "1",
+            "0"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            2,
+            2,
+            1
+          ],
+          "nonnegative_facet_coordinates": [
+            "0",
+            "0",
+            "1"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            2,
+            3,
+            3
+          ],
+          "nonnegative_facet_coordinates": [
+            "3/2",
+            "1/2",
+            "1/2"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                2,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            3,
+            2,
+            3
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/4",
+            "5/4",
+            "1/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            3,
+            3,
+            2
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/4",
+            "1/4",
+            "5/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            3,
+            4,
+            4
+          ],
+          "nonnegative_facet_coordinates": [
+            "7/4",
+            "3/4",
+            "3/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            4,
+            3,
+            4
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/2",
+            "3/2",
+            "1/2"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            4,
+            4,
+            3
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/2",
+            "1/2",
+            "3/2"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                1,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            4,
+            5,
+            5
+          ],
+          "nonnegative_facet_coordinates": [
+            "2",
+            "1",
+            "1"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                1,
+                2,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        }
+      ],
+      "facet_witnesses": [
+        {
+          "form": [
+            0,
+            1,
+            1
+          ],
+          "shore": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "positive_scale": 2
+        },
+        {
+          "form": [
+            2,
+            1,
+            2
+          ],
+          "shore": [
+            1,
+            4,
+            5,
+            6,
+            8,
+            10
+          ],
+          "positive_scale": 2
+        },
+        {
+          "form": [
+            2,
+            2,
+            1
+          ],
+          "shore": [
+            1,
+            4,
+            5,
+            7,
+            8,
+            10
+          ],
+          "positive_scale": 2
+        }
+      ]
+    },
+    {
+      "label": 35,
+      "removed_vertex": 1,
+      "cut_count_mod_complement": 246,
+      "primitive_cut_forms": [
+        {
+          "form": [
+            0,
+            1,
+            1
+          ],
+          "nonnegative_facet_coordinates": [
+            "1",
+            "0",
+            "0"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            1,
+            1,
+            1
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/4",
+            "1/4",
+            "1/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                5,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                6,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                3,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 8
+            },
+            {
+              "shore": [
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                3,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 6
+            },
+            {
+              "shore": [
+                2,
+                3,
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                3,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                2,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                3,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            },
+            {
+              "shore": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 4
+            }
+          ]
+        },
+        {
+          "form": [
+            1,
+            2,
+            2
+          ],
+          "nonnegative_facet_coordinates": [
+            "5/4",
+            "1/4",
+            "1/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            2,
+            1,
+            2
+          ],
+          "nonnegative_facet_coordinates": [
+            "0",
+            "1",
+            "0"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            2,
+            2,
+            1
+          ],
+          "nonnegative_facet_coordinates": [
+            "0",
+            "0",
+            "1"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            2,
+            3,
+            3
+          ],
+          "nonnegative_facet_coordinates": [
+            "3/2",
+            "1/2",
+            "1/2"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                3,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                3,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                4,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            3,
+            2,
+            3
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/4",
+            "5/4",
+            "1/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            3,
+            3,
+            2
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/4",
+            "1/4",
+            "5/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            4,
+            3,
+            4
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/2",
+            "3/2",
+            "1/2"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                4,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                8,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            4,
+            4,
+            3
+          ],
+          "nonnegative_facet_coordinates": [
+            "1/2",
+            "1/2",
+            "3/2"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                3,
+                4,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            5,
+            4,
+            5
+          ],
+          "nonnegative_facet_coordinates": [
+            "3/4",
+            "7/4",
+            "3/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                5,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        },
+        {
+          "form": [
+            5,
+            5,
+            4
+          ],
+          "nonnegative_facet_coordinates": [
+            "3/4",
+            "3/4",
+            "7/4"
+          ],
+          "cuts": [
+            {
+              "shore": [
+                2,
+                5,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                6,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                2,
+                5,
+                7,
+                8,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                6,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            },
+            {
+              "shore": [
+                3,
+                4,
+                7,
+                9,
+                10
+              ],
+              "positive_scale": 2
+            }
+          ]
+        }
+      ],
+      "facet_witnesses": [
+        {
+          "form": [
+            0,
+            1,
+            1
+          ],
+          "shore": [
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "positive_scale": 2
+        },
+        {
+          "form": [
+            2,
+            1,
+            2
+          ],
+          "shore": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "positive_scale": 2
+        },
+        {
+          "form": [
+            2,
+            2,
+            1
+          ],
+          "shore": [
+            3,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "positive_scale": 2
+        }
+      ]
+    }
+  ]
+}

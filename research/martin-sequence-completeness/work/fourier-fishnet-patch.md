@@ -103,7 +103,7 @@ The same source theorem gives a precise sufficient recipe for a general weighted
 Let \(K\) be a four-terminal patch with terminals \(S=\{a,b,c,d\}\) and \(n\) internal vertices, all of weighted degree \(2h\). Any edges assigned to the patch between terminal vertices are part of its data. Decomplete at \(a\), giving \(H=K\setminus a\), with \(m\) edges. Assume:
 
 * \(H\) has a convergent three-point integral.
-* Its three external vertices are cofacial: adding a distinguished outer triangle \(bc,cd,db\) gives a planar embedding.
+* Its three external vertices are cofacial: the graph with an added distinguished triangle \(bc,cd,db\) has a planar embedding in which this auxiliary triangle bounds an empty face. Planarity of the augmented abstract graph alone is insufficient if every such triangle separates interior vertices.
 * \(0<\alpha_e<h\) for every retained edge.
 * \(\sum_{e\in H}\alpha_e=h(n+1)\).
 

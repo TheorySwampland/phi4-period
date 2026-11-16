@@ -1,0 +1,1323 @@
+{
+  "purpose": "Exact cluster certificate for z approaching zero; no period equality inference.",
+  "source_graph_record": "first-core-exterior.json",
+  "dimension": "D=4r",
+  "collision_power": "epsilon^(2r*fused_defect)",
+  "record": [
+    {
+      "label": 31,
+      "cluster": [
+        {
+          "original_label": [],
+          "internal_name": [],
+          "edge_inside_fused_cluster": 0,
+          "fused_defect": 0,
+          "fixed_one_defect": null,
+          "single_zero_defect": null,
+          "single_moving_defect": null,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": null
+        },
+        {
+          "original_label": [
+            4
+          ],
+          "internal_name": [
+            "X"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 1,
+          "fixed_one_defect": 1,
+          "single_zero_defect": 1,
+          "single_moving_defect": 2,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            5
+          ],
+          "internal_name": [
+            "Y"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 0,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 1,
+          "single_moving_defect": 1,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 1
+        },
+        {
+          "original_label": [
+            8
+          ],
+          "internal_name": [
+            "U"
+          ],
+          "edge_inside_fused_cluster": 0,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            9
+          ],
+          "internal_name": [
+            "V"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 1,
+          "fixed_one_defect": 1,
+          "single_zero_defect": 2,
+          "single_moving_defect": 1,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 1
+        },
+        {
+          "original_label": [
+            10
+          ],
+          "internal_name": [
+            "W"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 1,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 1
+        },
+        {
+          "original_label": [
+            4,
+            5
+          ],
+          "internal_name": [
+            "X",
+            "Y"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            4,
+            8
+          ],
+          "internal_name": [
+            "X",
+            "U"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            4,
+            9
+          ],
+          "internal_name": [
+            "X",
+            "V"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            4,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            5,
+            8
+          ],
+          "internal_name": [
+            "Y",
+            "U"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            5,
+            9
+          ],
+          "internal_name": [
+            "Y",
+            "V"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            5,
+            10
+          ],
+          "internal_name": [
+            "Y",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            8,
+            9
+          ],
+          "internal_name": [
+            "U",
+            "V"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            8,
+            10
+          ],
+          "internal_name": [
+            "U",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 2,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            9,
+            10
+          ],
+          "internal_name": [
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 2,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 4,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            4,
+            5,
+            8
+          ],
+          "internal_name": [
+            "X",
+            "Y",
+            "U"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            4,
+            5,
+            9
+          ],
+          "internal_name": [
+            "X",
+            "Y",
+            "V"
+          ],
+          "edge_inside_fused_cluster": 4,
+          "fused_defect": 2,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 4,
+          "single_moving_defect": 4,
+          "free_cluster_defect": 4,
+          "infinity_decay_defect": 4
+        },
+        {
+          "original_label": [
+            4,
+            5,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "Y",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 3,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            4,
+            8,
+            9
+          ],
+          "internal_name": [
+            "X",
+            "U",
+            "V"
+          ],
+          "edge_inside_fused_cluster": 4,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            4,
+            8,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "U",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            4,
+            9,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 4,
+          "fused_defect": 2,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 4,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            5,
+            8,
+            9
+          ],
+          "internal_name": [
+            "Y",
+            "U",
+            "V"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            5,
+            8,
+            10
+          ],
+          "internal_name": [
+            "Y",
+            "U",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            5,
+            9,
+            10
+          ],
+          "internal_name": [
+            "Y",
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 4,
+          "fused_defect": 2,
+          "fixed_one_defect": 5,
+          "single_zero_defect": 5,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 4,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "U",
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 4,
+          "fused_defect": 2,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 4,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            4,
+            5,
+            8,
+            9
+          ],
+          "internal_name": [
+            "X",
+            "Y",
+            "U",
+            "V"
+          ],
+          "edge_inside_fused_cluster": 7,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            4,
+            5,
+            8,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "Y",
+            "U",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 8,
+          "fused_defect": 0,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            4,
+            5,
+            9,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "Y",
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 6,
+          "fused_defect": 2,
+          "fixed_one_defect": 5,
+          "single_zero_defect": 5,
+          "single_moving_defect": 4,
+          "free_cluster_defect": 5,
+          "infinity_decay_defect": 4
+        },
+        {
+          "original_label": [
+            4,
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "U",
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 7,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            5,
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "Y",
+            "U",
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 7,
+          "fused_defect": 1,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 4,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            4,
+            5,
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "X",
+            "Y",
+            "U",
+            "V",
+            "W"
+          ],
+          "edge_inside_fused_cluster": 10,
+          "fused_defect": 0,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 2
+        }
+      ],
+      "fused_defect_histogram": {
+        "0": 4,
+        "1": 16,
+        "2": 12
+      },
+      "critical_chain": [
+        [
+          "Y"
+        ],
+        [
+          "X",
+          "Y",
+          "U",
+          "W"
+        ],
+        [
+          "X",
+          "Y",
+          "U",
+          "V",
+          "W"
+        ]
+      ],
+      "quotient_edge_multiset": [
+        [
+          [
+            "R",
+            "Y"
+          ],
+          [
+            "R",
+            "Y"
+          ]
+        ],
+        [
+          [
+            "R",
+            "U"
+          ],
+          [
+            "R",
+            "W"
+          ],
+          [
+            "R",
+            "X"
+          ],
+          [
+            "U",
+            "W"
+          ],
+          [
+            "U",
+            "X"
+          ],
+          [
+            "W",
+            "X"
+          ]
+        ],
+        [
+          [
+            "R",
+            "V"
+          ],
+          [
+            "R",
+            "V"
+          ]
+        ]
+      ],
+      "other_region_minimum_defect": {
+        "fixed_one_defect": 1,
+        "single_zero_defect": 1,
+        "single_moving_defect": 1,
+        "free_cluster_defect": 1,
+        "infinity_decay_defect": 1
+      }
+    },
+    {
+      "label": 35,
+      "cluster": [
+        {
+          "original_label": [],
+          "internal_name": [],
+          "edge_inside_fused_cluster": 0,
+          "fused_defect": 0,
+          "fixed_one_defect": null,
+          "single_zero_defect": null,
+          "single_moving_defect": null,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": null
+        },
+        {
+          "original_label": [
+            6
+          ],
+          "internal_name": [
+            "A"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 0,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 1,
+          "single_moving_defect": 1,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            7
+          ],
+          "internal_name": [
+            "B"
+          ],
+          "edge_inside_fused_cluster": 0,
+          "fused_defect": 2,
+          "fixed_one_defect": 1,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 1
+        },
+        {
+          "original_label": [
+            8
+          ],
+          "internal_name": [
+            "C"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 1,
+          "fixed_one_defect": 1,
+          "single_zero_defect": 2,
+          "single_moving_defect": 1,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            9
+          ],
+          "internal_name": [
+            "H"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 1,
+          "single_moving_defect": 2,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 1
+        },
+        {
+          "original_label": [
+            10
+          ],
+          "internal_name": [
+            "E"
+          ],
+          "edge_inside_fused_cluster": 0,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": null,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            6,
+            7
+          ],
+          "internal_name": [
+            "A",
+            "B"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            6,
+            8
+          ],
+          "internal_name": [
+            "A",
+            "C"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 4
+        },
+        {
+          "original_label": [
+            6,
+            9
+          ],
+          "internal_name": [
+            "A",
+            "H"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 2,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            6,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            7,
+            8
+          ],
+          "internal_name": [
+            "B",
+            "C"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 3,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 4,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            7,
+            9
+          ],
+          "internal_name": [
+            "B",
+            "H"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 3,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 4,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            7,
+            10
+          ],
+          "internal_name": [
+            "B",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 1,
+          "fused_defect": 3,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            8,
+            9
+          ],
+          "internal_name": [
+            "C",
+            "H"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            8,
+            10
+          ],
+          "internal_name": [
+            "C",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            9,
+            10
+          ],
+          "internal_name": [
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 2,
+          "fused_defect": 2,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            6,
+            7,
+            8
+          ],
+          "internal_name": [
+            "A",
+            "B",
+            "C"
+          ],
+          "edge_inside_fused_cluster": 4,
+          "fused_defect": 2,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 4,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 4
+        },
+        {
+          "original_label": [
+            6,
+            7,
+            9
+          ],
+          "internal_name": [
+            "A",
+            "B",
+            "H"
+          ],
+          "edge_inside_fused_cluster": 4,
+          "fused_defect": 2,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 3,
+          "single_moving_defect": 4,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            6,
+            7,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "B",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            6,
+            8,
+            9
+          ],
+          "internal_name": [
+            "A",
+            "C",
+            "H"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 3,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 4
+        },
+        {
+          "original_label": [
+            6,
+            8,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "C",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 4
+        },
+        {
+          "original_label": [
+            6,
+            9,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 2,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            7,
+            8,
+            9
+          ],
+          "internal_name": [
+            "B",
+            "C",
+            "H"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 3,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 4,
+          "single_moving_defect": 4,
+          "free_cluster_defect": 3,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            7,
+            8,
+            10
+          ],
+          "internal_name": [
+            "B",
+            "C",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 3,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 4,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            7,
+            9,
+            10
+          ],
+          "internal_name": [
+            "B",
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 3,
+          "fused_defect": 3,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 3,
+          "single_moving_defect": 4,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "C",
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 5,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 1,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "internal_name": [
+            "A",
+            "B",
+            "C",
+            "H"
+          ],
+          "edge_inside_fused_cluster": 6,
+          "fused_defect": 2,
+          "fixed_one_defect": 4,
+          "single_zero_defect": 4,
+          "single_moving_defect": 4,
+          "free_cluster_defect": 4,
+          "infinity_decay_defect": 4
+        },
+        {
+          "original_label": [
+            6,
+            7,
+            8,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "B",
+            "C",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 7,
+          "fused_defect": 1,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            6,
+            7,
+            9,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "B",
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 7,
+          "fused_defect": 1,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            6,
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "C",
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 8,
+          "fused_defect": 0,
+          "fixed_one_defect": 3,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 3
+        },
+        {
+          "original_label": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "B",
+            "C",
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 6,
+          "fused_defect": 2,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 3,
+          "single_moving_defect": 3,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        },
+        {
+          "original_label": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "internal_name": [
+            "A",
+            "B",
+            "C",
+            "H",
+            "E"
+          ],
+          "edge_inside_fused_cluster": 10,
+          "fused_defect": 0,
+          "fixed_one_defect": 2,
+          "single_zero_defect": 2,
+          "single_moving_defect": 2,
+          "free_cluster_defect": 2,
+          "infinity_decay_defect": 2
+        }
+      ],
+      "fused_defect_histogram": {
+        "0": 4,
+        "1": 14,
+        "2": 8,
+        "3": 6
+      },
+      "critical_chain": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "C",
+          "H",
+          "E"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "H",
+          "E"
+        ]
+      ],
+      "quotient_edge_multiset": [
+        [
+          [
+            "A",
+            "R"
+          ],
+          [
+            "A",
+            "R"
+          ]
+        ],
+        [
+          [
+            "C",
+            "E"
+          ],
+          [
+            "C",
+            "H"
+          ],
+          [
+            "C",
+            "R"
+          ],
+          [
+            "E",
+            "H"
+          ],
+          [
+            "E",
+            "R"
+          ],
+          [
+            "H",
+            "R"
+          ]
+        ],
+        [
+          [
+            "B",
+            "R"
+          ],
+          [
+            "B",
+            "R"
+          ]
+        ]
+      ],
+      "other_region_minimum_defect": {
+        "fixed_one_defect": 1,
+        "single_zero_defect": 1,
+        "single_moving_defect": 1,
+        "free_cluster_defect": 1,
+        "infinity_decay_defect": 1
+      }
+    }
+  ]
+}

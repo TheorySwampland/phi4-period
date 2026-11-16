@@ -1,0 +1,76 @@
+(* Exact diagnostic for arXiv:2607.11645v2.
+   Run: WolframKernel -script bootstrap_gram_diagnostic.wl <ancillary-directory>
+   The ancillary files remain outside the repository. *)
+sourceDirectory=If[Length[$ScriptCommandLine]>1,Last[$ScriptCommandLine],
+    "/tmp/martin-bootstrap-source/anc"];
+outputFile=FileNameJoin[{DirectoryName[$InputFileName],"bootstrap-gram-diagnostic.json"}];
+basisFile=FileNameJoin[{sourceDirectory,"4Loop_int_basis.m"}];
+relationFile=FileNameJoin[{sourceDirectory,"sysgram.m"}];
+basis=Get[basisFile];
+relations=Get[relationFile];
+variables=Union[Cases[relations,I4[_][{__Integer}],Infinity]];
+pureIndices=Select[Range[Length[basis]],
+    FreeQ[Numerator[Together[Apply[Times,basis[[#]]]]],
+        x[i_,j_]/;Max[i,j]>4]&];
+ids=ReplaceAll[variables,I4[i_][p_]:>i];
+weightedColumns=Flatten[Position[Map[MemberQ[pureIndices,#]&,ids],False]];
+pureColumns=Complement[Range[Length[variables]],weightedColumns];
+columnOrder=Join[weightedColumns,pureColumns];
+prime=1000003;
+toField[value_]:=ReplaceAll[value,
+    r_Rational:>Mod[Numerator[r]*PowerMod[Denominator[r],-1,prime],prime]];
+termRecord[var_,coefficient_]:=ReplaceAll[
+    {var,If[coefficient>prime/2,coefficient-prime,coefficient]},
+    {I4[i_][p_],c_}:><|"index"->i,"permutation"->p,"coefficient"->c|>];
+sample[point_]:=Module[{matrix,reduced,survivors},
+    matrix=Normal[Last[CoefficientArrays[
+        ReplaceAll[relations,Thread[{z,zz}->point]],variables]]]//toField;
+    reduced=RowReduce[matrix[[All,columnOrder]],Modulus->prime];
+    survivors=Select[reduced,
+        Total[Abs[Take[#,Length[weightedColumns]]]]==0&&Total[Abs[#]]>0&];
+    <|
+        "point"->point,
+        "rank_full"->MatrixRank[matrix,Modulus->prime],
+        "rank_weighted"->MatrixRank[matrix[[All,weightedColumns]],Modulus->prime],
+        "survivors"->Map[
+            Function[row,Map[
+                Function[j,termRecord[variables[[columnOrder[[j]]]],row[[j]]]],
+                Select[Range[Length[row]],row[[#]]!=0&]]],survivors]
+    |>
+];
+generatorRules=<|
+    14->{{2,1,3,4,5,6,7,8},{1,3,2,4,5,6,7,8}},
+    20->{{1,3,2,4,5,7,6,8},{1,2,4,3,6,5,7,8}},
+    43->{{2,1,3,4,6,5,7,8},{1,3,2,4,5,7,6,8}},
+    52->{{1,3,2,4,5,7,6,8},{1,2,4,3,5,6,8,7}}
+|>;
+graphRecord[index_]:=Module[{expression,denominatorEdges,numeratorEdges,generators,valid},
+    expression=Together[Apply[Times,basis[[index]]]];
+    denominatorEdges=Sort[Cases[Denominator[expression],x[a_,b_]:>{a,b},Infinity]];
+    numeratorEdges=Sort[Cases[Numerator[expression],x[a_,b_]:>{a,b},Infinity]];
+    generators=generatorRules[index];
+    valid=Apply[And,Flatten[Table[
+        Sort[Map[Sort[permutation[[#]]]&,edges]]===edges,
+        {permutation,generators},{edges,{denominatorEdges,numeratorEdges}}]]];
+    If[!valid,Print["Graph automorphism check failed: ",index];Exit[1]];
+    <|
+        "index"->index,"denominator_edges"->denominatorEdges,
+        "numerator_edges"->numeratorEdges,"S3_generators"->generators,
+        "automorphisms_verified"->valid
+    |>
+];
+record=<|
+    "source"->"https://arxiv.org/abs/2607.11645v2",
+    "basis_sha256"->FileHash[basisFile,"SHA256","HexString"],
+    "relations_sha256"->FileHash[relationFile,"SHA256","HexString"],
+    "basis_count"->Length[basis],"relation_count"->Length[relations],
+    "variable_count"->Length[variables],"pure_indices"->pureIndices,
+    "pure_column_count"->Length[pureColumns],"prime"->prime,
+    "samples"->Map[sample,{{2,3},{7,11}}],
+    "surviving_patch_symmetry"->Map[graphRecord,{14,20,43,52}],
+    "scope"->"Exact finite-field specializations only; not a generic symbolic rank certificate."
+|>;
+Export[outputFile,record,"RawJSON"];
+Print[<|"output"->outputFile,
+    "ranks"->Map[KeyTake[#,{"point","rank_full","rank_weighted"}]&,record["samples"]]|>];
+Exit[];
