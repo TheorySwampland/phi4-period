@@ -119,6 +119,7 @@ On a regular graph of even degree with at least three vertices its value is zero
 Otherwise one removes a vertex, pairs its incident half-edges in every possible way, joins the corresponding free ends, and sums the values of the resulting graphs.
 The sequence in this paper is the raw integer sequence $M(G^{[r]})$ for $r\geq 1$.
 
+View $H$ as a massless graph without external momenta, of type $(0,0)$ in Brown's convention.
 Choose an edge $e_{0}$ of $H$, set $x_{e_{0}}=1$, and order the remaining edges.
 The first Symanzik polynomial and the ordinary period are
 \begin{equation}\label{eq:period}
@@ -138,7 +139,7 @@ The orientation of the projective volume form and that of the simplex are chosen
 These are the frames of \cite[Definitions~6.4, 6.8, 7.2, 9.1 and (9.2)]{BF}.
 Section~\ref{sec:geometry} gives the precise pair we use to compute them.
 
-\begin{theorem}[Martin determination]\label{thm:main}
+\begin{theorem}[Equality of canonical motivic periods]\label{thm:main}
 Let $G_{1},G_{2}$ be primitive completions, with arbitrary deletion vertices $v_{1},v_{2}$.
 If
 \begin{equation}\label{eq:tail}
@@ -224,6 +225,7 @@ Put $d=2h-1$, let $T_{+}$ be its positive real part, and set
 \end{equation}
 In the last identity take $e_{0}$ first when contracting the ordered affine volume form with the Euler field.
 A change of oriented chart changes the form and chain by the same sign.
+For a Laurent polynomial $f$, write $\Supp(f)$ for its set of exponents with nonzero coefficient, and $\Newt(f)$ for their convex hull.
 
 \begin{lemma}\label{lem:lattice}
 The origin lies in the strict interior of $\Newt(\Phi)$.
@@ -269,7 +271,7 @@ The following properties explain the choice of model.
 The pair $(W,D)$ computes $\mathcal{M}_{H}=H^{d}(W,D)$ with simplex frame $[K]$.
 The set $K$ is compact in $W$ and has boundary in $D$.
 The function $g=1/\Phi$ is regular on $W$ and has divisor $\sum_{j}a_{j}D_{j}$ with every $a_{j}>0$, where the $D_{j}$ are the components of the simple normal crossings divisor $D$.
-If $k\geq1$ and $b\in\Q[x_{1}^{\pm1},\ldots,x_{d}^{\pm1}]$ satisfy
+If $k\in\Z_{\geq1}$ and $b\in\Q[x_{1}^{\pm1},\ldots,x_{d}^{\pm1}]$ satisfy
 \begin{equation}\label{eq:interior}
     \Supp(b)\subset\Int\bigl(k\Newt(\Phi)\bigr),
 \end{equation}
@@ -574,7 +576,7 @@ The stabilizer of its intersection with the ideal is exactly $H_{\Gamma}$, since
 Take the top exterior power of the intersection.
 This gives the required line, as rational representations of $\GL$ in characteristic zero embed in sums of mixed tensors by the matrix entries, the inverse determinant and complete reducibility.
 
-The representation of $\Gamma$ on $V_{\Bet}$ preserves a full lattice, supplied by integral cohomology modulo torsion on a topologically locally trivial locus.
+The representation of $\Gamma$ on $V_{\Bet}$ preserves a full lattice, supplied by integral cohomology modulo torsion on the locally trivial locus, with the chosen Tate bases.
 The same holds on the tensor construction.
 Thus $\Gamma$ acts on the rational line by signs, since it preserves the rank-one intersection with the lattice.
 Its tensor square is fixed pointwise.
@@ -622,6 +624,8 @@ Equation~\eqref{eq:germ} puts $v$ in it, and $\lambda$ kills it by construction.
 \subsection{The germ supplied by constant terms}
 
 Take the radii $\rho_{i}$ at the positive minima.
+The critical equations $x_{j}\partial\Phi_{i}/\partial x_{j}=0$ have nonsingular Jacobian there by the positive Hessian, so these are isolated algebraic points.
+In choosing a common open over $\Q$ we may remove the $c_{i}$, all their conjugates, $0$ and the other finitely many bad parameter values.
 The normalized torus integral is
 \begin{equation}\label{eq:resolvent}
     \frac{1}{(2\pi i)^{d}}
@@ -938,7 +942,7 @@ The decisive feature is the induced arrow
 \begin{equation}\label{eq:strictzero}
     K_{X}/sK_{X}\ \longrightarrow\ K_{S}/K_{S}(-D).
 \end{equation}
-It is \emph{zero on the level of complexes}.
+It is \emph{zero at the level of complexes}.
 Indeed the graph pulls the ideal of $Z$ into the reduced ideal of $D$, and the logarithmic differentials remain logarithmic.
 The first term of \eqref{eq:strictzero} is the relative logarithmic complex of $(W,D)$ tensored with the base residue complex.
 Its inclusion in the shifted cone of the zero arrow computes the adjunction used for $a_{m}$.
@@ -1081,6 +1085,7 @@ Apply Lemma~\ref{lem:end} to the disjoint union over $J$.
 The sum of the moments in \eqref{eq:conclusion} is represented by $\mc{H}{[K]}{[\omega]}$ and vanishes by \eqref{eq:witness}.
 \end{proof}
 
+\clearpage
 \section{Consequences and limits}\label{sec:scope}
 
 The proof recovers more than the value at the physical exponent.
@@ -1111,7 +1116,7 @@ For $q>1$ the difference lattice has index $q$ and there are several points of m
 Lemma~\ref{lem:lattice} prevents precisely this obstruction.
 
 The argument supplies a sufficient condition for equality.
-The other direction of \cite[Conjecture~1.10]{PY}, from one equality of real periods to equality of the Martin sequences, remains beyond this argument.
+It leaves open the other direction of \cite[Conjecture~1.10]{PY}, from equality of the two real periods to equality of the Martin sequences.
 A separate question in \cite[Definition~9.6 and Conjecture~2]{BF} asks whether the rational span of all the canonical amplitudes is stable under the constant cosmic Galois group.
 That would require expressing all relevant conjugates in the physical span.
 The implication \eqref{eq:relation}--\eqref{eq:conclusion} gives no such representation for arbitrary conjugates.
