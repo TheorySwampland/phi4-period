@@ -1,0 +1,80 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[width=154mm,top=25mm,bottom=23mm]{geometry}
+\usepackage{amsmath,fontspec,unicode-math,xeCJK,xcolor}
+\setmainfont{LibertinusSerif}[
+    Extension=.otf,
+    UprightFont=*-Regular,
+    ItalicFont=*-Italic,
+    BoldFont=*-Bold,
+    BoldItalicFont=*-BoldItalic
+]
+\setmathfont{LibertinusMath-Regular.otf}
+\setCJKmainfont{FandolSong-Regular.otf}[
+    BoldFont=FandolSong-Bold.otf,
+    ItalicFont=FandolKai-Regular.otf,
+    BoldItalicFont=FandolSong-Bold.otf
+]
+\definecolor{ink}{HTML}{183F52}
+\definecolor{link}{HTML}{19576B}
+\usepackage[unicode,colorlinks=true,urlcolor=link]{hyperref}
+\hypersetup{pdftitle={Martin 序列决定规范动机周期的意义},pdfauthor={},pdfsubject={重要性说明}}
+\pagestyle{empty}
+\linespread{1.18}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.44em plus 0.08em minus 0.04em}
+\setlength{\emergencystretch}{1em}
+\newcommand{\heading}[1]{\par\addvspace{0.9em}\noindent{\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\mot}{\mathfrak{m}}
+
+\begin{document}
+{\small\bfseries\color{ink}重要性说明\hfill 数学物理\quad$\phi^{4}$ 图周期}\par
+\vspace{0.25em}
+{\color{ink}\hrule height 0.5pt}
+\vspace{0.9em}
+{\LARGE\bfseries\color{ink} Martin 序列决定规范动机周期的意义\par}
+\vspace{0.3em}
+
+如何用生成树的计数比较高维 Feynman 积分？
+给定四正则图 $G$，将每条边换成 $r$ 条可区分的平行边，得到 $G^{[r]}$。
+再删去一个顶点，将余边划分为 $2r$ 棵生成树，树之间不计次序。
+划分的方式数 $M(G^{[r]})$ 随正整数 $r$ 变化，构成 Martin 序列。
+这个序列能确定原图的删点积分所携带的一部分几何信息。
+
+\heading{比实数相等多保留了什么}
+
+设 $G_{1},G_{2}$ 为至少有三个顶点的有限无向四正则多重图。要求每个非空真顶点集的割至少有四条边，且四边割只隔出单点。
+任取顶点 $v_{i}$，令 $H_{i}=G_{i}\setminus v_{i}$。
+论文的定理~1.1 证明
+\[
+    M(G_{1}^{[r]})=M(G_{2}^{[r]})\quad\text{对所有充分大的整数}\,r
+    \quad\Longrightarrow\quad
+    I_{H_{1}}^{\mot}=I_{H_{2}}^{\mot}.
+\]
+这里比较的是原始整数项，无须预先假定两图规模相同。
+右侧是 \href{https://arxiv.org/pdf/1512.06409v3#page=50}{Brown 完整实现范畴中的矩阵系数}。
+被积形式给出 de Rham 类，正单纯形给出 Betti 泛函，二者一起指定规范动机周期。
+取数值便得到实周期相等，即 $P(H_{1})=P(H_{2})$。在取数值之前成立的等式还可直接施以动机余作用，保留 Tate 因子和可能出现的非混合 Tate 成分。
+
+\heading{怎样同时辨认两个标架}
+
+\href{https://arxiv.org/pdf/2304.05299v2#page=8}{Panzer 与 Yeats} 已给出序列的对角系数公式，并预告了与 Brown 合作的实周期恢复工作。此前的实积分分析也已处理尾项一致，乃至无穷多个指标上一致的情形。
+此处的推进在于同时确定两个规范标架所给的矩阵系数，无须假设数值周期映射单射。
+
+证明从一整族常数项的恒等式出发。
+指定环面的极限 Hodge 泛函与有理 Laurent 展开给出一个子变分。
+绕正实极小值作单值延拓，环面的增量成为包围水平球面的管，球体的变号又消去积分常数。
+最后让水平面移向固定边界。论文的引理~5.1 在同一个相对上同调子对象中核对形式和正链，因而得到动机等式。
+
+\heading{可用之处与结论边界}
+
+比较同一补全图的两种删点选择，便知规范动机周期与所删顶点无关。
+已知的四点割扭转和平面对偶所给的整列恒等式也由此提升为规范动机等式。
+整理多圈振幅时，可以据此合并相等的矩阵系数，无须先把各个积分化成已知特殊数的组合。
+
+论文还给出带 Laurent 多项式分子的收敛矩之间的线性判据。
+在共同维数 $d=2h-1$、圈数 $h\geq3$ 时，若分子满足 Newton 多面体的严格内点条件，且相应常数项之和从某项起恒为零，则正实极小值最大的一组动机矩之和为零。
+
+这一结果加强了第~25 题从序列到周期的方向。它没有从单个实周期的相等推出整列相等，也未证明完整图上同调对象同构。
+论证源自第~8 题的研究。两个矩阵系数的余作用相等，并未给出所有共轭元在物理振幅张成中的表示，因而未解决\href{https://arxiv.org/pdf/1512.06409v3#page=53}{全圈余作用闭性问题}。
+\end{document}
