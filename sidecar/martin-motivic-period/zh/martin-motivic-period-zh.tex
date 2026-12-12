@@ -1,0 +1,1176 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[width=154mm,top=26mm,bottom=25mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{LibertinusSerif}[
+    Extension=.otf,
+    UprightFont=*-Regular,
+    ItalicFont=*-Italic,
+    BoldFont=*-Bold,
+    BoldItalicFont=*-BoldItalic
+]
+\setmathfont{LibertinusMath-Regular.otf}
+\usepackage{xeCJK}
+\setCJKmainfont{FandolSong-Regular.otf}[
+    BoldFont=FandolSong-Bold.otf,
+    ItalicFont=FandolKai-Regular.otf,
+    BoldItalicFont=FandolSong-Bold.otf
+]
+\usepackage{etoolbox,xcolor,fancyhdr,titlesec}
+\definecolor{ink}{HTML}{183F52}
+\definecolor{link}{HTML}{19576B}
+\usepackage[unicode,colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link]{hyperref}
+
+% 可选的定理宏包可提供标准 amsthm 环境。单独编译时采用下列定义。
+\ifdefined\TheoremPackage
+    \usepackage{\TheoremPackage}
+\else
+    \newtheoremstyle{articlethm}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+    \newtheoremstyle{articlenote}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+    \theoremstyle{articlethm}
+    \newtheorem{definition}{Definition}[section]
+    \newtheorem{theorem}[definition]{Theorem}
+    \newtheorem{lemma}[definition]{Lemma}
+    \theoremstyle{articlenote}
+    \newtheorem*{remark}{Remark}
+    \newtheorem*{fact}{Fact}
+\fi
+
+\patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Theorem heading unavailable}{}}
+\patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Lemma heading unavailable}{}}
+\patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{article}{Remark heading unavailable}{}}
+\patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{article}{Fact heading unavailable}{}}
+\renewcommand{\proofname}{证明}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\abstractname}{摘要}
+
+\numberwithin{equation}{section}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\color{ink}\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{2.3ex plus 0.8ex minus 0.3ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus 0.6ex minus 0.2ex}{0.65ex}
+\linespread{1.14}
+\setlength{\parskip}{0.38em plus 0.1em minus 0.05em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\abovedisplayskip}{6pt plus 1.5pt minus 1.5pt}
+\setlength{\belowdisplayskip}{6pt plus 1.5pt minus 1.5pt}
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=8000
+\raggedbottom
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Gm}{\mathbb{G}_{m}}
+\newcommand{\HH}{\mathcal{H}}
+\newcommand{\PP}{\mathcal{P}}
+\newcommand{\FF}{\mathcal{F}}
+\newcommand{\KK}{\mathcal{K}}
+\newcommand{\LL}{\mathbb{L}}
+\newcommand{\mot}{\mathfrak{m}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\Bet}{\mathrm{B}}
+\newcommand{\dif}{\mathrm{d}}
+\newcommand{\dlog}{\mathrm{d}\log}
+\newcommand{\tor}{\mathbb{T}}
+\newcommand{\bdy}{\partial}
+\newcommand{\iso}{\xrightarrow{\sim}}
+\DeclareMathOperator{\CT}{CT}
+\DeclareMathOperator{\Newt}{Newt}
+\DeclareMathOperator{\comp}{comp}
+\DeclareMathOperator{\per}{per}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\Supp}{supp}
+\DeclareMathOperator{\Int}{int}
+\DeclareMathOperator{\Cone}{Cone}
+\DeclareMathOperator{\Tube}{Tube}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Span}{span}
+\newcommand{\mc}[3]{[#1,#2,#3]^{\mot}}
+\newcommand{\mom}[3]{I^{\mot}(#1,#2,#3)}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern0.05em:#1}}
+
+
+\hypersetup{pdftitle={Martin 序列决定四次标量场图的规范动机周期},pdfauthor={},pdfsubject={图周期与混合 Hodge 结构变分}}
+\fancyhead[L]{\small\color{ink} Martin 序列与规范动机周期}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+    {\LARGE\bfseries\color{ink} Martin 序列决定 $\phi^{4}$ 图的规范动机周期\par}
+\end{center}
+\begin{abstract}
+对循环六边连通的四正则图，将每条边替换为若干重平行边，再删去一个顶点。将余图的边划分为生成树的方式数，随重数变化构成 Martin 序列。
+本文证明，若两图的 Martin 序列从某项起逐项相等，则任取删点所得的两个图具有相同的 Brown 规范动机周期。
+这一等式在完整实现范畴中成立，无需假设数值周期映射单射。
+证明先把常数项恒等式提升为以指定环面作 Betti 标架的变分关系，再由局部单值变换把环面化为正实水平球面的管。最后比较带移动边界的相对上同调，同时得到正单纯形和被积形式这两个标架。
+同一论证还给出一个充分条件，用于判定带 Laurent 多项式分子的收敛矩之间的线性关系。
+\end{abstract}
+
+\section{决定性问题}\label{sec:intro}
+
+Panzer 与 Yeats 在 \cite[猜想~1.10]{PY} 中问，两张原始补全图的 Martin 序列逐项相等，是否等价于两图的实 Feynman 周期相等。
+本文研究从序列推出周期的方向，并把结论加强到动机周期。
+此时被积形式的上同调类与积分域给出的泛函都参与等式。
+
+设 $G$ 为至少有三个顶点的有限连通无向四正则多重图。
+要求将顶点分为两个非空部分时，跨越两部分的边至少有四条，且恰有四条时必有一侧仅含一个顶点。
+称满足这些条件的图为\emph{原始补全图}。
+自环对度数贡献二，因而上述割条件排除了自环。
+从 $G$ 中删去任一顶点 $v$ 及其关联边，记余图为 $H=G\setminus v$。
+将 $G$ 中的每条边替换为 $r$ 条可区分的平行边，所得图记为 $G^{[r]}$。
+
+采用 \cite[定义~1.1、1.7]{PY} 的 Martin 不变量 $M$。
+对度数为偶数、顶点至少有三个的正则图，若有自环则取值为零，无自环且恰有三个顶点则取值为一。
+其余情形选取任一顶点，将该点的半边两两配对，删去该点并按配对连接相应的自由端。对所有配对所得图的不变量求和，即得原图的不变量。
+本文使用的是原始整数序列 $M(G^{[r]})$，指标 $r\geq1$。
+
+任选 $H$ 的一条边 $e_{0}$，令 $x_{e_{0}}=1$，再将其余边排序。
+第一 Symanzik 多项式及普通实周期为
+\begin{equation}\label{eq:period}
+    \Psi_{H}=\sum_{\text{生成树 }A}\prod_{e\notin A}x_{e},
+    \qquad
+    P(H)=\left.\int_{\R_{>0}^{|E(H)|-1}}
+    \frac{\prod_{e\ne e_{0}}\dif x_{e}}{\Psi_{H}^{2}}\right|_{x_{e_{0}}=1}.
+\end{equation}
+在 Brown 的构造中，设 $\mathcal{M}_{H}$ 为图的 $|E(H)|-1$ 次相对上同调，$\sigma_{H}$ 为正单纯形给出的泛函，$\omega_{H}$ 为 $\Omega_{H}/\Psi_{H}^{2}$ 的类。
+本文把 Betti 泛函放在 de Rham 向量之前，写作
+\begin{equation}\label{eq:canonical}
+    I_{H}^{\mot}=\mc{\mathcal{M}_{H}}{\sigma_{H}}{\omega_{H}}
+       \ \in\ \PP_{\HH}^{\mot},
+    \qquad \per(I_{H}^{\mot})=P(H).
+\end{equation}
+射影体积形式和单纯形的定向同时选取。
+两个标架取自 \cite[定义~6.4、6.8、7.2、9.1 及式~(9.2)]{BF}。
+第~\ref{sec:geometry} 节给出计算它们所用的空间对。
+
+\begin{theorem}[Martin 序列的决定性]\label{thm:main}
+设 $G_{1},G_{2}$ 为原始补全图，$v_{1},v_{2}$ 分别为任意选定的删点。
+若
+\begin{equation}\label{eq:tail}
+    M(G_{1}^{[r]})=M(G_{2}^{[r]})\qquad
+    \text{对所有充分大的整数 }r\text{ 成立，}
+\end{equation}
+则 $I_{G_{1}\setminus v_{1}}^{\mot}=I_{G_{2}\setminus v_{2}}^{\mot}$。
+特别地，两图的实周期相等。
+无须预设两图的顶点数相同。
+\end{theorem}
+
+这里的 $\HH$ 为由有理 Betti 实现和有理 de Rham 实现连同比较同构、权过滤、Hodge 过滤以及实 Frobenius 构成的范畴 \cite[第~3 节]{BP}。
+定理给出这一范畴内两个矩阵系数的等式，未断言两个完整的相对上同调对象同构。
+将同一张补全图取两次，即知规范动机周期与所删顶点无关。
+
+\subsection{背景与范围}
+
+Schnetz 给出了删点图原始性的割判据，并证明实周期与所删顶点无关 \cite[第~2 节]{Sch}。
+Panzer 与 Yeats 证明了下文用到的对角系数公式，并预告了和 Brown 合作的周期恢复工作 \cite[第~1.3、1.5 节及推论~5.20]{PY}。
+Panzer 在研讨会摘要 \cite{PM} 中谈到由序列恢复积分，又在报告 \cite[第~35 页]{PZ} 中将归一化序列决定周期列为猜想~1。
+此前一份未发表的实积分分析已经借助整个正参数 Mellin 族处理了尾项一致，乃至无穷多个指标上一致的情形。
+下文不使用这一稀疏指标结论。
+本文不对实周期恢复或指标条件的放宽主张优先权。
+下面从某项起恒成立的等式出发，完整论证如何得到规范标架的等式。
+
+将动机周期取数值得到一个环同态。本文不假设这个同态是单射。
+证明从参数 $t$ 的解析芽恒等式入手。
+在无穷远处，选定环面的周期展开具有有理系数，极限泛函具有 Hodge 型 $(0,0)$。
+利用这两点可以构造实现该关系的子变分。
+在正实临界值处，单值变换给出水平球面之间的关系。球面所围球体的单值变换为 $-1$，由此消去积分常数。
+最后在相对上同调中将这些球体在 $t=\infty$ 处的极限与完整的正单纯形作比较。
+
+\section{图、环面与线性判据}\label{sec:geometry}
+
+\subsection{补全与指数格}
+
+记 $H$ 的第一 Betti 数为 $h$，边集为 $E=E(H)$。
+对边集 $F$，记 $h_{F}$ 为相应子图各连通分支的圈秩之和。孤立顶点不影响这个数。
+
+\begin{lemma}\label{lem:cut}
+删点图 $H$ 连通，有 $h+1$ 个顶点和 $2h$ 条边，顶点度数不超过四，并且
+\begin{equation}\label{eq:primitive}
+    |F|>2h_{F}\qquad(\varnothing\ne F\subsetneq E).
+\end{equation}
+反之，满足上述条件且边集非空的连通图均可添一个新顶点、填补四个度数缺额而得原始补全图。
+一圈图只有双边图，二圈图不存在。
+当 $h\geq3$ 时，四个缺额落在四个不同的三价点上。
+\end{lemma}
+
+\begin{proof}
+若 $H$ 有多个连通分支，则每个分支至少要与 $v$ 之间有四条边，矛盾。
+数出余下的边有 $|E|=2|V(G)|-4$，故 $h=|V(G)|-2$。
+取 $A\subsetneq V(H)$ 且 $|A|\geq2$，则 $A$ 在 $G$ 中确定的割的两侧各至少有两个顶点。
+割的大小为偶数，故 $A$ 的内部边数 $e(A)$ 满足
+\begin{equation}\label{eq:cut}
+    4|A|-2e(A)\geq6,\qquad e(A)\leq 2|A|-3 .
+\end{equation}
+由总边数可知，覆盖 $H$ 所有顶点的真边集也满足同一上界。
+对真边集 $F$ 的每个有边连通分支应用此界再相加，得到式~\eqref{eq:primitive}。
+
+反之，由式~\eqref{eq:primitive} 得任意至少含两个顶点的真子集 $A$ 都满足 $e(A)\leq 2|A|-3$，即使诱导子图不连通也成立。
+该条件排除自环，并在 $h>1$ 时排除平行边。
+$h=1$ 时两个顶点间有两条边，补全后得到每边加倍的三角形。
+$h>1$ 时对任意顶点的补集应用此界，知该点的度数至少为三。
+度数缺额总和为 $4(h+1)-4h=4$。
+这排除了 $h=2$，且给出恰好四个三价点。
+把它们连到新顶点后，对两侧各有至少两个顶点的割，在不含新顶点的一侧应用式~\eqref{eq:cut} 即可。单点割的大小为四。
+\end{proof}
+
+用图表 $x_{e_{0}}=1$ 表示商环面 $T=\Gm^{E}/\Gm$。
+置 $d=2h-1$，记 $T_{+}$ 为 $T$ 的正实部，并令
+\begin{equation}\label{eq:phi}
+    \Phi=\frac{\Psi_{H}^{2}}{\prod_{e\in E}x_{e}},
+    \qquad \nu=\bigwedge_{e\ne e_{0}}\dlog x_{e},
+    \qquad \frac{\nu}{\Phi}=\frac{\Omega_{H}}{\Psi_{H}^{2}} .
+\end{equation}
+最后一个等式中，先把 $e_{0}$ 排在首位，再将按边序写出的仿射体积形式与 Euler 向量场作内积。
+改变定向图表时，形式与链带上相同的符号。
+
+\begin{lemma}\label{lem:lattice}
+原点严格位于 $\Newt(\Phi)$ 内部。$\Supp(\Phi)$ 中指数的两两之差生成 $T$ 的整个特征标格。
+\end{lemma}
+
+\begin{proof}
+令 $P$ 为所有生成树的补集的指示向量的凸包。
+记 $z(F)=\sum_{e\in F}z_{e}$，则 $P$ 由下列条件刻画
+\[
+    z(E)=h,\qquad z(F)\geq h_{F}
+    \quad(\varnothing\ne F\subsetneq E).
+\]
+每棵生成树限制到 $F$ 上都是森林，故其补集至少含有 $F$ 中的 $h_{F}$ 条边。
+反过来，给定任意线性泛函，按系数降序排列各边，依次尽可能将边加入森林。
+所得生成树的补集在每一段前缀上都达到下界。
+把该泛函写成 $z(E)$ 的倍数加上各前缀和的非负线性组合，就能通过求极小值验证上述刻画。
+由式~\eqref{eq:primitive}，$\tfrac{1}{2}\mathbf{1}$ 严格满足所有真子集不等式。
+所以 $P$ 在次数超平面内满维，在选取图表前的坐标和为零的格中，$2P-\mathbf{1}=\Newt(\Phi)$ 含 $0$ 为内点。
+
+以 $E$ 为顶点集，若有一次生成树换边恰好交换两条边，就把它们相连。
+任意两棵生成树都可由逐次换边联系起来。每次添入目标树的一条边，再从出现的圈上删去一条不属于目标树的边即可。
+若这个交换图不连通，则生成树在任一分支上取边的数目恒定，与 $P$ 的维数矛盾。
+因此换边对应的差向量生成整个坐标和为零的格。
+在 $\Psi_{H}$ 的两个因子中固定其中一个因子的单项式，每个这样的差就都出现在 $\Phi$ 的指数差中，因为正系数保证没有抵消。
+删去坐标 $e_{0}$ 将此格同构到 $\Z^{d}$。
+\end{proof}
+
+\subsection{使倒数正则的相对模型}
+
+对 Brown 的坐标爆破所给的扇和 $\Newt(\Phi)$ 的法扇取共同光滑完备细分，法锥取使线性泛函达到最小值的约定。
+将两个扇相交后作环面解消即可得到这种细分 \cite[第~2.6 节]{Ful}。
+记所得光滑簇为 $X$，记 $T$ 中 $\{\Psi_{H}=0\}$ 在 $X$ 中的闭包为 $Y$，并置
+\[
+    W=X\setminus Y,\qquad D=(X\setminus T)\cap W,
+    \qquad K=\overline{T_{+}}\subset X(\R).
+\]
+下文均取约化边界 $D$。
+以下性质说明选用这一模型的理由。
+
+\begin{lemma}\label{lem:model}
+空间对 $(W,D)$ 的 $H^{d}(W,D)$ 给出 $\mathcal{M}_{H}$，单纯形标架对应 $[K]$。
+集合 $K$ 在 $W$ 中紧，边界落在 $D$ 上。
+函数 $g=1/\Phi$ 在 $W$ 上正则，其除子为 $\sum_{j}a_{j}D_{j}$，其中 $D_{j}$ 是简单正规交叉除子 $D$ 的各个分支，$a_{j}>0$。
+若 $k\geq1$，$b\in\Q[x_{1}^{\pm1},\ldots,x_{d}^{\pm1}]$ 且
+\begin{equation}\label{eq:interior}
+    \Supp(b)\subset\Int\bigl(k\Newt(\Phi)\bigr),
+\end{equation}
+则 $\omega=b\nu/\Phi^{k}$ 为 $W$ 上的正则顶次形式，给出一个相对 de Rham 类。
+\end{lemma}
+
+\begin{proof}
+Brown 所用的爆破均为环面爆破，相对除子是全体环面边界。
+由 \cite[定理~6.7]{BF}，图超曲面的严格变换避开闭正域。
+在环面图表中令相应的边界坐标为零，其余坐标取正值，便可看出每条轨道都与闭正域相交。
+因此超曲面不包含任何轨道。
+细分后的边界素因子映满某个轨道闭包，其一般点不可能落在超曲面上。故超曲面原像的支集为 $Y$。
+由 $X$ 的完备性，正域闭包 $K$ 紧，且它映入原闭正域，因而避开 $Y$。
+光滑环面图表将 $K$ 局部识别为正交象限，其内部按 $\nu$ 定向。
+
+诱导的空间对之间的映射是适当的，且在相对边界之外为同构。
+新边界恰是旧边界的集合论原像。
+以 $j_{!}\Q$ 表示由边界补集作零延拓的常值层，适当基变换给出新 $j_{!}\Q$ 的导出直像与原 $j_{!}\Q$ 的同构。
+实际上，边界上的茎全为零，边界之外则已有同构。
+因此拉回给出实现的同构。
+在 $K$ 内部映射的次数为一，故单纯形泛函保持不变。
+
+对扇中射线的本原生成元 $u$，$\Phi$ 沿相应除子的阶为
+\[
+    m(u)=\min_{\alpha\in\Newt(\Phi)}\langle u,\alpha\rangle<0.
+\]
+这是因为达到极小值的各项组成一个非零的面多项式。
+$g$ 在边界之外可能出现的极点已随 $Y$ 删去，故 $a_{j}=-m(u_{j})$。
+由式~\eqref{eq:interior}，$\omega$ 的系数中的每一项 $x^{\beta}/\Phi^{k}$ 都具有阶 $\langle u,\beta\rangle-km(u)\geq1$，恰能消去 $\nu$ 沿各边界分支的一阶对数极点。
+最后有
+\[
+    \Omega_{W}^{d}(\log D)(-D)=\Omega_{W}^{d}.
+\]
+正则顶次形式限制到边界各层均为零，因而代表边界分量全为零的相对类。
+\end{proof}
+
+定义收敛的动机矩
+\begin{equation}\label{eq:moment}
+    \mom{\Phi}{b}{k}=\mc{H^{d}(W,D)}{[K]}{[b\nu/\Phi^{k}]}.
+\end{equation}
+绝对收敛性来自 $K$ 附近的正则性。
+由上述适当映射的比较，继续取共同细分不改变这一矩阵系数。
+特别地，$\mom{\Phi}{1}{1}=I_{H}^{\mot}$。
+
+\subsection{线性判据及其应用}
+
+在对数坐标下，$\log\Phi(e^{y})$ 的 Hessian 矩阵就是指数向量的协方差矩阵，概率权重正比于相应的正单项式。
+由引理~\ref{lem:lattice}，这个矩阵正定。
+Newton 多面体内含一个以原点为中心的小球，所以对某个 $\epsilon>0$ 有 $\log\Phi(e^{y})\geq\epsilon\lVert y\rVert-O(1)$。
+故 $\Phi$ 在正实域内有唯一极小点 $\rho$，极小值为 $c=\Phi(\rho)$。
+
+\begin{theorem}[动机矩的线性关系]\label{thm:linear}
+取非空有限族 $(\Phi_{i},b_{i},k_{i})$ 如上，维数均为 $d=2h-1$，其中 $h\geq3$。
+设各项都满足式~\eqref{eq:interior}，并令 $c_{i}=\min_{T_{i,+}}\Phi_{i}$，$C=\max_{i}c_{i}$。
+若
+\begin{equation}\label{eq:relation}
+    \sum_{i}\CT\bigl(b_{i}\Phi_{i}^{\,n-k_{i}}\bigr)=0
+       \qquad\text{对所有充分大的整数 }n\text{ 成立，}
+\end{equation}
+则
+\begin{equation}\label{eq:conclusion}
+    \sum_{i:\,c_{i}=C}\mom{\Phi_{i}}{b_{i}}{k_{i}}=0
+       \qquad\text{在 }\PP_{\HH}^{\mot}\text{ 中成立。}
+\end{equation}
+这里 $\CT$ 指在所选图表中取 Laurent 多项式的常数项。
+\end{theorem}
+
+有理数系数可以吸收到分子中。
+在此论证中，结论只选取正实极小值最大的一组。
+定理的证明见第~\ref{sec:torus} 至第~\ref{sec:endpoint} 节。
+
+\begin{proof}[定理~\ref{thm:main} 的证明（先用定理~\ref{thm:linear}）]
+由 \cite[定理~1.3、推论~5.20 及式~(5.6)]{PY} 得
+\begin{equation}\label{eq:martin}
+    M(G^{[r]})
+       =\frac{(r!)^{2h}}{(2r)!}
+            [\textstyle\prod_{e\in E}x_{e}^{r}]\Psi_{H}^{2r}
+       =\frac{(r!)^{2h}}{(2r)!}\CT(\Phi^{r}).
+\end{equation}
+将生成树单项式换成补树单项式，等价于把变量取倒数再乘以 $\prod x_{e}$，故 $2r$ 次幂中的这一对角系数不变。
+也可以直接计数。该系数记录每条边各出现 $r$ 次的有序生成树列。
+给每条边的各次出现分配带标号的副本有 $(r!)^{2h}$ 种方式，忘掉 $2r$ 棵树的次序则须除以 $(2r)!$。
+齐次性决定了省去的边 $e_{0}$ 的指数，得到最后一个等式。
+
+当两图规模未预先给定时，需用到两个增长率。
+逐坐标写 $\rho e^{i\theta}$。由正系数及指数差格的性质，
+\begin{equation}\label{eq:unique}
+    |\Phi(\rho e^{i\theta})|\leq c,\qquad
+    \theta\in(\R/2\pi\Z)^{d},\qquad
+    \text{仅在 }\theta=0\text{ 处取等号。}
+\end{equation}
+事实上，取等号迫使每个指数差所对应的特征标的相位都为一。
+令 $L$ 为 $\log\Phi(e^{y})$ 在 $y=\log\rho$ 处的 Hessian 矩阵，环面积分给出
+\begin{equation}\label{eq:asymp}
+    \CT(\Phi^{r})
+    =\frac{1}{(2\pi)^{d}}\int_{[-\pi,\pi]^{d}}
+       \Phi(\rho e^{i\theta})^{r}\,\dif^{d}\theta
+    \ \sim\ \frac{c^{r}}{(2\pi r)^{d/2}\sqrt{\det L}} .
+\end{equation}
+在零点附近，$\Phi/c$ 在这个环面上的对数为 $-\theta^{\mathsf{T}}L\theta/2+O(\lVert\theta\rVert^{3})$。
+其实部以负定二次型为上界，故以 $\sqrt{r}$ 缩放变量后，由控制收敛定理得到高斯积分。
+由式~\eqref{eq:unique}，固定小邻域以外的贡献按指数衰减。
+
+Stirling 公式给出 $\log M(G^{[r]})/(r\log r)\to 2h-2$。
+所以式~\eqref{eq:tail} 先给出相同的 $h$，再由式~\eqref{eq:martin}、\eqref{eq:asymp} 得到相同的 $c$。
+当 $h=1$ 时，由引理~\ref{lem:cut} 可知两个删点图只差重标号。
+坐标 $y=x/(1+x)$ 给出空间对 $(\mathbb{A}^{1},\{0,1\})$ 以及区间 $[0,1]$ 和形式 $\dif y$。
+经由端点取值之差，空间对的长正合列给出一次相对上同调与 $\Q(0)$ 的同构。因此这两个标架给出的周期为单位。
+$h=2$ 的情形不存在。
+当 $h\geq3$ 时，在定理~\ref{thm:linear} 中取 $k_{1}=k_{2}=1$，$b_{1}=1$、$b_{2}=-1$，并令 $n=r+1$。
+两个极小值均达到 $C$，定理得证。
+\end{proof}
+
+\begin{remark}
+一旦 $h$ 相等，从某项起相等就能推出原始序列逐项相等。
+事实上，对每个固定的 $r\geq1$ 及所有充分大的素数 $p$，在 $\mathbb{F}_{p}$ 上应用 Frobenius 就有 $\CT(\Phi^{pr})\equiv\CT(\Phi^{r})\pmod{p}$。
+两图在 $r$ 处的整数系数之差于是能被任意大的素数整除。
+这一观察没有给出根据任意有限前缀判定整列相等的办法。
+\end{remark}
+
+\section{环面关系的提升}\label{sec:torus}
+
+对矩阵系数施以 $\per$ 后成立的等式，未必已经有实现范畴中的证明。
+本节构造一个子对象，使该关系在实现范畴中成立。
+先在 Betti 侧处理 Hodge 结构，再把代数截面的某个核下降到有理函数域。
+
+\subsection{实现与零关系}
+
+在 $\Q$ 上仿射直线的非空开集 $U$ 上，采用 \cite[第~7.2 节]{BP} 的变分范畴，并附加容许性、分次可极化性及局部单值变换拟幺幂的要求。
+特别地，带联络的 de Rham 向量丛定义在 $\Q$ 上，奇点均正则。
+必要时可以从 $U$ 去掉有限个点，保留所需的芽并指定延拓路径。
+用 $V_{\Bet}$ 表示选定的 Betti 纤维，$V_{\dR}$ 表示一般点的 de Rham 纤维。
+本文所用的每个代数空间对族的上同调在缩小基底后都给出这样的变分。
+具体而言，在基曲线上取紧化并解消边界，同时保留哪些部分被删去、哪些部分作为相对边界的信息。
+去掉有限多个参数后，紧化及各边界分支的交都相对于基底光滑。
+这一适当分层族的局部平凡性也给出开空间对的局部平凡性，因而直像在此处的纤维就是相应空间对的上同调。
+局部化与相对限制所用的锥均在取上同调之前构造，从而保留扩张信息。
+以下说明所用的标准比较结果。
+
+\begin{fact}
+在 Betti 与 Hodge 侧，采用复代数簇上的代数混合 Hodge 模及其函子运算，底层为有理可构造复形，见 \cite{Sai}、\cite[定理~2 及推论~1]{SaD}、\cite[第~21 至 23 节]{Sn}。
+因此变分的上同调以及穿孔处的局部上同调 $H^{q}(\Delta^{*},V)$ 都带有混合 Hodge 结构。
+后一记号指 $H^{q}(i^{*}Rj_{*}V)$，其中 $i$ 是穿孔点的嵌入，$j$ 是其开补的嵌入。
+全文采用通常的上同调次数。
+在光滑曲线上，对上同调层局部常值的复形，反常截断与通常截断相差一次平移。
+所以限制到光滑部分后，以下通常的 Leray 过滤可由平移后的反常截断得到。
+\end{fact}
+
+在 de Rham 侧采用代数 de Rham 比较以及正则奇点的 Riemann--Hilbert 对应 \cite[第二章]{Del}。
+处理空间对时，取限制映射的锥并平移 $-1$。对正规交叉边界，用各分支交的交错复形作解消。
+文献 \cite[第~10 节]{BP} 中的几何构造带有相应的有理结构和实 Frobenius。
+仅靠复混合 Hodge 模不能自动得到另一套有理 de Rham 结构。
+下文在论证的两个端点分别给出所需的有理比较。
+
+在一点上，比较同构将 $V_{\dR}\otimes\C$ 与 $V_{\Bet}\otimes\C$ 识别，保持权过滤。经比较输运的 Hodge 过滤使 $V_{\Bet}$ 带有分次可极化的混合 Hodge 结构。
+动机周期是函数
+\[
+    \mc{V}{\lambda}{v}(\xi)=\lambda(\xi_{V}v),
+    \qquad \xi\in\operatorname{Isom}^{\otimes}(\omega_{\dR},\omega_{\Bet}),
+\]
+其中 $\omega_{\dR}$ 和 $\omega_{\Bet}$ 是两个纤维函子。
+在比较同构处取值即得普通周期。
+由双线性及直和，有限多个带标架对象的关系可以用一个行泛函 $\lambda$ 和一个向量 $v$ 表示。
+要使该关系为零，只需找到一个子对象 $N\subset V$ 满足
+\begin{equation}\label{eq:witness}
+    v\in N_{\dR},\qquad \lambda|_{N_{\Bet}}=0 .
+\end{equation}
+事实上，对态射 $f\colon N\to V$，矩阵系数满足
+$\mc{V}{\lambda}{f_{\dR}w}=\mc{N}{f_{\Bet}^{*}\lambda}{w}$，见 \cite[第~2.2 节]{BP}。
+若原泛函是沿某个态射拉回而来，可对 $N$ 取像，将零关系传到目标对象。
+此外，由于 $N_{\Bet}$ 是局部子系，$\lambda$ 的任意延拓仍消去它。
+下文将始终保留实现零关系的子对象。
+
+固定部分在这里有两种用途。
+对有理混合 Hodge 结构的容许变分 $A$，单值不变的局部子系构成常值子变分。
+事实上，设 $p$ 为到一点的映射，则由伴随性得到取值态射 $p^{*}H^{0}(U,A)\to A$，它在局部系上的像正是全体不变向量。
+如果对象还带有有理 de Rham 结构，固定部分也可以下降。
+全局代数水平截面与从 $\Q$ 到 $\C$ 的扩域相容。由正则奇点比较，扩域后得到全部全局平坦截面。
+这些截面的取值定义了 de Rham 子丛。取诱导过滤，并注意不变空间在实 Frobenius 下稳定即可。
+特别地，有理水平截面在去掉可能的极点后属于这个子对象。
+
+\subsection{穿孔处的环面泛函}
+
+本节允许 $\Phi$ 为 $T=\Gm^{d}$ 上任意有理系数 Laurent 多项式。
+令 $s=1/t$，并置
+\[
+    U_{s}^{\Phi}=T\setminus\{1-s\Phi=0\},\qquad
+    V_{\Phi}=H^{d}(U_{s}^{\Phi})(d).
+\]
+Tate 约定为 $\Q(-1)$ 的 Lefschetz 周期 $\LL$ 满足 $\per(\LL)=2\pi i$。
+任取正半径 $\rho_{j}$，将乘积环面 $\tor_{\rho}=\{|x_{j}|=\rho_{j}\}_{j=1}^{d}$ 按各辐角增加的次序定向，以 $\lambda_{\rho}$ 表示相应的 Betti 泛函。
+扭转 $(d)$ 后，它在形式上的数值作用是 $(2\pi i)^{-d}\int_{\tor_{\rho}}$。
+当 $s$ 充分小时，环面避开被删去的除子，因而在此处给出局部单值不变的行泛函。
+
+\begin{lemma}\label{lem:lift}
+设 $V$ 是有限个 $V_{\Phi}$ 与若干 $\Q(0)$ 的直和。
+取行泛函 $\lambda$，使其在各环面项上是上述环面泛函的有理数倍，在常值项上为有理泛函。
+若 $v\in V_{\dR}$ 满足
+\begin{equation}\label{eq:germ}
+    \lambda(\comp v)=0\qquad\text{作为 }s=0\text{ 处的解析芽，}
+\end{equation}
+则在共同的开集 $U$ 上存在满足式~\eqref{eq:witness} 的子变分 $N$。
+\end{lemma}
+
+\begin{proof}
+分四步构造这个子变分。
+
+\smallskip
+\textbf{第一步，穿孔处的张量函子。}
+暂时忘掉有理 de Rham 结构和实 Frobenius。
+在有理混合 Hodge 结构的容许变分中，考虑由 $V$ 的底层变分以及一切分次可极化的常值混合 Hodge 结构生成的 Tannaka 范畴。
+取 $s=u^{\ell}$ 的正实支路，使 $\ell$ 同时消去 $V$ 及所涉及的有限个环面补空间各次上同调的局部单值变换的有限部分。
+这包括下面 Leray 序列中出现的 $d-1$ 次上同调。
+经这一个覆盖拉回后，所取范畴中所有对象的局部单值变换都幺幂。
+只在穿孔附近作此拉回。
+
+端点计算将用到同一个 Kummer 构造的另一次上同调，故在这里详述。
+在去掉原点的 $u$ 直线上，令 $L_{m}$ 有 de Rham 基 $e_{0},\ldots,e_{m}$，满足
+\begin{equation}\label{eq:kummer}
+    \nabla e_{i}=e_{i-1}\,\dlog u,\qquad e_{-1}=0,\qquad
+    \comp_{1}(e_{i})=(2\pi i)^{i}b_{i}.
+\end{equation}
+其中 $b_{i}$ 是从 $1$ 沿正实轴平移的 Betti 基向量。
+权至多为 $2j$ 的部分由指标不超过 $j$ 的基向量张成，$F^{j}$ 则由 $i\geq j$ 的 $e_{i}$ 张成。
+这是对数变分的对称幂，采用除幂基归一化。
+例如 $L_{1}$ 可由 $\Gm$ 相对于标记点 $1,u$ 的上同调得到，在 $u=1$ 处按平凡的局部单值变换延拓。
+比较矩阵的非对角项为 $\log u$。
+在式~\eqref{eq:kummer} 给出的对数基中，Hodge 过滤能在 $0$ 与 $\infty$ 处延拓。
+留数使权降低二，故权过滤本身就是相对单值过滤，各分次为分裂的 Tate 结构。
+Betti 侧正向单值变换的对数将 $b_{i}$ 送到 $-b_{i-1}$。
+
+给定局部拉回后的变分 $A$，定义
+\begin{equation}\label{eq:functor}
+    E(A)=\varinjlim_{m}H^{0}(\Delta_{u}^{*},A\otimes L_{m}),
+\end{equation}
+过渡映射为保持指标不变的嵌入。
+记 Betti 侧单值变换的对数为 $N_{A}$，则不变向量恰为
+\[
+    \sum_{i=0}^{m} N_{A}^{i}a\otimes b_{i},
+    \qquad N_{A}^{m+1}a=0 .
+\]
+当 $m$ 充分大时各项稳定。取 $b_{0}$ 的系数，把所得向量空间自然地识别为 $A_{\Bet}$，且这一识别保持正合性。
+由乘法 $e_{i}e_{j}=\binom{i+j}{i}e_{i+j}$ 和 $b_{i}b_{j}$ 的同一规则，得到态射 $L_{m}\otimes L_{n}\to L_{m+n}$。
+与杯积合成即得 $E$ 的张量结构映射。
+该映射在 $b_{0}$ 系数上是同构，故在混合 Hodge 结构上也是同构。
+向量 $e_{0}$ 将 $E$ 在常值对象上的限制与恒等函子识别起来。
+于是 $E$ 是取值于混合 Hodge 结构的正合张量函子。
+这里用的是构造幺幂邻近圈所用的 Jordan 块方法 \cite[第~1、2 节]{Rei}。
+
+\smallskip
+\textbf{第二步，环面泛函在 $E(V)$ 上给出 Hodge 态射。}
+先考虑单个直和项并暂不作 Tate 扭转。
+令 $C_{u}$ 是仿射直线上含零的开集，在 $T\times C_{u}$ 中取 $1-u^{\ell}\Phi\ne0$ 的开集 $Y$，记投影为 $f\colon Y\to C_{u}$。
+用 $i,j$ 表示基底上的中心点与开补嵌入，$i_{Y},j_{Y}$ 表示 $Y$ 上的相应嵌入。中心纤维就是 $T$。
+设 $f^{\times},f_{0}$ 为两处限制，并省略 $L_{m}$ 的拉回记号。有自然映射
+\begin{equation}\label{eq:bc}
+    i^{*}Rj_{*}Rf^{\times}_{*}L_{m}
+    =i^{*}Rf_{*}Rj_{Y*}L_{m}
+    \longrightarrow Rf_{0*}i_{Y}^{*}Rj_{Y*}L_{m}.
+\end{equation}
+它来自伴随映射 $f^{*}Rf_{*}\to1$，在混合 Hodge 模中有定义。
+由于 $f$ 未必适当，论证只使用这个箭头。
+
+先取 $d$ 次上同调，再对 $m$ 取直极限。
+对任意固定的局部单值变换幺幂的 $A$，$H^{1}(\Delta_{u}^{*},A\otimes L_{m})$ 的直极限为零。
+事实上，可以用幺幂单值变换的对数计算余不变量。
+由关系 $[a\otimes b_{i}]=[N_{A}a\otimes b_{i+1}]$，每个类经过有限次嵌入就为零。
+式~\eqref{eq:bc} 左侧的局部 Leray 序列只有基底次数零和一，故取极限后得到 $E(H^{d}(U_{s}^{\Phi}))$。
+右侧在中心纤维 $T$ 的每个点附近都有乘积坐标，因此其管复形由基底的管复形拉回。
+由同样的消失性，只剩 $H^{d}(T)$。
+这里只用了典范的边缘映射，无需分裂任何混合 Hodge 结构的扩张。
+
+在紧环面 $\tor_{\rho}$ 的邻域中，参数 $u$ 充分小时该族具有乘积结构。
+故式~\eqref{eq:bc} 在 $b_{0}$ 系数上就是把上同调类限制到这个环面。
+而 $H^{d}(T)(d)=\Q(0)$，归一化由 $\int_{\tor_{\rho}}\nu=(2\pi i)^{d}$ 确定。
+所得 Hodge 态射 $E(V_{\Phi})\to\Q(0)$ 正是 $\lambda_{\rho}$。
+复共轭改变环面定向所给的符号 $(-1)^{d}$ 由 Tate 扭转抵消。
+
+\smallskip
+\textbf{第三步，全局单值轨道。}
+记原基底 $U(\C)$ 的基本群在 $V_{\Bet}$ 上的像为 $\Gamma$，其 Zariski 闭包为 $H_{\Gamma}$。
+记第一步所取范畴的 Betti Tannaka 群为 $\mathcal{G}$，常值范畴的群为 $\mathcal{G}_{0}$。
+函子 $E$ 连同取 $b_{0}$ 系数的识别，给出 $\mathcal{G}\to\mathcal{G}_{0}$ 的截面。
+下面证明该同态的核在 $V_{\Bet}$ 上的像的闭包等于 $H_{\Gamma}$。
+
+单值变换给出底层 Betti 纤维函子的自然张量自同构，在常值对象上作用平凡，故一个包含关系成立。
+反过来，由固定部分可知，核逐点固定 $V_{\Bet}$ 及其对偶的混合张量的有限直和中的全部 $\Gamma$ 不变向量。
+在这样的张量构造中取一条有理直线，使其稳定子恰为 $H_{\Gamma}$。
+具体地，在 $\GL(V_{\Bet})$ 的坐标环中取一个右平移稳定的有限维子空间，包含 $H_{\Gamma}$ 的消失理想的一组生成元。
+该子空间与理想之交生成这一理想，因而该交的稳定子正是 $H_{\Gamma}$。
+取这个交的最高外幂便得到所求直线。这里用到特征零时 $\GL$ 的有理表示可以嵌入混合张量的直和，这由矩阵元、行列式的逆及完全可约性得到。
+
+$\Gamma$ 在 $V_{\Bet}$ 上保持一个满秩整格。这个格由拓扑局部平凡部分上的整系数上同调模去挠子群得到。
+相应的张量构造也有这样的格。
+有理直线与格的交秩为一，故 $\Gamma$ 在直线上只按正负号作用，于是逐点固定该直线的张量平方。
+因此核保持原直线，所求包含关系得证。
+这些代数群论证均可在特征零的代数闭域上检验群点。
+
+所以 $\mathcal{G}_{0}$ 的截面正规化 $H_{\Gamma}$。
+由第二步，该截面固定 $\lambda$。
+因此
+\begin{equation}\label{eq:orbit}
+    U_{\lambda}=\Span_{\Q}(\Gamma\lambda)\subset V_{\Bet}^{\vee}
+\end{equation}
+在核及截面下都稳定，从而在整个 $\mathcal{G}$ 下稳定。
+由 Tannaka 对偶 \cite[定理~2.3]{BP}，其零化子 $N_{\Bet}$ 是混合 Hodge 结构的子变分。
+
+\smallskip
+\textbf{第四步，有理 de Rham 结构的下降。}
+由正则奇点的 Riemann--Hilbert 对应，刚得到的平坦零化子在一般点给出一个 $\C(s)$ 上的 de Rham 空间。
+它恰为 $\C(s)$ 上有理截面到解析芽的映射 $w\mapsto\lambda(\comp w)$ 的核。
+事实上，将零芽沿所有环路延拓仍然得到零，而有理截面是单值的，所以它与整个轨道张成的空间~\eqref{eq:orbit} 配对都为零。
+反向只需限制到原支路。
+
+在 $V_{\dR}$ 的任意 $\Q(s)$ 基中，这个行泛函的系数属于 $\Q((s))$。
+一般纤维 $U_{s}^{\Phi}$ 是仿射簇，故其 $d$ 次上同调可用下列顶次形式的有限和来代表
+\[
+    a(s)\,\frac{x^{\beta}\nu}{(1-s\Phi)^{j}},
+    \qquad a(s)\in\Q(s),\quad j\geq0,\quad \beta\in\Z^{d}.
+\]
+扭转后在 $\tor_{\rho}$ 上逐项积分其收敛的 Laurent 展开，即为逐项取常数项。
+所得系数均为有理数，与半径无关。
+平凡直和项也满足这一性质。
+
+将 $w$ 的坐标通分并清去分母。
+在多项式次数的任意固定上界内，芽的消失等价于有限个未知量所满足的一组有理线性方程。
+方程的行空间有有限生成子集，所以复数解由有理数解张成。
+让次数上界变动，即得整个核由 $\C(s)$ 到 $\Q(s)$ 的下降。
+下降所得空间在联络下稳定，缩小基底后定义了一个子丛。
+由严格性，诱导的权过滤与 Hodge 过滤恰是 Hodge 子变分的两个过滤。
+实 Frobenius 固定归一化的行泛函，又把路径送到共轭路径，故保持轨道所张成的空间。
+至此得到了完整实现范畴中的子对象。
+由式~\eqref{eq:germ}，$v$ 落入该子对象，而按构造 $\lambda$ 消去它。
+\end{proof}
+
+\subsection{常数项给出的解析芽}
+
+取各正实极小点 $\rho_{i}$ 为环面半径。
+归一化环面积分为
+\begin{equation}\label{eq:resolvent}
+    \frac{1}{(2\pi i)^{d}}
+    \int_{\tor_{\rho_{i}}}\frac{b_{i}\nu_{i}}{\Phi_{i}-t}
+       =-\sum_{r\geq0}\CT(b_{i}\Phi_{i}^{r})\,t^{-r-1}
+       \qquad(|t|>c_{i}).
+\end{equation}
+把第 $i$ 项乘以 $t^{-k_{i}}$，则当 $n\geq k_{i}$ 时，$t^{-n-1}$ 的系数恰为式~\eqref{eq:relation} 中相应项的相反数。
+因此加上这些因子后的积分之和是一个多项式 $q(t^{-1})\in\Q[t^{-1}]$。
+再添一个向量为 $-q(t^{-1})$、泛函为 $1$ 的平凡直和项。
+引理~\ref{lem:lift} 给出一个子变分，包含这个向量及各 $t^{-k_{i}}b_{i}\nu_{i}/(\Phi_{i}-t)$ 的类，同时被相应泛函之和消去。
+将其记为 $N^{\mathrm{tor}}$。
+
+\section{从环面到正实球体}\label{sec:ball}
+
+令 $J=\{i:c_{i}=C\}$。
+从充分大的正实数 $t$ 沿实轴延拓到紧靠 $C$ 右侧的一点，遇到删去的参数时作小绕行。
+由式~\eqref{eq:unique}，沿途可以一直使用原来的环面。
+当 $i\notin J$ 时，固定环面在以 $C$ 为中心的整个小圆盘上都避开极点，因而其单值增量为零。
+平凡直和项也一样。于是只剩 $J$ 中的指标。
+
+\subsection{环面的局部单值增量}
+
+暂略去指标。
+对正则实值 $t>c$，令
+\[
+    S_{t}=\{x\in T:\Phi(x)=t\},\qquad
+    B_{t}=\{x\in T_{+}:\Phi(x)\leq t\},\qquad
+    \delta_{t}=\bdy B_{t}.
+\]
+将球体 $B_{t}$ 按 $\nu$ 定向，球面取边界定向。
+在对数坐标中，从极小点发出的各条射线上考察严格凸函数，即知 $B_{t}$ 为紧球体。
+沿 $S_{t}$ 上的圈作管时，将定向法圆放在首位。
+
+\begin{lemma}\label{lem:tube}
+设 $d\geq3$ 为奇数。
+当 $t$ 从右侧充分靠近 $c$ 时，绕 $c$ 沿正向小环路 $\gamma$ 延拓，得到
+\begin{equation}\label{eq:tube}
+    (\gamma-1)[\tor_{\rho}]=m_{d}\,\Tube(\delta_{t})
+          \quad\text{在 }H_{d}(T\setminus S_{t},\Z)\text{ 中成立。}
+\end{equation}
+其中 $m_{d}$ 是只依赖于 $d$ 和定向约定的非零整数。
+不要求整个复纤维只有一个临界点。
+\end{lemma}
+
+\begin{proof}
+由式~\eqref{eq:unique}，所选环面与 $S_{c}$ 只在 $\rho$ 处相遇。
+先在该点取实对数坐标，再把保持定向的实解析 Morse 坐标复化，使得
+\[
+    \Phi=c+z_{1}^{2}+\cdots+z_{d}^{2}.
+\]
+正实球面就是半径为 $\sqrt{t-c}$ 的消失球面，环面的定向切平面则是 $i\R^{d}$。
+以虚部为坐标，环面的局部表达为 $iy+O(|y|^{2})$。
+对余项作光滑截断，将一个较小的圆盘展平成虚平面中的圆盘，同时保持外缘的一圈邻域不动。
+在充分小的图表内，整个变形满足 $\Re(\Phi-c)\leq-|y|^{2}/2$，故当 $t>c$ 为实数时，变形在补空间内进行。
+取足够小的参数圆盘后，展平的圆盘以外那部分固定的链始终与 $S_{t}$ 不交。
+
+现在可以在一个小 Morse 球内输运，并保持虚圆盘的外缘邻域不动。
+事实上，当 $t-c$ 充分小且非零时，光滑二次纤维与 Morse 球的边界横截，且避开上述外缘邻域。
+可以在纤维附近提升参数方向的速度场，使它与球的边界相切，在到达外缘邻域之前将它截断。
+所以增量为局部补空间中的绝对圈，各项具有相同的定向局部模型。
+其他位置的奇点，包括无穷远处的奇点，都不参与这个局部计算。
+
+写 $a=t-c>0$，在二次曲面上令 $z=x+iy$。
+此时 $x\perp y$，且 $|x|^{2}=a+|y|^{2}$。
+把 $y$ 缩至零的同时沿 $x$ 自身的方向调整其长度，便把局部纤维收缩到实球面。
+对 Morse 球及其去掉二次曲面后的补空间应用空间对的长正合列，再用 Thom 同构，就把补空间的 $d$ 次同调与该球面的 $d-1$ 次同调识别起来。
+逆映射是管映射，由此得到式~\eqref{eq:tube} 中的整数。
+
+为证此整数非零，将局部虚圆盘与
+$\dif z_{1}\wedge\cdots\wedge\dif z_{d}/(\sum z_{j}^{2}-a)$ 配对。
+略去非零常数因子及外缘贡献的单值项，所得积分为
+\[
+    \int_{0}^{\epsilon}\frac{r^{d-1}}{r^{2}+a}\,\dif r
+    =p(a)+(-a)^{(d-1)/2}a^{-1/2}
+        \arctan(\epsilon/\sqrt{a}),
+\]
+其中 $p$ 为多项式。
+分支项的指数为 $(d-2)/2$，系数非零。
+此处保持边界不动的输运确实计算了解析延拓。事实上，对参数的共轭变量求导时，由形式在纤维上的闭性只会产生边界项，而在边界上速度为零。
+因此增量非零。
+此计算在映到整体同调之前便已检验了局部补空间中的整数。
+\end{proof}
+
+\subsection{留数与 Gauss--Manin 联络}
+
+对消去 $N^{\mathrm{tor}}$ 的行泛函作用 $\gamma-1$。
+对每个 $i\in J$，沿光滑一般纤维的留数态射为
+\begin{equation}\label{eq:residue}
+    H^{d}(T_{i}\setminus S_{i,t})(d)
+     \longrightarrow H^{d-1}(S_{i,t})(d-1),
+    \quad
+    \left[\frac{b_{i}\nu_{i}}{\Phi_{i}-t}\right]
+       \longmapsto [\eta_{i,t}],\qquad
+    \eta_{i,t}=\frac{b_{i}\nu_{i}}{\dif\Phi_{i}} .
+\end{equation}
+这里的商形式指满足 $\dif\Phi_{i}\wedge\eta=b_{i}\nu_{i}$ 的局部解在纤维上的限制。任意两个解限制后相同。
+Betti 映射与按上述法向定向所作的管对偶。
+积分掉法向因子得到 $2\pi i$，故式~\eqref{eq:residue} 中留下扭转 $(d-1)$。
+这一实现态射来自代数 Gysin 序列。
+
+投影至 $J$ 所对应的直和项，取留数，再去掉公共扭转 $(d-1)$。
+由引理~\ref{lem:tube}，$N^{\mathrm{tor}}$ 的像为 $\bigoplus_{i\in J}H^{d-1}(S_{i,t})$ 的一个子变分，它包含向量
+\begin{equation}\label{eq:sphere}
+    \bigl(t^{-k_{i}}[\eta_{i,t}]\bigr)_{i\in J}
+    \quad\text{且被下列泛函消去}\quad \bigl([\delta_{i,t}]\bigr)_{i\in J}.
+\end{equation}
+在 Betti 侧这里只除去了公共的非零因子 $m_{d}$。
+用周期记号表示，去掉扭转前的公共因子为 $m_{d}\LL^{1-d}$。
+
+当 $t\ne0$ 时，纤维 $S_{t}$ 也是 $W$ 中的 $\{g=1/t\}$，与 $D$ 不交。
+对以下相对变分取 $i\in J$ 的直和
+\begin{equation}\label{eq:ballobj}
+    M_{i,t}=H^{d}(W_{i},D_{i}\cup S_{i,t}),\quad
+    v_{i}=[\omega_{i}],\quad \omega_{i}=\frac{b_{i}\nu_{i}}{\Phi_{i}^{k_{i}}},
+    \quad \sigma_{i}=[B_{i,t}].
+\end{equation}
+此处 $D_{i}$ 表示第 $i$ 个模型的整个边界。
+用 $(M,v,\sigma)$ 表示这个直和，$\sigma$ 的作用是将各泛函的取值相加。
+
+\begin{lemma}\label{lem:ball}
+缩小参数直线后，存在子变分 $N\subset M$，使 $v$ 属于其 de Rham 实现，而 $\sigma$ 消去其 Betti 实现。
+对所有充分大的实数 $t$，这一结论在实际正实球体确定的支路上成立。
+\end{lemma}
+
+\begin{proof}
+在相对锥上采用微分及配对约定
+\[
+    \dif(\alpha,\beta)=(\dif\alpha,\alpha|_{\bdy}-\dif\beta),
+    \qquad
+    \langle B,(\alpha,\beta)\rangle
+       =\int_{B}\alpha-\int_{\bdy B}\beta ,
+\]
+其中限制取到相对边界上。
+从 $H^{d-1}(S_{t})$ 出发的态射把 $\xi$ 送到 $(0,-\xi)$，后者与 $B_{t}$ 的配对就是沿 $\delta_{t}$ 的积分。
+取绝对提升 $(\omega,0)$，在总空间上求微分得 $(0,\omega|_{S})$，其中 $S$ 为移动边界的总空间。
+在此图上 $\dif\Phi=\dif t$，故 $\omega|_{S}=\dif t\wedge t^{-k}\eta_{t}$。
+左乘一个基底一形式时，锥中经过平移的分量带一个负号。因此
+\begin{equation}\label{eq:derivative}
+    \nabla_{\bdy/\bdy t}[\omega]
+       =[(0,-t^{-k}\eta_{t})].
+\end{equation}
+固定边界上的贡献为零。
+对式~\eqref{eq:sphere} 中的子变分应用这些态射，得到 $L\subset M$，它被 $\sigma$ 消去且包含 $\nabla_{\bdy/\bdy t}v$。
+
+在 $M/L$ 中，$v$ 的像为有理水平截面，故属于固定部分。
+$\sigma$ 诱导的泛函消去这个固定部分。
+事实上，在 $C$ 附近，每个球体都包含在相应的 Morse 图表内。沿 $C+(t-C)e^{i\theta}$ 的输运可取为 $z\mapsto e^{i\theta/2}z$。
+当 $\theta=2\pi$ 时，该映射在定向相对球体上的次数为 $(-1)^{d}=-1$。
+故延拓使泛函变号，却固定每个不变向量。
+取 $M/L$ 的固定部分在 $M$ 中的原像，便得到所求的 $N$。
+
+最后，正实域中没有其他临界点。
+在 $(C,\infty)$ 的任意紧参数区间内，各模型中这些球体的并集都是紧的。
+在被删去的参数附近，可沿正则水平面，在实球体边界的邻域中提升参数的微小复变化，并令实参数上的提升为实的。
+在球体内部远离边界处作截断，就得到一个小圆盘上的相对链族。在实参数上，这些链与实际球体只差保持定向的重新参数化。
+因此，即使复纤维中另有奇点，小绕行也保持正实支路。
+\end{proof}
+
+\section{移动边界处的比较}\label{sec:endpoint}
+
+余下的任务是由球体过渡到单纯形。
+普通积分的收敛性只能给出实数等式。
+下面在固定的相对上同调中构造一个子对象，使它包含极限形式，同时被单纯形泛函消去。
+
+对 $i\in J$ 取不交并，以 $W,D,K,g,\omega$ 表示所得数据。
+令 $s=1/t$，本节用 $S_{s}=\{g=s\}$ 表示移动纤维。
+置
+\[
+    H=H^{d}(W,D),\qquad
+    M_{s}=H^{d}(W,D\cup S_{s}),\qquad
+    P_{s}=\{x\in K:g(x)\geq s\}\quad(s>0).
+\]
+于是 $P_{s}$ 是各定向球体的并。
+固定标架为 $[K]$，移动标架为 $[P_{s}]$。
+下述引理只处理零关系。
+
+\begin{lemma}[正链的特殊化]\label{lem:end}
+设在仿射 $s$ 直线的原点的一个穿孔开邻域上，有子变分 $N\subset M$ 满足
+\begin{equation}\label{eq:endhyp}
+    [\omega]\in N_{\dR},\qquad [P_{s}]|_{N_{\Bet}}=0
+       \quad\text{在充分小的正实支路上。}
+\end{equation}
+则在 $\HH$ 中存在子对象 $R\subset H$，使得 $[\omega]\in R_{\dR}$ 且 $[K]|_{R_{\Bet}}=0$。
+\end{lemma}
+
+\subsection{到局部上同调的两个映射}
+
+取含 $0$ 的 Zariski 开集 $C_{s}\subset\mathbb{A}^{1}$，使得在 $C^{\times}=C_{s}\setminus\{0\}$ 上，式~\eqref{eq:endhyp} 中的变分和截面都有定义，且相对上同调层均为局部系。
+置
+\[
+    X=W\times C_{s},\qquad Z=D\times C_{s},\qquad
+    S=\{(x,s):g(x)=s\}\subset X.
+\]
+记投影为 $f\colon X\to C_{s}$，中心及开补的嵌入分别为 $i\colon W=X_{0}\hookrightarrow X$、$j\colon X^{\times}\hookrightarrow X$。
+上标 $\times$ 表示限制到 $C^{\times}$。
+图 $S$ 同构于 $W$ 的一个开集，因而光滑。
+其约化中心除子为 $D$，且 $S^{\times}$ 与 $Z^{\times}$ 不交。
+
+若 $B\subset A$ 为闭集，以 $\Q_{A,B}$ 表示从 $A\setminus B$ 作零延拓的常值层，用它在 $A$ 上计算相对上同调。
+在 $X^{\times}$ 上定义
+\begin{equation}\label{eq:cone}
+    \FF=\Cone\bigl(\Q_{X^{\times},Z^{\times}}\longrightarrow
+                   \Q_{S^{\times}}\bigr)[-1],
+\end{equation}
+其中图上的层沿闭嵌入推前。
+这样先施加固定边界条件，再施加移动边界条件。
+特别地，在 Betti 侧有 $R^{d}f^{\times}_{*}\FF=M$。
+
+在变量 $s$ 上使用式~\eqref{eq:kummer} 的 $L_{m}$，此处不作覆盖。
+取充分大的 $m$，具体下界见后文。考虑局部复形及其上同调
+\[
+    \KK_{m}=i^{*}Rj_{*}(\FF\otimes f^{\times *}L_{m}),\qquad
+    B_{m}=H^{d+1}(W,\KK_{m})(m+1).
+\]
+比较所用的两个箭头组成图表
+\begin{equation}\label{eq:maps}
+    H^{1}(C^{\times},N\otimes L_{m})(m+1)
+        \ \xrightarrow{\ h_{m}\ }\ B_{m}
+        \ \xleftarrow{\ a_{m}\ }\ H.
+\end{equation}
+两个箭头均为有理混合 Hodge 结构的态射。
+下面先在这个层面定义它们，再比较各自的有理 de Rham 模型。
+
+构造 $h_{m}$ 时，先取 $N$ 到 $M$ 的嵌入，再经 Leray 边缘映射送入
+$H^{d+1}(X^{\times},\FF\otimes f^{\times *}L_{m})(m+1)$，最后在 $Rj_{*}$ 上施以 $1\to i_{*}i^{*}$，限制到中心管。
+去掉有限个点的复仿射直线对局部系的上同调维数为一，所以基底次数为一的 Leray 边缘映射是单射。
+此处的限制是到管的自然映射，未对 $f$ 假设适当基变换。
+
+构造 $a_{m}$ 时，令 $j_{0}\colon W\setminus D\hookrightarrow W$。
+移动图的闭包只在 $D$ 上与中心纤维 $W$ 相交，故在此开集上中心管只有乘积项。
+将该限制零延拓，再使用 $j_{0!}j_{0}^{*}\KK_{m}\to\KK_{m}$。
+在上同调上，将基圆类放在前面，与 $H^{d}(W,j_{0!}\Q)=H$ 取乘积。
+归一化由典范同构给出
+\begin{equation}\label{eq:baseclass}
+    H^{1}(\Delta^{*},L_{m})(m+1)\simeq\Q(0).
+\end{equation}
+的确，对最高层取商的映射 $L_{m}\twoheadrightarrow\Q(-m)$ 在局部一次上同调上诱导同构，这从余不变量即可看出。
+扭转之前，正向基圆与形式 $e_{m}\,\dlog s$ 的比较因子为 $(2\pi i)^{m+1}$。
+基圆定向、$b_{m}$ 和扭转在共轭下的符号依次为 $-1$、$(-1)^{m}$ 和 $(-1)^{m+1}$，三者之积为一。
+
+式~\eqref{eq:maps} 中的构造均与复共轭相容。
+考虑子空间
+\begin{equation}\label{eq:inverse}
+    R_{\Bet}=a_{m,\Bet}^{-1}(\im h_{m,\Bet})\subset H_{\Bet}.
+\end{equation}
+这是一个在实 Frobenius 下稳定的子混合 Hodge 结构。
+要在 $\HH$ 中得到子对象，只需在 de Rham 侧给出与该子空间经比较同构相对应的有理子空间。
+由严格性，所需过滤就是与 $H$ 的过滤取交。
+这样无须选择极限混合 Hodge 结构的分裂。
+
+\subsection{de Rham 比较}
+
+在限制到中心纤维以前，先比较锥中的两项。
+分别在 $X$ 和图 $S$ 上置
+\begin{equation}\label{eq:log}
+    \begin{aligned}
+        K_{X}&=\Omega_{X}^{\bullet}(\log(Z+X_{0}))(-Z)\otimes L_{m},\\
+        K_{S}&=\Omega_{S}^{\bullet}(\log D)\otimes g^{*}L_{m}.
+    \end{aligned}
+\end{equation}
+系数丛取式~\eqref{eq:kummer} 中的基及相应的对数联络，微分包括这个联络。
+在 $S$ 上，沿 $D_{j}$ 的留数为幂零移位算子的 $a_{j}$ 倍。
+将图上的项推前到 $X$，得到复形的嵌入
+\begin{equation}\label{eq:conepair}
+    C_{!}=\Cone\bigl(sK_{X}\longrightarrow K_{S}(-D)\bigr)[-1]
+    \ \longrightarrow\
+    C_{*}=\Cone\bigl(K_{X}\longrightarrow K_{S}\bigr)[-1].
+\end{equation}
+两个锥内部的箭头都是沿图拉回，将 $\dlog s$ 送到 $\dlog g$。
+因为局部的 $g$ 是单位与边界坐标的正整数次幂之积，$\dlog g$ 仍为对数形式。
+
+下面验证此模型的比较。
+解析化以后，$C_{*}$ 计算式~\eqref{eq:cone} 中带系数复形的导出直像 $Rj_{*}$，$C_{!}$ 计算它的零延拓。
+对锥中的每一项，这就是正规交叉情形的对数比较。
+局部取一个边界坐标 $z$，记幂零留数为 $T_{0}$。在 $\dlog z$ 基下，次数为 $n$ 的项上的法向微分是 $n+T_{0}$。
+当 $n\ne0$ 时它可逆。
+次数为零的项给出计算开嵌入直像的不变量与余不变量的复形。
+乘上约化理想 $(z)$ 后，零次项消失，在边界处得到零茎。
+各留数交换，故可在交叉坐标中逐一作上述计算。
+$g$ 中的局部单位可在解析局部取对数吸收。
+因此固定理想 $(-Z)$ 实现相对边界条件，即使 $g$ 有重零点，在 $S$ 上使用约化理想 $(-D)$ 仍已足够。
+
+式~\eqref{eq:conepair} 中从 $C_{!}$ 到 $C_{*}$ 的包含在穿孔部分限制为恒等，故由伴随性，它给出自然映射 $j_{!}\to Rj_{*}$ 的模型。
+具体而言，由以上茎的计算，从零延拓到 $C_{!}$ 以及从 $C_{*}$ 到开嵌入导出直像的伴随映射均为拟同构。
+所以取商计算 $i_{*}\KK_{m}$。这个构造同时确定了两个锥及锥之间的映射。
+
+这里的代数超上同调比较同样适用于非适当空间 $X$ 和 $S$。
+对每一项分别取光滑适当紧化，在原开集之外作解消，使新增边界与已有边界合起来正规交叉，并将参数延拓为到 $\mathbb{P}^{1}$ 的映射。
+沿新增边界取对数直像。
+由于在零点或极点附近参数可局部写成单项式与单位之积，对数联络在新增边界上仍是幂零留数。
+沿新增分支允许任意有限阶极点，不改变复形的拟同构类。
+在极阶 $r>0$ 所对应的逐阶商上，对数法向收缩与微分的反交换子为 $-r+T_{0}$，它是可逆的。
+逐个处理各分支，同时保留原相对分支上的理想。
+这些极点复形的直极限计算开集上的限制，在适当紧化上对凝聚层应用代数与解析比较即可。
+上述解析计算再将它与指定的层运算识别起来。
+开模型上的比较对沿图拉回自然，因而也适用于两个锥及其商。
+特别地，式~\eqref{eq:conepair} 中的商给出 $B_{m}$ 的底层向量空间的有理 de Rham 模型。
+
+关键在于诱导的箭头
+\begin{equation}\label{eq:strictzero}
+    K_{X}/sK_{X}\ \longrightarrow\ K_{S}/K_{S}(-D).
+\end{equation}
+在复形层次上就\emph{严格为零}。
+因为沿图拉回将 $Z$ 的理想送入 $D$ 的约化理想，而对数微分仍为对数微分。
+式~\eqref{eq:strictzero} 的第一项是 $(W,D)$ 的相对对数复形与基底留数复形的张量积。
+将它嵌入零箭头的平移锥，就得到定义 $a_{m}$ 所用的伴随映射。
+为验证唯一性，注意第一项在 $D$ 上的导出限制为零，而第二项支撑在 $D$ 上。
+由零延拓的伴随性，从第一项到第二项的任何平移都没有非零映射。
+所以开集上恒等映射的提升唯一。
+将基底因子放在首位，则 $a_{m,\dR}$ 把 $[\omega]$ 送到商复形中 $(\dlog s\wedge\omega\,e_{m},0)$ 的类，再取扭转 $(m+1)$。
+
+$h_{m}$ 的 de Rham 模型也定义在有理数上。
+由正则奇点比较，在穿孔仿射曲线上可以用代数联络计算 $N\otimes L_{m}$ 的一次上同调。
+在由绝对微分形式组成的相对锥上，按基底微分次数取过滤，便给出 Leray 边缘映射。
+在光滑部分，其分次项计算相对 de Rham 上同调，诱导的微分是 Gauss--Manin 联络。
+对局部链积分将此映射与 Betti 边缘映射识别，约定基底一形式置前。
+限制到管就是取式~\eqref{eq:conepair} 的商。
+在这一有理比较模型中得到
+\begin{equation}\label{eq:DRmatch}
+    h_{m,\dR}\bigl([\dlog s\otimes[\omega]\,e_{m}](m+1)\bigr)
+       = a_{m,\dR}([\omega]).
+\end{equation}
+事实上，左侧形式在 $C_{*}$ 中有全局提升 $(\dlog s\wedge\omega\,e_{m},0)$。
+由于次数大于 $S$ 的维数，它在 $S$ 上的限制为零，且 $\omega$ 属于 $\Omega^{d}_{W}(\log D)(-D)$。
+此处基底一形式不可省略，因为 $\omega$ 本身在移动图的总空间上未必为零。
+由假设 $[\omega]\in N_{\dR}$，缩小穿孔曲线后，左侧的类确有定义。
+基底是曲线，所写的带系数一形式自动闭合。
+
+所以 $R_{\dR}=a_{m,\dR}^{-1}(\im h_{m,\dR})$ 是式~\eqref{eq:inverse} 中子空间经比较后的一套有理结构，且包含 $[\omega]$。
+这就证明了引理~\ref{lem:end} 在 de Rham 侧的断言。
+
+\subsection{Betti 比较}
+
+还须核查同一对箭头对链的作用。
+令
+\[
+    A=H^{d}(W,R\psi_{s}\FF),
+\]
+这里取拓扑邻近圈，并在穿孔圆盘的万有覆盖上选正实方向的提升。
+由可构造性，$A$ 有限维。
+有两个与单值变换等变的映射
+\begin{equation}\label{eq:near}
+    M_{\Bet}\ \xrightarrow{\ \rho_{0}\ }\ A
+                 \ \xleftarrow{\ \alpha_{0}\ }\ H_{\Bet},
+\end{equation}
+其中右侧起点的单值变换平凡。
+第一个映射在万有覆盖上限制到中心管，与式~\eqref{eq:bc} 同理。
+在充分小的穿孔圆盘的万有覆盖上，各上同调局部系拉回后都是常值的，而覆盖空间可缩，故族的相对上同调与选定纤维的相对上同调相同。
+第二个映射从 $W\setminus D$ 作零延拓，在这一开集上邻近复形是常值的。
+同样，两个映射都无须是满射或单射。
+
+对于单值模 $V$，用 $V_{1}$ 表示特征值 $1$ 的广义特征空间。
+该空间有理，其余主分量与 $L_{m}$ 张量后局部上同调为零。
+此处取 Betti 纤维，并选择足够大的 $m$，使 $N_{1}$、$M_{1}$、$A_{1}$ 上单值变换对数的 $m+1$ 次幂都为零。
+对每个这样的 $V$ 有自然的向量空间同构
+\begin{equation}\label{eq:coinv}
+    V_{1}\ \iso\ H^{1}(\Z,V\otimes L_{m,\Bet})(m+1),
+    \qquad a\longmapsto[a\otimes b_{m}](m+1).
+\end{equation}
+群上同调采用正向生成元，Tate 扭转取固定的基。
+事实上，若 $N_{V}$ 为 $V_{1}$ 上单值变换的对数，则 $[a\otimes b_{i-1}]=[N_{V}a\otimes b_{i}]$。
+逐项消去后，最后一项剩下 $V_{1}/N_{V}^{m+1}V_{1}$。
+
+中心管复形由邻近圈对这个无限循环群取导出不变量计算 \cite[第~1 节]{Rei}。
+使用两项的群解消，得到自然单射
+\begin{equation}\label{eq:inclusion}
+    \iota\colon A_{1}\ \simeq\
+      H^{1}(\Z,A\otimes L_{m,\Bet})(m+1)
+           \ \hookrightarrow\ B_{m,\Bet}.
+\end{equation}
+事实上，总次数为 $d+1$ 的另一项是邻近圈的 $d+1$ 次上同调中的不变部分。
+在 $W$ 上取上同调与构成这个两项的锥相容。
+由自然性，
+\begin{equation}\label{eq:Betmatch}
+    a_{m,\Bet}=\iota\alpha_{0},\qquad
+    \im h_{m,\Bet}\subseteq \iota\rho_{0}(N_{1}).
+\end{equation}
+对于第一式，在取群上同调之前，零延拓已经给出等变映射 $\alpha_{0}$。
+取基圆类恰好选出式~\eqref{eq:inclusion} 中基底次数为一的边缘项。
+对于第二式，把全局基底类限制到穿孔圆盘。
+所得的类属于 $N_{\Bet}\otimes L_{m,\Bet}$ 的一次群上同调，继而给出 $M_{\Bet}\otimes L_{m,\Bet}$ 的一次群上同调类。
+局部 Leray 边缘映射将后一个群嵌入穿孔圆盘上总空间对的上同调。
+由族到中心管的限制在万有覆盖上由式~\eqref{eq:near} 给出。
+应用同一个两项群解消，再用式~\eqref{eq:coinv} 就得到上述包含关系。
+所以这里只用了全局上同调的像。
+
+\subsection{正实链的次数}
+
+在 $A$ 上存在有理泛函 $\lambda_{+}$ 满足
+\begin{equation}\label{eq:degree}
+    \lambda_{+}\rho_{0}=[P_{s}],\qquad
+    \lambda_{+}\alpha_{0}=[K].
+\end{equation}
+为构造它，令 $\Delta$ 为小圆盘，由邻近圈的自然基变换映射限制到 $K\times\Delta$。
+记限制后的相对复形为 $\FF_{K}$，波浪号表示拉回到万有覆盖。
+由于 $K$ 紧，这个乘积到圆盘的投影适当。
+根据邻近圈的定义和适当基变换，限制的目标为
+\begin{equation}\label{eq:compact}
+    H^{d}(K,R\psi_{s}\FF_{K})
+      =\varinjlim_{\epsilon\downarrow0}
+        H^{d}\bigl(K\times\widetilde{\Delta_{\epsilon}^{*}},
+                   \widetilde{\FF}_{K}\bigr).
+\end{equation}
+对充分小的 $s>0$，在提升 $\log s\in\R$ 上的相对链 $P_{s}$ 上取代表元的值。
+若 $0<s_{1}<s_{2}<\epsilon$，则区域
+\[
+    \{(x,u):x\in K,\ s_{1}\leq u\leq s_{2},\ g(x)\geq u\}
+\]
+沿所选的实支路提升，给出连接两个相对链的贯链。
+其侧边界落在图上，故配对与 $s$ 的选择无关。
+取直极限又保证了配对与代表元无关。
+这就定义了 $\lambda_{+}$，并证明了式~\eqref{eq:degree} 中的第一式。
+
+对于第二式，将零延拓限制到 $K$，所得映射经过
+\[
+    H^{d}(K,K\cap D)=H_{c}^{d}(K\setminus D).
+\]
+$K\setminus D$ 的每个连通分支都同胚于 $\R^{d}$。
+因此可以在每个分支内取一个闭包紧含于其中的小\emph{实}球 $U_{0}$，用支撑于其中的定向类检验映射。
+当 $\epsilon<\inf_{\overline{U_{0}}}g$ 时，式~\eqref{eq:compact} 中这个球上方的乘积避开移动边界。
+定向类的像在球上方是常值拉回，沿实空间方向作零延拓。
+当 $s$ 充分小时，$P_{s}$ 按原定向覆盖该球恰好一次。
+故每个分支上的次数都是 $+1$。
+由于源复形由零延拓得到，$K\cap D$ 上没有额外贡献。
+式~\eqref{eq:degree} 得证。
+
+\begin{proof}[完成引理~\ref{lem:end} 的证明]
+若 $u\in R_{\Bet}$，由式~\eqref{eq:inverse}、\eqref{eq:Betmatch} 知存在 $n\in N_{1}$ 使
+$\iota\alpha_{0}u=\iota\rho_{0}n$。
+由 $\iota$ 的单射性和式~\eqref{eq:degree} 得
+\[
+    [K](u)=\lambda_{+}\alpha_{0}u
+          =\lambda_{+}\rho_{0}n=[P_{s}](n)=0.
+\]
+最后一个等号来自式~\eqref{eq:endhyp}。
+结合式~\eqref{eq:DRmatch}，便在同一个子对象 $R$ 上证明了对两个标架的断言。
+\end{proof}
+
+\begin{proof}[定理~\ref{thm:linear} 的证明]
+从式~\eqref{eq:relation} 出发，将引理~\ref{lem:lift} 用于式~\eqref{eq:resolvent}，得到 $N^{\mathrm{tor}}$。
+取局部单值增量及留数，便在 $J$ 上得到式~\eqref{eq:sphere}。
+引理~\ref{lem:ball} 提供满足式~\eqref{eq:endhyp} 的子变分。
+对 $J$ 上的不交并应用引理~\ref{lem:end}。
+式~\eqref{eq:conclusion} 中的动机矩之和由 $\mc{H}{[K]}{[\omega]}$ 表示，故由式~\eqref{eq:witness} 得零。
+\end{proof}
+
+\section{推论与限制}\label{sec:scope}
+
+上述证明还能处理物理指数以外的取值。
+对每个正整数 $k$，定理~\ref{thm:main} 中的图满足
+\begin{equation}\label{eq:allk}
+    \mom{\Phi_{1}}{1}{k}=\mom{\Phi_{2}}{1}{k}.
+\end{equation}
+若 $h\geq3$，在式~\eqref{eq:relation} 中作共同平移 $n=r+k$ 即可，因为 $0$ 在 $k\Newt(\Phi_{i})$ 内部。
+一圈情形由重标号即得。
+只有 $k=1$ 给出式~\eqref{eq:phi} 中的规范物理形式。
+对相等的矩阵系数取余作用，所得结果自然也相等。
+
+举一个具体应用。设两张原始补全图通过 \cite[定义~3.11]{PY} 的扭转联系起来。
+在四点割的一侧，用双换位互换两对顶点，要求每一对中两个顶点在这一侧的度数相等。
+将每条边替换为 $r$ 个副本既保持这两个度数等式，也与该扭转交换。
+所以由 \cite{PY} 的命题~3.12，原始 Martin 序列在每个 $r$ 处的项都相等。
+因此，无论各删去哪个顶点，所得规范动机周期以及式~\eqref{eq:allk} 中的所有动机矩都相等。
+若有一对删点图互为平面对偶图，则由 \cite[推论~5.23]{PY} 得到同样的结论。
+
+指数格条件的重要性在一个变量时就能看出。
+Laurent 多项式 $F_{q}(x)=x^{q}+2+x^{-q}$，$q\geq1$，都满足 $\CT(F_{q}^{r})=\binom{2r}{r}$，但
+\[
+    \int_{0}^{\infty}\frac{\dlog x}{F_{q}(x)}
+       =\frac{1}{q}\int_{0}^{\infty}\frac{\dif y}{(1+y)^{2}}
+       =\frac{1}{q}.
+\]
+当 $q>1$ 时，指数差格在 $\Z$ 中的指数为 $q$，环面上有多个最大模点。
+引理~\ref{lem:lattice} 恰好排除了这个障碍。
+
+本文给出周期相等的充分条件。
+从单个实周期相等推出 Martin 序列相等，即 \cite[猜想~1.10]{PY} 的另一个方向，仍未由此证明。
+文献 \cite[定义~9.6、猜想~2]{BF} 另问，全体规范振幅的有理线性张成是否在常数宇宙 Galois 群下稳定。
+为此需要在物理振幅的张成中表示所有相关的共轭元。
+由式~\eqref{eq:relation} 推出式~\eqref{eq:conclusion} 的论证未给出任意共轭元的这种表示。
+
+\clearpage
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{Sch}
+\raggedright
+\setlength{\itemsep}{0.4em}
+
+\bibitem[BF]{BF}
+F.~Brown.
+\emph{Feynman amplitudes and cosmic Galois group}.
+\arxiv{1512.06409v3} (2017).
+
+\bibitem[BP]{BP}
+F.~Brown.
+\emph{Notes on motivic periods}.
+\arxiv{1512.06410v3} (2017).
+
+\bibitem[Del]{Del}
+P.~Deligne.
+\emph{Équations différentielles à points singuliers réguliers}.
+Lecture Notes in Mathematics 163, Springer, 1970.
+\href{https://doi.org/10.1007/BFb0061194}{doi:10.1007/BFb0061194}.
+
+\bibitem[Ful]{Ful}
+W.~Fulton.
+\emph{Introduction to toric varieties}.
+Annals of Mathematics Studies 131, Princeton University Press, 1993.
+\href{https://doi.org/10.1515/9781400882526}{doi:10.1515/9781400882526}.
+
+\bibitem[PM]{PM}
+E.~Panzer.
+\href{https://www.math.mcgill.ca/bpym/events/2025AGCFI.html}{\emph{Combinatorial Feynman integrals}}.
+Workshop abstract, Algebraic Geometry, Combinatorics and Feynman Integrals, McGill University, 2025.
+
+\bibitem[PZ]{PZ}
+E.~Panzer.
+\href{https://indico.mitp.uni-mainz.de/event/413/contributions/5723/attachments/4051/5363/MAMP2025_Panzer.pdf}{\emph{Combinatorial Feynman rules}}.
+MITP Mainz, 26 September 2025, slides.
+
+\bibitem[PY]{PY}
+E.~Panzer and K.~Yeats.
+\emph{Feynman symmetries of the Martin and $c_{2}$ invariants of regular graphs}.
+Combinatorial Theory \textbf{5} (2025), no.~1, article~10.
+\href{https://doi.org/10.5070/C65165021}{doi:10.5070/C65165021}.
+\arxiv{2304.05299v2}.
+
+\bibitem[Rei]{Rei}
+R.~Reich.
+\emph{Notes on Beilinson's “How to glue perverse sheaves”}.
+Journal of Singularities \textbf{1} (2010), 94--115.
+\arxiv{1002.1686v4}.
+
+\bibitem[Sa1]{Sai}
+M.~Saito.
+\emph{Mixed Hodge modules}.
+Publ. Res. Inst. Math. Sci. \textbf{26} (1990), 221--333.
+\href{https://doi.org/10.2977/PRIMS/1195171082}{doi:10.2977/PRIMS/1195171082}.
+
+\bibitem[Sa2]{SaD}
+M.~Saito.
+\emph{On the definition of mixed Hodge modules}.
+\arxiv{1307.2140v5} (2013).
+
+\bibitem[Sn]{Sn}
+C.~Schnell.
+\emph{An overview of Morihiko Saito's theory of mixed Hodge modules}.
+\arxiv{1405.3096v1} (2014).
+
+\bibitem[Sch]{Sch}
+O.~Schnetz.
+\emph{Quantum periods: A census of $\phi^{4}$-transcendentals}.
+Commun. Number Theory Phys. \textbf{4} (2010), no.~1.
+\href{https://doi.org/10.4310/CNTP.2010.v4.n1.a1}{doi:10.4310/CNTP.2010.v4.n1.a1}.
+\arxiv{0801.2856v2}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

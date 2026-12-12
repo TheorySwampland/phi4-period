@@ -93,19 +93,18 @@
     {\LARGE\bfseries\color{ink} The Martin sequence determines\\[2pt] the canonical motivic $\phi^{4}$ period\par}
 \end{center}
 \begin{abstract}
-For a cyclically six-edge-connected four-regular graph, the Martin sequence counts spanning tree partitions after parallel edge replacement and vertex deletion.
+For a cyclically six-edge-connected four-regular graph, the Martin sequence counts partitions into spanning trees after edge duplication and vertex deletion.
 We prove that eventual agreement of two such sequences implies equality of Brown's canonical motivic periods for any two decompletions.
-The equality holds in Brown's full category of realizations, without assuming injectivity of numerical evaluation.
+The equality holds in the full realization category without assuming injectivity of numerical evaluation.
 A constant-term identity first gives a relation of variations with a specified torus as Betti frame.
 Local monodromy turns this torus into a tube over a positive level sphere.
 A comparison for a moving relative boundary then recovers the positive simplex together with the integrand.
-The same proof gives a linear criterion for convergent moments with Laurent polynomial numerators.
+The argument also gives a sufficient criterion for linear relations among convergent moments with Laurent polynomial numerators.
 \end{abstract}
 
 \section{The determination problem}\label{sec:intro}
 
-A count of partitions into spanning trees and a projective integral enter the same conjecture of Panzer and Yeats \cite[Conjecture~1.10]{PY}.
-They ask whether equality of the entire Martin sequences of two completed primitive graphs is equivalent to equality of their real Feynman periods.
+Panzer and Yeats \cite[Conjecture~1.10]{PY} ask whether equality of the entire Martin sequences of two completed primitive graphs is equivalent to equality of their real Feynman periods.
 We prove the implication from the sequence with a stronger target.
 The target remembers both the cohomology class of the integrand and the functional defined by the integration domain.
 
@@ -161,7 +160,8 @@ Taking the same completion twice gives independence of the deleted vertex for th
 Schnetz related primitive decompletions to the cut condition and proved deletion independence for the real period \cite[§2]{Sch}.
 Panzer and Yeats proved the diagonal formula used below and announced work with Brown on recovering the period \cite[§§1.3, 1.5 and Corollary~5.20]{PY}.
 Panzer described recovery in a workshop abstract \cite{PM} and presented it for a normalized sequence as Conjecture~1 in \cite[p.~35]{PZ}.
-An earlier unpublished analysis of the real integral also treats coincidence at infinitely many indices via the whole positive Mellin family.
+An earlier unpublished analysis of the real integral already treats agreement on a tail and even coincidence at infinitely many indices via the whole positive Mellin family.
+We do not use that sparse-index implication.
 We make no priority claim for numerical recovery or for weakening the index hypothesis.
 The proof here uses an eventual identity and includes all steps needed to pass to the canonical frames.
 
@@ -237,7 +237,7 @@ With $z(F)=\sum_{e\in F}z_{e}$ its description is
     z(E)=h,\qquad z(F)\geq h_{F}
     \quad(\varnothing\ne F\subsetneq E).
 \]
-Every spanning tree restricts to a forest.
+Every spanning tree restricts to a forest, so its complement contains at least $h_{F}$ edges of $F$.
 Conversely, sort the edges by decreasing coefficient of any given linear functional and greedily extend the forest along that order.
 Its complement attains the lower bound on every prefix.
 Writing the functional as a multiple of $z(E)$ plus a nonnegative combination of prefix sums proves the description by minimization.
@@ -283,7 +283,7 @@ Every orbit meets this region, as is seen by setting boundary coordinates to zer
 The hypersurface therefore contains no orbit.
 A boundary prime on the refinement maps onto an orbit closure, so its generic point cannot map into the hypersurface.
 Consequently the inverse image of the hypersurface has support $Y$.
-The positive closure $K$ maps into the old positive region and is disjoint from $Y$.
+The positive closure $K$ is compact by completeness of $X$, maps into the old positive region and is disjoint from $Y$.
 Smooth toric charts identify it locally with a quadrant, with the open part oriented by $\nu$.
 
 The induced map of pairs is proper and is an isomorphism off the relative boundaries.
@@ -317,7 +317,7 @@ Absolute convergence follows from regularity near $K$.
 Further common refinements give the same coefficient by the proper comparison above.
 In particular $\mom{\Phi}{1}{1}=I_{H}^{\mot}$.
 
-\subsection{The linear statement and its application}
+\subsection{The linear criterion and its application}
 
 In logarithmic coordinates the Hessian of $\log\Phi(e^{y})$ is the covariance of the exponents with weights proportional to the corresponding positive monomials.
 It is positive definite by Lemma~\ref{lem:lattice}.
@@ -362,10 +362,10 @@ Write $\rho e^{i\theta}$ coordinatewise.
 Positivity and the exponent-difference lattice give
 \begin{equation}\label{eq:unique}
     |\Phi(\rho e^{i\theta})|\leq c,\qquad
-    \text{with equality only at }\theta=0
-      \ \text{in }(\R/2\pi\Z)^{d}.
+    \theta\in(\R/2\pi\Z)^{d},\qquad
+    \text{with equality only at }\theta=0.
 \end{equation}
-In fact equality forces every character difference to have phase one.
+In fact equality forces the character of every exponent difference to have phase one.
 If $L$ is the Hessian of $\log\Phi(e^{y})$ at $y=\log\rho$, the torus integral yields
 \begin{equation}\label{eq:asymp}
     \CT(\Phi^{r})
@@ -379,8 +379,10 @@ The complement of a fixed small neighborhood contributes exponentially less by \
 
 By Stirling's formula, $\log M(G^{[r]})/(r\log r)\to 2h-2$.
 Hence \eqref{eq:tail} forces the same $h$ and then, using \eqref{eq:martin} and \eqref{eq:asymp}, the same $c$.
-For $h=1$ the two graphs of Lemma~\ref{lem:cut} are identical up to relabelling.
-Their period is the unit even in $\HH$, since $x\mapsto x/(1+x)$ gives the pair $(\mathbb{A}^{1},\{0,1\})$ with interval and form $\dif(x/(1+x))$.
+For $h=1$ the two deletions are identical up to relabelling by Lemma~\ref{lem:cut}.
+The coordinate $y=x/(1+x)$ gives the pair $(\mathbb{A}^{1},\{0,1\})$ with interval $[0,1]$ and form $\dif y$.
+The exact sequence of the pair identifies its first relative cohomology with $\Q(0)$ by the difference of endpoint values.
+The two frames therefore give the unit.
 There is no case $h=2$.
 For $h\geq3$ take $k_{1}=k_{2}=1$ and $b_{1}=1$, $b_{2}=-1$ in Theorem~\ref{thm:linear}, with $n=r+1$.
 Both minima contribute, proving the assertion.
@@ -388,14 +390,14 @@ Both minima contribute, proving the assertion.
 
 \begin{remark}
 Once $h$ agrees, an eventual equality already gives every raw term.
-For each fixed $r\geq1$ and every large prime $p$, one has $\CT(\Phi^{pr})\equiv\CT(\Phi^{r})\pmod p$ by Frobenius over $\mathbb{F}_{p}$.
+For each fixed $r\geq1$ and every large prime $p$, one has $\CT(\Phi^{pr})\equiv\CT(\Phi^{r})\pmod{p}$ by Frobenius over $\mathbb{F}_{p}$.
 The difference of the two integer coefficients at $r$ is thus divisible by arbitrarily large primes.
 This observation does not turn an arbitrary finite prefix into a certificate.
 \end{remark}
 
 \section{Lifting the torus relation}\label{sec:torus}
 
-The main issue in using \eqref{eq:relation} is that an identity after applying $\per$ need not come with an identity of realizations.
+An identity after applying $\per$ to a matrix coefficient need not come with a proof of the same identity in realizations.
 In this section we construct a subobject that witnesses the latter.
 We first work with the Hodge structures on the Betti side, and then descend a kernel of algebraic sections to the rational function field.
 
@@ -405,7 +407,12 @@ On a nonempty open subset $U$ of the affine line over $\Q$, use the category of 
 In particular the de Rham bundle with connection is algebraic over $\Q$, with regular singularities.
 We may shrink $U$ by finitely many points, retaining a germ and specifying its continuation.
 Write $V_{\Bet}$ for a chosen local Betti fiber and $V_{\dR}$ for the generic de Rham fiber.
-A relative cohomology group of an algebraic family of pairs gives such a variation after shrinking.
+The cohomology of each algebraic family of pairs used here gives such a variation after shrinking.
+More precisely, compactify over the curve and resolve the boundary, keeping track of the deleted and relative loci.
+After removing finitely many parameters, the compactification and all intersections of its boundary components are smooth over the base.
+Local triviality of this proper stratified family gives local triviality of the open pairs as well.
+In particular the direct images have the actual cohomology groups as their fibers there.
+The localization and relative cones are taken before cohomology, so that extension data are retained.
 We use the following standard comparison results.
 
 \begin{fact}
@@ -423,7 +430,15 @@ The geometric constructions in \cite[§10]{BP} carry the rational structures and
 A complex mixed Hodge module by itself would not supply a separate rational de Rham structure.
 We will give the rational comparisons required at the two ends of the argument.
 
-A relation of finitely many framed objects is represented on a direct sum by a row $\lambda$ and a vector $v$.
+At a point the comparison identifies $V_{\dR}\otimes\C$ with $V_{\Bet}\otimes\C$ respecting weights, and the transported Hodge filtration defines a graded-polarizable mixed Hodge structure on $V_{\Bet}$.
+The motivic period is the function
+\[
+    \mc{V}{\lambda}{v}(\xi)=\lambda(\xi_{V}v),
+    \qquad \xi\in\operatorname{Isom}^{\otimes}(\omega_{\dR},\omega_{\Bet}),
+\]
+where $\omega_{\dR}$ and $\omega_{\Bet}$ are the two fiber functors.
+Evaluation at the comparison isomorphism gives the ordinary period.
+By bilinearity and direct sum, a relation of finitely many framed objects is represented by a single row $\lambda$ and a single vector $v$.
 A sufficient witness for its vanishing is a subobject $N\subset V$ such that
 \begin{equation}\label{eq:witness}
     v\in N_{\dR},\qquad \lambda|_{N_{\Bet}}=0 .
@@ -443,7 +458,7 @@ Their evaluation defines the de Rham subbundle.
 Use the induced filtrations and the stability of the invariants under real Frobenius.
 In particular a rational horizontal section, after removing any poles, belongs to this subobject.
 
-\subsection{The torus row at a puncture}
+\subsection{The torus functional at a puncture}
 
 For this section $\Phi$ may be any rational Laurent polynomial on $T=\Gm^{d}$.
 Put $s=1/t$ and set
@@ -474,7 +489,8 @@ We separate the construction into four steps.
 \textit{1. A tensor functor at the puncture.}
 First forget the rational de Rham structure and real Frobenius.
 Use the Tannakian category of admissible rational variations of mixed Hodge structure generated by the underlying $V$ and all constant graded-polarizable mixed Hodge structures.
-Choose the positive branch of $s=u^{\ell}$ with $\ell$ killing the finite part of the local monodromy of $V$.
+Choose the positive branch of $s=u^{\ell}$ with $\ell$ killing the finite parts of local monodromy on $V$ and on the cohomology in every degree of the finitely many torus complements involved.
+In particular this covers degree $d-1$ in the Leray sequence below.
 This one cover makes local monodromy unipotent for all objects of this category.
 It is used only at the puncture.
 
@@ -489,7 +505,8 @@ The weights up to $2j$ are spanned by indices at most $j$, and $F^{j}$ by the $e
 This is the divided-power normalization of the symmetric power of the logarithm variation.
 For instance $L_{1}$ is obtained from the relative cohomology of $\Gm$ with the two marked points $1,u$, extended over $u=1$ with trivial local monodromy there.
 Its comparison has logarithmic off-diagonal entry $\log u$.
-Equivalently \eqref{eq:kummer} gives a logarithmic extension at $0$ and $\infty$ with a residue lowering the Tate filtration by two and split graded pieces.
+In \eqref{eq:kummer} the Hodge filtration extends in the logarithmic basis at both $0$ and $\infty$.
+The residue lowers weights by two, so the weight filtration itself is the relative monodromy filtration, with split Tate graded pieces.
 The logarithm of positive Betti monodromy sends $b_{i}$ to $-b_{i-1}$.
 
 For a variation $A$ on this local cover define
@@ -527,7 +544,7 @@ It exists in mixed Hodge modules.
 The proof needs only this arrow, since $f$ need not be proper.
 
 Take degree $d$ and then the direct limit over $m$.
-For any fixed $A$, the limit of $H^{1}(\Delta_{u}^{*},A\otimes L_{m})$ is zero.
+For any fixed $A$ with unipotent local monodromy, the limit of $H^{1}(\Delta_{u}^{*},A\otimes L_{m})$ is zero.
 Indeed coinvariants by unipotent monodromy can be computed with its logarithm.
 The relation $[a\otimes b_{i}]=[N_{A}a\otimes b_{i+1}]$ kills every class after finitely many inclusions.
 The local Leray sequence on the left of \eqref{eq:bc} has only base degrees zero and one.
@@ -549,7 +566,7 @@ Let $\mathcal{G}$ be the Betti Tannaka group of the category in step~1 and $\mat
 The functor $E$ with its $b_{0}$ identification splits $\mathcal{G}\to\mathcal{G}_{0}$.
 We claim that the closure of the image on $V_{\Bet}$ of its kernel is $H_{\Gamma}$.
 
-Monodromy acts by natural tensor automorphisms trivial on constants, so one inclusion follows.
+Monodromy acts by natural tensor automorphisms of the underlying Betti fiber functor, trivial on constants, so one inclusion follows.
 Conversely the kernel fixes all $\Gamma$-invariants in finite sums of tensors in $V_{\Bet}$ and its dual, by the fixed part.
 Choose a rational line in such a tensor construction with stabilizer exactly $H_{\Gamma}$.
 For clarity, in the coordinate ring of $\GL(V_{\Bet})$ take a finite-dimensional right-translation-stable space containing generators of the ideal of $H_{\Gamma}$.
@@ -688,7 +705,9 @@ Up to a nonzero scalar and a single-valued collar term, the integral is
 \]
 where $p$ is a polynomial.
 The branch term has nonzero coefficient and exponent $(d-2)/2$.
-Continuation by transport with fixed boundary thus has nonzero increment.
+Transport with fixed boundary computes analytic continuation here.
+Indeed differentiating in an antiholomorphic parameter gives only a boundary term by closedness of the form in the fiber, and the velocity vanishes on the boundary.
+The increment is therefore nonzero.
 This tests the integer in the local complement before mapping to global homology.
 \end{proof}
 
@@ -930,7 +949,7 @@ With the base factor first, $a_{m,\dR}$ sends $[\omega]$ to the class of $(\dlog
 
 The de Rham model of $h_{m}$ is also rational.
 The algebraic connection computes the first cohomology of $N\otimes L_{m}$ on the punctured affine curve by regular singular comparison.
-The filtration by base differentials on the absolute relative cone gives the Leray edge map.
+On the cone of absolute forms for the pair, the filtration by base differentials gives the Leray edge map.
 Over the smooth locus its graded terms compute relative de Rham cohomology and the induced differential is Gauss--Manin.
 Integration over local chains identifies the map with the Betti edge map, with the base one-form first.
 Restriction to the tube is the quotient in \eqref{eq:conepair}.
@@ -943,6 +962,7 @@ In fact the form on the left has a global lift $(\dlog s\wedge\omega\,e_{m},0)$ 
 Its restriction to $S$ vanishes by degree, and $\omega$ belongs to $\Omega^{d}_{W}(\log D)(-D)$.
 The base one-form is essential here, since $\omega$ alone need not vanish on the total moving graph.
 The hypothesis $[\omega]\in N_{\dR}$ ensures that the indicated class is defined on the left after shrinking the punctured curve.
+As the base is a curve, the displayed one-form with coefficients is automatically closed.
 
 Consequently $R_{\dR}=a_{m,\dR}^{-1}(\im h_{m,\dR})$ is a rational form of the comparison subspace in \eqref{eq:inverse}, and it contains $[\omega]$.
 This proves the de Rham assertion of Lemma~\ref{lem:end}.
@@ -996,14 +1016,15 @@ Naturality gives
 For the first identity, extension by zero already gives the equivariant map $\alpha_{0}$ before taking group cohomology.
 Taking the base-circle class selects exactly the degree-one edge in \eqref{eq:inclusion}.
 For the inclusion, restrict a global base class to the punctured disk.
-The local edge map for the family lands in the first cohomology of the monodromy of $M_{\Bet}\otimes L_{m,\Bet}$, with source the corresponding group for $N_{\Bet}$.
+This gives a class in the first group cohomology of $N_{\Bet}\otimes L_{m,\Bet}$ and hence of $M_{\Bet}\otimes L_{m,\Bet}$.
+The local Leray edge map injects the latter group into the cohomology of the total pair over the punctured disk.
 Restriction from the family to the central tube is induced on the universal cover by \eqref{eq:near}.
 Applying the same two-term group resolution gives the inclusion by \eqref{eq:coinv}.
 Thus only the image of global cohomology is used.
 
-\subsection{The positive degree}
+\subsection{The degree of the positive chain}
 
-There is a rational functional $\lambda_{+}$ on $A$ with
+There is a rational functional $\lambda_{+}$ on $A$ satisfying
 \begin{equation}\label{eq:degree}
     \lambda_{+}\rho_{0}=[P_{s}],\qquad
     \lambda_{+}\alpha_{0}=[K].
@@ -1072,6 +1093,13 @@ The one-loop case follows by relabelling.
 Only $k=1$ gives the canonical physical form \eqref{eq:phi}.
 Applying the coaction to the equal matrix coefficients gives equal coactions as well.
 
+For a concrete application, suppose two primitive completions are related by a twist in the sense of \cite[Definition~3.11]{PY}.
+At a four-vertex cut, interchange the two pairs of vertices on one side by a double transposition, with equal degrees on that side within each exchanged pair.
+Replacing each edge by $r$ copies preserves the two degree equalities and commutes with this twist.
+Proposition~3.12 of \cite{PY} thus gives equality of the raw terms for every $r$.
+It follows that the canonical motivic periods and all the moments in \eqref{eq:allk} agree, for arbitrary deletion vertices.
+The same conclusion holds if some two decompletions are planar duals, by \cite[Corollary~5.23]{PY}.
+
 The lattice issue is visible even for one variable.
 The Laurent polynomials $F_{q}(x)=x^{q}+2+x^{-q}$, $q\geq1$, have the same constant terms $\CT(F_{q}^{r})=\binom{2r}{r}$, but
 \[
@@ -1080,14 +1108,15 @@ The Laurent polynomials $F_{q}(x)=x^{q}+2+x^{-q}$, $q\geq1$, have the same const
        =\frac{1}{q}.
 \]
 For $q>1$ the difference lattice has index $q$ and there are several points of maximum modulus on the torus.
-The graph lemma prevents precisely this obstruction.
+Lemma~\ref{lem:lattice} prevents precisely this obstruction.
 
 The argument supplies a sufficient condition for equality.
-It does not infer Martin equality from equality of a single real period, the other direction of \cite[Conjecture~1.10]{PY}.
+The other direction of \cite[Conjecture~1.10]{PY}, from one equality of real periods to equality of the Martin sequences, remains beyond this argument.
 A separate question in \cite[Definition~9.6 and Conjecture~2]{BF} asks whether the rational span of all the canonical amplitudes is stable under the constant cosmic Galois group.
 That would require expressing all relevant conjugates in the physical span.
 The implication \eqref{eq:relation}--\eqref{eq:conclusion} gives no such representation for arbitrary conjugates.
 
+\clearpage
 \begingroup
 \small
 \setlength{\parskip}{0pt}
