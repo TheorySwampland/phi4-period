@@ -1,0 +1,1168 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[width=154mm,top=26mm,bottom=25mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{LibertinusSerif}[
+    Extension=.otf,
+    UprightFont=*-Regular,
+    ItalicFont=*-Italic,
+    BoldFont=*-Bold,
+    BoldItalicFont=*-BoldItalic
+]
+\setmathfont{LibertinusMath-Regular.otf}
+\usepackage{xcolor,fancyhdr,titlesec}
+\definecolor{ink}{HTML}{183F52}
+\definecolor{link}{HTML}{19576B}
+\usepackage[unicode,colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link]{hyperref}
+
+% An optional theorem package may supply the standard amsthm environments.
+% The standalone build uses only the definitions below.
+\ifdefined\TheoremPackage
+    \usepackage{\TheoremPackage}
+\else
+    \newtheoremstyle{articlethm}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+    \newtheoremstyle{articlenote}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+    \theoremstyle{articlethm}
+    \newtheorem{definition}{Definition}[section]
+    \newtheorem{theorem}[definition]{Theorem}
+    \newtheorem{lemma}[definition]{Lemma}
+    \theoremstyle{articlenote}
+    \newtheorem*{remark}{Remark}
+    \newtheorem*{fact}{Fact}
+\fi
+
+\numberwithin{equation}{section}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\color{ink}\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{2.3ex plus 0.8ex minus 0.3ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus 0.6ex minus 0.2ex}{0.65ex}
+\setlength{\parskip}{0.42em plus 0.1em minus 0.06em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\abovedisplayskip}{6pt plus 1.5pt minus 1.5pt}
+\setlength{\belowdisplayskip}{6pt plus 1.5pt minus 1.5pt}
+\clubpenalty=8000
+\widowpenalty=8000
+\displaywidowpenalty=8000
+\raggedbottom
+
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Gm}{\mathbb{G}_{m}}
+\newcommand{\HH}{\mathcal{H}}
+\newcommand{\PP}{\mathcal{P}}
+\newcommand{\FF}{\mathcal{F}}
+\newcommand{\KK}{\mathcal{K}}
+\newcommand{\LL}{\mathbb{L}}
+\newcommand{\mot}{\mathfrak{m}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\Bet}{\mathrm{B}}
+\newcommand{\dif}{\mathrm{d}}
+\newcommand{\dlog}{\mathrm{d}\log}
+\newcommand{\tor}{\mathbb{T}}
+\newcommand{\bdy}{\partial}
+\newcommand{\iso}{\xrightarrow{\sim}}
+\DeclareMathOperator{\CT}{CT}
+\DeclareMathOperator{\Newt}{Newt}
+\DeclareMathOperator{\comp}{comp}
+\DeclareMathOperator{\per}{per}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\Supp}{supp}
+\DeclareMathOperator{\Int}{int}
+\DeclareMathOperator{\Cone}{Cone}
+\DeclareMathOperator{\Tube}{Tube}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Span}{span}
+\newcommand{\mc}[3]{[#1,#2,#3]^{\mot}}
+\newcommand{\mom}[3]{I^{\mot}(#1,#2,#3)}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern0.05em:#1}}
+
+\hypersetup{pdftitle={The Martin sequence determines the canonical motivic phi-four period},pdfauthor={},pdfsubject={Graph periods and variations of mixed Hodge structure}}
+\fancyhead[L]{\small\itshape\color{ink} The Martin sequence and motivic periods}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+    {\LARGE\bfseries\color{ink} The Martin sequence determines\\[2pt] the canonical motivic $\phi^{4}$ period\par}
+\end{center}
+\begin{abstract}
+For a cyclically six-edge-connected four-regular graph, the Martin sequence counts spanning tree partitions after parallel edge replacement and vertex deletion.
+We prove that eventual agreement of two such sequences implies equality of Brown's canonical motivic periods for any two decompletions.
+The equality holds in Brown's full category of realizations, without assuming injectivity of numerical evaluation.
+A constant-term identity first gives a relation of variations with a specified torus as Betti frame.
+Local monodromy turns this torus into a tube over a positive level sphere.
+A comparison for a moving relative boundary then recovers the positive simplex together with the integrand.
+The same proof gives a linear criterion for convergent moments with Laurent polynomial numerators.
+\end{abstract}
+
+\section{The determination problem}\label{sec:intro}
+
+A count of partitions into spanning trees and a projective integral enter the same conjecture of Panzer and Yeats \cite[Conjecture~1.10]{PY}.
+They ask whether equality of the entire Martin sequences of two completed primitive graphs is equivalent to equality of their real Feynman periods.
+We prove the implication from the sequence with a stronger target.
+The target remembers both the cohomology class of the integrand and the functional defined by the integration domain.
+
+Let $G$ be a finite connected undirected four-regular multigraph on at least three vertices.
+We require every nontrivial bipartition of the vertices to have at least four crossing edges, with equality only if one side consists of a single vertex.
+Call such a graph a \emph{primitive completion}.
+Loops count twice towards the degree and are excluded by the cut condition.
+Write $H=G\setminus v$ for the graph left after deleting any vertex and its incident edges, and $G^{[r]}$ for the replacement of every edge by $r$ distinct parallel copies.
+
+We use the Martin invariant $M$ of \cite[Definitions~1.1 and 1.7]{PY}.
+On a regular graph of even degree with at least three vertices its value is zero in the presence of a loop and one for a loopless graph on three vertices.
+Otherwise one removes a vertex, pairs its incident half-edges in every possible way, joins the corresponding free ends, and sums the values of the resulting graphs.
+The sequence in this paper is the raw integer sequence $M(G^{[r]})$ for $r\geq 1$.
+
+Choose an edge $e_{0}$ of $H$, set $x_{e_{0}}=1$, and order the remaining edges.
+The first Symanzik polynomial and the ordinary period are
+\begin{equation}\label{eq:period}
+    \Psi_{H}=\sum_{\text{spanning trees }A}\prod_{e\notin A}x_{e},
+    \qquad
+    P(H)=\left.\int_{\R_{>0}^{|E(H)|-1}}
+    \frac{\prod_{e\ne e_{0}}\dif x_{e}}{\Psi_{H}^{2}}\right|_{x_{e_{0}}=1}.
+\end{equation}
+In Brown's notation let $\mathcal{M}_{H}$ be the relative graph cohomology in degree $|E(H)|-1$, let $\sigma_{H}$ be its positive-simplex functional and let $\omega_{H}$ be the class of $\Omega_{H}/\Psi_{H}^{2}$.
+We put the Betti argument first and write
+\begin{equation}\label{eq:canonical}
+    I_{H}^{\mot}=\mc{\mathcal{M}_{H}}{\sigma_{H}}{\omega_{H}}
+       \ \in\ \PP_{\HH}^{\mot},
+    \qquad \per(I_{H}^{\mot})=P(H).
+\end{equation}
+The orientation of the projective volume form and that of the simplex are chosen together.
+These are the frames of \cite[Definitions~6.4, 6.8, 7.2, 9.1 and (9.2)]{BF}.
+Section~\ref{sec:geometry} gives the precise pair we use to compute them.
+
+\begin{theorem}[Martin determination]\label{thm:main}
+Let $G_{1},G_{2}$ be primitive completions, with arbitrary deletion vertices $v_{1},v_{2}$.
+If
+\begin{equation}\label{eq:tail}
+    M(G_{1}^{[r]})=M(G_{2}^{[r]})\qquad
+    \text{for every sufficiently large integer }r,
+\end{equation}
+then $I_{G_{1}\setminus v_{1}}^{\mot}=I_{G_{2}\setminus v_{2}}^{\mot}$.
+In particular their real periods agree.
+No equality of graph sizes is assumed.
+\end{theorem}
+
+Here $\HH$ is the category of rational Betti and de Rham realizations with comparison, weight and Hodge filtrations, and real Frobenius \cite[§3]{BP}.
+The theorem identifies two matrix coefficients in this category.
+It makes no assertion that the entire relative cohomology objects of the two graphs are isomorphic.
+Taking the same completion twice gives independence of the deleted vertex for the canonical motivic period.
+
+\subsection{Background and scope}
+
+Schnetz related primitive decompletions to the cut condition and proved deletion independence for the real period \cite[§2]{Sch}.
+Panzer and Yeats proved the diagonal formula used below and announced work with Brown on recovering the period \cite[§§1.3, 1.5 and Corollary~5.20]{PY}.
+Panzer described recovery in a workshop abstract \cite{PM} and presented it for a normalized sequence as Conjecture~1 in \cite[p.~35]{PZ}.
+An earlier unpublished analysis of the real integral also treats coincidence at infinitely many indices via the whole positive Mellin family.
+We make no priority claim for numerical recovery or for weakening the index hypothesis.
+The proof here uses an eventual identity and includes all steps needed to pass to the canonical frames.
+
+Evaluation of a motivic period is a ring homomorphism.
+We make no injectivity assumption on it.
+The argument instead starts with an identity of analytic germs in a variable $t$.
+At infinity a distinguished torus has a rational coefficient expansion and a limiting functional of Hodge type $(0,0)$.
+Together these give a subvariation witnessing the relation.
+At a positive critical value, monodromy gives the corresponding relation on level spheres.
+The balls bounded by those spheres have monodromy $-1$, which removes the constant of integration.
+The last step compares these balls at $t=\infty$ with the full positive simplices.
+It takes place in relative cohomology.
+
+\section{The graph, its torus and the linear criterion}\label{sec:geometry}
+
+\subsection{Completion and the exponent lattice}
+
+Let $h$ be the first Betti number of $H$, and write $E=E(H)$.
+For a set $F$ of edges let $h_{F}$ be its cycle rank, including all components.
+Isolated vertices have no effect on it.
+
+\begin{lemma}\label{lem:cut}
+The deletion graph $H$ is connected, has $h+1$ vertices and $2h$ edges, has degrees at most four, and satisfies
+\begin{equation}\label{eq:primitive}
+    |F|>2h_{F}\qquad(\varnothing\ne F\subsetneq E).
+\end{equation}
+Conversely, every connected graph with nonempty edge set and these properties admits a primitive completion by adding a vertex and filling the four degree deficits.
+The one-loop graph is a double edge and there is no two-loop graph.
+For $h\geq 3$ the four deficits occur at distinct trivalent vertices.
+\end{lemma}
+
+\begin{proof}
+If $H$ had several components, each would absorb at least four edges at $v$.
+Counting the remaining edges gives $|E|=2|V(G)|-4$, whence $h=|V(G)|-2$.
+For $A\subsetneq V(H)$ with $|A|\geq2$, both shores in $G$ have size at least two.
+Their cut has even size, so the number $e(A)$ of edges internal to $A$ satisfies
+\begin{equation}\label{eq:cut}
+    4|A|-2e(A)\geq6,\qquad e(A)\leq 2|A|-3 .
+\end{equation}
+The same upper bound holds for a proper edge set spanning all the vertices of $H$, by the total edge count.
+Apply the bound to each connected component with edges of a proper $F$ and add.
+This proves \eqref{eq:primitive}.
+
+Conversely \eqref{eq:primitive} gives the bound $e(A)\leq 2|A|-3$ for every proper $A$ of size at least two, even for a disconnected induced graph.
+It excludes loops, and for $h>1$ it excludes parallel edges.
+The case $h=1$ gives two edges between two vertices, completed to the triangle with doubled sides.
+For $h>1$ apply the bound to the complement of a vertex to see that its degree is at least three.
+The deficit sum is $4(h+1)-4h=4$.
+This excludes $h=2$ and gives precisely four vertices of degree three.
+After joining them to the new vertex, any cut with two or more vertices on each side satisfies \eqref{eq:cut} on the side away from that vertex.
+Singleton cuts have size four.
+\end{proof}
+
+Use the quotient torus $T=\Gm^{E}/\Gm$ in the chart $x_{e_{0}}=1$.
+Put $d=2h-1$, let $T_{+}$ be its positive real part, and set
+\begin{equation}\label{eq:phi}
+    \Phi=\frac{\Psi_{H}^{2}}{\prod_{e\in E}x_{e}},
+    \qquad \nu=\bigwedge_{e\ne e_{0}}\dlog x_{e},
+    \qquad \frac{\nu}{\Phi}=\frac{\Omega_{H}}{\Psi_{H}^{2}} .
+\end{equation}
+In the last identity take $e_{0}$ first when contracting the ordered affine volume form with the Euler field.
+A change of oriented chart changes the form and chain by the same sign.
+
+\begin{lemma}\label{lem:lattice}
+The origin lies in the strict interior of $\Newt(\Phi)$.
+Differences of exponents in $\Supp(\Phi)$ generate the full character lattice of $T$.
+\end{lemma}
+
+\begin{proof}
+Let $P$ be the convex hull of the indicators of complements of spanning trees.
+With $z(F)=\sum_{e\in F}z_{e}$ its description is
+\[
+    z(E)=h,\qquad z(F)\geq h_{F}
+    \quad(\varnothing\ne F\subsetneq E).
+\]
+Every spanning tree restricts to a forest.
+Conversely, sort the edges by decreasing coefficient of any given linear functional and greedily extend the forest along that order.
+Its complement attains the lower bound on every prefix.
+Writing the functional as a multiple of $z(E)$ plus a nonnegative combination of prefix sums proves the description by minimization.
+By \eqref{eq:primitive}, $\tfrac{1}{2}\mathbf{1}$ satisfies all proper inequalities strictly.
+Thus $P$ has full dimension in the degree hyperplane and $2P-\mathbf{1}=\Newt(\Phi)$ contains $0$ in its interior, using the sum-zero lattice before passing to the chart.
+
+Join two edges if a single exchange between spanning trees swaps them.
+Any two spanning trees are connected by such exchanges, by adding an edge of the desired tree and deleting an unwanted edge on the resulting cycle.
+If the exchange graph on $E$ were disconnected, the number of edges of a tree in one component would be fixed.
+This contradicts the dimension of $P$.
+Hence the exchange differences generate the full sum-zero lattice.
+Each occurs as a difference of exponents of $\Phi$ by keeping the other factor of $\Psi_{H}$ fixed.
+All coefficients are positive, and dropping the coordinate $e_{0}$ identifies this lattice with $\Z^{d}$.
+\end{proof}
+
+\subsection{A relative pair with a regular reciprocal}
+
+Take a common smooth complete toric refinement of Brown's coordinate blow-up and the normal fan of $\Newt(\Phi)$, with normal cones taken for minima.
+Such a refinement exists by intersecting the fans and applying toric resolution \cite[§2.6]{Ful}.
+Write $X$ for the resulting smooth variety, $Y$ for the closure of $\{\Psi_{H}=0\}$ from $T$, and
+\[
+    W=X\setminus Y,\qquad D=(X\setminus T)\cap W,
+    \qquad K=\overline{T_{+}}\subset X(\R).
+\]
+Here and below $D$ is reduced.
+The following properties explain the choice of model.
+
+\begin{lemma}\label{lem:model}
+The pair $(W,D)$ computes $\mathcal{M}_{H}=H^{d}(W,D)$ with simplex frame $[K]$.
+The set $K$ is compact in $W$ and has boundary in $D$.
+The function $g=1/\Phi$ is regular on $W$ and has divisor $\sum_{j}a_{j}D_{j}$ with every $a_{j}>0$, where the $D_{j}$ are the components of the simple normal crossings divisor $D$.
+If $k\geq1$ and $b\in\Q[x_{1}^{\pm1},\ldots,x_{d}^{\pm1}]$ satisfy
+\begin{equation}\label{eq:interior}
+    \Supp(b)\subset\Int\bigl(k\Newt(\Phi)\bigr),
+\end{equation}
+then $\omega=b\nu/\Phi^{k}$ is a regular top form on $W$ defining a relative de Rham class.
+\end{lemma}
+
+\begin{proof}
+Brown's blow-ups are toric, with the entire toric boundary as relative divisor.
+By \cite[Theorem~6.7]{BF} the strict graph hypersurface misses the closed positive region.
+Every orbit meets this region, as is seen by setting boundary coordinates to zero in a positive toric chart.
+The hypersurface therefore contains no orbit.
+A boundary prime on the refinement maps onto an orbit closure, so its generic point cannot map into the hypersurface.
+Consequently the inverse image of the hypersurface has support $Y$.
+The positive closure $K$ maps into the old positive region and is disjoint from $Y$.
+Smooth toric charts identify it locally with a quadrant, with the open part oriented by $\nu$.
+
+The induced map of pairs is proper and is an isomorphism off the relative boundaries.
+The new boundary is the full inverse image of the old one as a set.
+Writing $j_{!}\Q$ for extension by zero from the boundary complement, proper base change identifies the derived pushforward of the new $j_{!}\Q$ with the old one.
+Indeed all stalks over the boundary vanish, and elsewhere the map is an isomorphism.
+Pullback thus gives an isomorphism in realizations.
+On the interior of $K$ the map has degree one, so the simplex functional is unchanged.
+
+For a primitive ray $u$ of the fan, the order of $\Phi$ along its divisor is
+\[
+    m(u)=\min_{\alpha\in\Newt(\Phi)}\langle u,\alpha\rangle<0.
+\]
+The terms attaining the minimum form a nonzero face polynomial.
+The possible poles of $g$ away from the boundary have been removed with $Y$.
+It follows that $a_{j}=-m(u_{j})$.
+Each term $x^{\beta}/\Phi^{k}$ in the coefficient of $\omega$ has order $\langle u,\beta\rangle-km(u)\geq1$ by \eqref{eq:interior}.
+This cancels the simple logarithmic pole of $\nu$ along each boundary component.
+Finally
+\[
+    \Omega_{W}^{d}(\log D)(-D)=\Omega_{W}^{d}.
+\]
+A regular top form restricts to zero on every boundary stratum and represents the relative class with zero boundary components.
+\end{proof}
+
+Define the convergent motivic moment
+\begin{equation}\label{eq:moment}
+    \mom{\Phi}{b}{k}=\mc{H^{d}(W,D)}{[K]}{[b\nu/\Phi^{k}]}.
+\end{equation}
+Absolute convergence follows from regularity near $K$.
+Further common refinements give the same coefficient by the proper comparison above.
+In particular $\mom{\Phi}{1}{1}=I_{H}^{\mot}$.
+
+\subsection{The linear statement and its application}
+
+In logarithmic coordinates the Hessian of $\log\Phi(e^{y})$ is the covariance of the exponents with weights proportional to the corresponding positive monomials.
+It is positive definite by Lemma~\ref{lem:lattice}.
+An interior ball around zero in the Newton polytope gives $\log\Phi(e^{y})\geq\epsilon\lVert y\rVert-O(1)$ for some $\epsilon>0$.
+There is a unique positive minimum, attained at $\rho$, of value $c=\Phi(\rho)$.
+
+\begin{theorem}[A relation of moments]\label{thm:linear}
+Consider a nonempty finite list $(\Phi_{i},b_{i},k_{i})$ as above, all with the same $d=2h-1$ and $h\geq3$.
+Assume \eqref{eq:interior} for each entry and let $C=\max_{i}c_{i}$, where $c_{i}=\min_{T_{i,+}}\Phi_{i}$.
+If
+\begin{equation}\label{eq:relation}
+    \sum_{i}\CT\bigl(b_{i}\Phi_{i}^{\,n-k_{i}}\bigr)=0
+       \qquad\text{for every sufficiently large integer }n,
+\end{equation}
+then
+\begin{equation}\label{eq:conclusion}
+    \sum_{i:\,c_{i}=C}\mom{\Phi_{i}}{b_{i}}{k_{i}}=0
+       \qquad\text{in }\PP_{\HH}^{\mot}.
+\end{equation}
+Here $\CT$ means the constant Laurent coefficient in the chosen chart.
+\end{theorem}
+
+Rational scalars can be absorbed in the numerators.
+The conclusion selects precisely the indices with largest positive minimum in this argument.
+We prove the theorem in Sections~\ref{sec:torus}--\ref{sec:endpoint}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main} assuming Theorem~\ref{thm:linear}]
+By \cite[Theorem~1.3 and Corollary~5.20, (5.6)]{PY},
+\begin{equation}\label{eq:martin}
+    M(G^{[r]})
+       =\frac{(r!)^{2h}}{(2r)!}
+            [\textstyle\prod_{e\in E}x_{e}^{r}]\Psi_{H}^{2r}
+       =\frac{(r!)^{2h}}{(2r)!}\CT(\Phi^{r}).
+\end{equation}
+Indeed replacing a tree monomial by its complement inverts the variables and multiplies by $\prod x_{e}$, leaving this diagonal in the power $2r$ unchanged.
+Equivalently, the diagonal counts ordered tree lists using each edge $r$ times.
+Assigning the labelled copies gives $(r!)^{2h}$ choices, and forgetting the order of the $2r$ trees divides by $(2r)!$.
+Homogeneity forces the omitted exponent at $e_{0}$, which gives the last equality.
+
+We record the two growth rates needed when the sizes have not been specified.
+Write $\rho e^{i\theta}$ coordinatewise.
+Positivity and the exponent-difference lattice give
+\begin{equation}\label{eq:unique}
+    |\Phi(\rho e^{i\theta})|\leq c,\qquad
+    \text{with equality only at }\theta=0
+      \ \text{in }(\R/2\pi\Z)^{d}.
+\end{equation}
+In fact equality forces every character difference to have phase one.
+If $L$ is the Hessian of $\log\Phi(e^{y})$ at $y=\log\rho$, the torus integral yields
+\begin{equation}\label{eq:asymp}
+    \CT(\Phi^{r})
+    =\frac{1}{(2\pi)^{d}}\int_{[-\pi,\pi]^{d}}
+       \Phi(\rho e^{i\theta})^{r}\,\dif^{d}\theta
+    \ \sim\ \frac{c^{r}}{(2\pi r)^{d/2}\sqrt{\det L}} .
+\end{equation}
+Near zero, the logarithm of $\Phi/c$ on this torus equals $-\theta^{\mathsf{T}}L\theta/2+O(\lVert\theta\rVert^{3})$.
+Rescaling by $\sqrt{r}$ gives the Gaussian integral by dominated convergence, since the real part is bounded above by a negative quadratic form.
+The complement of a fixed small neighborhood contributes exponentially less by \eqref{eq:unique}.
+
+By Stirling's formula, $\log M(G^{[r]})/(r\log r)\to 2h-2$.
+Hence \eqref{eq:tail} forces the same $h$ and then, using \eqref{eq:martin} and \eqref{eq:asymp}, the same $c$.
+For $h=1$ the two graphs of Lemma~\ref{lem:cut} are identical up to relabelling.
+Their period is the unit even in $\HH$, since $x\mapsto x/(1+x)$ gives the pair $(\mathbb{A}^{1},\{0,1\})$ with interval and form $\dif(x/(1+x))$.
+There is no case $h=2$.
+For $h\geq3$ take $k_{1}=k_{2}=1$ and $b_{1}=1$, $b_{2}=-1$ in Theorem~\ref{thm:linear}, with $n=r+1$.
+Both minima contribute, proving the assertion.
+\end{proof}
+
+\begin{remark}
+Once $h$ agrees, an eventual equality already gives every raw term.
+For each fixed $r\geq1$ and every large prime $p$, one has $\CT(\Phi^{pr})\equiv\CT(\Phi^{r})\pmod p$ by Frobenius over $\mathbb{F}_{p}$.
+The difference of the two integer coefficients at $r$ is thus divisible by arbitrarily large primes.
+This observation does not turn an arbitrary finite prefix into a certificate.
+\end{remark}
+
+\section{Lifting the torus relation}\label{sec:torus}
+
+The main issue in using \eqref{eq:relation} is that an identity after applying $\per$ need not come with an identity of realizations.
+In this section we construct a subobject that witnesses the latter.
+We first work with the Hodge structures on the Betti side, and then descend a kernel of algebraic sections to the rational function field.
+
+\subsection{Realizations and zero relations}
+
+On a nonempty open subset $U$ of the affine line over $\Q$, use the category of variations in \cite[§7.2]{BP}, with the additional requirements of admissibility, graded polarizability and quasi-unipotent local monodromy.
+In particular the de Rham bundle with connection is algebraic over $\Q$, with regular singularities.
+We may shrink $U$ by finitely many points, retaining a germ and specifying its continuation.
+Write $V_{\Bet}$ for a chosen local Betti fiber and $V_{\dR}$ for the generic de Rham fiber.
+A relative cohomology group of an algebraic family of pairs gives such a variation after shrinking.
+We use the following standard comparison results.
+
+\begin{fact}
+For the Betti and Hodge structures we use the functorial operations on algebraic mixed Hodge modules over $\C$, with rational constructible complexes \cite{Sai}, \cite[Theorem~2 and Corollary~1]{SaD}, \cite[§§21--23]{Sn}.
+In particular one can take the cohomology of a variation, or the local cohomology $H^{q}(\Delta^{*},V)$ at a puncture, in mixed Hodge structures.
+The latter notation means $H^{q}(i^{*}Rj_{*}V)$ for the inclusion $i$ of the puncture and its open complement $j$.
+We use ordinary cohomological degrees throughout.
+On a smooth curve the perverse truncation for locally constant cohomology sheaves is shifted by one.
+Thus the ordinary Leray filtrations used below are obtained by this shifted truncation after restricting to a smooth locus.
+\end{fact}
+
+On the de Rham side we use algebraic de Rham comparison and the regular singular Riemann--Hilbert correspondence \cite[Chap.~II]{Del}.
+For pairs one takes the cone of restriction, shifted by $-1$, resolving a normal crossings boundary by its intersections.
+The geometric constructions in \cite[§10]{BP} carry the rational structures and real Frobenius.
+A complex mixed Hodge module by itself would not supply a separate rational de Rham structure.
+We will give the rational comparisons required at the two ends of the argument.
+
+A relation of finitely many framed objects is represented on a direct sum by a row $\lambda$ and a vector $v$.
+A sufficient witness for its vanishing is a subobject $N\subset V$ such that
+\begin{equation}\label{eq:witness}
+    v\in N_{\dR},\qquad \lambda|_{N_{\Bet}}=0 .
+\end{equation}
+Indeed the matrix-coefficient relation for $f\colon N\to V$ is
+$\mc{V}{\lambda}{f_{\dR}w}=\mc{N}{f_{\Bet}^{*}\lambda}{w}$ \cite[§2.2]{BP}.
+A witness can be transported by a morphism by taking its image when the row is a pullback.
+It also works for every continuation of the row, because $N_{\Bet}$ is a local subsystem.
+We will keep such witnesses throughout the proof.
+
+We need the fixed part in two forms.
+For an admissible rational variation of mixed Hodge structure $A$ the invariant local subsystem is a constant subvariation.
+Indeed, for the map $p$ to a point, evaluation of $p^{*}H^{0}(U,A)$ in $A$ is a morphism by adjunction, with precisely this image on local systems.
+For an object with a rational de Rham structure, the fixed part also descends.
+Global algebraic horizontal sections over $\Q$ commute with extension to $\C$ and, by regular singular comparison, give all global flat sections there.
+Their evaluation defines the de Rham subbundle.
+Use the induced filtrations and the stability of the invariants under real Frobenius.
+In particular a rational horizontal section, after removing any poles, belongs to this subobject.
+
+\subsection{The torus row at a puncture}
+
+For this section $\Phi$ may be any rational Laurent polynomial on $T=\Gm^{d}$.
+Put $s=1/t$ and set
+\[
+    U_{s}^{\Phi}=T\setminus\{1-s\Phi=0\},\qquad
+    V_{\Phi}=H^{d}(U_{s}^{\Phi})(d).
+\]
+The Tate convention is $\per(\LL)=2\pi i$ for the Lefschetz period of $\Q(-1)$.
+Let $\lambda_{\rho}$ be the Betti functional of the product torus
+$\tor_{\rho}=\{|x_{j}|=\rho_{j}\}_{j=1}^{d}$, oriented by increasing arguments, with any positive radii.
+The twist $(d)$ makes its numerical action on forms $(2\pi i)^{-d}\int_{\tor_{\rho}}$.
+The torus avoids the deleted divisor for $s$ sufficiently small and defines a monodromy-invariant local row there.
+
+\begin{lemma}\label{lem:lift}
+Let $V$ be a finite direct sum of the $V_{\Phi}$ and copies of $\Q(0)$.
+Let $\lambda$ consist of rational multiples of the indicated torus rows and rational rows on the constant summands.
+If $v\in V_{\dR}$ satisfies
+\begin{equation}\label{eq:germ}
+    \lambda(\comp v)=0\qquad\text{as a germ at }s=0,
+\end{equation}
+then a subvariation $N$ as in \eqref{eq:witness} exists over a common open $U$.
+\end{lemma}
+
+\begin{proof}
+We separate the construction into four steps.
+
+\smallskip
+\textit{1. A tensor functor at the puncture.}
+First forget the rational de Rham structure and real Frobenius.
+Use the Tannakian category of admissible rational variations of mixed Hodge structure generated by the underlying $V$ and all constant graded-polarizable mixed Hodge structures.
+Choose the positive branch of $s=u^{\ell}$ with $\ell$ killing the finite part of the local monodromy of $V$.
+This one cover makes local monodromy unipotent for all objects of this category.
+It is used only at the puncture.
+
+We spell out the Kummer construction, since a different cohomological degree of it will enter the endpoint calculation.
+On the punctured $u$-line let $L_{m}$ have de Rham basis $e_{0},\ldots,e_{m}$, with
+\begin{equation}\label{eq:kummer}
+    \nabla e_{i}=e_{i-1}\,\dlog u,\qquad e_{-1}=0,\qquad
+    \comp_{1}(e_{i})=(2\pi i)^{i}b_{i}.
+\end{equation}
+Here the $b_{i}$ are Betti basis elements transported from $1$ along the positive axis.
+The weights up to $2j$ are spanned by indices at most $j$, and $F^{j}$ by the $e_{i}$ for $i\geq j$.
+This is the divided-power normalization of the symmetric power of the logarithm variation.
+For instance $L_{1}$ is obtained from the relative cohomology of $\Gm$ with the two marked points $1,u$, extended over $u=1$ with trivial local monodromy there.
+Its comparison has logarithmic off-diagonal entry $\log u$.
+Equivalently \eqref{eq:kummer} gives a logarithmic extension at $0$ and $\infty$ with a residue lowering the Tate filtration by two and split graded pieces.
+The logarithm of positive Betti monodromy sends $b_{i}$ to $-b_{i-1}$.
+
+For a variation $A$ on this local cover define
+\begin{equation}\label{eq:functor}
+    E(A)=\varinjlim_{m}H^{0}(\Delta_{u}^{*},A\otimes L_{m}),
+\end{equation}
+using the inclusions with unchanged indices.
+If $N_{A}$ is the logarithm of Betti monodromy, the invariant vectors are
+\[
+    \sum_{i=0}^{m} N_{A}^{i}a\otimes b_{i},
+    \qquad N_{A}^{m+1}a=0 .
+\]
+The terms stabilize, and projection to the $b_{0}$ coefficient identifies the underlying vector space with $A_{\Bet}$ naturally and exactly.
+The products $e_{i}e_{j}=\binom{i+j}{i}e_{i+j}$ and the identical rule for $b_{i}b_{j}$ define morphisms $L_{m}\otimes L_{n}\to L_{m+n}$.
+Together with cup product these give the tensor constraint for $E$.
+It is an isomorphism on the $b_{0}$ coefficient, and hence on mixed Hodge structures.
+The vector $e_{0}$ identifies $E$ on constants with the identity.
+Thus $E$ is an exact tensor functor to mixed Hodge structures.
+This is the elementary Jordan block construction behind unipotent nearby cycles \cite[§§1--2]{Rei}.
+
+\smallskip
+\textit{2. The functional is a Hodge morphism on $E(V)$.}
+Work first without the Tate twist on a single summand.
+Let $f\colon Y\to C_{u}$ be projection from the open set $1-u^{\ell}\Phi\ne0$ of $T\times C_{u}$, with $C_{u}$ an open neighborhood of zero in the affine line.
+Use $i,j$ for the central and open inclusions on the base and $i_{Y},j_{Y}$ for their counterparts on $Y$.
+The central fiber is $T$.
+Writing $f^{\times}, f_{0}$ for the two restrictions and suppressing pullbacks of $L_{m}$, we have
+\begin{equation}\label{eq:bc}
+    i^{*}Rj_{*}Rf^{\times}_{*}L_{m}
+    =i^{*}Rf_{*}Rj_{Y*}L_{m}
+    \longrightarrow Rf_{0*}i_{Y}^{*}Rj_{Y*}L_{m}.
+\end{equation}
+This is the adjunction map given by $f^{*}Rf_{*}\to1$.
+It exists in mixed Hodge modules.
+The proof needs only this arrow, since $f$ need not be proper.
+
+Take degree $d$ and then the direct limit over $m$.
+For any fixed $A$, the limit of $H^{1}(\Delta_{u}^{*},A\otimes L_{m})$ is zero.
+Indeed coinvariants by unipotent monodromy can be computed with its logarithm.
+The relation $[a\otimes b_{i}]=[N_{A}a\otimes b_{i+1}]$ kills every class after finitely many inclusions.
+The local Leray sequence on the left of \eqref{eq:bc} has only base degrees zero and one.
+It therefore gives $E(H^{d}(U_{s}^{\Phi}))$ in the limit.
+On the right the tube complex at $T$ is pulled back from the base tube, by the product coordinates near every point of the central fiber.
+The same vanishing leaves $H^{d}(T)$.
+This uses canonical edge maps and involves no splitting of an extension of mixed Hodge structures.
+
+On a neighborhood of the compact torus $\tor_{\rho}$ the family is a product for sufficiently small $u$.
+Projection to $b_{0}$ in \eqref{eq:bc} consequently restricts the class to that torus.
+Now $H^{d}(T)(d)=\Q(0)$, with the normalization fixed by $\int_{\tor_{\rho}}\nu=(2\pi i)^{d}$.
+The resulting Hodge morphism $E(V_{\Phi})\to\Q(0)$ is precisely $\lambda_{\rho}$.
+The sign $(-1)^{d}$ from conjugating the oriented torus is canceled by the Tate twist.
+
+\smallskip
+\textit{3. The global monodromy orbit.}
+Write $\Gamma$ for the image of the fundamental group of the original $U(\C)$ on $V_{\Bet}$, and $H_{\Gamma}$ for its Zariski closure.
+Let $\mathcal{G}$ be the Betti Tannaka group of the category in step~1 and $\mathcal{G}_{0}$ the group for constants.
+The functor $E$ with its $b_{0}$ identification splits $\mathcal{G}\to\mathcal{G}_{0}$.
+We claim that the closure of the image on $V_{\Bet}$ of its kernel is $H_{\Gamma}$.
+
+Monodromy acts by natural tensor automorphisms trivial on constants, so one inclusion follows.
+Conversely the kernel fixes all $\Gamma$-invariants in finite sums of tensors in $V_{\Bet}$ and its dual, by the fixed part.
+Choose a rational line in such a tensor construction with stabilizer exactly $H_{\Gamma}$.
+For clarity, in the coordinate ring of $\GL(V_{\Bet})$ take a finite-dimensional right-translation-stable space containing generators of the ideal of $H_{\Gamma}$.
+The stabilizer of its intersection with the ideal is exactly $H_{\Gamma}$, since that intersection generates the ideal.
+Take the top exterior power of the intersection.
+This gives the required line, as rational representations of $\GL$ in characteristic zero embed in sums of mixed tensors by the matrix entries, the inverse determinant and complete reducibility.
+
+The representation of $\Gamma$ on $V_{\Bet}$ preserves a full lattice, supplied by integral cohomology modulo torsion on a topologically locally trivial locus.
+The same holds on the tensor construction.
+Thus $\Gamma$ acts on the rational line by signs, since it preserves the rank-one intersection with the lattice.
+Its tensor square is fixed pointwise.
+The kernel therefore preserves the original line, proving the claim.
+These algebraic group arguments can be checked over an algebraic closure in characteristic zero.
+
+It follows that $H_{\Gamma}$ is normalized by the section of $\mathcal{G}_{0}$.
+That section fixes $\lambda$ by step~2.
+Hence
+\begin{equation}\label{eq:orbit}
+    U_{\lambda}=\Span_{\Q}(\Gamma\lambda)\subset V_{\Bet}^{\vee}
+\end{equation}
+is stable under both the kernel and the section, and thus under $\mathcal{G}$.
+Tannaka duality \cite[Theorem~2.3]{BP} makes its annihilator $N_{\Bet}$ a subvariation of mixed Hodge structure.
+
+\smallskip
+\textit{4. Rational de Rham descent.}
+By regular singular Riemann--Hilbert, the flat annihilator just found has a generic de Rham space over $\C(s)$.
+It is exactly the kernel, on rational sections over $\C(s)$, of $w\mapsto\lambda(\comp w)$ as germs.
+Indeed zero continues to zero around all loops, and a single-valued rational section then pairs to zero with the entire orbit \eqref{eq:orbit}.
+The reverse implication follows by restricting to the original branch.
+
+In any $\Q(s)$-basis of $V_{\dR}$ this row has entries in $\Q((s))$.
+The generic fiber $U_{s}^{\Phi}$ is affine, so its degree-$d$ cohomology is represented by finite sums of top forms
+\[
+    a(s)\,\frac{x^{\beta}\nu}{(1-s\Phi)^{j}},
+    \qquad a(s)\in\Q(s),\quad j\geq0,\quad \beta\in\Z^{d}.
+\]
+After the twist, integrating their convergent Laurent expansions term by term on $\tor_{\rho}$ takes constant terms.
+The resulting coefficients are rational, independently of the radii.
+The assertion also holds for the trivial summands.
+
+Clear a common denominator of the coordinates of $w$.
+For each bound on their polynomial degrees, vanishing of the germ is a system of rational linear equations in finitely many unknowns.
+Its rows have a finite spanning subset.
+Consequently its complex solutions are spanned by rational solutions.
+Varying the bound proves descent of the entire kernel from $\C(s)$ to $\Q(s)$.
+The descended space is stable under the connection and defines a subbundle after shrinking.
+The induced weight and Hodge filtrations agree by strictness with those of the Hodge subvariation.
+Real Frobenius preserves the orbit span because it fixes the normalized row and conjugates paths to paths.
+This constructs the required subobject in the full realization category.
+Equation~\eqref{eq:germ} puts $v$ in it, and $\lambda$ kills it by construction.
+\end{proof}
+
+\subsection{The germ supplied by constant terms}
+
+Take the radii $\rho_{i}$ at the positive minima.
+The normalized torus integral is
+\begin{equation}\label{eq:resolvent}
+    \frac{1}{(2\pi i)^{d}}
+    \int_{\tor_{\rho_{i}}}\frac{b_{i}\nu_{i}}{\Phi_{i}-t}
+       =-\sum_{r\geq0}\CT(b_{i}\Phi_{i}^{r})\,t^{-r-1}
+       \qquad(|t|>c_{i}).
+\end{equation}
+After multiplying the $i$-th term by $t^{-k_{i}}$, the coefficient of $t^{-n-1}$ is the negative of its summand in \eqref{eq:relation} for $n\geq k_{i}$.
+The sum of the integrals with these factors is therefore a polynomial $q(t^{-1})\in\Q[t^{-1}]$.
+Add the trivial summand with vector $-q(t^{-1})$ and row $1$.
+Lemma~\ref{lem:lift} gives a subvariation containing this vector together with the classes of $t^{-k_{i}}b_{i}\nu_{i}/(\Phi_{i}-t)$, killed by the sum of the indicated rows.
+Denote this subvariation by $N^{\mathrm{tor}}$.
+
+\section{From the torus to the positive ball}\label{sec:ball}
+
+Put $J=\{i:c_{i}=C\}$.
+Continue from large positive $t$ to a point just above $C$ on the real axis, making small detours around any omitted parameters.
+Equation~\eqref{eq:unique} permits the same tori all along the path.
+For $i\notin J$ the fixed torus avoids the pole over a whole disk about $C$, so its monodromy increment is zero.
+The same is true of the trivial summand.
+Only the indices in $J$ remain.
+
+\subsection{Local variation of the torus}
+
+Suppress the index for a moment.
+For a regular real value $t>c$ let
+\[
+    S_{t}=\{x\in T:\Phi(x)=t\},\qquad
+    B_{t}=\{x\in T_{+}:\Phi(x)\leq t\},\qquad
+    \delta_{t}=\bdy B_{t}.
+\]
+The ball $B_{t}$ is oriented by $\nu$ and its sphere has the boundary orientation.
+Compactness and the description as a ball follow by strict convexity in logarithmic coordinates, taking rays from the minimum.
+We take the oriented normal circle first in the tube of a cycle on $S_{t}$.
+
+\begin{lemma}\label{lem:tube}
+Let $d\geq3$ be odd.
+For $t$ sufficiently close to $c$ from above, continuation around a positive loop $\gamma$ about $c$ gives
+\begin{equation}\label{eq:tube}
+    (\gamma-1)[\tor_{\rho}]=m_{d}\,\Tube(\delta_{t})
+          \quad\text{in }H_{d}(T\setminus S_{t},\Z).
+\end{equation}
+Here $m_{d}$ is a nonzero integer depending only on $d$ and the orientation convention.
+We require no uniqueness of a critical point on the full complex fiber.
+\end{lemma}
+
+\begin{proof}
+The only collision of the chosen torus with $S_{c}$ is at $\rho$, by \eqref{eq:unique}.
+Start with real logarithmic coordinates there and complexify orientation-preserving real analytic Morse coordinates.
+Then
+\[
+    \Phi=c+z_{1}^{2}+\cdots+z_{d}^{2}.
+\]
+The real sphere is the vanishing sphere of radius $\sqrt{t-c}$, and the torus has oriented tangent plane $i\R^{d}$.
+Using the imaginary part as coordinate, its germ is $iy+O(|y|^{2})$.
+A cutoff on the error straightens a smaller disk to the imaginary plane while keeping an outer collar fixed.
+Throughout the deformation $\Re(\Phi-c)\leq-|y|^{2}/2$ in a sufficiently small chart.
+It is therefore a deformation in the complement for real $t>c$.
+Outside the straightened disk the fixed chain stays disjoint from $S_{t}$ on a sufficiently small parameter disk about $c$.
+
+Transport can now be made in a small Morse ball with the collar of the imaginary disk fixed.
+Indeed the smooth quadratic fibers meet the boundary sphere transversely for small nonzero $t-c$, and the collar is separated from them.
+A lift of the parameter velocity near the fibers, tangent to the boundary sphere, can be cut off before reaching the collar.
+The increment is consequently an absolute cycle in the local complement, with the same oriented local model for every summand.
+This localization also removes any dependence on singularities elsewhere, including at infinity.
+
+For $a=t-c>0$, write $z=x+iy$ on the quadric.
+There $x\perp y$ and $|x|^{2}=a+|y|^{2}$.
+Shrinking $y$ to zero and rescaling $x$ in its own direction retracts the local fiber to the real sphere.
+The exact sequence of the ball and its complement of the quadric, followed by the Thom isomorphism, identifies the $d$-th homology of the complement with the $(d-1)$-st homology of this sphere.
+The inverse is the tube map.
+This gives the integer in \eqref{eq:tube}.
+
+To see that the integer is nonzero, pair the local imaginary disk with
+$\dif z_{1}\wedge\cdots\wedge\dif z_{d}/(\sum z_{j}^{2}-a)$.
+Up to a nonzero scalar and a single-valued collar term, the integral is
+\[
+    \int_{0}^{\epsilon}\frac{r^{d-1}}{r^{2}+a}\,\dif r
+    =p(a)+(-a)^{(d-1)/2}a^{-1/2}
+        \arctan(\epsilon/\sqrt{a}),
+\]
+where $p$ is a polynomial.
+The branch term has nonzero coefficient and exponent $(d-2)/2$.
+Continuation by transport with fixed boundary thus has nonzero increment.
+This tests the integer in the local complement before mapping to global homology.
+\end{proof}
+
+\subsection{Residue and the Gauss--Manin connection}
+
+Apply $\gamma-1$ to the row killing $N^{\mathrm{tor}}$.
+For each $i\in J$, the residue morphism along the smooth general fiber is
+\begin{equation}\label{eq:residue}
+    H^{d}(T_{i}\setminus S_{i,t})(d)
+     \longrightarrow H^{d-1}(S_{i,t})(d-1),
+    \quad
+    \left[\frac{b_{i}\nu_{i}}{\Phi_{i}-t}\right]
+       \longmapsto [\eta_{i,t}],\qquad
+    \eta_{i,t}=\frac{b_{i}\nu_{i}}{\dif\Phi_{i}} .
+\end{equation}
+The quotient form means restriction of a local solution of $\dif\Phi_{i}\wedge\eta=b_{i}\nu_{i}$.
+Two solutions restrict to the same form.
+The Betti map is dual to the tube with the stated normal orientation.
+Integrating the normal factor gives $2\pi i$, leaving the twist $(d-1)$ in \eqref{eq:residue}.
+The algebraic Gysin sequence gives this morphism of realizations.
+
+Project onto $J$, take residues and undo the common twist $(d-1)$.
+By Lemma~\ref{lem:tube}, the image of $N^{\mathrm{tor}}$ is a subvariation of $\bigoplus_{i\in J}H^{d-1}(S_{i,t})$ containing the vector
+\begin{equation}\label{eq:sphere}
+    \bigl(t^{-k_{i}}[\eta_{i,t}]\bigr)_{i\in J}
+    \quad\text{and killed by}\quad \bigl([\delta_{i,t}]\bigr)_{i\in J}.
+\end{equation}
+Only the common nonzero factor $m_{d}$ has been divided out on the Betti side.
+In period notation the common factor before removing the twist is $m_{d}\LL^{1-d}$.
+
+For $t\ne0$, the fiber $S_{t}$ is also $\{g=1/t\}$ in $W$, disjoint from $D$.
+Use the direct sum over $J$ of the relative variations
+\begin{equation}\label{eq:ballobj}
+    M_{i,t}=H^{d}(W_{i},D_{i}\cup S_{i,t}),\quad
+    v_{i}=[\omega_{i}],\quad \omega_{i}=\frac{b_{i}\nu_{i}}{\Phi_{i}^{k_{i}}},
+    \quad \sigma_{i}=[B_{i,t}].
+\end{equation}
+Here $D_{i}$ denotes the whole boundary of the $i$-th model.
+We use $(M,v,\sigma)$ for the direct sum, with $\sigma$ acting by the sum of the functionals.
+
+\begin{lemma}\label{lem:ball}
+After shrinking the parameter line, there is a subvariation $N\subset M$ containing $v$ on the de Rham side and annihilated by $\sigma$ on the Betti side.
+This holds on the branch of the actual positive balls at all sufficiently large real $t$.
+\end{lemma}
+
+\begin{proof}
+Use the relative cone with differential and pairing
+\[
+    \dif(\alpha,\beta)=(\dif\alpha,\alpha|_{\bdy}-\dif\beta),
+    \qquad
+    \langle B,(\alpha,\beta)\rangle
+       =\int_{B}\alpha-\int_{\bdy B}\beta ,
+\]
+where restriction is to the relative boundary.
+The morphism from $H^{d-1}(S_{t})$ sending $\xi$ to $(0,-\xi)$ pairs with $B_{t}$ as integration over $\delta_{t}$.
+The absolute lift $(\omega,0)$ has derivative $(0,\omega|_{S})$ on the total moving boundary $S$.
+On that graph $\dif\Phi=\dif t$, so $\omega|_{S}=\dif t\wedge t^{-k}\eta_{t}$.
+Left multiplication by a base one-form acts with a minus sign in the shifted component of the cone.
+We obtain
+\begin{equation}\label{eq:derivative}
+    \nabla_{\bdy/\bdy t}[\omega]
+       =[(0,-t^{-k}\eta_{t})].
+\end{equation}
+The fixed boundary contributes zero.
+Applying these morphisms to the subvariation of \eqref{eq:sphere} gives $L\subset M$ killed by $\sigma$ and containing $\nabla_{\bdy/\bdy t}v$.
+
+In $M/L$ the image of $v$ is a horizontal rational section, and hence lies in the fixed part.
+The row induced by $\sigma$ kills that part.
+Indeed near $C$ each ball lies in its Morse chart and is transported over $C+(t-C)e^{i\theta}$ by $z\mapsto e^{i\theta/2}z$.
+At $\theta=2\pi$ this has degree $(-1)^{d}=-1$ on the oriented relative ball.
+Thus continuation negates the row, whereas it fixes every invariant vector.
+The inverse image in $M$ of the fixed part of $M/L$ is the desired $N$.
+
+Finally there are no further positive critical points.
+For any compact interval of parameters in $(C,\infty)$ the union of the balls on each model is compact.
+Near a deleted parameter one can lift small complex changes of $t$ along the regular level in a neighborhood of the real boundary, choosing the lift real over the real axis.
+Cut it off inside the ball away from the boundary.
+This gives a family of relative chains over a small disk, agreeing for real parameters with the actual balls up to oriented reparametrization.
+Small detours thus preserve the positive branch even if there is another singularity in a complex fiber.
+\end{proof}
+
+\section{Comparison at the moving boundary}\label{sec:endpoint}
+
+It remains to pass from the balls to the simplices.
+Convergence of their ordinary integrals would only give an identity of real numbers.
+We instead construct a subobject of the fixed relative cohomology that contains the limiting form and is killed by the simplex functional.
+
+Take the disjoint union over $i\in J$ and denote its data by $W,D,K,g,\omega$.
+Put $s=1/t$ and, in this section, write $S_{s}=\{g=s\}$.
+Let
+\[
+    H=H^{d}(W,D),\qquad
+    M_{s}=H^{d}(W,D\cup S_{s}),\qquad
+    P_{s}=\{x\in K:g(x)\geq s\}\quad(s>0).
+\]
+Thus $P_{s}$ is the union of the oriented balls.
+The fixed frame is $[K]$ and the moving frame is $[P_{s}]$.
+The following lemma only concerns a zero relation.
+
+\begin{lemma}[Specialization of the positive chain]\label{lem:end}
+Suppose that on a punctured open neighborhood of $0$ in the affine $s$-line a subvariation $N\subset M$ satisfies
+\begin{equation}\label{eq:endhyp}
+    [\omega]\in N_{\dR},\qquad [P_{s}]|_{N_{\Bet}}=0
+       \quad\text{on the small positive branch}.
+\end{equation}
+Then there is a subobject $R\subset H$ in $\HH$ with $[\omega]\in R_{\dR}$ and $[K]|_{R_{\Bet}}=0$.
+\end{lemma}
+
+\subsection{Two maps to local cohomology}
+
+Choose a Zariski open $C_{s}\subset\mathbb{A}^{1}$ containing $0$ so that on $C^{\times}=C_{s}\setminus\{0\}$ the variations and the section in \eqref{eq:endhyp} are defined, and the cohomology sheaves of the pairs are local systems.
+Set
+\[
+    X=W\times C_{s},\qquad Z=D\times C_{s},\qquad
+    S=\{(x,s):g(x)=s\}\subset X.
+\]
+Use $f\colon X\to C_{s}$ for projection, $i\colon W=X_{0}\hookrightarrow X$ and $j\colon X^{\times}\hookrightarrow X$ for the two inclusions.
+A superscript $\times$ means restriction to $C^{\times}$.
+The graph $S$ is smooth, being open in $W$.
+Its reduced central divisor is $D$ and $S^{\times}$ misses $Z^{\times}$.
+
+For a closed subset $B\subset A$ let $\Q_{A,B}$ denote the constant sheaf on $A\setminus B$ extended by zero, computing relative cohomology on $A$.
+Define on $X^{\times}$
+\begin{equation}\label{eq:cone}
+    \FF=\Cone\bigl(\Q_{X^{\times},Z^{\times}}\longrightarrow
+                   \Q_{S^{\times}}\bigr)[-1],
+\end{equation}
+where a sheaf on the graph is pushed forward by its closed inclusion.
+This first imposes the fixed boundary and then the moving one.
+In particular $R^{d}f^{\times}_{*}\FF=M$ on the Betti side.
+
+Use $L_{m}$ from \eqref{eq:kummer} in the variable $s$ without taking a cover.
+For $m$ large, to be specified below, consider the local complex and its cohomology
+\[
+    \KK_{m}=i^{*}Rj_{*}(\FF\otimes f^{\times *}L_{m}),\qquad
+    B_{m}=H^{d+1}(W,\KK_{m})(m+1).
+\]
+The comparison is organized by the diagram
+\begin{equation}\label{eq:maps}
+    H^{1}(C^{\times},N\otimes L_{m})(m+1)
+        \ \xrightarrow{\ h_{m}\ }\ B_{m}
+        \ \xleftarrow{\ a_{m}\ }\ H.
+\end{equation}
+Both arrows are morphisms of rational mixed Hodge structures.
+We describe them first in this setting, and then compare their rational de Rham models.
+
+For $h_{m}$ include $N$ in $M$, take the Leray edge map to
+$H^{d+1}(X^{\times},\FF\otimes f^{\times *}L_{m})(m+1)$, and restrict to the central tube by $1\to i_{*}i^{*}$ on $Rj_{*}$.
+The Leray edge map at base degree one is an inclusion because an affine punctured complex line has cohomological dimension one for local systems.
+Restriction here is the natural map to the tube.
+There is no assumption of proper base change for $f$.
+
+For $a_{m}$ let $j_{0}\colon W\setminus D\hookrightarrow W$.
+Over this open set the central tube has only the product term, since the closure of the moving graph meets $W$ only in $D$.
+Extend the restriction by zero using $j_{0!}j_{0}^{*}\KK_{m}\to\KK_{m}$.
+On cohomology take the product of the base-circle class with $H^{d}(W,j_{0!}\Q)=H$, in that order.
+The normalization is the canonical isomorphism
+\begin{equation}\label{eq:baseclass}
+    H^{1}(\Delta^{*},L_{m})(m+1)\simeq\Q(0).
+\end{equation}
+Indeed $L_{m}\twoheadrightarrow\Q(-m)$ by the top quotient induces an isomorphism on local first cohomology, as seen on coinvariants.
+The positive circle and the form $e_{m}\,\dlog s$ compare by $(2\pi i)^{m+1}$ before twisting.
+The circle orientation, $b_{m}$ and the twist contribute conjugation signs $-1$, $(-1)^{m}$ and $(-1)^{m+1}$, respectively.
+Their product is one.
+
+All constructions of \eqref{eq:maps} are compatible with complex conjugation.
+We will use the subspace
+\begin{equation}\label{eq:inverse}
+    R_{\Bet}=a_{m,\Bet}^{-1}(\im h_{m,\Bet})\subset H_{\Bet}.
+\end{equation}
+It is a sub-mixed Hodge structure stable under real Frobenius.
+To obtain a subobject of $\HH$ it suffices to realize its comparison image over $\Q$ on the de Rham side.
+Indeed the filtrations are then the intersections with those of $H$, by strictness.
+This formulation needs no choice of a splitting of a limiting mixed Hodge structure.
+
+\subsection{The de Rham comparison}
+
+The two terms in the cone must be compared before passing to the central fiber.
+On $X$ and on the graph, respectively, set
+\begin{equation}\label{eq:log}
+    \begin{aligned}
+        K_{X}&=\Omega_{X}^{\bullet}(\log(Z+X_{0}))(-Z)\otimes L_{m},\\
+        K_{S}&=\Omega_{S}^{\bullet}(\log D)\otimes g^{*}L_{m}.
+    \end{aligned}
+\end{equation}
+The coefficient bundles here use the bases of \eqref{eq:kummer} with logarithmic connection.
+The differentials include that connection.
+On $S$ its residue at $D_{j}$ is $a_{j}$ times the nilpotent shift.
+Pushing the graph terms to $X$ gives the inclusion of complexes
+\begin{equation}\label{eq:conepair}
+    C_{!}=\Cone\bigl(sK_{X}\longrightarrow K_{S}(-D)\bigr)[-1]
+    \ \longrightarrow\
+    C_{*}=\Cone\bigl(K_{X}\longrightarrow K_{S}\bigr)[-1].
+\end{equation}
+Their horizontal arrows inside the cones are graph pullback, sending $\dlog s$ to $\dlog g$.
+The latter is logarithmic, since locally $g$ is a unit times a product of positive powers of boundary coordinates.
+
+Here is the comparison justifying this model.
+After analytification $C_{*}$ computes the direct image $Rj_{*}$ of the complex in \eqref{eq:cone} with coefficients, and $C_{!}$ computes its extension by zero.
+For each term of the cone this is the normal crossings logarithmic comparison.
+Locally, in one boundary coordinate $z$ with nilpotent residue $T_{0}$, the normal differential on the term of degree $n$ is $n+T_{0}$ in the $\dlog z$ basis.
+It is invertible for $n\ne0$.
+The zero degree gives the invariant and coinvariant complex for an open direct image.
+Multiplying by the reduced ideal $(z)$ removes that degree and gives zero stalk at the boundary.
+The calculation iterates in crossing coordinates with commuting residues.
+A local unit in $g$ can be absorbed analytically by a logarithm of that unit.
+Thus the fixed ideal $(-Z)$ implements the relative condition, and the reduced ideal $(-D)$ on $S$ suffices even if $g$ vanishes with multiplicity.
+
+The maps in \eqref{eq:conepair} restrict to the identity on the punctured part when comparing $C_{!}$ with $C_{*}$.
+By adjunction their inclusion models the natural map $j_{!}\to Rj_{*}$.
+More explicitly, the adjunction maps from extension by zero to $C_{!}$ and from $C_{*}$ to the open direct image are quasi-isomorphisms by the preceding stalk calculation.
+Taking the quotient therefore computes $i_{*}\KK_{m}$.
+This fixes the map of cones as well as its two terms.
+
+For completeness, the algebraic hypercohomology comparison used here also applies on the nonproper spaces $X$ and $S$.
+For each term separately take a smooth proper compactification with normal crossings at infinity together with the existing boundary, resolving outside the open model, and extend the parameter as a map to $\mathbb{P}^{1}$.
+At the added boundary use logarithmic direct image.
+The logarithmic connection still has nilpotent residues there, since the parameter is locally a monomial times a unit at a zero or pole.
+Allowing arbitrary finite poles along an added component does not change the complex up to quasi-isomorphism.
+On the quotient for pole order $r>0$, contraction in the logarithmic normal direction has anticommutator $-r+T_{0}$ with the differential, which is invertible.
+One treats the components successively, retaining the ideals at the original relative components.
+The direct limit of these pole complexes computes the open restriction, and coherent comparison on the proper compactification gives the algebraic-to-analytic comparison.
+The analytic computation above identifies it with the specified sheaf operations.
+The comparisons on the open models are natural for the graph pullback, so they apply also to the cones and their quotient.
+In particular the quotient in \eqref{eq:conepair} supplies a rational de Rham model of the vector space underlying $B_{m}$.
+
+The decisive feature is the induced arrow
+\begin{equation}\label{eq:strictzero}
+    K_{X}/sK_{X}\ \longrightarrow\ K_{S}/K_{S}(-D).
+\end{equation}
+It is \emph{zero on the level of complexes}.
+Indeed the graph pulls the ideal of $Z$ into the reduced ideal of $D$, and the logarithmic differentials remain logarithmic.
+The first term of \eqref{eq:strictzero} is the relative logarithmic complex of $(W,D)$ tensored with the base residue complex.
+Its inclusion in the shifted cone of the zero arrow computes the adjunction used for $a_{m}$.
+To check uniqueness, the first term has zero derived restriction to $D$, and the second term is supported on $D$.
+By extension-by-zero adjunction there are no maps from the first to any shift of the second.
+The lift of the identity from the open set is therefore uniquely determined.
+With the base factor first, $a_{m,\dR}$ sends $[\omega]$ to the class of $(\dlog s\wedge\omega\,e_{m},0)$ in the quotient, twisted by $(m+1)$.
+
+The de Rham model of $h_{m}$ is also rational.
+The algebraic connection computes the first cohomology of $N\otimes L_{m}$ on the punctured affine curve by regular singular comparison.
+The filtration by base differentials on the absolute relative cone gives the Leray edge map.
+Over the smooth locus its graded terms compute relative de Rham cohomology and the induced differential is Gauss--Manin.
+Integration over local chains identifies the map with the Betti edge map, with the base one-form first.
+Restriction to the tube is the quotient in \eqref{eq:conepair}.
+In the same rational comparison model we obtain
+\begin{equation}\label{eq:DRmatch}
+    h_{m,\dR}\bigl([\dlog s\otimes[\omega]\,e_{m}](m+1)\bigr)
+       = a_{m,\dR}([\omega]).
+\end{equation}
+In fact the form on the left has a global lift $(\dlog s\wedge\omega\,e_{m},0)$ in $C_{*}$.
+Its restriction to $S$ vanishes by degree, and $\omega$ belongs to $\Omega^{d}_{W}(\log D)(-D)$.
+The base one-form is essential here, since $\omega$ alone need not vanish on the total moving graph.
+The hypothesis $[\omega]\in N_{\dR}$ ensures that the indicated class is defined on the left after shrinking the punctured curve.
+
+Consequently $R_{\dR}=a_{m,\dR}^{-1}(\im h_{m,\dR})$ is a rational form of the comparison subspace in \eqref{eq:inverse}, and it contains $[\omega]$.
+This proves the de Rham assertion of Lemma~\ref{lem:end}.
+
+\subsection{The Betti comparison}
+
+We must check what the same two arrows do to the chains.
+Let
+\[
+    A=H^{d}(W,R\psi_{s}\FF),
+\]
+using topological nearby cycles with the positive real lift to the universal cover of the punctured disk.
+This is finite-dimensional by constructibility.
+There are monodromy-equivariant maps
+\begin{equation}\label{eq:near}
+    M_{\Bet}\ \xrightarrow{\ \rho_{0}\ }\ A
+                 \ \xleftarrow{\ \alpha_{0}\ }\ H_{\Bet},
+\end{equation}
+with trivial monodromy on the right-hand source.
+The first map restricts to the central tube on the universal cover, as in \eqref{eq:bc}.
+On that cover the cohomology of the general pair over a sufficiently small punctured disk is identified with the chosen fiber, since the pulled-back local systems are constant and the cover is contractible.
+The second map is extension by zero from $W\setminus D$, where the nearby complex is constant.
+As before, neither map needs to be surjective or injective.
+
+For a monodromy module $V$ put $V_{1}$ equal to its generalized eigenspace at $1$.
+This is rational, and the complementary primary components have zero local cohomology after tensoring with $L_{m}$.
+Choose $m$ so large that the $(m+1)$-st powers of the monodromy logarithms on $N_{1}$, $M_{1}$ and $A_{1}$ vanish, using Betti fibers here.
+For each such $V$ there is a natural vector-space isomorphism
+\begin{equation}\label{eq:coinv}
+    V_{1}\ \iso\ H^{1}(\Z,V\otimes L_{m,\Bet})(m+1),
+    \qquad a\longmapsto[a\otimes b_{m}](m+1).
+\end{equation}
+We use the positive generator for the group cohomology and the fixed Tate basis.
+Indeed if $N_{V}$ is the logarithm on $V_{1}$, then $[a\otimes b_{i-1}]=[N_{V}a\otimes b_{i}]$.
+Elimination leaves $V_{1}/N_{V}^{m+1}V_{1}$ in the last slot.
+
+The central tube is computed by the derived invariants of nearby cycles under this infinite cyclic group \cite[§1]{Rei}.
+The two-term group resolution gives a natural injection
+\begin{equation}\label{eq:inclusion}
+    \iota\colon A_{1}\ \simeq\
+      H^{1}(\Z,A\otimes L_{m,\Bet})(m+1)
+           \ \hookrightarrow\ B_{m,\Bet}.
+\end{equation}
+Indeed the other term of total degree $d+1$ is the invariant part in nearby degree $d+1$.
+Taking cohomology on $W$ commutes with this two-term cone.
+Naturality gives
+\begin{equation}\label{eq:Betmatch}
+    a_{m,\Bet}=\iota\alpha_{0},\qquad
+    \im h_{m,\Bet}\subseteq \iota\rho_{0}(N_{1}).
+\end{equation}
+For the first identity, extension by zero already gives the equivariant map $\alpha_{0}$ before taking group cohomology.
+Taking the base-circle class selects exactly the degree-one edge in \eqref{eq:inclusion}.
+For the inclusion, restrict a global base class to the punctured disk.
+The local edge map for the family lands in the first cohomology of the monodromy of $M_{\Bet}\otimes L_{m,\Bet}$, with source the corresponding group for $N_{\Bet}$.
+Restriction from the family to the central tube is induced on the universal cover by \eqref{eq:near}.
+Applying the same two-term group resolution gives the inclusion by \eqref{eq:coinv}.
+Thus only the image of global cohomology is used.
+
+\subsection{The positive degree}
+
+There is a rational functional $\lambda_{+}$ on $A$ with
+\begin{equation}\label{eq:degree}
+    \lambda_{+}\rho_{0}=[P_{s}],\qquad
+    \lambda_{+}\alpha_{0}=[K].
+\end{equation}
+To construct it, restrict to $K\times\Delta$ by the natural base-change map for nearby cycles, where $\Delta$ is a small disk.
+Write $\FF_{K}$ for the restricted relative complex and a tilde for pullback to the universal cover.
+Compactness of $K$ makes projection to the disk proper on this product.
+By the definition of nearby cycles and proper base change the target of this restriction is
+\begin{equation}\label{eq:compact}
+    H^{d}(K,R\psi_{s}\FF_{K})
+      =\varinjlim_{\epsilon\downarrow0}
+        H^{d}\bigl(K\times\widetilde{\Delta_{\epsilon}^{*}},
+                   \widetilde{\FF}_{K}\bigr).
+\end{equation}
+Evaluate a representative on the relative chain $P_{s}$ over the lift $\log s\in\R$ for sufficiently small $s>0$.
+For $0<s_{1}<s_{2}<\epsilon$ the region
+\[
+    \{(x,u):x\in K,\ s_{1}\leq u\leq s_{2},\ g(x)\geq u\}
+\]
+lifts along that real branch and is a relative cobordism.
+Its side boundary lies on the graph, so the evaluation is independent of $s$.
+The direct limit makes it independent of the representative.
+This defines $\lambda_{+}$ and proves the first identity in \eqref{eq:degree}.
+
+For the second identity, restriction of the extension by zero to $K$ factors through
+\[
+    H^{d}(K,K\cap D)=H_{c}^{d}(K\setminus D).
+\]
+Each component of $K\setminus D$ is a copy of $\R^{d}$, so one can test the map on an orientation class supported in a small \emph{real} ball $U_{0}$ with compact closure in that component.
+For $\epsilon<\inf_{\overline{U_{0}}}g$, the product over this ball in \eqref{eq:compact} misses the moving boundary.
+The image of the class is its constant pullback there, extended by zero in the real spatial direction.
+For small $s$ the chain $P_{s}$ covers the ball once with its given orientation.
+Thus the map has degree $+1$ on every component.
+There is no contribution on $K\cap D$ because the source was extended by zero.
+This proves \eqref{eq:degree}.
+
+\begin{proof}[Conclusion of Lemma~\ref{lem:end}]
+If $u\in R_{\Bet}$, equations \eqref{eq:inverse} and \eqref{eq:Betmatch} give
+$\iota\alpha_{0}u=\iota\rho_{0}n$ for some $n\in N_{1}$.
+Injectivity of $\iota$ and \eqref{eq:degree} imply
+\[
+    [K](u)=\lambda_{+}\alpha_{0}u
+          =\lambda_{+}\rho_{0}n=[P_{s}](n)=0.
+\]
+The last equality is \eqref{eq:endhyp}.
+Together with \eqref{eq:DRmatch} this proves both frame assertions for the single subobject $R$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:linear}]
+Starting from \eqref{eq:relation}, Lemma~\ref{lem:lift} applied to \eqref{eq:resolvent} gives $N^{\mathrm{tor}}$.
+Its local variation and the residue yield \eqref{eq:sphere} on $J$.
+Lemma~\ref{lem:ball} supplies the subvariation in \eqref{eq:endhyp}.
+Apply Lemma~\ref{lem:end} to the disjoint union over $J$.
+The sum of the moments in \eqref{eq:conclusion} is represented by $\mc{H}{[K]}{[\omega]}$ and vanishes by \eqref{eq:witness}.
+\end{proof}
+
+\section{Consequences and limits}\label{sec:scope}
+
+The proof recovers more than the value at the physical exponent.
+For every positive integer $k$, graphs as in Theorem~\ref{thm:main} satisfy
+\begin{equation}\label{eq:allk}
+    \mom{\Phi_{1}}{1}{k}=\mom{\Phi_{2}}{1}{k}.
+\end{equation}
+For $h\geq3$ this follows by taking the common shift $n=r+k$ in \eqref{eq:relation}, since $0$ is interior to $k\Newt(\Phi_{i})$.
+The one-loop case follows by relabelling.
+Only $k=1$ gives the canonical physical form \eqref{eq:phi}.
+Applying the coaction to the equal matrix coefficients gives equal coactions as well.
+
+The lattice issue is visible even for one variable.
+The Laurent polynomials $F_{q}(x)=x^{q}+2+x^{-q}$, $q\geq1$, have the same constant terms $\CT(F_{q}^{r})=\binom{2r}{r}$, but
+\[
+    \int_{0}^{\infty}\frac{\dlog x}{F_{q}(x)}
+       =\frac{1}{q}\int_{0}^{\infty}\frac{\dif y}{(1+y)^{2}}
+       =\frac{1}{q}.
+\]
+For $q>1$ the difference lattice has index $q$ and there are several points of maximum modulus on the torus.
+The graph lemma prevents precisely this obstruction.
+
+The argument supplies a sufficient condition for equality.
+It does not infer Martin equality from equality of a single real period, the other direction of \cite[Conjecture~1.10]{PY}.
+A separate question in \cite[Definition~9.6 and Conjecture~2]{BF} asks whether the rational span of all the canonical amplitudes is stable under the constant cosmic Galois group.
+That would require expressing all relevant conjugates in the physical span.
+The implication \eqref{eq:relation}--\eqref{eq:conclusion} gives no such representation for arbitrary conjugates.
+
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{Sch}
+\raggedright
+\setlength{\itemsep}{0.4em}
+
+\bibitem[BF]{BF}
+F.~Brown.
+\emph{Feynman amplitudes and cosmic Galois group}.
+\arxiv{1512.06409v3} (2017).
+
+\bibitem[BP]{BP}
+F.~Brown.
+\emph{Notes on motivic periods}.
+\arxiv{1512.06410v3} (2017).
+
+\bibitem[Del]{Del}
+P.~Deligne.
+\emph{Équations différentielles à points singuliers réguliers}.
+Lecture Notes in Mathematics 163, Springer, 1970.
+\href{https://doi.org/10.1007/BFb0061194}{doi:10.1007/BFb0061194}.
+
+\bibitem[Ful]{Ful}
+W.~Fulton.
+\emph{Introduction to toric varieties}.
+Annals of Mathematics Studies 131, Princeton University Press, 1993.
+\href{https://doi.org/10.1515/9781400882526}{doi:10.1515/9781400882526}.
+
+\bibitem[PM]{PM}
+E.~Panzer.
+\href{https://www.math.mcgill.ca/bpym/events/2025AGCFI.html}{\emph{Combinatorial Feynman integrals}}.
+Workshop abstract, Algebraic Geometry, Combinatorics and Feynman Integrals, McGill University, 2025.
+
+\bibitem[PZ]{PZ}
+E.~Panzer.
+\href{https://indico.mitp.uni-mainz.de/event/413/contributions/5723/attachments/4051/5363/MAMP2025_Panzer.pdf}{\emph{Combinatorial Feynman rules}}.
+MITP Mainz, 26 September 2025, slides.
+
+\bibitem[PY]{PY}
+E.~Panzer and K.~Yeats.
+\emph{Feynman symmetries of the Martin and $c_{2}$ invariants of regular graphs}.
+Combinatorial Theory \textbf{5} (2025), no.~1, article~10.
+\href{https://doi.org/10.5070/C65165021}{doi:10.5070/C65165021}.
+\arxiv{2304.05299v2}.
+
+\bibitem[Rei]{Rei}
+R.~Reich.
+\emph{Notes on Beilinson's “How to glue perverse sheaves”}.
+Journal of Singularities \textbf{1} (2010), 94--115.
+\arxiv{1002.1686v4}.
+
+\bibitem[Sa1]{Sai}
+M.~Saito.
+\emph{Mixed Hodge modules}.
+Publ. Res. Inst. Math. Sci. \textbf{26} (1990), 221--333.
+\href{https://doi.org/10.2977/PRIMS/1195171082}{doi:10.2977/PRIMS/1195171082}.
+
+\bibitem[Sa2]{SaD}
+M.~Saito.
+\emph{On the definition of mixed Hodge modules}.
+\arxiv{1307.2140v5} (2013).
+
+\bibitem[Sn]{Sn}
+C.~Schnell.
+\emph{An overview of Morihiko Saito's theory of mixed Hodge modules}.
+\arxiv{1405.3096v1} (2014).
+
+\bibitem[Sch]{Sch}
+O.~Schnetz.
+\emph{Quantum periods: A census of $\phi^{4}$-transcendentals}.
+Commun. Number Theory Phys. \textbf{4} (2010), no.~1.
+\href{https://doi.org/10.4310/CNTP.2010.v4.n1.a1}{doi:10.4310/CNTP.2010.v4.n1.a1}.
+\arxiv{0801.2856v2}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

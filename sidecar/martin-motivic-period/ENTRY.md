@@ -9,3 +9,10 @@ This directory prepares a standalone anonymous review of the forward implication
 * Current check. Verify the maps on both frames, the role of admissibility and the orientation of the boundary. Retain only the needed moment statement for a common odd dimension and the group with largest minimum.
 
 The independent papers will contain the arguments and public references. No private document is a prerequisite for reading them.
+
+## Proof review
+
+* The two primary comparisons have different tasks. At the puncture the normalized torus gives a rational row. At the endpoint the graph enters the fixed divisor. A degree-one check on the compact real locus is essential.
+* The editorial proof keeps the Hodge argument and the rational de Rham argument separate. At the torus, the kernel of the entire rational Laurent row descends by linear algebra. At the endpoint, the inverse image of the global curve cohomology image suffices inside the fixed realization. This avoids any general assertion about extracting coefficients of arbitrary motivic periods.
+* A focused reading of the endpoint identified three details to retain. Take the quotient of two explicit cones, use a swept relative chain to compare positive parameters, and put the base one-form first in both comparisons.
+* The later note at `93779b5e` proposes a wider sequence theorem. It leaves the six source files unchanged. The present paper keeps the original common-dimension theorem. The recent formalization indexes and public problem statements have been checked separately from the mathematical proof.
