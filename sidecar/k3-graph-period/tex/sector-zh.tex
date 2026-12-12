@@ -1,0 +1,106 @@
+\section{三个正区域}
+\label{sec:sector}
+
+\subsection{三价点}
+
+设 $h_G=h\geq 3$，令 $n=2h-3$。图 $G$ 有 $h+1$ 个顶点。
+自环或一对重边都会违反 \eqref{eq:primitive}。
+度至多为二的顶点删去后，在 $h$ 个顶点上至少留下 $2h-2$ 条边，同样不可能。
+相对四价的度数亏量之和为四，故恰有四个三价点。
+同理可排除 $h=2$，因为三个顶点上的简单图不可能有四条边。
+
+任删一个三价点得到图 $K$，有 $h$ 个顶点和 $n$ 条边。
+由 \eqref{eq:primitive}，$K$ 中每个 $|S|\geq 2$ 的顶点集 $S$ 至多诱导 $2|S|-3$ 条边。
+整个 $K$ 取等，因而连通且无割点。
+若不连通，把各分支的上界相加，孤立点按零条边计，就会严格小于总边数。
+若分成只交于一个顶点的两部分，上界之和至多为 $2(h+1)-6<n$。
+
+把三个邻点标为 $1,2,3$。在 $K$ 上记补树多项式为 $A$。
+对生成二森林，若端点 $i$ 与另两端点分处不同分支，将其补单项式对这类森林求和得 $p_i$。对三个端点各处一支的生成三森林，同样求和得 $k$。
+三类多项式的次数依次为 $h-2,h-1,h$。
+各多项式在正参数处均为正。对 $p_i$，可取 $K-i$ 上的一棵树，再加孤立点 $i$。
+切开生成树的两条边即可分离三个端点。
+
+以邻点编号记删去的三条边的变量为 $x_i$。
+按生成树在该顶点处使用的边分类，有 \cite[引理 22]{kthree}
+\begin{equation}\label{eq:star}
+    \Psi_G=A\sum_{i<j}x_ix_j+\sum_i x_i\sum_{j\ne i}p_j+k,\qquad
+    Ak=p_1p_2+p_1p_3+p_2p_3 .
+\end{equation}
+第二个等式可由网络消元看出。赋予每条边电导 $\alpha_e^{-1}$，对 Laplace 矩阵的内部块取 Schur 补，保留三个端点。
+由全余子式矩阵树公式 \cite{forest}，内部块行列式为 $k/\prod_e\alpha_e$，另两个端点之间的有效边电导为 $p_i/k$。
+一个接地余子式除以内部块行列式，既为 $A/k$，又为这三个电导两两相乘之和。
+这就证明了等式，论证也适用于边数不同的连通三端点网络。
+现置 $U_i=x_i+p_i/A$，则 $\Psi_G=A(U_1U_2+U_1U_3+U_2U_3)$。
+
+\subsection{端点可变的区间}
+
+先对 $\Q$ 上的齐次多项式 $L,p,q,r,H$ 给出换元，要求它们在正内部为正，且满足 $LH=pq+pr+qr$。
+三个多项式 $p,q,r$ 同次，且 $\deg(Lp)=n$。
+三价点情形取 $(L,H)=(A,k)$ 及 $(p,q,r)=(p_1,p_2,p_3)$。
+稍后在三角形上还要取 $(L,H)=(k,A)$。
+在剩余射影变量中固定一个正仿射规范。用 $U,V',W'$ 表示平移后的三个变量，其下界依次为 $p/L,q/L,r/L$。
+这三个变量的测度为
+\begin{equation}\label{eq:density}
+    \frac{\dd U\,\dd V'\,\dd W'}{L^2(UV'+UW'+V'W')^2}.
+\end{equation}
+按 $LU/p,LV'/q,LW'/r$ 中的最小者分成三区。
+若第一项最小，令
+\begin{align}
+    s&=V'/U,\quad t=W'/U,\quad \lambda=q/p,\quad \mu=r/p,
+      &D&=(1+t)s+t,\quad N=\lambda+(1+\lambda)t,\notag\\
+    \xi&=\frac{p}{LU},\qquad \eta=\frac{N}{D},
+      &w&=\frac{(1+\lambda)(1+t)}{N}=1+\frac{1}{N}.\label{eq:change}
+\end{align}
+不等式恰为 $U>p/L$、$s>\lambda$ 及 $t>\mu$。换元后成为
+\begin{equation}\label{eq:interval}
+    0<\xi<1,\qquad 0<\eta<1,\qquad 1<w<1+\frac{p^2}{LH}.
+\end{equation}
+事实上 $N(\mu)=LH/p^2$。反过来，$w$ 给出 $N$，从而 $t=(N-\lambda)/(1+\lambda)$、$s=(N/\eta-t)/(1+t)$，而 $\xi$ 给出 $U$。
+此逆映射在整个内部正则。
+略去底变量的微分，有
+\begin{equation}\label{eq:jacobian}
+    \dl w=-\frac{\dd t}{(1+t)N},\quad
+    \dd\eta\wedge\dl w=\frac{\dd s\wedge\dd t}{D^2},\quad
+    \frac{\dd U}{U^2}=-\frac{L}{p}\dd\xi .
+\end{equation}
+代换 $(V',W')=(Us,Ut)$ 给 Jacobian 贡献 $U^2$，且 $UV'+UW'+V'W'=U^2D$。
+与底体积形式作外积后，略去的微分全部消失。
+所以正测度为 $\dd\xi\,\dd\eta\,\dd w/(Lpw)$。
+来自 $\xi$ 的负号使该区间反向。将形式和链同时按正积分定向后，三项都取正号。
+
+\begin{lemma}[分区等式]\label{lem:sector}
+在三价点情形，下式为实现周期的等式，其中 $\alpha$ 表示剩余 $n$ 个齐次变量，
+\begin{equation}\label{eq:sector}
+    \amp{G}=\sum_{i=1}^3 J_i,\qquad
+    J_i=\left[\int_{\alpha>0,\ 1<w<1+p_i^2/(Ak)}
+                   \frac{\Omega_K}{A p_i}\wedge\dl w\right]^{\m}.
+\end{equation}
+更一般地，设底体积形式为 $\Omega_K$，纤维上为指定平移区域内的密度 \eqref{eq:density}，且周期有紧相对模型并绝对收敛。
+令 $(p_1,p_2,p_3)=(p,q,r)$，将 $A p_i$ 换为 $L p_i$，将 $Ak$ 换为 $LH$，同一公式成立。
+\end{lemma}
+
+\begin{proof}
+下述紧化适用于本文的两个情形，其中界定区域的函数都是 $\Q$ 上的有理函数，且在内部正则。
+换元后普通积分之和收敛，因而每个正项都绝对收敛。
+在 $X_0=\PP^{n-1}\times\PP^1_w$ 上同时解消符号条件与下列形式的除子，
+\begin{equation}\label{eq:form}
+    \alpha_i^\ast=\frac{\Omega_K}{L p_i}\wedge\dl w.
+\end{equation}
+选定正坐标片，将不等式中各函数的零极除子以及该片的补集一并纳入。
+取 $\Q$ 上具有严格正规交叉的射影解消 $\pi:X\to X_0$，在内部保持同构。
+记 $\pi^*\alpha_i^\ast$ 的实际极分支的约化并为 $D_i$，其余解消边界分支的并为 $B_i$。
+
+在实边界点的局部正规交叉坐标中，每个符号函数都是单项式乘单位。
+因此局部的内部由整个开正交区组成。若闭包碰到某极分支，取一个邻接的正交区，把其余法坐标限制在远离零的小闭区间内。
+沿剩下的法坐标积分至少会对数发散。
+这与绝对收敛矛盾。因此该链给出如下对象的 Betti 泛函，
+\begin{equation}\label{eq:sectorpair}
+    M_i=H^n\bigl(X\setminus D_i,\ B_i\setminus(B_i\cap D_i)\bigr).
+\end{equation}
+取此模型与 \eqref{eq:interval} 中两个带标架的单位区间之积。
+由引理 \ref{lem:chain}，再用 \eqref{eq:change} 的上述有理逆映射，原单纯形的三块恰好给出这些乘积系数。
+约去两个单位因子。第三个区间依赖于底变量，仍然保留在相对上同调对中。
+\end{proof}
+
+下文将在函数域中比较有理形式 \eqref{eq:form}。单靠这种比较无法断言这些区间映到何处。

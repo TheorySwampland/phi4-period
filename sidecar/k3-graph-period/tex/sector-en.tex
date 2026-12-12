@@ -1,0 +1,106 @@
+\section{Three positive regions}
+\label{sec:sector}
+
+\subsection{A trivalent vertex}
+
+Suppose $h_G=h\geq 3$ and put $n=2h-3$. Then $G$ has $h+1$ vertices.
+A loop or a parallel pair would violate \eqref{eq:primitive}.
+A vertex of degree at most two would leave at least $2h-2$ edges on $h$ vertices, also impossible.
+The sum of the degree deficits from four is four. Hence exactly four vertices are trivalent.
+The same argument excludes $h=2$, when a simple graph on three vertices cannot have four edges.
+
+Delete any trivalent vertex to obtain $K$ on $h$ vertices with $n$ edges.
+Every vertex set $S$ of $K$ with $|S|\geq 2$ spans at most $2|S|-3$ edges by \eqref{eq:primitive}.
+The equality for the whole of $K$ forces connectivity and excludes a cut vertex.
+Indeed, summing the bounds over components, counting isolated vertices with zero edges, gives a strict deficit if disconnected.
+For a separation into two parts meeting in one vertex the sum is at most $2(h+1)-6<n$.
+
+Label the three neighbours $1,2,3$. On $K$ let $A$ be the complementary tree polynomial.
+Let $p_i$ sum the complementary monomials of spanning two-forests in which terminal $i$ lies apart from the other two, and $k$ those of spanning three-forests separating all three.
+Their degrees are respectively $h-2,h-1,h$.
+All are positive at positive arguments. For $p_i$ use a tree on $K-i$ and the isolated vertex $i$.
+A spanning tree can be cut twice to separate the terminals.
+
+Denote the three deleted variables by $x_i$, labelled by their neighbours.
+Classifying spanning trees by the edges they use at the vertex gives \cite[Lemma 22]{kthree}
+\begin{equation}\label{eq:star}
+    \Psi_G=A\sum_{i<j}x_ix_j+\sum_i x_i\sum_{j\ne i}p_j+k,\qquad
+    Ak=p_1p_2+p_1p_3+p_2p_3 .
+\end{equation}
+For the second identity, give each edge conductance $\alpha_e^{-1}$ and take the Schur complement of the internal block of the Laplacian onto the terminals.
+By the all-minors matrix-tree formula \cite{forest}, the internal determinant is $k/\prod_e\alpha_e$, and the effective conductance joining the other two terminals is $p_i/k$.
+A grounded cofactor, divided by the internal determinant, is both $A/k$ and the sum of the three pairwise products of these conductances.
+This proves the identity, also for a connected three-terminal network with other edge counts.
+Now set $U_i=x_i+p_i/A$. Then $\Psi_G=A(U_1U_2+U_1U_3+U_2U_3)$.
+
+\subsection{The moving interval}
+
+We give the change of variables for homogeneous polynomials $L,p,q,r,H$ over $\Q$, positive on the interior and satisfying $LH=pq+pr+qr$.
+The three polynomials $p,q,r$ have the same degree, and $\deg(Lp)=n$.
+For the vertex take $(L,H)=(A,k)$ and $(p,q,r)=(p_1,p_2,p_3)$.
+We shall also use $(L,H)=(k,A)$ for a triangle.
+Fix a positive affine gauge on the remaining projective variables. Write $U,V',W'$ for the three shifted variables with lower bounds $p/L,q/L,r/L$.
+The measure in these variables is
+\begin{equation}\label{eq:density}
+    \frac{\dd U\,\dd V'\,\dd W'}{L^2(UV'+UW'+V'W')^2}.
+\end{equation}
+Divide into three regions according to the least of $LU/p,LV'/q,LW'/r$.
+If the first is least, put
+\begin{align}
+    s&=V'/U,\quad t=W'/U,\quad \lambda=q/p,\quad \mu=r/p,
+      &D&=(1+t)s+t,\quad N=\lambda+(1+\lambda)t,\notag\\
+    \xi&=\frac{p}{LU},\qquad \eta=\frac{N}{D},
+      &w&=\frac{(1+\lambda)(1+t)}{N}=1+\frac{1}{N}.\label{eq:change}
+\end{align}
+The inequalities are just $U>p/L$, $s>\lambda$ and $t>\mu$. They become
+\begin{equation}\label{eq:interval}
+    0<\xi<1,\qquad 0<\eta<1,\qquad 1<w<1+\frac{p^2}{LH}.
+\end{equation}
+Indeed $N(\mu)=LH/p^2$. Conversely, $w$ gives $N$, then $t=(N-\lambda)/(1+\lambda)$ and $s=(N/\eta-t)/(1+t)$, while $\xi$ gives $U$.
+The inverse is regular on the whole interior.
+Modulo differentials of the base variables,
+\begin{equation}\label{eq:jacobian}
+    \dl w=-\frac{\dd t}{(1+t)N},\quad
+    \dd\eta\wedge\dl w=\frac{\dd s\wedge\dd t}{D^2},\quad
+    \frac{\dd U}{U^2}=-\frac{L}{p}\dd\xi .
+\end{equation}
+The substitution $(V',W')=(Us,Ut)$ contributes $U^2$ to the Jacobian, and $UV'+UW'+V'W'=U^2D$.
+After wedging with the base volume, all discarded differentials vanish.
+Thus the positive density is $\dd\xi\,\dd\eta\,\dd w/(Lpw)$.
+The minus sign from $\xi$ reverses the orientation of its interval. Orienting both the forms and the chains for positive integrals yields a sum with three plus signs.
+
+\begin{lemma}[Sector identity]\label{lem:sector}
+In the trivalent case the following is an equality of realization periods, with $\alpha$ denoting the $n$ remaining homogeneous variables,
+\begin{equation}\label{eq:sector}
+    \amp{G}=\sum_{i=1}^3 J_i,\qquad
+    J_i=\left[\int_{\alpha>0,\ 1<w<1+p_i^2/(Ak)}
+                   \frac{\Omega_K}{A p_i}\wedge\dl w\right]^{\m}.
+\end{equation}
+More generally, suppose the period with base volume $\Omega_K$ and fibre density \eqref{eq:density} on the indicated shifted region has a compact relative model and converges absolutely.
+The same formula holds with $A p_i$ replaced by $L p_i$ and $Ak$ by $LH$, taking $(p_1,p_2,p_3)=(p,q,r)$.
+\end{lemma}
+
+\begin{proof}
+We detail the compactification in the two applications, where all functions defining the region are rational over $\Q$ and regular on its interior.
+The sum of the ordinary integrals converges by the change of variables, so each positive summand is absolutely convergent.
+On $X_0=\PP^{n-1}\times\PP^1_w$ simultaneously resolve the sign conditions and the divisor of the form
+\begin{equation}\label{eq:form}
+    \alpha_i^\ast=\frac{\Omega_K}{L p_i}\wedge\dl w.
+\end{equation}
+Include the zero and pole divisors of every function in the inequalities, using a positive chart, and the complement of that chart.
+Use a projective resolution $\pi:X\to X_0$ with strict normal crossings over $\Q$ that is an isomorphism over the interior.
+Write $D_i$ for the reduced union of the actual pole components of $\pi^*\alpha_i^\ast$ and $B_i$ for the other components of the resolved boundary.
+
+At a real boundary point, in local normal crossing coordinates each sign function is a monomial times a unit.
+Consequently the interior locally consists of whole open orthants. If its closure met a pole component, select an adjacent orthant and keep all the other normal coordinates in small closed intervals away from zero.
+The integral in the remaining normal coordinate would diverge at least logarithmically.
+This contradicts absolute convergence. Thus the chain defines a Betti functional for
+\begin{equation}\label{eq:sectorpair}
+    M_i=H^n\bigl(X\setminus D_i,\ B_i\setminus(B_i\cap D_i)\bigr).
+\end{equation}
+Use its product with the two framed intervals in \eqref{eq:interval}.
+By Lemma~\ref{lem:chain} the three pieces of the original simplex have exactly these product coefficients, since \eqref{eq:change} has the indicated rational inverse.
+Remove the two unit factors. The third interval depends on the base and stays in the relative pair.
+\end{proof}
+
+We will compare the rational forms \eqref{eq:form} in function fields. Such comparisons alone say nothing about the images of these intervals.

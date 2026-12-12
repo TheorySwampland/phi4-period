@@ -1,0 +1,101 @@
+\section{实现与正链}
+\label{sec:period}
+
+\subsection{两个标架}
+
+采用文献 \cite[§3]{period} 的范畴 $\HH$。
+其对象有带权过滤的有理 Betti 空间和有理 de Rham 空间、后者上的有理 Hodge 过滤、在 $\C$ 上给出混合 Hodge 结构的比较同构，以及 Betti 侧相容的实 Frobenius。
+群 $\GG$ 为 de Rham 纤维函子的张量自同构群。
+通过 Tannaka 对偶，把有限维表示看作 $\HH$ 的对象，谈及向量时取 de Rham 纤维。
+态射对两种过滤均严格 \cite[定理 2.3.5 及 §2.3.6]{hodgeii}。
+同时涉及两种过滤时，先取 $W_a$ 上的诱导态射，再对它用 Hodge 严格性。
+
+矩阵系数 $[M,\sigma,v]^{\m}$ 的两个标架为 $\sigma\in M_B^\vee$ 和 $v\in M_{\dR}$。
+除双线性外，对 $u:M\to N$ 及 $M$ 的 de Rham 基 $(b_i)$ 使用以下关系，
+\begin{align}
+    [M,\tau\circ u_B,v]^{\m}&=[N,\tau,u_{\dR}v]^{\m},\label{eq:relation}\\
+    \Delta_L [M,\sigma,v]^{\m}
+       &=\sum_i[M,b_i^\vee,v]^{\dR}\otimes[M,\sigma,b_i]^{\m}.\label{eq:matrix}
+\end{align}
+式 \eqref{eq:matrix} 中两个系数均把泛函写在前面。
+乘法由张量积诱导。
+求值使用比较同构。这里只用求值非零蕴含系数非零。
+
+\begin{fact}
+固定 $\sigma$ 后，映射
+\begin{equation}\label{eq:coefficient}
+    f_\sigma:M_{\dR}\longrightarrow\PR,\qquad
+    v\longmapsto[M,\sigma,v]^{\m}
+\end{equation}
+是到一个 ind 对象的态射。它的像带诱导过滤，构成有限维实现。
+对 $e=[M,\sigma,v]^{\m}$，最小子商的 de Rham 纤维为 $\gen{e}$。
+\end{fact}
+
+事实上，式 \eqref{eq:matrix} 正是 \eqref{eq:coefficient} 的等变性。
+先取 de Rham 纤维包含 $v$ 的最小子对象，再商掉其中 Betti 纤维被 $\sigma$ 消去的最大子对象。
+由文献 \cite[推论 2.5、式 (2.7)、定义 3.1 及 3.5]{period} 即得结论。
+全篇无须假定每个群元素或某个权过滤 $W$ 的分裂保持 $F$。
+
+\subsection{检验的余作用}
+
+按文献 \cite[定义 7.5、式 (7.2)--(7.4)]{coaction}，记常数 motic 图对象的系数张成为 $B_0$，容许任意 de Rham 类的相应动机图周期空间为 $P_0$。
+对 $(0,0)$ 型图，motic 条件指删去任一边都会降低圈数 \cite[注 3.2]{coaction}。
+若有桥边，去掉它会留下圈数不变的真子图，与 \eqref{eq:primitive} 矛盾。
+式 \eqref{eq:matrix} 把 $P_0$ 送到 $B_0\otimes P_0$。
+对任意 $\Q$-子空间 $L\subseteq P_0$，在 $\OO(\GG)\otimes\PR$ 中有
+\begin{equation}\label{eq:intersection}
+    (B_0\otimes P_0)\cap\bigl(\OO(\GG)\otimes L\bigr)=B_0\otimes L .
+\end{equation}
+选取向量空间的补空间，或在第二因子中商去 $L$，即可得到此式。
+将 $\OO(\GG)$ 换为 $B_0$ 生成的 Hopf 子代数，此式依旧成立。这个子代数对应于图对象生成的刚性张量范畴。
+因此，使用 Brown 的有效系数、刚性张量范畴的系数或完整实现群，检验的包含关系一致。
+此论证无需假定有效系数张成对取逆封闭。
+特别地，对 $e\in P_0$，条件 $\Delta_L e\in\OO(C_{0,0})\otimes L$ 等价于 $\gen{e}\subseteq L$，因为在第一因子上作用线性泛函所得的系数张成此循环表示。
+
+\subsection{紧的相对模型}
+
+Brown 的构造给出
+\begin{equation}\label{eq:graphpair}
+    M_G=H^{N_G-1}\bigl(P^G\setminus Y_G,\ D_G\setminus(D_G\cap Y_G)\bigr).
+\end{equation}
+其中 $P^G$ 由图对应的吹起得到，$D_G$ 是边界，$Y_G$ 是 $X_G=\{\Psi_G=0\}$ 的严格变换。
+提升后的单纯形避开 $Y_G$ \cite[定理 6.7]{coaction}。
+沿真子图 $\gamma$ 对应的例外除子，$\Omega_G/\Psi_G^2$ 的拉回阶为 $N_\gamma-1-2h_\gamma\geq 0$。
+这是因为 Jacobian 贡献 $N_\gamma-1$，而把极大森林扩成树可知 $\Psi_G$ 在这些变量中的最低次数为 $h_\gamma$。
+所以实际形式配以零边界分量就代表相对类。积分有限且严格为正。
+
+更一般地，记 $[\int_P\alpha]^{\m}$ 为 $\Q$ 上光滑射影模型中，由顶形式和定向半代数开域 $P$ 的闭包给出的系数。
+除去的极点集与闭包不交，闭包的边界包含于低维的相对代数集。
+这一记号始终保留指定链及其定向。
+
+\begin{lemma}[链的比较]\label{lem:chain}
+可以用 $\Q$ 上的代数墙分割这种区域，再把各区的系数求和。
+对于其中一块，若 $\Q$ 上的换元在两边实内部的邻域上双正则，顶形式与定向相容，且两边的紧相对模型满足上述条件，则换元保持该系数。
+\end{lemma}
+
+\begin{proof}
+把各墙的闭包加入原相对集。
+相对上同调的箭头从扩大相对集的一侧指向原来的一侧。
+同一顶形式配零边界分量就提升了原类。
+即使墙有奇点，也可在单纯解消上计算，因为顶形式在各低维层上的限制为零。
+在适配的半代数三角剖分上，原相对同调类的像是各块之和。
+每个内部面都以相反定向出现两次。应用 \eqref{eq:relation} 即可。
+
+解消换元映射图的闭包，在该块上保持同构开集不变。
+记两投影为 $f,g$，两侧极点集为 $A,A'$，相对集为 $B,B'$。
+除去 $f^{-1}A\cup g^{-1}A'$，并把下列交集在余下开集中的限制作为相对集，
+\begin{equation}\label{eq:boundary}
+    f^{-1}B\cap g^{-1}B'.
+\end{equation}
+正域上的映射图有紧闭包，且避开所除去的部分。
+若某个边界点在任一侧映入对应的内部，在该内部上的正则逆映射便会迫使此点仍在开映射图中。
+因此，边界确实落在 \eqref{eq:boundary} 中。
+必要时主化此相对集的理想并解消边界，保持正内部不变 \cite{resolution}。
+两个投影都以次数一推前提升后的链，符号按定向计入。
+两个有理顶形式的拉回在一般点相同，故在共同开簇上处处相同。
+相对分量均为零。两次应用 \eqref{eq:relation} 即得所述结论。
+\end{proof}
+
+与带标架的区间 $[H^1(\AAff^1,\{0,1\}),[0,1],\dd x]^{\m}$ 作积不改变周期。
+事实上，连接映射将该对象识别为 $\Q(0)$，而原函数 $x$ 的端点差为一。
+此处用相对 Künneth 同构，并保留实际端点。

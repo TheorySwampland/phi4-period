@@ -1,0 +1,74 @@
+\section{有限截止处的障碍}
+\label{sec:obstruction}
+
+固定 $h\geq 8$，沿用 \eqref{eq:types} 的 $n,w$。记周期环中的指定拷贝为
+\begin{equation}\label{eq:copy}
+    S_h=\gen{\cl{I_h}{w}}\ \subseteq\ \grW{w}\PR .
+\end{equation}
+有 $\dim S_h=2$，且 $F^{n-1}S_h=F^nS_h=\Q\cl{I_h}{w}$。
+由定理 \ref{thm:bound}，更低圈的物理振幅都在 $E_{n-2}$ 中，一圈单位另行计入。因此
+\begin{equation}\label{eq:subspace}
+    \Vcut{h}\ \subseteq\ F^n\PR+E_{n-1}
+        \ \subseteq\ L_h:=F^{n-1}\PR+E_{n-1}.
+\end{equation}
+中间一项是向量空间之和。论证不把 Hodge 过滤当作群不变过滤。
+
+\begin{proof}[\bi{定理 \ref{thm:finite} 的证明}{Proof of Theorem~\ref{thm:finite}}]
+只剩 \eqref{eq:failure} 待证。先取商 $\pi:\PR\to\PR/E_{n-1}$。
+$\grW{w}\pi$ 在 $S_h$ 上的限制为单射。因为其核是简单对象的子对象，而 $\grW{w}E_{n-1}$ 没有 $(n,n-2)$ 型。
+事实上，在 $w=2n-2$ 处，后一个分次只能有 $(n-1,n-1)$ 型。
+故由严格性，
+\[
+    \dim\bigl((\grW{w}\pi)(S_h)\cap F^{n-1}\grW{w}(\PR/E_{n-1})\bigr)=1.
+\]
+另一方面，$\pi(L_h)\subseteq F^{n-1}(\PR/E_{n-1})$。特别地，$L_h\cap W_w\PR$ 中的每个向量投影后在权 $w$ 的像都落入这一 Hodge 层。
+因此
+\begin{equation}\label{eq:exactline}
+    S_h\cap\im\bigl(L_h\cap W_w\PR\longrightarrow\grW{w}\PR\bigr)
+       =\Q\cl{I_h}{w}.
+\end{equation}
+这条线确实包含在交中，因为 $I_h\in\Vcut{h}$。
+整个表示 $\gen{I_h}$ 包含于 $W_w\PR$，并且满射到 $S_h$。
+故它不可能包含于 $L_h$，从而也不包含于 $\Vcut{h}$。应用 \eqref{eq:intersection} 即得结论。
+\end{proof}
+
+式 \eqref{eq:exactline} 中的运算顺序至关重要。先商去一个子表示，再取权分次。
+单项输入的权可以高于 $w$，较高权的部分也可以在有理组合中相消。没有假定能把这种单项输入直接投到权 $w$。
+
+\subsection{全圈稳定性的必要条件}
+
+式 \eqref{eq:failure} 的量词次序为 $\forall h\geq 8\ \exists G_h$。
+若 $V$ 稳定，则对每个固定的 $h$，必有某个有限截止 $H(h)$，使得 $\gen{I_h}\subseteq\Vcut{H(h)}$。这是因为后者有限维，且 $V$ 中的每个向量都是有限组合。
+本文所得是，若这样的截止存在，则必有 $H(h)>h$。
+这里也不判定七圈截断是否稳定。
+
+\begin{theorem}[必需的高圈贡献]\label{thm:necessary}
+若 \eqref{eq:open} 成立，则每个 $h\geq 8$ 都有一个有限有理组合
+\begin{equation}\label{eq:missing}
+    v=\sum_j c_j\amp{H_j}\in W_w\PR,\qquad
+    \cl{v}{w}\in S_h\setminus F^{n-1}S_h .
+\end{equation}
+在满足 \eqref{eq:missing} 的任一表达式中，至少有同一张系数非零的图 $H$ 同时满足以下三项，
+\begin{equation}\label{eq:conditions}
+    \begin{gathered}
+       h_H>h,\qquad \amp{H}\notin F^{n-1}\PR+E_{n-1},\\
+       T(Y)\bigl(-(2h-5)\bigr)
+       \ \bi{\text{是}}{\text{ is a simple factor of }}\
+       \grW{w}M(\amp{H})\bi{\text{ 的简单因子}}{} .
+    \end{gathered}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+由稳定性得 $\gen{I_h}\subset V$。在 $S_h$ 中取一个线外向量，沿 $\gen{I_h}\twoheadrightarrow S_h$ 提升。
+这就证明了存在性。为说明各条件可同时满足，取 $I_h$ 与有限个参与振幅所生成的有限维表示之和。
+先商去这个和与 $E_{n-1}$ 的交，再商去以下各循环表示之像的和，即原来权 $w$ 的分次不含指定简单因子的那些循环表示。
+由 $\grW{w}$ 的正合性，后一个和在权 $w$ 仍不含该因子。
+因此，指定的 $S_h$ 在两次取商后的权 $w$ 分次中仍然单射。
+若所有留下的输入均在 $L_h$ 中，$v$ 的像将属于 $F^{n-1}$，这与上述单射的严格性及 \eqref{eq:missing} 矛盾。
+这里先在环境商中检验第一次取商后的过滤归属，再由严格性限制到有限维子对象。
+故有一张在 $L_h$ 之外的参与图具有所需因子。由 \eqref{eq:subspace}，其圈数大于 $h$。
+\end{proof}
+
+特别地，当 $h=8$ 时，缺少的向量必须在权 $24$ 的指定拷贝 $S_8$ 中，并位于 $F^{12}$ 之外。在别处出现抽象同构的直和项仍不足够。
+即使找到这样的提升，仍有 $M(I_8)$ 的低权扩张和其他图的轨道需要处理。

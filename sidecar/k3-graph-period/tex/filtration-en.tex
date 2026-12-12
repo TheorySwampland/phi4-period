@@ -1,0 +1,114 @@
+\section{The highest Hodge line}
+\label{sec:filtration}
+
+\subsection{Logarithmic forms}
+
+Let $X$ be smooth projective of dimension $n$ over $\Q$ and $D,B$ reduced divisors without common component whose union has simple normal crossings.
+Put $M=H^n(X\setminus D,B\setminus(B\cap D))$.
+The highest Hodge step is given by actual forms
+\begin{equation}\label{eq:top}
+    H^0(X,K_X(D))\ \xrightarrow{\ \sim\ }\ F^n M_{\dR},\qquad
+    \alpha\longmapsto[(\alpha,0)] .
+\end{equation}
+For the absolute complement this is degeneration at the first page of the logarithmic Hodge spectral sequence.
+The boundary has dimension less than $n$, so its cohomology has zero $F^n$ in every degree.
+The top term of the relative logarithmic complex is $K_X(D)$, giving the stated lift \cite[Proposition 4.14 and Corollary 4.15]{dupont}.
+The map is rational on de Rham spaces and may be checked after extension to $\C$.
+
+For any smooth dense open $O\subset X\setminus D$ let $\iota:M\to H^n(O)$ forget the boundary and restrict. Then
+\begin{equation}\label{eq:kernel}
+    F^n(\ker\iota)_{\dR}=0 .
+\end{equation}
+Indeed, after forgetting the boundary, delete successively smooth closed strata of positive codimension $c$.
+At each step the kernel comes from $H^{n-2c}$ of the stratum twisted by $(-c)$ by purity and localization. Its Hodge indices are at most $n-c$.
+Strictness gives \eqref{eq:kernel}.
+
+Call a nonzero rational top form \emph{logarithmic} if, on a smooth projective resolution of its divisor, all poles have order at most one.
+This depends only on the form in the function field.
+On a common resolution logarithmic differentials pull back to logarithmic differentials, as seen by writing a local parameter as a unit times a monomial.
+Conversely the order along a divisor can be read at the generic point of its strict transform.
+In particular a logarithmic form known to be regular on $X\setminus D$ belongs to the left side of \eqref{eq:top}.
+Wedging with $\dl t$ in an independent variable preserves and reflects this property, by taking the product with $(\PP^1,\{0,\infty\})$.
+Equality of cohomology classes on an open set alone would not control these pole orders.
+
+\subsection{A uniform bound}
+
+\begin{definition}\label{def:E}
+Let $E_b\subset\PR$ be the sum of finite-dimensional subrepresentations in which every type $(p,q)$ of every weight graded piece satisfies $p,q\leq b$.
+\end{definition}
+
+This property is closed under subquotients, finite sums and extensions by strictness.
+For a finite set of vectors one may always work in a finite-dimensional subrepresentation containing them and take its intersection with $E_b$.
+
+\begin{theorem}[Trivalent bound]\label{thm:bound}
+For $h_G=h\geq 3$ and $n=2h-3$,
+\begin{equation}\label{eq:bound}
+    \amp{G}\in E_n\cap\bigl(F^n\PR+E_{n-1}\bigr).
+\end{equation}
+For each sector of \eqref{eq:sector}, its form either spans $F^n(M_i)_{\dR}$ or that space is zero.
+\end{theorem}
+
+\begin{proof}
+In the trivalent case $\deg(Ap_i)=n$. Thus on $X_0$ the divisor of \eqref{eq:form} is
+\begin{equation}\label{eq:divisor}
+    \Div_{X_0}(\alpha_i^\ast)
+       =-\Div_0(Ap_i)-\{w=0\}-\{w=\infty\}.
+\end{equation}
+It has no positive part. Take $\beta\in H^0(X,K_X(D_i))$ in the model \eqref{eq:sectorpair}.
+The ratio $\beta/\pi^*\alpha_i^\ast$, viewed as a rational function on $X_0$, has no divisorial pole there.
+At the generic point of a strict transform, either $\alpha_i^\ast$ has a pole and $\beta$ has at most a simple pole, or $\alpha_i^\ast$ has order zero and $\beta$ is regular.
+This uses the precise choice of $D_i$. Normality and projectivity of $X_0$ force the ratio to be constant.
+
+If the form is logarithmic, \eqref{eq:top} gives the first alternative and $J_i\in F^n\PR$.
+Otherwise some pole on $X$ has order at least two, so the constant must be zero.
+All types in $M_i$ have both indices at most $n$ by dimension. In the second alternative strictness and Hodge symmetry improve this to $n-1$ on every pure graded piece.
+The map \eqref{eq:coefficient} therefore sends each sector into $E_n$ and in the second case into $E_{n-1}$. Summing proves \eqref{eq:bound}.
+\end{proof}
+
+\subsection{Survival after pairing}
+
+\begin{lemma}[A simple highest quotient]\label{lem:survive}
+Let $M_i$ be finitely many relative realizations of the form used in \eqref{eq:top} in dimension $n$, and let $\alpha_i\in F^n(M_i)_{\dR}$ and $\sigma_i\in(M_i)_B^\vee$.
+Suppose that in each $H^n(O_i)$ as in \eqref{eq:kernel} the nonzero vector $\iota_i\alpha_i$ belongs to the image of the same simple pure geometric realization $S$ of weight $w$, with $\dim_{\Q}F^nS_{\dR}=1$.
+If $e=\sum_i[M_i,\sigma_i,\alpha_i]^{\m}$ is nonzero, then
+\begin{equation}\label{eq:survive}
+    e\in F^nW_w\PR,\qquad \cl{e}{w}\ne 0,\qquad \grW{w}M(e)\simeq S .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Identify $S$ with its image in each open cohomology group. It lies in $\im\iota_i$, since the intersection is a subobject containing a nonzero vector and $S$ is simple.
+Set $N_i=\iota_i^{-1}(S)$ and $K_i=\ker\iota_i$. We suppress fibre subscripts in filtered expressions.
+By \eqref{eq:kernel} and strictness,
+\begin{equation}\label{eq:strict}
+    W_wN_i\twoheadrightarrow S,\qquad
+    F^nW_wN_i\xrightarrow{\ \sim\ }F^nS,\qquad
+    F^nW_{w-1}N_i=0 .
+\end{equation}
+The last equality uses $W_{w-1}N_i\subseteq K_i$.
+The middle arrow is surjective by strictness for $F$ applied to the first arrow and injective because $F^n K_i=0$.
+As the lift in $F^nN_i$ is unique, $\alpha_i$ itself belongs to $W_wN_i$.
+
+Restrict each Betti functional to $N_i$ and take $N=\bigoplus_i N_i$.
+For $f=f_{(\sigma_i)}$ in \eqref{eq:coefficient} write $C=f(N_{\dR})$.
+This is a finite-dimensional image with $e=f((\alpha_i)_i)$. First $W_{w-1}N\to W_{w-1}C$ is onto. Hence
+\begin{equation}\label{eq:nocancel}
+    F^n W_{w-1} C=f(F^n W_{w-1}N)=0 .
+\end{equation}
+Consequently $e\in F^n W_w C$ cannot lie in $W_{w-1}\PR$ unless $e=0$. This rules out cancellation into lower weight without splitting a mixed object.
+
+It remains to identify the multiplicity. On the pure graded piece the surjection $\grW{w}N_i\to S$ splits in $\HH$.
+In detail, the weight spectral sequence for the normal crossing pair expresses its pure pieces as subquotients of sums of Tate twists of cohomologies of smooth projective strata \cite{hodgeii,hodgeiii}.
+Polarizations on the latter can be made in realizations using rational ample classes, Lefschetz decomposition and the intersection pairing.
+The restriction of a polarization to a subobject is nondegenerate by Hodge positivity, so the orthogonal complement splits it in realizations. This also supplies polarizations on subquotients.
+The kernel $\grW{w}K_i$ has zero $F^n$, so $\cl{\alpha_i}{w}$ lies entirely in the resulting summand $S$.
+Choose a rational generator $a$ of $F^nS_{\dR}$. In these summands the input is $(c_i a)_i$ with $c_i\in\Q$.
+It belongs to the single copy $s\mapsto(c_i s)_i$ of $S$.
+On this copy $\grW{w} f$ is nonzero by \eqref{eq:nocancel}, hence injective by simplicity.
+The weight projection is equivariant, so the image of $\gen{e}$ in weight $w$ is exactly the representation generated by $\cl{e}{w}$.
+This proves \eqref{eq:survive}.
+\end{proof}
+
+In applying the lemma, we will restrict a logarithmic form from a different model to a common dense open.
+By \eqref{eq:kernel} a simple summand with a nonzero highest line remains injective there.
+The chains stay on their original models. In particular no restriction of an arbitrary Betti functional to a weight quotient is being taken.

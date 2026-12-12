@@ -1,0 +1,112 @@
+\section{The K3 surface and the physical quotient}
+\label{sec:surface}
+
+We recall the geometry of Brown and Schnetz \cite[§7]{kthree}, spelling out the resolution and the divisor classes used for the projector.
+No point-count congruence or modularity theorem is needed for this step.
+
+\subsection{Resolution and the residue}
+
+Let $S_0=V(\tri)\subset\PP^3$. The following table lists all its geometric singular points.
+The affine chart fixes the last nonzero coordinate of the point to one. Use the three remaining coordinates in the original order, translated to the point.
+The ranks refer to successive Hessians at singular centres. A kernel vector is normalized at its first nonzero coordinate.
+\begin{center}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+& \bi{齐次坐标}{Point} & \bi{秩}{Ranks} & \bi{首次核方向}{First kernel} & \bi{核方向处的检验}{Test over the kernel}\\
+\midrule
+$e_1$ & $(0,0,0,1)$   & $2$   & $(0,1,-1)$ & $\partial_b=-1$\\
+$e_2$ & $(0,0,1,0)$   & $2$   & $(0,1,1)$  & $\partial_b=1$\\
+$e_3$ & $(0,1,0,0)$   & $2,3$ & $(1,-1,0)$ & $\det=-2$\\
+$e_4$ & $(1,0,0,0)$   & $2,3$ & $(0,0,1)$  & $\det=2$\\
+$e_5$ & $(0,0,-1,1)$  & $3$   & ---        & ---\\
+$e_6$ & $(1,1,-1,1)$  & $2,3$ & $(0,0,1)$  & $\det=2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Here is a finite exhaustion over the algebraic closure.
+Stratify by the last nonzero coordinate. On each stratum set it to one and all later coordinates to zero in the four partial derivatives of $\tri$.
+For each earlier coordinate $x$, let $L_x$ be its set of values among the listed points in that stratum.
+Division of $(\prod_{v\in L_x}(x-v))^{16}$ by a Gröbner basis of the specialized gradient ideal over $\Q$ gives zero remainder in every case.
+Every solution therefore belongs to the finite Cartesian product of those sets. Direct substitution leaves exactly the six entries.
+The computation is included in \textsf{quartic.py}. In particular the surface is geometrically integral, since a repeated component or the intersection of distinct surface components would give a positive-dimensional singular locus.
+
+Blow up each singular point in the ambient threefold. The exceptional conic is smooth in rank three.
+In rank two the only possible remaining singularity over the point lies in the kernel direction $k$.
+For the local equation $f$ with coordinates $x_i$ and $k_j=1$ at the first nonzero entry, substitute
+\[
+    x_j=z,\qquad x_i=z(k_i+y_i)\quad(i\ne j),\qquad
+    f_1(z,y)=z^{-2}f(x).
+\]
+At the origin use the indicated first derivative of $f_1$ in the exceptional parameter (called $b$ in the first two charts), or the determinant of its Hessian if the gradient vanishes.
+Thus $e_3,e_4,e_6$ each require one more point blow-up. There are nine blow-ups in total.
+
+Write $Z$ for the resulting smooth projective threefold and $Y$ for the smooth strict transform.
+Each centre has codimension three in the ambient space and multiplicity two on the current surface.
+The discrepancy $2$ cancels that multiplicity. Starting with $K_{\PP^3}+S_0\sim 0$ and $\Div_{\PP^3}(\beta)=-S_0$, we obtain
+\begin{equation}\label{eq:crepant}
+    K_Z+Y\sim 0,\qquad \Div_Z(\beta)=-Y .
+\end{equation}
+Adjunction gives $K_Y\cong\OO_Y$. Since $H^i(Z,\OO_Z)=0$ for $i>0$, the sequence for $\OO_Z(-Y)\cong K_Z$ and Serre duality give $H^1(Y,\OO_Y)=0$.
+Hence $Y$ is a K3 surface. The form $\beta$ has a nowhere vanishing holomorphic two-form as residue.
+
+\subsection{Twenty divisor classes}
+
+Use the strict transforms of the following lines, written as pairs of linear forms whose common zero sets define them,
+\begin{equation}\label{eq:lines}
+    \begin{array}{llll}
+    (c,d), &(b,d), &(a,d), &(b,c),\\
+    (a,c), &(a,b), &(a+c,d), &(c,b-d),\\
+    (b,c+d), &(a-b,c+d), &(a-b,b-d), &(a-b,b+c),\\
+    (a+c,c+d), &(a-d,b+c).
+    \end{array}
+\end{equation}
+Substitution in $\tri$ gives zero for each line. In particular $\tri|_{c=0}=abd(b-d)$, so line eight has $b-d=0$.
+The sign $b+d=0$ printed in \cite[(36), v5]{kthree} would give $2ad^3$.
+For the remaining six classes $E_i$, take the total pullbacks of the first exceptional Cartier divisors over $e_i$ and restrict them to $Y$.
+These need not be irreducible curves.
+
+Let $C$ be the intersection matrix in the indicated order. Every diagonal entry is $-2$.
+For a line this follows by adjunction. For $E_i$ the exceptional plane cuts the first strict transform in a conic and its normal bundle is $\OO(-1)$ on that plane. Apply the projection formula for the later blow-ups.
+Different $E_i$ are disjoint. A line pairs with $E_i$ with multiplicity one precisely when it passes through $e_i$.
+Two different lines pair with multiplicity one when they meet at a smooth point, as their tangent directions differ. Lines meeting at a singularity separate on the first blow-up.
+Thus to compute a line-line entry stack the two pairs of coefficient rows in \eqref{eq:lines}. Enter one if the rank is three and their common kernel contains no $e_i$, and zero otherwise.
+Integer elimination gives
+\begin{equation}\label{eq:matrixdet}
+    \det C=-7 .
+\end{equation}
+The full matrix is supplied in \textsf{quartic.json}.
+Since a K3 surface has $h^{1,1}=20$ and $h^{2,0}=h^{0,2}=1$, these rational divisor classes $L_i$ span $\NS(Y)_{\Q}$.
+The projector onto $T(Y)$ in realizations is explicitly
+\[
+    v\longmapsto v-\sum_{i,j=1}^{20}(v\cdot L_i)(C^{-1})_{ij}L_j .
+\]
+The types of $T(Y)$ are $(2,0)$ and $(0,2)$. They are exchanged by conjugation, so no rational rank-one Hodge subobject is possible. Thus $T(Y)$ is simple.
+
+\subsection{Return to the simplex}
+
+Let $U=Z\setminus Y$. Point blow-ups give $H^3(Z)=0$ and $H^4(Z)$ of Tate type. The Gysin sequence gives
+\begin{equation}\label{eq:gysin}
+    0\longrightarrow H^3(U)\xrightarrow{\mres} H^2(Y)(-1)
+                          \longrightarrow H^4(Z).
+\end{equation}
+Thus $H^3(U)$ is pure of weight four. Its image contains $T(Y)(-1)$ since this summand maps to zero in the Tate target.
+By \eqref{eq:crepant} the nonzero class of $\beta$ spans $F^3$ of that summand.
+Künneth gives a simple subobject
+\begin{equation}\label{eq:template}
+    T(Y)(-1-s)\ \hookrightarrow\
+          H^{3+s}(U\times\Gm^s),\qquad
+    F^{3+s}T(Y)(-1-s)_{\dR}
+       =\Q\left[\beta\wedge\WedgeLog{s}\right] .
+\end{equation}
+In this display we identify the summand with its image.
+
+\begin{proof}[\bi{定理 \ref{thm:physical} 的证明}{Proof of Theorem~\ref{thm:physical}}]
+For each sector in \eqref{eq:physicalchain}, \eqref{eq:logproduct} identifies its rational form with the one in \eqref{eq:template} for $s=10$, up to orientation.
+On $Z\times(\PP^1)^{10}$ the latter has simple normal crossing poles.
+By the pole comparison of Section~\ref{sec:filtration} the actual form on \eqref{eq:sectorpair} therefore belongs to $F^{13}$.
+Restrict the two models to a common smooth dense open for each sector.
+By \eqref{eq:kernel} the highest line of $T(Y)(-11)$ survives, and by simplicity the entire summand injects.
+Its line contains the image of the actual form by \eqref{eq:logproduct}.
+Finally $\operatorname{per}(I)>0$ by \eqref{eq:graphpair}. Lemma~\ref{lem:survive} applied to the three actual Betti functionals gives \eqref{eq:physical}, since $2+2\cdot 11=24$.
+\end{proof}

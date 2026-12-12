@@ -1,0 +1,183 @@
+\section{双三角形递推}
+\label{sec:triangle}
+
+\subsection{更换起始边}
+
+对文中任意 $h\geq 3$ 的图，定向并取删去一行顶点的关联矩阵 $B$。
+图矩阵及其边余子式记为
+\[
+    \mathcal{M}_G=
+    \begin{pmatrix}\diag(\alpha_e)&B^{\mathsf{t}}\\-B&0\end{pmatrix},
+    \qquad
+    \Psi^{I,J}_G=\det\mathcal{M}_G(I,J),
+\]
+这里 $(I,J)$ 指定要删的边行和边列，$|I|=|J|$。
+$\mathcal{M}_G$ 的行列式为 $\Psi_G$。以下用到的余子式只有符号依赖于所取约定。
+对三条不同的边 $e,f,g$，记
+\begin{equation}\label{eq:triple}
+    T=\Psi^{e,f}_G=T^g\alpha_g+T_g,\qquad
+    \rho_{ef,g}=\frac{\Omega}{T^g T_g} .
+\end{equation}
+这里 $\Omega$ 为其余 $2h-3$ 个变量的射影体积形式。
+两个因子非零时次数分别为 $h-2$ 和 $h-1$。
+若两个因子都不是零多项式，且 $\rho_{ef,g}$ 为对数形式，就说这个有序三元组通过检验。
+
+\begin{lemma}[用五不变量交换]\label{lem:exchange}
+检验结果与有序三元组无关。通过时，各三元组的形式至多差号地双有理等价。
+此时对任意五条不同的边 $e,f,g,x,y$，五不变量非零，并有
+\begin{equation}\label{eq:five}
+    \rho_{ef,g}=\pm\dl t_1\wedge\dl t_2\wedge
+       \frac{\Omega'}{\Dfive_G(e,f,g,x,y)}
+\end{equation}
+其中采用有理坐标，$\Omega'$ 由剩余变量构成。
+\end{lemma}
+
+\begin{proof}
+在删去行 $e$ 和列 $f$ 的矩阵上，用另外两个指标 $g,x$ 应用二阶余子式恒等式。
+得到下式第一行。第二行是文献 \cite[§§2.3--2.5、定义 12]{kthree} 的五不变量，置换变元至多改变符号，
+\begin{align}
+    [T^g,T_g]_{\alpha_x}&=\pm\Psi_G^{eg,fx}\Psi_G^{ex,fg},\notag\\
+    [\Psi_G^{eg,fx},\Psi_G^{ex,fg}]_{\alpha_y}
+         &=\pm\Dfive_G(e,f,g,x,y).\label{eq:two}
+\end{align}
+在第二行中，交换任一对删除指标的顺序只影响符号约定。
+可在剩下的变量中取一个作为射影规范，即使 $h=3$ 也有这样的变量。
+若第二个行列式非零，第一个也非零。两次应用 \eqref{eq:dlog} 即得 \eqref{eq:five}。
+
+若初始分母恒零，则两个行列式都为零。否则考察 \eqref{eq:two} 中遇到的首个为零的行列式。
+在其余变量的函数域上，两个非零因子作为至多一次多项式成比例。
+若有公共根，则那里有二重极点。若两者均为常数，则该变量的无穷点为二重极点。
+后者可在其余变量函数域上的射影直线中读出。
+此前分出的独立对数因子不改变这个结论。
+所以在固定的五元集中，检验等价于五不变量非零且 \eqref{eq:five} 中最后一个形式为对数形式。
+两个三元组可经若干次重排和逐条换边相连，相邻两组三元组总能放进同一个五元集。两项结论随之成立。
+\end{proof}
+
+对三价星，\eqref{eq:star} 给出 $T=\pm(A\alpha_g+p_g)$，其中 $p_g$ 的标号取边 $g$ 上的邻点。
+事实上，对双线性展开 $\Psi_G=a\alpha_e\alpha_f+b\alpha_e+c\alpha_f+d$，行列式恒等式给出 $T^2=bc-ad$。
+两个交叉余子式相等，因为将所有顶点行和顶点列变号便得到 $\mathcal{M}_G^{\mathsf t}$，而这些变号在边余子式上的总符号为正。
+代入 \eqref{eq:star} 即得所述平方。
+所以让最后一条边轮换，\eqref{eq:sector} 中的三个形式即为 $\pm\rho_{ef,g}\wedge\dl w$。
+对 \eqref{eq:trianglepoly} 的三角形，取前两条边为 $e,f$，取 $\alpha_g=z$，同样计算得 $T^2=(rz+k)^2$。
+所以 \eqref{eq:physicalchain} 的 $\theta_r$ 也有上述表示。这就把实际的起始图与交换引理接了起来。
+
+特别地，由定理 \ref{thm:bound} 和引理 \ref{lem:exchange} 得到二分结论
+\begin{equation}\label{eq:dichotomy}
+    \begin{array}{ll}
+        \bi{\text{检验通过}}{\text{positive test}}&
+           0\ne\amp{G}\in F^n\PR\cap E_n,\\
+        \bi{\text{检验不通过}}{\text{negative test}}&
+           0\ne\amp{G}\in E_{n-1}.
+    \end{array}
+\end{equation}
+事实上，三价星给出的三个实际形式要么都是对数形式，要么都不是。由正性和 $F^nE_{n-1}=0$，两种情形互斥。
+
+\subsection{原始图的无穷序列}
+
+用一个新顶点连向四个三价点，将 $G$ 补全。
+在简单四正则图中，若割的两侧都至少有两个顶点，则称为非平凡割。
+按 Schnetz 的判据 \cite[定义 2.4 及命题 2.6]{census}，每个非平凡割至少含六条边，当且仅当删点后得到原始图。
+事实上，取不含删去顶点的一侧 $S$，割的大小为 $4|S|-2e(S)$，其中 $e(S)$ 为该侧内边数。
+所需不等式恰为 $e(S)\leq 2|S|-3$。反过来，各不等式结合总边数迫使删点图连通，并逐分支给出 \eqref{eq:primitive}。
+
+在三角形 $BCv$ 中，设 $v$ 的另外两条邻边为 $vA,vD$。
+删去 $BC,vA$，添加新顶点 $u$ 并将它连到 $A,B,C,v$，如图 \ref{fig:move}。
+\input{move}
+
+\begin{lemma}\label{lem:cut}
+此扩张保持补全图的原始性。
+\end{lemma}
+
+\begin{proof}
+新图仍为简单四正则图。考察一个非平凡割。
+若 $u,v$ 同侧，比较两种划分时把它们合回原来的 $v$。
+若 $B,C$ 均在该对顶点的对侧，割的大小增加二，否则不变。
+若原来这一侧只有 $v$，新割大小为六。
+
+若 $u,v$ 分居两侧，则对分居两侧的点对记 $\delta_{ij}=1$，其余记为零。
+局部五条边 $uv,uB,vB,uC,vC$ 恰贡献三。
+令原来的 $v$ 属于新图中 $u$ 所在侧。新割大小减去旧割大小为
+\[
+    3-(\delta_{Bu}+\delta_{Cu}+\delta_{BC})+1-2\delta_{Du}\ \geq\ 0 .
+\]
+括号内为零或二。若对侧缩为单点，则把原来的 $v$ 改置于该侧，估计中同时交换 $A,D$ 和 $u,v$。
+由于旧图至少有五个顶点，改置后另一侧仍至少有两个顶点。由此得到一个至少含六条边的非平凡旧割。
+\end{proof}
+
+把 $G_8$ 的补全点标为 $10$。从下列数据出发，
+\begin{equation}\label{eq:iteration}
+    (B,C,v,A,D)=(1,4,3,5,6),\qquad
+    (B,C,v,A,D)\longmapsto(B,v,u,A,C).
+\end{equation}
+每次扩张后，新五元组描述三角形 $Bvu$ 和两条外边 $uA,uC$。
+顶点 $10$ 始终不参与操作，故每次都删去同一个顶点。
+每步增加一个顶点、净增两条边。由此在每一圈 $h\geq 8$ 都得到原始图 $G_h$，无须借助不同删点的周期相等定理。
+
+\subsection{新增的两个对数因子}
+
+在图 \ref{fig:move} 中，新图的局部边按 $1,\ldots,7$ 编号，依次为
+\[
+    uB,\ uv,\ vB,\ uA,\ vD,\ uC,\ vC .
+\]
+记新图为 $G^+$、旧图为 $G$。从 $D_5=\Dfive$ 出发，若 $D_j=fg$，则以 $D_{j+1}=[f,g]_{\alpha}$ 递推，这就是通常的分母归约 \cite[定义 14]{kthree}，允许相差符号。
+
+\begin{fact}[局部分母恒等式]
+按顺序 $1,2,3,4,6,7,5$ 可作局部七边归约，且有
+\begin{equation}\label{eq:seven}
+    D_7(G^+;1,2,3,4,6,7,5)
+       =\pm\Dfive_G(vB,BC,vC,vA,vD).
+\end{equation}
+这是文献 \cite[命题 33--34]{yeats} 与 \cite[定理 33]{kthree} 的恒等式。
+\end{fact}
+
+为说明这一计算，令 $\Phi_L^{P}$ 表示外部图 $L$ 上端点划分为 $P$ 的生成森林的补多项式，每个分支对应一个块。
+外部图的端点为 $A,B,C,D$，不含局部内点。\eqref{eq:seven} 两侧至多差号均为
+\begin{equation}\label{eq:forestdouble}
+    \bigl(\Phi_L^{AB\mid CD}-\Phi_L^{AC\mid BD}\bigr)
+                       \Phi_L^{AD\mid B\mid C}.
+\end{equation}
+事实上，对左边先用三角形公式，此时仍有顶点 $v$，记 $R=L\cup\{vD,vC\}$，则得到
+\[
+    \pm\Phi_R^{AC\mid B\mid v}
+       \bigl(\Phi_R^{AB\mid Cv}-\Phi_R^{Av\mid BC}\bigr).
+\]
+第一因子含有 $\alpha_7$，因为 $C,v$ 被分开。对边 $7$ 取行列式时保留第二因子在 $\alpha_7=0$ 处的值，此时 $v,C$ 合并，差的第二项消失。
+去掉 $\alpha_7$ 后，关于边 $5$ 的两个因子为
+\begin{align*}
+    &\alpha_5\Phi_L^{AC\mid B}+\Phi_L^{AC\mid B\mid D},\\
+    &\alpha_5\Phi_L^{AB\mid C}+\Phi_L^{AB\mid C\mid D}.
+\end{align*}
+未列出的点可自由归入任一块，例如 $\Phi_L^{AC\mid B}$ 中的 $D$。
+对第一因子，删边使 $v$ 孤立，收缩则使 $D$ 代替 $v$ 占据其所在块。
+对第二因子，余下的边为 $CD$，故使用此边之前要先将 $D$ 单独分出，才能把它接到 $C$。
+所得行列式恰为旧五不变量关于 $vD$ 的展开，见文献 \cite[命题 34 的证明]{yeats}。
+再在旧图上用三角形公式 \cite[命题 33]{yeats}，即得 \eqref{eq:forestdouble}。
+
+\begin{lemma}\label{lem:propagate}
+对每个 $h\geq 8$，$G_h$ 的三个三价星分区形式至多差号地双有理等价于
+\begin{equation}\label{eq:formfamily}
+    \beta\wedge\WedgeLog{2h-6}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+当 $h=8$ 时，\eqref{eq:logproduct} 给出对数形式，且对起始三角形有 $\theta_r=\pm\rho_{ef,g}\wedge\dl w$。
+去掉独立的 $\dl w$ 后仍为对数形式。引理 \ref{lem:exchange} 将结论转移至任意三价星。
+
+假设对旧图 $G$ 结论成立。由引理 \ref{lem:exchange}，\eqref{eq:seven} 右边非零。
+因而新图的五不变量和随后对 $7$、$5$ 所取的两个行列式都非零。
+对旧图五条边应用 \eqref{eq:five}。再对新边序的前五条边应用该式，继而两次应用 \eqref{eq:dlog}。
+此后，由 \eqref{eq:seven}，外部变量相同，最后的分母至多差号。
+所以在双有理坐标中，新图三元组形式等于旧图三元组形式再外乘两个独立对数微分，允许相差符号。
+它是对数形式。再次应用引理 \ref{lem:exchange} 转移到新图的三价星，并在两侧各补上独立的 $\dl w$。
+归纳得证，论证无须假设图的其余部分线性可约。
+\end{proof}
+
+在 \eqref{eq:template} 中取 $s=2h-6$，用于 \eqref{eq:formfamily} 中的形式。
+与定理 \ref{thm:physical} 的证明一样，这些形式属于实际模型的最高 Hodge 层，并在共同开集上对应于同一个简单实现。
+每张新图的正积分都给出引理 \ref{lem:survive} 所需的非零性。因此得到 \eqref{eq:family}，其中
+\begin{equation}\label{eq:types}
+    n=3+s=2h-3,\qquad w=2+2(1+s)=4h-8,\qquad
+    (p,q)=(n,n-2),\ (n-2,n).
+\end{equation}
+每次扩张使\emph{抽象的}最高权商作 $(-2)$ 扭转。这里没有认同混合对象，也没有认同它们在周期环中的具体嵌入。

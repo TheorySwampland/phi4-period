@@ -1,0 +1,127 @@
+\section{Restrictions on a possible higher-loop graph}
+\label{sec:extension}
+
+We now sharpen \eqref{eq:conditions}. Only this refinement uses the prime test and comparison of vertex deletions.
+
+\subsection{Changing the deleted vertex}
+
+\begin{lemma}\label{lem:completion}
+Let $C$ be a simple completed primitive four-regular graph, and $p,q$ two distinct vertices. Then $\amp{C-q}=\amp{C-p}$.
+\end{lemma}
+
+\begin{proof}
+For numerical periods this is the completion identity \cite[Definition and Theorem 2.7]{census}. We give a rational change of variables retaining the chains.
+Let $R$ be the remaining vertices and $s=4-\ind_{pq\in E(C)}$.
+The induced subgraph on $R$ is connected. An isolated vertex is impossible by simplicity. Two nonsingleton components would require at least twelve edges to $p,q$ by the cut criterion, and at most eight are available.
+
+Use conductances $x_{ij}$ on the internal edges of $R$, $b_i$ on edges to $p$ and auxiliary variables $y_i$ on edges to $q$. Absent entries of $b,y$ are zero. Each vector has $s$ active entries.
+Write
+\[
+    A=\operatorname{Lap}(x)+\diag(b),\qquad T=\det A,\qquad u=A^{-1}y ,
+\]
+where $\operatorname{Lap}(x)$ is the weighted Laplacian on $R$. Then $T$ is the tree polynomial in conductances of $C-q$ grounded at $p$.
+Every $u_i$ is strictly positive on the positive domain. Indeed, at a nonpositive minimum the equation $Au=y\geq 0$ forces equality with every neighbour and vanishing of that component of $y$. Propagation contradicts $y\ne0$.
+
+Change the ground to $q$ by setting
+\begin{equation}\label{eq:conductance}
+    x'_{ij}=x_{ij}u_i u_j,\qquad b'_i=u_i y_i,\qquad y'_i=u_i b_i .
+\end{equation}
+With $U=\diag(u)$, direct multiplication gives
+\[
+    A'=UAU,\quad A'u^{-1}=y',\quad T'=T\prod_i u_i^2,\quad
+    \sum_i y'_i=b^{\mathsf t}u=\sum_i y_i ,
+\]
+where $u^{-1}$ denotes entrywise reciprocals. Thus this is a rational involution on the two positive domains.
+
+For the Jacobian temporarily regard $u$ as independent, put $F=Au-y$ and adjoin $u'=u^{-1}$ to \eqref{eq:conductance}.
+This is a monomial transformation with logarithmic determinant $\pm 1$, since its exponent matrix is block triangular with signed permutation blocks. Even off $F=0$,
+\[
+    F'_i=\sum_j x_{ij}u_i u_j(1/u_i-1/u_j)+y_i-u_i b_i=-F_i .
+\]
+Divide the enlarged logarithmic volume along $F=0$ by the exterior product of the $\dd F_i$. Since the derivative in $u$ is $A$, the resulting volume is
+\[
+    \frac{\dl(x,b,y)}{T\prod_i u_i}
+\]
+up to sign, with $\dl(x,b,y)$ denoting the wedge of the logarithmic differentials of active variables.
+As $T'\prod_i u'_i=T\prod_i u_i$, the transformation preserves this logarithmic numerator up to sign.
+The two scalings $(x,b)\mapsto a(x,b)$ and $y\mapsto c y$ induce scalings $(c^2/a,c)$ on the outputs. Their logarithmic determinant is $-1$.
+Contracting the logarithmic numerator with the two Euler fields therefore gives a biprojective volume $\nu$ preserved up to sign.
+
+It follows that the positive density corresponding to
+\begin{equation}\label{eq:double}
+    \frac{\prod_{ij}x_{ij}\prod_i b_i\prod_i y_i}
+         {T^2(\sum_i y_i)^s}\,\nu
+\end{equation}
+is invariant, where the products include only present edges. Each $u_i$ occurs in the transformed numerator to power four by four-regularity, cancelled by the factor in $T'^2$.
+Inverting edge variables identifies the first projective factor with the graph form, since $\Psi(\alpha)=(\prod_e\alpha_e)T(\alpha^{-1})$.
+In the gauge $\sum_i y_i=1$ the second factor is the ordinary simplex of dimension $s-1$ with constant volume form. Its realization period is $1/(s-1)!$ by partitioning the unit cube into order simplices and using successive differences.
+The product models are compact relative models by \eqref{eq:graphpair} and the simplex construction. Apply Lemma~\ref{lem:chain} to \eqref{eq:conductance} between them and cancel the common rational factor.
+\end{proof}
+
+\subsection{A single prime}
+
+For a primitive graph $G$ of loop order $r\geq 3$ set $m=2r-3$. Let $[f]_\ell$ count affine zeros over $\FF_\ell$, and use the same notation for simultaneous zeros.
+Use the graph invariant $c_2(G)_\ell=[\Psi_G]_\ell/\ell^2\bmod\ell$ of \cite[§3]{kthree}.
+
+\begin{lemma}\label{lem:prime}
+If $c_2(G)_\ell\ne 0$ for some prime $\ell$, then $\amp{G}\in F^m\PR$.
+\end{lemma}
+
+\begin{proof}
+At any trivalent vertex let $f=Ap_i$ in the notation of \eqref{eq:star}. It is an integral homogeneous polynomial of degree $m$ in $m$ variables.
+Since $r+3\leq 2r$, Lemma 24 and §3.3 of \cite{kthree} give
+\begin{equation}\label{eq:count}
+    c_2(G)_\ell\equiv [A,p_i]_\ell\equiv -[f]_\ell
+       \equiv -[(\alpha_1\cdots\alpha_m)^{\ell-1}]\,f^{\ell-1}\pmod{\ell},
+\end{equation}
+where the last bracket extracts a coefficient.
+Indeed $A,p_i$ individually have degree less than $m$, so their zero counts vanish modulo $\ell$.
+Summing $1-f^{\ell-1}$ over the affine space, a surviving monomial must have all exponents positive multiples of $\ell-1$.
+The degree forces every exponent to equal $\ell-1$ and $m$ is odd, giving the signs in \eqref{eq:count}.
+
+For $q=\ell^a$ the same diagonal coefficient in $f^{q-1}$, with exponent $q-1$ in each variable, is nonzero modulo $\ell$.
+In $f^{q-1}=\prod_{j=0}^{a-1}(f^{\ell-1})^{\ell^j}$ the first factor must supply each exponent congruent to $\ell-1$ modulo $\ell$.
+Its degree forces the same diagonal term. Divide the remaining exponents by $\ell$ and iterate.
+Consequently $f^{q-1}\notin(\alpha_1^q,\ldots,\alpha_m^q)$ whereas $f^q$ belongs to this ideal, in characteristic $\ell$.
+These memberships are unchanged on localizing at the origin because the ideal is primary for its maximal ideal.
+The $F$-pure threshold there is the limit of the largest exponent giving nonmembership divided by $q$, hence equals one. Zhu's comparison for integral ideals contained in the origin ideal \cite[Corollary 4.2]{zhu} holds at every prime, so
+\[
+    \lct_0(f_{\Q})\ \geq\ \fpt_0(f_{\FF_\ell})=1 .
+\]
+The pair is log canonical at the origin and therefore on the affine cone by homogeneity, since any nonempty closed non-log-canonical locus would contain the origin.
+Away from the origin the smooth scaling coordinate splits off locally. This gives log canonicity for $(\PP^{m-1},\Div_0(f))$.
+On a log resolution this says exactly that the pullback of $\Omega_K/f$ has poles of order at most one, by the discrepancy formula and \eqref{eq:divisor}.
+Taking the product with $\dl w$ preserves this property. The argument applies to each $i$, proving the claim by \eqref{eq:sector}.
+\end{proof}
+
+\begin{remark}[An arithmetic check on the starting graph]
+In $G_8$ remove vertex $1$ and order its neighbours as $(4,3,2)$.
+At $\ell=2$ the three diagonal coefficients in \eqref{eq:count}, before reduction modulo two, are $63,73,183$.
+Indeed a contributing tree and two-forest must partition the thirteen remaining edges.
+Of the $\binom{13}{7}$ seven-edge subsets, $639$ are trees.
+For each tree, test whether its complement is a forest and, if so, count the isolated terminal when the partition has two blocks.
+This calculation in \textsf{sector.py} gives $c_2(G_8)_2=1$ and thus a separate test for $F^{13}$.
+It does not identify the weight or the K3 summand.
+\end{remark}
+
+\subsection{A simultaneous restriction}
+
+\begin{theorem}\label{thm:filter}
+For any combination in \eqref{eq:missing}, the same graph $H$ in \eqref{eq:conditions} may be required to satisfy the following for every deletion $G$ from its four-regular completion.
+\begin{equation}\label{eq:filter}
+    c_2(G)_\ell=0\quad\bi{\text{对每个素数 }}{\text{for every prime }}\ell .
+\end{equation}
+At every trivalent vertex of $G$, all three projective pairs $(\PP^{2h_H-4},\Div_0(Ap_i))$ fail to be log canonical.
+\end{theorem}
+
+\begin{proof}
+Choose $H$ as in Theorem~\ref{thm:necessary}. By Lemma~\ref{lem:completion} every such $G$ has $\amp{G}=\amp{H}$.
+A single nonzero prime value would put $\amp{H}$ in $F^{2h_H-3}\PR\subseteq F^{n-1}\PR$ by Lemma~\ref{lem:prime}, contradicting \eqref{eq:conditions}.
+If even one of the pairs were log canonical, its form would pass the triple test. Lemma~\ref{lem:exchange} and \eqref{eq:dichotomy} give the same contradiction.
+\end{proof}
+
+Equality of the prime-field $c_2$ values for different deletions is an earlier theorem of Panzer and Yeats \cite[Corollary 1.9]{martin}.
+Lemma~\ref{lem:completion} compares the two framed periods and is used here also for the geometric condition.
+Our argument gives no converse to Lemma~\ref{lem:prime}. In particular it does not deduce a higher-order pole from \eqref{eq:filter} alone.
+Finding a graph satisfying these necessary conditions would still leave the construction of the vector in \eqref{eq:missing}.
+The remaining issue is whether finite sums across arbitrarily high loop orders can supply the other direction in each prescribed copy and the necessary extensions.

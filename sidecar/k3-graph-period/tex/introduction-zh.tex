@@ -1,0 +1,109 @@
+\section{物理振幅及其轨道}
+\label{sec:introduction}
+
+从图超曲面，到补空间上的被积形式，再到该形式沿指定链的周期，每一步都增加了选择。
+即使补空间里出现非 Tate 类，选定的积分链仍可能消去它贡献的全部周期系数。
+对于八圈模图，这个类即使保留下来，还有第二个问题。
+同一圈数以内的物理积分能否给出其二维 Galois 轨道的另一个方向？
+本文证明这个类确实保留，而第二个方向确实缺失。
+对每个更大的有限截止，也各有一张图呈现这一现象。
+
+\subsection{振幅张成的空间}
+
+设 $G$ 是无外动量、无质量的有限连通图，即 Brown 记号中的 $(0,0)$ 型图。
+记边数为 $N_G$，第一 Betti 数为 $h_G$。
+要求图至少有一条边，容许重边，顶点度至多为四，并满足原始对数发散条件
+\begin{equation}\label{eq:primitive}
+    N_G=2h_G,\qquad
+    N_\gamma>2h_\gamma\quad
+    (\varnothing\ne E_\gamma\subsetneq E_G).
+\end{equation}
+这里 $\gamma$ 为任意边子集所给的子图。
+采用补树变量下的图多项式和射影体积形式
+\begin{equation}\label{eq:tree}
+    \Psi_G=\sum_{\text{\bi{生成树}{spanning trees} }T}\ \prod_{e\notin T}\alpha_e,
+    \qquad
+    \Omega_G=\sum_{i=1}^{N_G}(-1)^{i-1}\alpha_i\,
+        \dd\alpha_1\wedge\cdots\wedge\widehat{\dd\alpha_i}\wedge\cdots\wedge\dd\alpha_{N_G}.
+\end{equation}
+选取单纯形定向，使 $\Omega_G/\Psi_G^2$ 的积分为正。
+用 Brown 的典范相对上同调对 \cite[定义 7.2、9.1 及式 (9.2)]{coaction}，记
+\begin{align}
+    \amp{G}&=[M_G,\sigma_G,\omega_G]^{\m},
+      &\omega_G&=[\Omega_G/\Psi_G^2],\label{eq:amplitude}\\
+    \Vcut{h}&=\Span_{\Q}\{\amp{G}:h_G\leq h\},
+      &V&=\bigcup_{h\geq 1}\Vcut{h}.\label{eq:span}
+\end{align}
+这里 $\sigma_G$ 是正射影单纯形提升后取闭包所给的 Betti 泛函。
+一圈双边图给出 $1$，因为对 $\dd x/(1+x)^2$ 作 $t=x/(1+x)$ 的换元就得到带标架的单位区间。所有线性组合均为有限和。
+《理论物理研究图谱》第 8 题选定的是 Brown 猜想 2 的完整实现版本 \cite[定义 9.6 及 §9.5]{coaction}，即判定
+\begin{equation}\label{eq:open}
+    \Delta_L V\ \overset{?}{\subseteq}\ \OO(C_{0,0})\otimes_{\Q} V .
+\end{equation}
+本文交换 Brown 右余作用的两个张量因子，保留 Tate 特征。
+固定单纯形而容许任意相对 de Rham 类，得到的是已知稳定的较大动机费曼周期空间。
+式 \eqref{eq:amplitude} 对 $\omega_G$ 的限定是这里的关键。
+
+\subsection{主要结论}
+
+记 Brown 实现范畴的周期环为 $\PR=\mathcal{P}^{\m}_{\HH}$，权过滤为 $W$，de Rham 上的 Hodge 过滤为 $F$。
+对 $e\in W_w\PR$，记其在 $\grW{w}\PR$ 中的类为 $\cl{e}{w}$。
+记 $M(e)$ 为其最小实现，故 $M(e)_{\dR}=\gen{e}$ 是由 $e$ 生成的子表示。
+约定 $\Q(-1)$ 的型为 $(1,1)$。
+下文的权均为 Hodge 权。
+
+对 $G_8$ 采用 Brown 与 Schnetz \cite[式 (30)]{kthree} 的边序，以 $ij$ 表示连接 $i$ 与 $j$ 的边，
+\begin{equation}\label{eq:edge}
+    34,\ 14,\ 13,\ 12,\ 27,\ 25,\ 58,\ 78,\ 89,\ 59,\ 49,\ 47,\ 35,\ 36,\ 67,\ 69 .
+\end{equation}
+按普查原有的顶点标号，这张图同构于 $P_{8,37}$ 删去顶点 $3$ 或 $5$ 后所得的图 \cite[§6.2]{kthree}。
+令 $Y$ 为解消以下四次曲面得到的光滑 K3 曲面
+\begin{equation}\label{eq:quartic}
+    \tri=b(a+c)(ac+bd)-ad(b+c)(c+d)=0\quad\text{\bi{于}{in} }\PP^3.
+\end{equation}
+把除子类视作上同调类，令 $T(Y)=\NS(Y)_{\Q}^{\perp}\subset H^2(Y)$。
+
+\begin{theorem}[正单纯形]\label{thm:physical}
+对 $I=\amp{G_8}$，有
+\begin{equation}\label{eq:physical}
+    I\in F^{13}W_{24}\PR,\qquad
+    \cl{I}{24}\ne 0,\qquad
+    \grW{24} M(I)\simeq T(Y)(-11).
+\end{equation}
+此最高权商的秩为二，Hodge 型为 $(13,11)$ 和 $(11,13)$。
+\end{theorem}
+
+\begin{theorem}[有限圈数]\label{thm:finite}
+对每个整数 $h\geq 8$，由 \eqref{eq:edge} 作 $h-8$ 次双三角形扩张可得一张 $h$ 圈的原始 $\phi^4$ 图 $G_h$。
+令 $n=2h-3$、$w=4h-8$、$I_h=\amp{G_h}$，则
+\begin{equation}\label{eq:family}
+    I_h\in F^n W_w\PR,\qquad
+    \cl{I_h}{w}\ne 0,\qquad
+    \grW{w}M(I_h)\simeq T(Y)\bigl(-(2h-5)\bigr).
+\end{equation}
+该振幅的轨道越过此截止。确切地说，
+\begin{equation}\label{eq:failure}
+    \Delta_L I_h\notin\OO(C_{0,0})\otimes_{\Q}\Vcut{h}.
+\end{equation}
+\end{theorem}
+
+例如到九圈，两个型为 $(15,13)$ 和 $(13,15)$，权为 $28$。
+此时的见证为 $I_9$。九圈图有可能已经补足 $I_8$ 缺少的方向。
+第 \ref{sec:obstruction} 节将精确说明这一量词差别。
+
+\subsection{与已有工作的关系}
+
+Brown 与 Schnetz 已给出曲面 \eqref{eq:quartic}、判别式为 $-7$ 的 Picard 格及其与点数的关系 \cite[§§6--7]{kthree}。
+Brown 与 Doryn 证明绝对补空间上同调 $H^{15}(\PP^{15}\setminus X_{G_8})$ 的 $(13,11)$ 分次为一维，并由费曼类张成 \cite[定理 5]{framing}。
+他们已明确将此解释为周期不能经由混合 Tate 动机范畴分解 \cite[第 2 页]{framing}，同时在定理 5 之后区分了绝对计算与完整相对图动机。
+Panzer 与 Schnetz 已指出 $P_{8,37}$ 有通常权为 $12$ 的非 Tate 贡献，并提出同权共轭元的问题 \cite[§5.11]{panzer}。
+按 Hodge 权计算，这正是 $24$。
+
+定理 \ref{thm:physical} 证明该因子在\emph{两个标架共同决定的最小对象}中保留，并给出确切重数。
+证明先降低实际周期的维数，再在稠密开集上比较。
+接着用三价点处的统一界以及 Brown--Yeats 和 Brown--Schnetz 的局部多项式恒等式 \cite{yeats,kthree}，把同权共轭问题化为排除结论 \eqref{eq:failure}。
+此处讨论规范提升上的完整常数余作用。
+这里须与文献 \cite[第 3--4 页、注 4.1]{panzer} 中不支持严格降圈的计算证据区分开来。
+按该文的计算约定，$P_{8,17}$ 的某个共轭元需要用到同为八圈的 $P_{8,16}$。这种现象与八圈以内的闭性并不冲突。
+式 \eqref{eq:failure} 则表明，完整余作用下连维持同一截止都做不到。该文第二种方案采用约化余作用和更大的目标空间，属于另一问题。
+本文不推出普通积分与多重 zeta 值之间的数值独立性。

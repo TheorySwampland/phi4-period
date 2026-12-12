@@ -1,0 +1,114 @@
+\section{最高 Hodge 线}
+\label{sec:filtration}
+
+\subsection{对数形式}
+
+设 $X$ 为$\Q$ 上的 $n$ 维光滑射影簇，$D,B$ 为无公共分支的约化除子，且其并为简单正规交叉。
+令 $M=H^n(X\setminus D,B\setminus(B\cap D))$。
+最高 Hodge 层由实际形式给出，
+\begin{equation}\label{eq:top}
+    H^0(X,K_X(D))\ \xrightarrow{\ \sim\ }\ F^n M_{\dR},\qquad
+    \alpha\longmapsto[(\alpha,0)] .
+\end{equation}
+对绝对补空间，这是对数 Hodge 谱序列在第一页退化的结论。
+边界维数小于 $n$，故每个上同调群的 $F^n$ 均为零。
+相对对数复形的顶项是 $K_X(D)$，给出上述提升 \cite[命题 4.14 及推论 4.15]{dupont}。
+该映射在有理 de Rham 空间上定义，可扩张至 $\C$ 后检验。
+
+对任意光滑稠密开集 $O\subset X\setminus D$，记先忘掉边界再限制的映射为 $\iota:M\to H^n(O)$。则
+\begin{equation}\label{eq:kernel}
+    F^n(\ker\iota)_{\dR}=0 .
+\end{equation}
+事实上，忘掉边界后，依次删去正余维 $c$ 的光滑闭层。
+每一步由纯性和局部化可知，核来自相应层的 $H^{n-2c}$ 作 $(-c)$ 扭转，其 Hodge 上标至多为 $n-c$。
+由严格性得到 \eqref{eq:kernel}。
+
+称非零有理顶形式为\emph{对数形式}，若在其除子的光滑射影解消上，所有极点至多一阶。
+此性质只依赖函数域中的形式。
+在共同解消上，局部参数可写成单位乘单项式，故对数微分拉回仍为对数微分。
+反过来，沿除子的阶可以在其严格变换的一般点读出。
+特别地，若已知对数形式在 $X\setminus D$ 上正则，它便属于 \eqref{eq:top} 左边。
+与独立变量的 $\dl t$ 作外积前后，此性质等价，只需与 $(\PP^1,\{0,\infty\})$ 作积。
+仅知开集上的上同调类相等，无法控制这些极点的阶。
+
+\subsection{统一上界}
+
+\begin{definition}\label{def:E}
+记 $E_b\subset\PR$ 为满足下列条件的有限维子表示之和，即其每个权分次的所有型 $(p,q)$ 均满足 $p,q\leq b$。
+\end{definition}
+
+由严格性，此性质在取子商、有限和及扩张下保持。
+对任意有限组向量，只需在包含它们的有限维子表示中与 $E_b$ 取交，即可进行所需的运算。
+
+\begin{theorem}[三价点界]\label{thm:bound}
+若 $h_G=h\geq 3$ 且 $n=2h-3$，则
+\begin{equation}\label{eq:bound}
+    \amp{G}\in E_n\cap\bigl(F^n\PR+E_{n-1}\bigr).
+\end{equation}
+对 \eqref{eq:sector} 中每一区域，要么其形式张成 $F^n(M_i)_{\dR}$，要么该空间为零。
+\end{theorem}
+
+\begin{proof}
+在三价点情形，$\deg(Ap_i)=n$。所以在 $X_0$ 上，式 \eqref{eq:form} 的除子为
+\begin{equation}\label{eq:divisor}
+    \Div_{X_0}(\alpha_i^\ast)
+       =-\Div_0(Ap_i)-\{w=0\}-\{w=\infty\}.
+\end{equation}
+这个除子没有正部。在模型 \eqref{eq:sectorpair} 上取 $\beta\in H^0(X,K_X(D_i))$。
+把比值 $\beta/\pi^*\alpha_i^\ast$ 视为 $X_0$ 上的有理函数，则它在那里没有余维一的极点。
+在严格变换的一般点，若 $\alpha_i^\ast$ 有极点，则 $\beta$ 至多有简单极点。若 $\alpha_i^\ast$ 阶为零，则 $\beta$ 正则。
+这里用到了 $D_i$ 的精确选取。由 $X_0$ 的正规性和射影性，比值只能是常数。
+
+若该形式为对数形式，式 \eqref{eq:top} 给出第一种情形，且 $J_i\in F^n\PR$。
+否则在 $X$ 上至少有一个二阶或更高阶的极点，上述常数只能为零。
+由维数界，$M_i$ 的所有型的两个上标都至多为 $n$。第二种情形下，严格性和 Hodge 对称性把每一纯分次上的界都改进为 $n-1$。
+因此经 \eqref{eq:coefficient} 每项都属于 $E_n$，第二种情形下属于 $E_{n-1}$。求和即得 \eqref{eq:bound}。
+\end{proof}
+
+\subsection{配对后最高线的保留}
+
+\begin{lemma}[简单最高权商]\label{lem:survive}
+设 $M_i$ 为有限个具有 \eqref{eq:top} 所述形式的 $n$ 维几何模型的相对实现，取 $\alpha_i\in F^n(M_i)_{\dR}$ 和 $\sigma_i\in(M_i)_B^\vee$。
+设对 \eqref{eq:kernel} 中各个 $H^n(O_i)$，向量 $\iota_i\alpha_i$ 非零，属于同一个权为 $w$ 的简单纯几何实现 $S$ 的像，且 $\dim_{\Q}F^nS_{\dR}=1$。
+若 $e=\sum_i[M_i,\sigma_i,\alpha_i]^{\m}$ 非零，则
+\begin{equation}\label{eq:survive}
+    e\in F^nW_w\PR,\qquad \cl{e}{w}\ne 0,\qquad \grW{w}M(e)\simeq S .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+将 $S$ 与其在各开集上同调中的像认同。它包含于 $\im\iota_i$，因为两者之交是含有非零向量的子对象，而 $S$ 简单。
+置 $N_i=\iota_i^{-1}(S)$，$K_i=\ker\iota_i$。在含过滤的式子中略去纤维下标。
+由 \eqref{eq:kernel} 和严格性，
+\begin{equation}\label{eq:strict}
+    W_wN_i\twoheadrightarrow S,\qquad
+    F^nW_wN_i\xrightarrow{\ \sim\ }F^nS,\qquad
+    F^nW_{w-1}N_i=0 .
+\end{equation}
+末式利用了 $W_{w-1}N_i\subseteq K_i$。
+对第一个箭头用 $F$ 的严格性得中间箭头满射，而 $F^n K_i=0$ 保证它为单射。
+因在 $F^nN_i$ 中的提升唯一，$\alpha_i$ 本身就属于 $W_wN_i$。
+
+把各 Betti 泛函限制到 $N_i$，取 $N=\bigoplus_i N_i$。
+对 \eqref{eq:coefficient} 中的 $f=f_{(\sigma_i)}$，记 $C=f(N_{\dR})$。
+这是有限维像，且 $e=f((\alpha_i)_i)$。先有 $W_{w-1}N\to W_{w-1}C$ 满射，进而
+\begin{equation}\label{eq:nocancel}
+    F^n W_{w-1} C=f(F^n W_{w-1}N)=0 .
+\end{equation}
+因此 $e\in F^n W_w C$ 只有在 $e=0$ 时才可能属于 $W_{w-1}\PR$。这样就排除了相消后仅余低权项的可能，无需分裂混合对象。
+
+还须确定重数。在纯分次上，满射 $\grW{w}N_i\to S$ 在 $\HH$ 中分裂。
+具体地，正规交叉对的权谱序列将其纯分次表示成光滑射影层上同调的 Tate 扭转的直和之子商 \cite{hodgeii,hodgeiii}。
+利用有理丰沛类、Lefschetz 分解与交配对，可在实现中构造后者的极化。
+由 Hodge 正性，极化限制到子对象仍非退化，故其正交补在实现中给出分裂。由此也得到子商上的极化。
+核 $\grW{w}K_i$ 的 $F^n$ 为零，故 $\cl{\alpha_i}{w}$ 完全落在分裂出的直和项 $S$ 中。
+选取 $F^nS_{\dR}$ 的有理生成元 $a$。输入向量在这些直和项中为 $(c_i a)_i$，其中 $c_i\in\Q$。
+它属于 $s\mapsto(c_i s)_i$ 给出的单份 $S$。
+由 \eqref{eq:nocancel}，$\grW{w} f$ 在这一份上非零，再由简单性即为单射。
+权投影等变，故 $\gen{e}$ 在权 $w$ 的像恰为 $\cl{e}{w}$ 生成的表示。
+这就证明了 \eqref{eq:survive}。
+\end{proof}
+
+应用此引理时，我们会把另一模型上的对数形式限制到共同稠密开集。
+由 \eqref{eq:kernel}，具有非零最高线的简单直和项限制到该开集后仍单射。
+链始终留在原来的模型上。特别地，整个论证没有把任意 Betti 泛函直接限制到权商上。

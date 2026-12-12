@@ -1,0 +1,127 @@
+\section{对可能补足轨道的高圈图的限制}
+\label{sec:extension}
+
+下面加强 \eqref{eq:conditions}。只有这一加强需要素数判据和删点比较。
+
+\subsection{交换删点}
+
+\begin{lemma}\label{lem:completion}
+设 $C$ 为简单四正则原始补全图，$p,q$ 为两个不同顶点，则 $\amp{C-q}=\amp{C-p}$。
+\end{lemma}
+
+\begin{proof}
+普通周期的结论是补全恒等式 \cite[定义及定理 2.7]{census}。这里给出保留积分链的有理换元。
+令 $R$ 为余下顶点的集合，$s=4-\ind_{pq\in E(C)}$。
+$R$ 上的诱导子图连通。简单性排除孤立点。若有两个非单点分支，按割判据至少需要十二条边连向 $p,q$，但至多只有八条。
+
+在 $R$ 的内边上取电导 $x_{ij}$，在接到 $p$ 的边上取电导 $b_i$，在接到 $q$ 的边上取辅助变量 $y_i$。$b,y$ 中缺边处为零，各有 $s$ 个活动分量。
+记
+\[
+    A=\operatorname{Lap}(x)+\diag(b),\qquad T=\det A,\qquad u=A^{-1}y ,
+\]
+其中 $\operatorname{Lap}(x)$ 是 $R$ 上的加权 Laplace 矩阵。于是 $T$ 是 $C-q$ 以 $p$ 为接地点的电导树多项式。
+在正域上各个 $u_i$ 严格为正。若有非正的最小值，由 $Au=y\geq 0$，取最小值的点必与各邻点取值相同，且 $y$ 在该点为零。由连通性逐点传播，与 $y\ne0$ 矛盾。
+
+改以 $q$ 接地，置
+\begin{equation}\label{eq:conductance}
+    x'_{ij}=x_{ij}u_i u_j,\qquad b'_i=u_i y_i,\qquad y'_i=u_i b_i .
+\end{equation}
+令 $U=\diag(u)$，直接相乘得
+\[
+    A'=UAU,\quad A'u^{-1}=y',\quad T'=T\prod_i u_i^2,\quad
+    \sum_i y'_i=b^{\mathsf t}u=\sum_i y_i ,
+\]
+其中 $u^{-1}$ 表示逐项取倒数。故这是两个正域间的有理对合。
+
+计算 Jacobian 时暂将 $u$ 视为独立变量，置 $F=Au-y$，并把 $u'=u^{-1}$ 加入 \eqref{eq:conductance}。
+所得单项式变换的指数矩阵为分块三角形，对角块为带符号的置换矩阵，故对数 Jacobian 行列式为 $\pm 1$。即使不在 $F=0$ 上，也有
+\[
+    F'_i=\sum_j x_{ij}u_i u_j(1/u_i-1/u_j)+y_i-u_i b_i=-F_i .
+\]
+沿 $F=0$ 将扩大的对数体积形式除以各 $\dd F_i$ 的外积。因关于 $u$ 的导数为 $A$，所得体积形式为
+\[
+    \frac{\dl(x,b,y)}{T\prod_i u_i}
+\]
+至多相差符号，其中 $\dl(x,b,y)$ 表示所有活动变量的对数微分外积。
+由于 $T'\prod_i u'_i=T\prod_i u_i$，变换保持分子中的对数体积形式，至多差号。
+两种缩放 $(x,b)\mapsto a(x,b)$ 和 $y\mapsto c y$ 在输出端诱导缩放 $(c^2/a,c)$，对数行列式为 $-1$。
+所以用两个 Euler 向量场收缩该分子，得到的双射影体积形式 $\nu$ 至多差号地保持。
+
+由此，下式对应的正密度保持不变，
+\begin{equation}\label{eq:double}
+    \frac{\prod_{ij}x_{ij}\prod_i b_i\prod_i y_i}
+         {T^2(\sum_i y_i)^s}\,\nu
+\end{equation}
+其中乘积只取实际存在的边。由四正则性，变换后的分子中每个 $u_i$ 出现四次，正好由 $T'^2$ 中的因子抵消。
+逐边取倒数就把第一个射影因子认同为图形式，因为 $\Psi(\alpha)=(\prod_e\alpha_e)T(\alpha^{-1})$。
+在规范 $\sum_i y_i=1$ 下，第二因子是带常体积形式的 $s-1$ 维普通单纯形。将单位立方按坐标次序分割成单纯形，再作相邻差换元，得到其实现在周期环中的值为 $1/(s-1)!$。
+由 \eqref{eq:graphpair} 与单纯形构造，两侧的乘积都给出紧相对模型。由引理 \ref{lem:chain}，换元 \eqref{eq:conductance} 保持标架周期，消去相同的有理因子即可。
+\end{proof}
+
+\subsection{一个素数给出的判据}
+
+设原始图 $G$ 的圈数为 $r\geq 3$，置 $m=2r-3$。记 $[f]_\ell$ 为在 $\FF_\ell$ 上的仿射零点数，多个多项式的公共零点数也用此记号。
+采用文献 \cite[§3]{kthree} 的图不变量 $c_2(G)_\ell=[\Psi_G]_\ell/\ell^2\bmod\ell$。
+
+\begin{lemma}\label{lem:prime}
+若在某个素数 $\ell$ 处有 $c_2(G)_\ell\ne 0$，则 $\amp{G}\in F^m\PR$。
+\end{lemma}
+
+\begin{proof}
+任选三价点，依 \eqref{eq:star} 的记号取 $f=Ap_i$。这是 $m$ 个变量的 $m$ 次整系数齐次多项式。
+因 $r+3\leq 2r$，由文献 \cite{kthree} 的引理 24 和 §3.3 得
+\begin{equation}\label{eq:count}
+    c_2(G)_\ell\equiv [A,p_i]_\ell\equiv -[f]_\ell
+       \equiv -[(\alpha_1\cdots\alpha_m)^{\ell-1}]\,f^{\ell-1}\pmod{\ell},
+\end{equation}
+其中最后一组方括号表示取系数。
+事实上，$A,p_i$ 的次数都小于 $m$，各自的零点数模 $\ell$ 为零。
+在仿射空间上求和 $1-f^{\ell-1}$，可能有贡献的单项式的所有指数必须是 $\ell-1$ 的正倍数。
+总次数迫使各指数均为 $\ell-1$，再由 $m$ 为奇数即得 \eqref{eq:count} 的符号。
+
+对 $q=\ell^a$，$f^{q-1}$ 中每个变量指数均为 $q-1$ 的对角项系数仍然模 $\ell$ 非零。
+在 $f^{q-1}=\prod_{j=0}^{a-1}(f^{\ell-1})^{\ell^j}$ 中，第一个因子供给的每个指数必须模 $\ell$ 同余于 $\ell-1$。
+该因子的总次数迫使取相同的对角项。把剩余的指数除以 $\ell$，逐层重复即可。
+所以在特征 $\ell$ 下，$f^{q-1}\notin(\alpha_1^q,\ldots,\alpha_m^q)$，但 $f^q$ 属于该理想。
+这些归属在原点处局部化后不变，因为该理想是以原点极大理想为根的准素理想。
+取使幂不属于该理想的最大指数，除以 $q$ 再取极限，即得原点处的 $F$-纯阈值为一。Zhu 对包含于原点理想中的整系数理想给出的比较 \cite[推论 4.2]{zhu} 对每个素数都成立，故
+\[
+    \lct_0(f_{\Q})\ \geq\ \fpt_0(f_{\FF_\ell})=1 .
+\]
+于是该对在原点对数典范，由齐次性在整个仿射锥上亦然，因为非空的非对数典范闭集必含原点。
+去掉原点后，局部可分出光滑尺度坐标，故 $(\PP^{m-1},\Div_0(f))$ 对数典范。
+由差异系数公式及 \eqref{eq:divisor}，这恰好表示在对数解消上 $\Omega_K/f$ 的拉回极点至多一阶。
+与 $\dl w$ 作外积保持此性质。对每个 $i$ 都可如此论证，再由 \eqref{eq:sector} 得到结论。
+\end{proof}
+
+\begin{remark}[起始图的算术检验]
+在 $G_8$ 中删去顶点 $1$，将邻点依次编号为 $(4,3,2)$。
+取 $\ell=2$，\eqref{eq:count} 中三个对角项系数在模二之前依次为 $63,73,183$。
+事实上，有贡献的树与二森林必须恰好划分剩余十三条边。
+在 $\binom{13}{7}$ 个七边子集中，$639$ 个为树。
+对每棵树，检查补集是否为森林。若是，且端点分属两支，就按单独分出的端点计数。
+由 \textsf{sector.py} 中的这项计算得 $c_2(G_8)_2=1$，因此也可单独检验 $F^{13}$ 的归属。
+这项检验不确定权或 K3 直和项。
+\end{remark}
+
+\subsection{同一张图上的限制}
+
+\begin{theorem}\label{thm:filter}
+对 \eqref{eq:missing} 中的任意组合，可要求 \eqref{eq:conditions} 中的同一张图 $H$ 还满足如下条件。对其四正则补全图的每个删点图 $G$，
+\begin{equation}\label{eq:filter}
+    c_2(G)_\ell=0\quad\bi{\text{对每个素数 }}{\text{for every prime }}\ell .
+\end{equation}
+在 $G$ 的每个三价点，三个射影对 $(\PP^{2h_H-4},\Div_0(Ap_i))$ 均不是对数典范的。
+\end{theorem}
+
+\begin{proof}
+按定理 \ref{thm:necessary} 选取 $H$。由引理 \ref{lem:completion}，每个这样的 $G$ 都满足 $\amp{G}=\amp{H}$。
+由引理 \ref{lem:prime}，有一个素数处非零就会使 $\amp{H}$ 落在 $F^{2h_H-3}\PR\subseteq F^{n-1}\PR$ 中，与 \eqref{eq:conditions} 矛盾。
+即使只有一个射影对为对数典范，相应形式也会通过三元组检验。由引理 \ref{lem:exchange} 和 \eqref{eq:dichotomy} 得到同一矛盾。
+\end{proof}
+
+不同删点的素数域 $c_2$ 值相同，已有 Panzer 与 Yeats 的证明 \cite[推论 1.9]{martin}。
+这里的引理 \ref{lem:completion} 比较带双标架的周期，还用于几何条件。
+本论证未给出引理 \ref{lem:prime} 的逆命题，特别是未从 \eqref{eq:filter} 的消失单独推出高阶极点的存在。
+即使找到满足这些必要条件的图，仍须构造 \eqref{eq:missing} 所需的向量。
+剩下的问题是，允许圈数任意高的有限和，能否补足每份指定拷贝中的另一个方向及必需的扩张。

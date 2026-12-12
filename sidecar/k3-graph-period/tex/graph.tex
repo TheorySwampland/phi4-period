@@ -1,0 +1,49 @@
+% The sixteen edges occur in the order of the displayed edge list.
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[c]{0.43\linewidth}
+    \centering
+    \begin{tikzpicture}[x=1.05cm,y=0.94cm,
+        node/.style={circle,fill=white,draw=ink,inner sep=0pt,minimum size=5mm,font=\small},
+        edge/.style={line width=0.8pt,draw=ink},
+        cross/.style={edge,preaction={draw=white,line width=3.2pt}}]
+        \coordinate (v1) at (0,1.21);
+        \coordinate (v2) at (0,2.42);
+        \coordinate (v3) at (-0.87,0);
+        \coordinate (v4) at (0.87,0);
+        \coordinate (v5) at (-2.42,0);
+        \coordinate (v6) at (-0.87,-1.74);
+        \coordinate (v7) at (2.42,0);
+        \coordinate (v8) at (0,-2.85);
+        \coordinate (v9) at (0.87,-1.74);
+        \draw[wine,line width=1.45pt,fill=wine!6] (v3)--(v4)--(v1)--cycle;
+        \draw[edge] (v1)--(v2)--(v7) (v2)--(v5);
+        \draw[edge] (v5) to[bend right=28] (v8);
+        \draw[edge] (v7) to[bend left=28] (v8);
+        \draw[edge] (v8)--(v9)--(v5);
+        \draw[cross] (v4)--(v9);
+        \draw[edge] (v4)--(v7) (v3)--(v5);
+        \draw[cross] (v3)--(v6);
+        \draw[cross] (v6)--(v7);
+        \draw[edge] (v6)--(v9);
+        \foreach \i in {1,...,9}{\node[node] at (v\i) {\i};}
+    \end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.54\linewidth}
+    \centering
+    \begin{tabular}{@{}clrr@{}}
+        \toprule
+        & \bi{端点划分}{Terminals} & \bi{次数}{Degree} & \bi{项数}{Terms}\\
+        \midrule
+        $A$ & $134$       & $5$ & $285$\\
+        $p$ & $1\mid 34$  & $6$ & $430$\\
+        $q$ & $3\mid 14$  & $6$ & $180$\\
+        $r$ & $4\mid 13$  & $6$ & $174$\\
+        $k$ & $1\mid 3\mid 4$ & $7$ & $644$\\
+        \bottomrule
+    \end{tabular}
+\end{minipage}
+\caption{\bi{八圈图 $G_8$ 及去掉三角形 $134$ 三条边后的补森林计数。只有带编号的点是顶点。}{The graph $G_8$ and complementary forest counts after removing the three edges of triangle $134$. Only numbered points are vertices.}}
+\label{fig:graph}
+\end{figure}

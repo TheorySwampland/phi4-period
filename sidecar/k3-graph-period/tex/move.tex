@@ -1,0 +1,41 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    x=1.1cm,y=1cm,
+    terminal/.style={circle,draw=ink,fill=white,inner sep=0pt,minimum size=6mm},
+    inner/.style={circle,draw=sea,fill=sea!7,inner sep=0pt,minimum size=6mm},
+    old/.style={line width=0.9pt,ink},
+    replaced/.style={line width=1.25pt,wine},
+    el/.style={inner sep=1.5pt,font=\footnotesize,text=slate,fill=white}]
+    \coordinate (B) at (-0.75,1.02);
+    \coordinate (C) at (-0.75,-1.02);
+    \coordinate (O) at (0.55,0);
+    \coordinate (A) at (-2.15,0);
+    \coordinate (D) at (2.1,0);
+    \draw[old] (B)--(O)--(C) (O)--(D);
+    \draw[replaced] (B)--(C) (A) .. controls (-2.15,2.55) and (0.55,2.55) .. (O);
+    \foreach \i in {A,B,C,D}{\node[terminal] at (\i) {$\i$};}
+    \node[inner] at (O) {$v$};
+    \draw[-{Stealth[length=2.2mm]},line width=0.9pt,sea] (2.75,0)--(3.85,0);
+    \begin{scope}[xshift=7.26cm]
+        \coordinate (B) at (0,1.02);
+        \coordinate (C) at (0,-1.02);
+        \coordinate (U) at (-0.95,0);
+        \coordinate (O) at (0.95,0);
+        \coordinate (A) at (-2.15,0);
+        \coordinate (D) at (2.1,0);
+        \draw[replaced] (U)--node[el,left] {$1$}(B)
+            (U)--node[el,above] {$2$}(O)
+            (A)--node[el,above] {$4$}(U)
+            (U)--node[el,left] {$6$}(C);
+        \draw[old] (B)--node[el,right] {$3$}(O)
+            (O)--node[el,above] {$5$}(D)
+            (O)--node[el,right] {$7$}(C);
+        \foreach \i in {A,B,C,D}{\node[terminal] at (\i) {$\i$};}
+        \node[inner] at (O) {$v$};
+        \node[inner] at (U) {$u$};
+    \end{scope}
+\end{tikzpicture}
+\caption{\bi{一次扩张。仅画出更换区域，$A,B,C,D$ 与其余图的连接保持不变。右图数字是局部边号。}{One expansion. Only the affected region is drawn. The attachments at $A,B,C,D$ are unchanged. Numbers on the right label the local edges.}}
+\label{fig:move}
+\end{figure}

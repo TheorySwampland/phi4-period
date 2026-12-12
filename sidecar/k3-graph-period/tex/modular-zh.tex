@@ -1,0 +1,153 @@
+\section{从单纯形到四次曲面形式}
+\label{sec:modular}
+
+\subsection{起始三角形}
+
+图 \eqref{eq:edge} 有九个顶点、十六条边，三价点为 $1,2,6,8$。
+每个至少含两个顶点的真顶点集 $S$ 内部至多有 $2|S|-3$ 条边。
+这项有限检验只需遍历 $\{1,\ldots,9\}$ 中大小为二至八的子集。
+对各非平凡连通分支应用此界，并注意连通的生成真子图至多有十五条边，就得到 \eqref{eq:primitive}。
+
+\input{graph}
+
+取 $\alpha_{16}=1$，前三个变量记为 $x,y,z$，现在以 $K$ 表示删去相应三条\emph{边}的图。
+按 $1,3,4$ 的顺序取三个端点，沿用第 \ref{sec:sector} 节的森林记号，以 $p,q,r$ 表示三个二森林多项式。
+一棵树在三角形中用零条、一条或两条边。只用一条时，该边必须连接 $K$ 上森林的两个分支。因此
+\begin{equation}\label{eq:trianglepoly}
+    \begin{split}
+    \Psi_{G_8}&=Axyz+(p+q)xy+(p+r)xz+(q+r)yz+k(x+y+z),\\
+    Ak&=pq+pr+qr .
+    \end{split}
+\end{equation}
+图 \ref{fig:graph} 给出全一处的检验，
+\[
+    \Psi_{G_8}(\ind)=285+2(430+180+174)+3\cdot 644=3785 .
+\]
+随文的 \textsf{sector.py} 将这一展开与完整的生成树之和逐项比较，并核对 \eqref{eq:jacobian}。
+这些计数只需从余下十三条边中分别取 $8,7,6$ 条，保留每个分支均含端点的森林，按端点划分分类即可。
+
+将 $x,y,z$ 取倒数为 $X,Y',Z'$。Jacobian 绝对值中的因子 $(XY'Z')^{-2}$ 与 $\Psi_{G_8}^2$ 中的相应因子抵消。
+平方前的新分母为
+\[
+    k(XY'+XZ'+Y'Z')+(q+r)X+(p+r)Y'+(p+q)Z'+A .
+\]
+取 $U=X+p/k$、$V'=Y'+q/k$、$W'=Z'+r/k$，即得 \eqref{eq:density}，其中 $L=k$、$H=A$。
+此时对每个 $u\in\{p,q,r\}$ 均有 $\deg(ku)=13$。引理 \ref{lem:sector} 给出
+\begin{equation}\label{eq:physicalchain}
+    I=\sum_{u\in\{p,q,r\}}
+       \left[\int_{\alpha>0,\ 1<w<1+u^2/(Ak)}\theta_u\right]^{\m},
+    \qquad
+    \theta_u=\frac{\Omega_K}{ku}\wedge\dl w .
+\end{equation}
+三个取倒数合起来使定向反转一次，改用 $\xi$ 再反转一次。
+每一项有十二个底坐标，另有 $w$ 的区间。全文对该带标架周期的降维仅此一步。
+
+\subsection{保留对数坐标}
+
+自此至 \eqref{eq:logproduct}，等式只涉及函数域中的有理形式。
+对 $f=f_1x+f_0$ 及 $g=g_1x+g_0$，记 $[f,g]_x=f_1g_0-g_1f_0$。若此式非零，则
+\begin{equation}\label{eq:dlog}
+    \frac{\dd x\wedge\nu}{fg}
+     =\dl(f/g)\wedge\frac{\nu}{[f,g]_x},
+    \qquad x=\frac{f_0-tg_0}{tg_1-f_1},\quad t=f/g ,
+\end{equation}
+其中 $\nu$ 为其余变量的体积形式。
+这是分式线性函数的微分公式，允许其中一个因子为常数。
+逆公式说明了这个变量为何贡献一个独立对数微分。
+
+置 $s=\alpha_4$、$m=q+r$。顶点 $1$ 在 $K$ 中是叶，故
+\[
+    p=As+p_0,\qquad k=ms+k_0,\qquad
+    \partial_s A=\partial_s q=\partial_s r=0 .
+\]
+事实上，若舍去该叶的邻边，叶即孤立，余下的分别是一棵树或分离 $3$ 和 $4$ 的二森林。
+由 \eqref{eq:trianglepoly} 得
+\begin{equation}\label{eq:fourth}
+    [k,p]_s=-qr,\qquad [k,q]_s=mq,\qquad [k,r]_s=mr .
+\end{equation}
+在 $\alpha_5$ 处，依序取 $(q,r),(q,m),(r,m)$，所得行列式分别为 $D_5,D_5,-D_5$，其中 $D_5=[q,r]_{\alpha_5}$。
+连同 \eqref{eq:fourth}，至多差号就得到了公共分母。这里比较形式的符号不改变 \eqref{eq:physicalchain} 中三项相加的符号。
+
+\begin{lemma}[归约至第十一边]\label{lem:reduce}
+对每个 $u$，在边 $4$ 至 $11$ 逐次应用 \eqref{eq:dlog}，得到八个独立的对数坐标，以及至多差号的四维余下形式
+\begin{equation}\label{eq:fourform}
+    \frac{\dd x_0\wedge\dd y_0\wedge\dd u_0\wedge\dd z_0}{F_0},
+    \quad (x_0,y_0,u_0,z_0)=(\alpha_{12},\alpha_{13},\alpha_{14},\alpha_{15}).
+\end{equation}
+其中令 $\gamma=(1+z_0)u_0+z_0$，则
+\begin{equation}\label{eq:F0}
+    \begin{split}
+    F_0={}&y_0^2z_0(\gamma+x_0+u_0x_0)\\
+           &+x_0(\gamma+y_0)(\gamma+x_0y_0+x_0+u_0x_0+z_0y_0+u_0y_0).
+    \end{split}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+以下给出有限多项式计算，对应文献 \cite[推论 57 及式 (31)]{kthree} 的分母。
+保留变量 $\alpha_{16}$，直至最后一步才令其为一。
+从图 \ref{fig:graph} 所枚举的补单项式出发，应用 \eqref{eq:fourth} 及上文给出的 $D_5$ 公式。
+对 $i=6,\ldots,11$，在 $\Z$ 上分解 $D_{i-1}=fg$，要求两个因子对 $\alpha_i$ 都至多一次。
+可列出计入重数的不可约因子，把每个因子分给两个乘积之一，将整系数公因子放入第一个乘积。
+分母为一次时可取 $g=1$。计算
+\[
+    D_i=(\partial_{\alpha_i}f)g|_{\alpha_i=0}
+               -f|_{\alpha_i=0}(\partial_{\alpha_i}g).
+\]
+下表为使 $D_{11}|_{\alpha_{16}=1}=-F_0$ 的一组选择，列出次数及展开后的单项式数。
+\begin{center}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$i$ & $\deg_i f$ & $\deg_i g$ & $\# f$ & $\# g$ & $\# D_i$\\
+\midrule
+6  &1&0&3042&1&2162\\
+7  &1&1&130&44&498\\
+8  &1&1&44&23&102\\
+9  &1&0&102&1&85\\
+10 &1&1&5&21&52\\
+11 &1&1&13&5&29\\
+\bottomrule
+\end{tabular}
+\end{center}
+以上均为精确的乘积与差。随文证书 \textsf{modular.py} 将整个特化后的多项式与 \eqref{eq:F0} 比较，并核对符号。
+末步行列式非零也说明此前各步的行列式均非零。
+每一步应用 \eqref{eq:dlog}，即得形式的结论。
+\end{proof}
+
+\subsection{最后一个行列式}
+
+将 $u_0,z_0$ 改记为 $u',z'$，令 $x_0=\gamma x'$、$y_0=\gamma y'$。此时 $F_0=\gamma^3 R$，其中
+\begin{equation}\label{eq:R}
+    R=y'^2z'(1+x'+u'x')+
+         x'(1+y')(1+\gamma x'y'+x'+u'x'+z'y'+u'y').
+\end{equation}
+Jacobian 为 $\gamma^2$，因而形式中的分母为 $\gamma R$。
+两个因子对 $u'$ 均为一次。式 \eqref{eq:dlog} 给出坐标 $\gamma/R$ 和行列式 $P=[\gamma,R]_{u'}$。
+记 $J=\tri|_{d=1}$。直接代入得
+\begin{align}
+    a&=1+(1+z')y',\qquad b=1+x',\qquad c=z',\notag\\
+    (1+c)P&=J(a,b,c),\qquad
+    \dd a\wedge\dd b\wedge\dd c=-(1+c)\,\dd x'\wedge\dd y'\wedge\dd z'.\label{eq:jaclast}
+\end{align}
+故对每个分区均有一个双有理识别，使得
+\begin{equation}\label{eq:logproduct}
+    \theta_u=\pm\beta\wedge\WedgeLog{10},
+      \qquad \beta=\frac{\dd a\wedge\dd b\wedge\dd c}{J(a,b,c)} .
+\end{equation}
+十个坐标是 $w$、引理 \ref{lem:reduce} 中的八个比值及 $\gamma/R$。
+逐层有理求逆表明，它们在 $\Q(a,b,c)$ 上相互独立。
+
+下列检验可以看清 \eqref{eq:physicalchain} 与 \eqref{eq:logproduct} 的区别。
+在原正域内部，最后四条边的参数给出 $a>1$、$b>1$、$c>0$。
+把 $J$ 看作 $b$ 的二次式，首项系数 $a+c$ 为正，且有
+\[
+    J(a,0,c)=-ac(c+1)<0,\qquad J(a,1,c)=c(a-1)^2>0 .
+\]
+唯一正根严格介于零与一之间。因此正参数避开四次曲面。
+若改用围绕该曲面取留数的管状链，便改变了 Betti 标架。
+
+\begin{remark}
+为复算此式，必须如文献 \cite[式 (33)]{kthree} 那样保留 $P$ 中的 $x'y'^2z'^2$ 项。
+文献 \cite[式 (98)，v1]{framing} 少了这一项。\eqref{eq:jaclast} 取 $y'=(a-1)/(1+c)$，而且 \eqref{eq:fourform} 拉回后的分母仍有因子 $\gamma$，与文献 \cite[式 (107)，v1]{framing} 的字面表达有别。
+式 \eqref{eq:R}--\eqref{eq:jaclast} 直接核实了所需恒等式。本文无需调用该文论证中绝对上同调群之间的非零性推论。
+\end{remark}

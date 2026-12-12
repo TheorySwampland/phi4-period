@@ -1,0 +1,129 @@
+% Article and short note use the same page geometry.
+\usepackage[a4paper,textwidth=155mm,top=26mm,bottom=26mm,headheight=17pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{STIXTwoText-Regular.otf}[
+    BoldFont=STIXTwoText-Bold.otf,
+    ItalicFont=STIXTwoText-Italic.otf,
+    BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+    BoldFont=LibertinusSans-Bold.otf,
+    ItalicFont=LibertinusSans-Italic.otf]
+\ifChinese
+    \usepackage{xeCJK}
+    \setCJKmainfont{FandolSong-Regular.otf}[
+        BoldFont=FandolSong-Bold.otf,
+        ItalicFont=FandolKai-Regular.otf,
+        BoldItalicFont=FandolHei-Bold.otf,Script=Default]
+    \setCJKsansfont{FandolHei-Regular.otf}[
+        BoldFont=FandolHei-Bold.otf,Script=Default]
+    \xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+    \renewcommand{\figurename}{图}
+    \renewcommand{\tablename}{表}
+    \renewcommand{\refname}{参考文献}
+    \linespread{1.20}
+\else
+    \linespread{1.06}
+\fi
+\newcommand{\bi}[2]{\ifChinese #1\else #2\fi}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{etoolbox,xcolor,booktabs,tabularx,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ink}{HTML}{1E2B43}
+\definecolor{sea}{HTML}{075E68}
+\definecolor{wine}{HTML}{973D43}
+\definecolor{slate}{HTML}{4D5C70}
+\definecolor{frost}{HTML}{CBD9DE}
+\usepackage{titlesec,fancyhdr,microtype}
+\usepackage[font=small,labelfont={bf,color=sea},labelsep=period,skip=5pt]{caption}
+\usepackage[unicode,pdfdisplaydoctitle,bookmarksnumbered,colorlinks,linkcolor=sea,citecolor=sea,urlcolor=sea]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={\TitleText},pdfauthor={},pdfsubject={\SubjectText},pdfkeywords={},pdfcreator={XeLaTeX}}
+\ifChinese\hypersetup{pdflang=zh-CN}\else\hypersetup{pdflang=en}\fi
+
+\newif\ifLocalTheorem
+\ifdefined\PortableTheorem
+    \LocalTheoremfalse
+\else
+    \IfFileExists{yurie-thm.sty}{\LocalTheoremtrue}{\LocalTheoremfalse}
+\fi
+\ifLocalTheorem
+    \usepackage{yurie-thm}
+\else
+    \usepackage{amsthm}
+    \newtheoremstyle{articlebody}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+    \newtheoremstyle{articlenote}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+    \theoremstyle{articlebody}
+    \newtheorem{definition}{Definition}[section]
+    \newtheorem{lemma}[definition]{Lemma}
+    \newtheorem{theorem}[definition]{Theorem}
+    \theoremstyle{articlenote}
+    \newtheorem*{remark}{Remark}
+    \newtheorem*{fact}{Fact}
+\fi
+\ifChinese
+    \patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{article}{Definition heading unavailable}{}}
+    \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Lemma heading unavailable}{}}
+    \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Theorem heading unavailable}{}}
+    \patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{article}{Remark heading unavailable}{}}
+    \patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{article}{Fact heading unavailable}{}}
+    \renewcommand{\proofname}{证明}
+\fi
+\numberwithin{equation}{section}
+\setlength{\parindent}{1.35em}
+\ifChinese\setlength{\parindent}{2em}\fi
+\setlength{\parskip}{2.6pt plus 0.65pt minus 0.5pt}
+\setlength{\emergencystretch}{2em}
+\AtBeginDocument{%
+    \setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}%
+    \setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}%
+    \setlength{\abovedisplayshortskip}{3pt plus 1pt}%
+    \setlength{\belowdisplayshortskip}{4pt plus 2pt}%
+    \setlength{\jot}{4pt}%
+}
+\AddToHook{env/theorem/before}{\par\addvspace{7pt}}
+\AddToHook{env/lemma/before}{\par\addvspace{6pt}}
+\AddToHook{env/definition/before}{\par\addvspace{6pt}}
+\setlength{\intextsep}{11pt plus 2pt}
+\setlength{\textfloatsep}{13pt plus 2pt}
+\raggedbottom
+\widowpenalty=9500
+\clubpenalty=9500
+\displaywidowpenalty=9000
+\allowdisplaybreaks[1]
+\titleformat{\section}{\Large\bfseries\color{ink}}{\textcolor{sea}{\thesection}}{0.65em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\textcolor{sea}{\thesubsection}}{0.55em}{}
+\titlespacing*{\section}{0pt}{14pt plus 2pt minus 1pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 1.5pt minus 1pt}{4pt}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\enspace #1}{}}
+\fancyhead[L]{\small\sffamily\color{slate}\RunningTitle}
+\fancyhead[R]{\small\color{sea}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.42pt}
+\renewcommand{\headrule}{{\color{frost}\hrule width\headwidth height\headrulewidth\vskip-\headrulewidth}}
+\fancypagestyle{opening}{
+    \fancyhf{}
+    \fancyfoot[C]{\small\color{ink}\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+}
+\newcommand{\articlehead}[1]{%
+    \thispagestyle{opening}
+    \phantomsection\pdfbookmark[0]{\TitleText}{titlepage}
+    \begingroup
+    \centering\color{ink}\fontsize{22}{27}\selectfont\bfseries #1\par
+    \vspace{3pt}\textcolor{wine}{\rule{20mm}{0.95pt}}\par
+    \endgroup
+    \vspace{5pt}
+}
+\newenvironment{overview}{
+    \begin{list}{}{\setlength{\leftmargin}{1.4em}\setlength{\rightmargin}{1.4em}\setlength{\topsep}{1pt}\setlength{\parsep}{2pt}}%
+    \item[]\small\textbf{\textcolor{sea}{\bi{摘要}{Abstract}}}\enspace
+}{\end{list}\vspace{4pt}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\nobreakspace #1}}
+\newcommand{\lead}[1]{\par\noindent{\bfseries\color{sea}#1}\enspace}
+\input{notation}

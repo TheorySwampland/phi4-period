@@ -1,0 +1,183 @@
+\section{Propagation by double triangles}
+\label{sec:triangle}
+
+\subsection{Changing the initial edges}
+
+For any graph under consideration with $h\geq 3$, choose an orientation and a reduced incidence matrix $B$ with one vertex row removed.
+The graph matrix and its edge minors are
+\[
+    \mathcal{M}_G=
+    \begin{pmatrix}\diag(\alpha_e)&B^{\mathsf{t}}\\-B&0\end{pmatrix},
+    \qquad
+    \Psi^{I,J}_G=\det\mathcal{M}_G(I,J),
+\]
+where $(I,J)$ specifies the edge rows and columns to be deleted, with $|I|=|J|$.
+The determinant of $\mathcal{M}_G$ is $\Psi_G$. Only signs depend on conventions for the minors used below.
+For three distinct edges $e,f,g$ write
+\begin{equation}\label{eq:triple}
+    T=\Psi^{e,f}_G=T^g\alpha_g+T_g,\qquad
+    \rho_{ef,g}=\frac{\Omega}{T^g T_g} .
+\end{equation}
+Here $\Omega$ is the projective volume form in the remaining $2h-3$ variables.
+The factors have degrees $h-2$ and $h-1$ when nonzero.
+Call the test for the ordered triple positive if both factors are nonzero polynomials and $\rho_{ef,g}$ is logarithmic.
+
+\begin{lemma}[Exchange via the five-invariant]\label{lem:exchange}
+The outcome of the test is independent of the ordered triple. If positive, the forms for all triples are birationally equivalent up to sign.
+For any five distinct edges $e,f,g,x,y$ the five-invariant is then nonzero and
+\begin{equation}\label{eq:five}
+    \rho_{ef,g}=\pm\dl t_1\wedge\dl t_2\wedge
+       \frac{\Omega'}{\Dfive_G(e,f,g,x,y)}
+\end{equation}
+in rational coordinates, with $\Omega'$ formed from the remaining variables.
+\end{lemma}
+
+\begin{proof}
+Apply the two-by-two minor identity to the matrix with row $e$ and column $f$ removed, using the two further indices $g,x$.
+It gives the first line below. The second is the five-invariant of \cite[§§2.3--2.5, Definition 12]{kthree}, invariant under permutations of its arguments up to sign,
+\begin{align}
+    [T^g,T_g]_{\alpha_x}&=\pm\Psi_G^{eg,fx}\Psi_G^{ex,fg},\notag\\
+    [\Psi_G^{eg,fx},\Psi_G^{ex,fg}]_{\alpha_y}
+         &=\pm\Dfive_G(e,f,g,x,y).\label{eq:two}
+\end{align}
+For the second line one may transpose the order of either deleted pair, changing only the convention for the sign.
+Use a remaining variable as projective gauge. Such a variable exists even for $h=3$.
+If the second determinant is nonzero, so is the first, and \eqref{eq:dlog} twice gives \eqref{eq:five}.
+
+If the initial denominator is identically zero, both determinants vanish. Otherwise consider the first vanishing determinant reached in \eqref{eq:two}.
+The two nonzero factors are proportional as polynomials of degree at most one over the field of the other variables.
+There is a double pole at the common root, or at infinity in that variable if both are constant.
+One can read the latter on the projective line over the remaining function field.
+Previously extracted independent logarithmic factors do not change this failure.
+Thus inside a fixed five-element set the test is equivalent to nonvanishing of its five-invariant and logarithmicity of the last form in \eqref{eq:five}.
+Any two triples can be joined by permutations and changes of one edge at a time. Consecutive triples fit into a single five-element set. This proves both assertions.
+\end{proof}
+
+For a trivalent star, \eqref{eq:star} gives $T=\pm(A\alpha_g+p_g)$, with $p_g$ labelled by the neighbour on $g$.
+Indeed for the bilinear expansion $\Psi_G=a\alpha_e\alpha_f+b\alpha_e+c\alpha_f+d$ the determinant identity gives $T^2=bc-ad$.
+The two cross minors are equal because $\mathcal{M}_G^{\mathsf t}$ is obtained by negating the vertex rows and the vertex columns, with no net sign on an edge minor.
+Substitution of \eqref{eq:star} gives the asserted square.
+Hence the three forms in \eqref{eq:sector} are $\pm\rho_{ef,g}\wedge\dl w$ as the last edge varies.
+In the triangle of \eqref{eq:trianglepoly}, with $e,f$ the first two edges and $\alpha_g=z$, the same computation gives $T^2=(rz+k)^2$.
+Thus $\theta_r$ in \eqref{eq:physicalchain} also has this description. This connects the actual base case to the exchange lemma.
+
+In particular, by Theorem~\ref{thm:bound} and Lemma~\ref{lem:exchange} we have the dichotomy
+\begin{equation}\label{eq:dichotomy}
+    \begin{array}{ll}
+        \bi{\text{检验通过}}{\text{positive test}}&
+           0\ne\amp{G}\in F^n\PR\cap E_n,\\
+        \bi{\text{检验不通过}}{\text{negative test}}&
+           0\ne\amp{G}\in E_{n-1}.
+    \end{array}
+\end{equation}
+Indeed either all three actual star forms are logarithmic or none are. Positivity and $F^nE_{n-1}=0$ make the alternatives disjoint.
+
+\subsection{An infinite sequence of primitive graphs}
+
+Complete $G$ by joining a new vertex to the four trivalent vertices.
+In a simple four-regular graph, a cut with both sides of size at least two will be called nontrivial.
+The criterion of Schnetz \cite[Definition 2.4 and Proposition 2.6]{census} says that every nontrivial cut has size at least six exactly when a vertex deletion gives a primitive graph.
+Indeed, for the side $S$ avoiding the deleted vertex, the cut size is $4|S|-2e(S)$ where $e(S)$ is its internal edge count.
+The inequality is precisely $e(S)\leq 2|S|-3$. Conversely the inequalities force connectivity after deletion by the edge count, and imply \eqref{eq:primitive} component by component.
+
+In a triangle $BCv$ let $vA,vD$ be the two other edges at $v$.
+Remove $BC,vA$, add a vertex $u$ and join it to $A,B,C,v$ as in Figure~\ref{fig:move}.
+\input{move}
+
+\begin{lemma}\label{lem:cut}
+This expansion preserves completed primitivity.
+\end{lemma}
+
+\begin{proof}
+The new graph is simple and four-regular. Consider a nontrivial cut.
+If $u,v$ are on the same side, collapse them to the old vertex $v$ for purposes of comparing the two partitions.
+The cut size increases by two if both $B,C$ are opposite the pair and is unchanged otherwise.
+If the old side was the singleton $v$, the new cut has size six.
+
+If $u,v$ are separated, write $\delta_{ij}=1$ for separated vertices and zero otherwise.
+The five local edges $uv,uB,vB,uC,vC$ contribute exactly three.
+Place the old $v$ on the side of the new $u$. The new cut size minus the old one is
+\[
+    3-(\delta_{Bu}+\delta_{Cu}+\delta_{BC})+1-2\delta_{Du}\ \geq\ 0 .
+\]
+The parenthesis is zero or two. If the opposite side shrinks to a singleton, place the old $v$ on that side instead and exchange $A,D$ and $u,v$ in the estimate.
+The other side then still has at least two vertices since the old graph has at least five. This gives a nontrivial old cut of size at least six.
+\end{proof}
+
+In the completion of $G_8$ label the added vertex $10$. Start with
+\begin{equation}\label{eq:iteration}
+    (B,C,v,A,D)=(1,4,3,5,6),\qquad
+    (B,C,v,A,D)\longmapsto(B,v,u,A,C).
+\end{equation}
+After each expansion the next tuple describes the triangle $Bvu$ and the external edges $uA,uC$.
+Vertex $10$ never participates, so always delete that same vertex.
+There is one additional vertex and a net gain of two edges per step. This constructs a primitive graph $G_h$ at every loop order $h\geq 8$, independently of any theorem on equality of decompletions.
+
+\subsection{Two new logarithmic factors}
+
+For the labels of Figure~\ref{fig:move}, in order $1,\ldots,7$ the new edges are
+\[
+    uB,\ uv,\ vB,\ uA,\ vD,\ uC,\ vC .
+\]
+Denote the new graph by $G^+$ and the old graph by $G$. Starting from $D_5=\Dfive$, the rule $D_{j+1}=[f,g]_{\alpha}$ for $D_j=fg$ is the usual denominator reduction \cite[Definition 14]{kthree}, up to sign.
+
+\begin{fact}[Local denominator identity]
+The seven-edge reduction in the order $1,2,3,4,6,7,5$ exists and gives
+\begin{equation}\label{eq:seven}
+    D_7(G^+;1,2,3,4,6,7,5)
+       =\pm\Dfive_G(vB,BC,vC,vA,vD).
+\end{equation}
+This is \cite[Propositions 33--34]{yeats} and \cite[Theorem 33]{kthree}.
+\end{fact}
+
+To recall the calculation, let $\Phi_L^{P}$ be the complementary polynomial for spanning forests on the exterior graph $L$ with terminal partition $P$, one block per component.
+The exterior has terminals $A,B,C,D$ and omits the local internal vertices. Both sides of \eqref{eq:seven} are, up to sign,
+\begin{equation}\label{eq:forestdouble}
+    \bigl(\Phi_L^{AB\mid CD}-\Phi_L^{AC\mid BD}\bigr)
+                       \Phi_L^{AD\mid B\mid C}.
+\end{equation}
+Indeed the triangle rule on the left first gives, with $v$ still present and $R=L\cup\{vD,vC\}$,
+\[
+    \pm\Phi_R^{AC\mid B\mid v}
+       \bigl(\Phi_R^{AB\mid Cv}-\Phi_R^{Av\mid BC}\bigr).
+\]
+The first factor contains $\alpha_7$ because $C,v$ are separate. The determinant at $7$ retains the second factor at $\alpha_7=0$, where $v,C$ coincide and the second term vanishes.
+At edge $5$ the two factors, after removing $\alpha_7$, are
+\begin{align*}
+    &\alpha_5\Phi_L^{AC\mid B}+\Phi_L^{AC\mid B\mid D},\\
+    &\alpha_5\Phi_L^{AB\mid C}+\Phi_L^{AB\mid C\mid D}.
+\end{align*}
+Here an unlisted vertex, such as $D$ in $\Phi_L^{AC\mid B}$, is free to join either block.
+For the first factor deletion isolates $v$, while contraction replaces $v$ by $D$ in its block.
+For the second factor the remaining edge is $CD$, so using it requires splitting off $D$ before joining it to $C$.
+The resulting determinant is the expansion in $vD$ of the old five-invariant, as in the proof of \cite[Proposition 34]{yeats}.
+Applying the triangle rule \cite[Proposition 33]{yeats} on the old graph gives \eqref{eq:forestdouble}.
+
+\begin{lemma}\label{lem:propagate}
+For every $h\geq 8$ the three star sector forms of $G_h$ are birationally equivalent, up to sign, to
+\begin{equation}\label{eq:formfamily}
+    \beta\wedge\WedgeLog{2h-6}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $h=8$, \eqref{eq:logproduct} gives a logarithmic form, and $\theta_r=\pm\rho_{ef,g}\wedge\dl w$ for the first triangle.
+Logarithmicity descends on removing the independent $\dl w$. Lemma~\ref{lem:exchange} transfers the result to any trivalent star.
+
+Suppose the assertion holds for the old graph $G$. By Lemma~\ref{lem:exchange} the right side of \eqref{eq:seven} is nonzero.
+So the new five-invariant and the next two determinants at $7$ and $5$ are all nonzero.
+Use \eqref{eq:five} on the old five edges. Use it on the first five edges of the new order, followed by \eqref{eq:dlog} twice.
+After this the exterior variables and the final denominator agree up to sign by \eqref{eq:seven}.
+The new triple form therefore equals the old triple form wedged with two additional independent logarithmic differentials in birational coordinates.
+It is logarithmic. Apply Lemma~\ref{lem:exchange} again to reach the new star and append the independent $\dl w$ on each side.
+This proves the induction, without a linear reducibility assumption on the rest of the graph.
+\end{proof}
+
+Apply \eqref{eq:template} with $s=2h-6$ to the forms \eqref{eq:formfamily}.
+Just as in the proof of Theorem~\ref{thm:physical}, they lie in the highest Hodge step of their actual models and match the same simple realization on common opens.
+The positive integrals of each new graph provide the nonvanishing needed in Lemma~\ref{lem:survive}. This gives \eqref{eq:family}, with
+\begin{equation}\label{eq:types}
+    n=3+s=2h-3,\qquad w=2+2(1+s)=4h-8,\qquad
+    (p,q)=(n,n-2),\ (n-2,n).
+\end{equation}
+One expansion thus twists the \emph{abstract} highest quotient by $(-2)$. It identifies neither the mixed objects nor their particular embeddings in a period ring.

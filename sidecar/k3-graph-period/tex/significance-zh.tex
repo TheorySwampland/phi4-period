@@ -1,0 +1,92 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\newif\ifChinese
+\Chinesetrue
+\newcommand{\TitleText}{物理周期的 K3 子商与有限圈障碍的重要性}
+\newcommand{\SubjectText}{正积分链保留的纯成分与从八圈起逐个有限截止的余作用障碍}
+\newcommand{\RunningTitle}{物理周期的 K3 子商}
+\input{style}
+
+\begin{document}
+\articlehead{物理周期的 K3 子商与有限圈障碍}
+\begin{center}
+    \small\sffamily\color{sea}\bi{重要性说明}{Statement of significance}
+\end{center}
+\markboth{\bi{重要性说明}{Statement of significance}}{}
+
+\lead{为什么必须指定积分链}
+在无质量标量 $\phi^4$ 理论的重整化研究中，原始对数发散图给出一个收敛的射影积分。
+图多项式 $\Psi_G$ 决定一个超曲面。物理问题同时指定了被积形式 $\Omega_G/\Psi_G^2$ 和所有边参数为正的积分域。
+从超曲面到被积形式，再从被积形式到它与某条链的配对，算术信息在两步中都可能丢失。
+动机振幅的最小实现记录了经过这两次选择仍然保留的信息。
+
+\lead{已有工作的起点}
+Brown 与 Schnetz 已在八圈模图 $P_{8,37}$ 的算术中发现 K3 曲面 $Y$ \cite{kthree}。
+Brown 与 Doryn 在绝对补空间上辨认了费曼形式的 $(13,11)$ 类，讨论了非 Tate 结论，并明确区分了相对问题 \cite[定理 5]{framing}。
+Panzer 与 Schnetz 已将非 Tate 贡献记为通常权 $12$，并提出同权共轭元如何进入物理空间的问题 \cite[§5.11]{panzer}。
+按 Hodge 权计算，这正是 $24$。
+
+\lead{物理积分保留了什么}
+对普查图的指定删点图 $G_8$，记 Brown 的动机振幅为 $I$，两个标架共同决定的最小对象为 $M(I)$。论文定理 1.1 证明
+\[
+    I\in F^{13}W_{24}\PR,\qquad
+    \cl{I}{24}\ne 0,\qquad
+    \grW{24}M(I)\simeq T(Y)(-11).
+\]
+这里 $\PR$ 为完整实现周期环，$F,W$ 为 Hodge 过滤与权过滤，$T(Y)$ 为 $H^2(Y)$ 的二秩超越部分。
+最高权商恰为一份，两个型为 $(13,11)$ 和 $(11,13)$。
+
+证明将正单纯形切成三区。每区有两个变量分出单位区间，余下十三维形式的积分链仍含一个端点可变的区间。
+有理坐标变换把最高 Hodge 线辨认为 K3 留数与十个对数微分所给的线。
+链始终留在原来的相对模型上。
+在实际配对的有限维像中，严格性给出 $F^{13}W_{23}=0$。普通积分严格为正，故其系数不可能消失，也不可能只剩低权项。
+此处不依赖任何数值周期映射的单射性猜想。
+
+\newpage
+\lead{为什么有限圈图表无法闭合}
+令 $\Vcut{h}$ 为至多 $h$ 圈、无质量且无外动量的全部原始 $\phi^4$ 图的规范振幅的有理张成。
+Brown 的完整常数余作用 \cite{coaction} 检验相应的全部 Galois 共轭元能否落入这一张成。
+论文定理 1.2 对每个整数 $h\geq 8$ 构造一张图 $G_h$，使
+\[
+    \Delta_L\amp{G_h}\notin\OO(C_{0,0})\otimes_{\Q}\Vcut{h}.
+\]
+一次双三角形扩张增加一圈，添入两个对数微分，使最高 Hodge 权增加四。
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+\bi{截止}{Cutoff} & \bi{最高权商}{Highest quotient} & \bi{权}{Weight} & \bi{Hodge 型}{Hodge types}\\
+\midrule
+$8$ & $T(Y)(-11)$ & $24$ & $(13,11),\ (11,13)$\\
+$9$ & $T(Y)(-13)$ & $28$ & $(15,13),\ (13,15)$\\
+$h$ & $T(Y)(-(2h-5))$ & $4h-8$ & $(2h-3,2h-5),\ (2h-5,2h-3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+置 $n=2h-3$。三价点给出的界对\emph{每一张}输入图都成立。
+商去两个 Hodge 上标都至多为 $n-1$ 的子表示后，$\Vcut{h}$ 的像包含于 $F^n$。
+表中的二维商保留了下来，但它与该 Hodge 层的交只有一条线。
+即使允许较高权项相消，在这一截止内也补不出第二个方向。
+
+\lead{全圈问题还缺什么}
+Brown 猜想要求 $V=\bigcup_h\Vcut{h}$ 稳定 \cite[猜想 2]{coaction}。
+失稳的见证图随 $h$ 改变。固定早先的一张图后，更高截止有可能补足其缺失的共轭元。
+例如，闭性要求存在一个属于 $W_{24}$ 的有限组合，其权分次像落在 $G_8$ 的指定拷贝中且在 $F^{12}$ 之外。
+论文定理 8.1 和 9.3 要求同一张参与图至少有九圈，含有所需简单因子，越过八圈截止的 Hodge 界，且其补全图的每个删点图在每个素数处的 $c_2$ 都为零。
+这些都是必要条件。全圈并的闭性以及普通积分与多重 zeta 值的数值独立性均未判定。
+
+\lead{证据范围}
+结论来自数学证明。可复算的精确计算核对图、有理恒等式和交矩阵。没有 Lean 证明或 Comparator 验收。
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\raggedright
+\setlength{\itemsep}{1pt}
+\bibitem{kthree} F. Brown and O. Schnetz, \emph{A K3 in $\phi^4$}, \arxiv{1006.4064v5}.
+\bibitem{framing} F. Brown and D. Doryn, \emph{Framings for graph hypersurfaces}, \arxiv{1301.3056v1}.
+\bibitem{panzer} E. Panzer and O. Schnetz, \emph{The Galois coaction on $\phi^4$ periods}, \arxiv{1603.04289v2}.
+\bibitem{coaction} F. Brown, \emph{Feynman amplitudes, coaction principle, and cosmic Galois group}, \arxiv{1512.06409v3}.
+\end{thebibliography}
+\endgroup
+\end{document}

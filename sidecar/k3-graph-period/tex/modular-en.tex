@@ -1,0 +1,153 @@
+\section{From the simplex to a quartic form}
+\label{sec:modular}
+
+\subsection{The first triangle}
+
+The graph \eqref{eq:edge} has nine vertices, sixteen edges and trivalent vertices $1,2,6,8$.
+For each proper vertex set $S$ with at least two vertices the number of internal edges is at most $2|S|-3$.
+This finite check uses just the subsets of $\{1,\ldots,9\}$ of sizes two through eight.
+It implies \eqref{eq:primitive} by applying the bound to each nontrivial component, with at most fifteen edges for a proper connected spanning subgraph.
+
+\input{graph}
+
+Set $\alpha_{16}=1$, write $x,y,z$ for the first three variables and let $K$ now denote the graph with these three \emph{edges} removed.
+Use the forest notation of Section~\ref{sec:sector} with terminals $1,3,4$ in this order, writing $p,q,r$ for the three two-forest polynomials.
+A tree uses zero, one or two edges of the triangle. With one edge it must join the two components of the forest on $K$. Thus
+\begin{equation}\label{eq:trianglepoly}
+    \begin{split}
+    \Psi_{G_8}&=Axyz+(p+q)xy+(p+r)xz+(q+r)yz+k(x+y+z),\\
+    Ak&=pq+pr+qr .
+    \end{split}
+\end{equation}
+Figure~\ref{fig:graph} gives a check at the all-ones point, where
+\[
+    \Psi_{G_8}(\ind)=285+2(430+180+174)+3\cdot 644=3785 .
+\]
+The code in \textsf{sector.py} compares this expansion monomial by monomial with the full spanning-tree sum and checks \eqref{eq:jacobian}.
+The counts can be obtained by taking subsets of the thirteen remaining edges of sizes $8,7,6$, retaining precisely forests meeting every component in a terminal and sorting by the induced partition.
+
+Invert $x,y,z$ to $X,Y',Z'$. The factor $(XY'Z')^{-2}$ of the absolute Jacobian cancels the factor from $\Psi_{G_8}^2$.
+The new denominator before squaring is
+\[
+    k(XY'+XZ'+Y'Z')+(q+r)X+(p+r)Y'+(p+q)Z'+A .
+\]
+Take $U=X+p/k$, $V'=Y'+q/k$ and $W'=Z'+r/k$. This gives \eqref{eq:density} with $L=k$, $H=A$.
+Now $\deg(ku)=13$ for each $u\in\{p,q,r\}$. Lemma~\ref{lem:sector} yields
+\begin{equation}\label{eq:physicalchain}
+    I=\sum_{u\in\{p,q,r\}}
+       \left[\int_{\alpha>0,\ 1<w<1+u^2/(Ak)}\theta_u\right]^{\m},
+    \qquad
+    \theta_u=\frac{\Omega_K}{ku}\wedge\dl w .
+\end{equation}
+The three inversions reverse orientation once in total and the change to $\xi$ reverses it once more.
+Each summand has twelve base coordinates and the interval in $w$. This is the only dimension reduction of the framed period in the proof.
+
+\subsection{Keeping the logarithmic coordinates}
+
+From here to \eqref{eq:logproduct} all equalities concern rational forms in function fields.
+For $f=f_1x+f_0$ and $g=g_1x+g_0$ write $[f,g]_x=f_1g_0-g_1f_0$. If this is nonzero then
+\begin{equation}\label{eq:dlog}
+    \frac{\dd x\wedge\nu}{fg}
+     =\dl(f/g)\wedge\frac{\nu}{[f,g]_x},
+    \qquad x=\frac{f_0-tg_0}{tg_1-f_1},\quad t=f/g ,
+\end{equation}
+where $\nu$ is a volume form in the remaining variables.
+This is differentiation of a fractional linear function. It includes the case of a constant factor.
+The inverse formula shows why the variable contributes an independent logarithmic differential.
+
+Put $s=\alpha_4$ and $m=q+r$. Vertex $1$ is a leaf in $K$, so
+\[
+    p=As+p_0,\qquad k=ms+k_0,\qquad
+    \partial_s A=\partial_s q=\partial_s r=0 .
+\]
+Indeed, omitting its incident edge isolates the leaf, leaving respectively a tree or a two-forest separating $3$ and $4$.
+Using \eqref{eq:trianglepoly} gives
+\begin{equation}\label{eq:fourth}
+    [k,p]_s=-qr,\qquad [k,q]_s=mq,\qquad [k,r]_s=mr .
+\end{equation}
+At $\alpha_5$ the ordered pairs $(q,r),(q,m),(r,m)$ give respectively $D_5,D_5,-D_5$ where $D_5=[q,r]_{\alpha_5}$.
+Together with \eqref{eq:fourth} this gives a common denominator up to sign. The signs in this comparison have no effect on the three plus signs in \eqref{eq:physicalchain}.
+
+\begin{lemma}[Reduction through edge eleven]\label{lem:reduce}
+For each $u$, applying \eqref{eq:dlog} at edges $4$ through $11$ gives eight independent logarithmic coordinates and, up to sign, the remaining four-form
+\begin{equation}\label{eq:fourform}
+    \frac{\dd x_0\wedge\dd y_0\wedge\dd u_0\wedge\dd z_0}{F_0},
+    \quad (x_0,y_0,u_0,z_0)=(\alpha_{12},\alpha_{13},\alpha_{14},\alpha_{15}).
+\end{equation}
+Here, with $\gamma=(1+z_0)u_0+z_0$,
+\begin{equation}\label{eq:F0}
+    \begin{split}
+    F_0={}&y_0^2z_0(\gamma+x_0+u_0x_0)\\
+           &+x_0(\gamma+y_0)(\gamma+x_0y_0+x_0+u_0x_0+z_0y_0+u_0y_0).
+    \end{split}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We give the finite polynomial calculation, which also follows the denominator in \cite[Corollary 57 and (31)]{kthree}.
+Retain $\alpha_{16}$ as a variable until the last specialization.
+Start with the complementary monomials enumerated for Figure~\ref{fig:graph}. Use \eqref{eq:fourth} and the displayed rule for $D_5$.
+For $i=6,\ldots,11$, factor $D_{i-1}=fg$ over $\Z$ with each factor of degree at most one in $\alpha_i$.
+Such a grouping can be found by listing the irreducible factors with repetitions, assigning each to one of the two products, and putting the content in the first.
+For a linear denominator take $g=1$. Compute
+\[
+    D_i=(\partial_{\alpha_i}f)g|_{\alpha_i=0}
+               -f|_{\alpha_i=0}(\partial_{\alpha_i}g).
+\]
+The following table gives the degrees and the sizes of the expanded supports for a choice with $D_{11}|_{\alpha_{16}=1}=-F_0$.
+\begin{center}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$i$ & $\deg_i f$ & $\deg_i g$ & $\# f$ & $\# g$ & $\# D_i$\\
+\midrule
+6  &1&0&3042&1&2162\\
+7  &1&1&130&44&498\\
+8  &1&1&44&23&102\\
+9  &1&0&102&1&85\\
+10 &1&1&5&21&52\\
+11 &1&1&13&5&29\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are exact products and differences. The supplementary certificate \textsf{modular.py} compares the whole specialized polynomial with \eqref{eq:F0}, including its sign.
+The nonzero final determinant also certifies that every previous step used a nonzero determinant.
+Equation \eqref{eq:dlog} at each step proves the assertion on forms.
+\end{proof}
+
+\subsection{The last determinant}
+
+Rename $u_0,z_0$ as $u',z'$ and set $x_0=\gamma x'$, $y_0=\gamma y'$. Then $F_0=\gamma^3 R$ with
+\begin{equation}\label{eq:R}
+    R=y'^2z'(1+x'+u'x')+
+         x'(1+y')(1+\gamma x'y'+x'+u'x'+z'y'+u'y').
+\end{equation}
+The Jacobian is $\gamma^2$. The denominator in the form is therefore $\gamma R$.
+Both factors are linear in $u'$. Formula \eqref{eq:dlog} gives the coordinate $\gamma/R$ and the determinant $P=[\gamma,R]_{u'}$.
+Write $J=\tri|_{d=1}$. Direct substitution gives
+\begin{align}
+    a&=1+(1+z')y',\qquad b=1+x',\qquad c=z',\notag\\
+    (1+c)P&=J(a,b,c),\qquad
+    \dd a\wedge\dd b\wedge\dd c=-(1+c)\,\dd x'\wedge\dd y'\wedge\dd z'.\label{eq:jaclast}
+\end{align}
+In particular for each of the three sectors there is a birational identification under which
+\begin{equation}\label{eq:logproduct}
+    \theta_u=\pm\beta\wedge\WedgeLog{10},
+      \qquad \beta=\frac{\dd a\wedge\dd b\wedge\dd c}{J(a,b,c)} .
+\end{equation}
+The ten coordinates are $w$, the eight ratios in Lemma~\ref{lem:reduce}, and $\gamma/R$.
+The triangular sequence of rational inverses proves their independence over $\Q(a,b,c)$.
+
+There is a useful check on the distinction between \eqref{eq:physicalchain} and \eqref{eq:logproduct}.
+On the original positive interior the last four edge parameters give $a>1$, $b>1$, $c>0$.
+As a quadratic in $b$, $J$ has positive leading coefficient $a+c$ and satisfies
+\[
+    J(a,0,c)=-ac(c+1)<0,\qquad J(a,1,c)=c(a-1)^2>0 .
+\]
+Its only positive root lies strictly between zero and one. Thus the positive parameters miss the quartic.
+A tube used to compute a residue there would be a different Betti chain.
+
+\begin{remark}
+For reproducibility one must keep the term $x'y'^2z'^2$ of $P$, as in \cite[(33)]{kthree}.
+It is absent in \cite[(98), v1]{framing}. The rescaling in \eqref{eq:jaclast} uses $y'=(a-1)/(1+c)$ and the pullback of \eqref{eq:fourform} retains the factor $\gamma$ in its denominator, unlike the literal expression in \cite[(107), v1]{framing}.
+Equations \eqref{eq:R}--\eqref{eq:jaclast} verify the needed identities directly. We do not require the implication between absolute cohomology groups in that argument.
+\end{remark}

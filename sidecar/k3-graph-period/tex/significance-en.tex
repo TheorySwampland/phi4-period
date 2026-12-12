@@ -1,0 +1,92 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\newif\ifChinese
+\Chinesefalse
+\newcommand{\TitleText}{Significance of the K3 subquotient and the finite-loop obstruction}
+\newcommand{\SubjectText}{What the positive integration chain retains and why the orbit crosses each finite cutoff from eight loops onward}
+\newcommand{\RunningTitle}{Significance of the K3 subquotient}
+\input{style}
+
+\begin{document}
+\articlehead{The K3 subquotient and the\\finite-loop obstruction}
+\begin{center}
+    \small\sffamily\color{sea}\bi{重要性说明}{Statement of significance}
+\end{center}
+\markboth{\bi{重要性说明}{Statement of significance}}{}
+
+\lead{Why the integration chain matters.}
+In massless scalar $\phi^4$ theory a primitive logarithmically divergent graph contributes a convergent projective integral to the study of renormalization.
+The polynomial $\Psi_G$ determines a hypersurface. Physics singles out both the integrand $\Omega_G/\Psi_G^2$ and the region where all edge parameters are positive.
+An arithmetic feature of the hypersurface can disappear on passage to the integrand, or when that integrand is paired with a particular chain.
+The minimal realization of a motivic amplitude records the information that survives both choices.
+
+\lead{What was already known.}
+Brown and Schnetz found a K3 surface $Y$ in the arithmetic of the eight-loop modular graph $P_{8,37}$ \cite{kthree}.
+Brown and Doryn identified the $(13,11)$ class of the Feynman form on the absolute complement and discussed the non-Tate consequence, explicitly distinguishing the relative question \cite[Theorem 5]{framing}.
+Panzer and Schnetz already described the non-Tate contribution as having conventional weight $12$ and asked how conjugates of that same weight could fit into the physical space \cite[§5.11]{panzer}.
+This is Hodge weight $24$.
+
+\lead{The result for the physical integral.}
+For the specified decompletion $G_8$ of the census graph, let $I$ be Brown's motivic amplitude and $M(I)$ its minimal object with both framings. Theorem 1.1 of the article proves
+\[
+    I\in F^{13}W_{24}\PR,\qquad
+    \cl{I}{24}\ne 0,\qquad
+    \grW{24}M(I)\simeq T(Y)(-11).
+\]
+Here $\PR$ is the full realization period ring, $F,W$ the Hodge and weight filtrations, and $T(Y)$ the rank-two transcendental part of $H^2(Y)$.
+The top quotient is exactly one copy. Its two types are $(13,11)$ and $(11,13)$.
+
+The proof cuts the positive simplex into three regions. In each, two variables give unit intervals, leaving a thirteen-dimensional form and a chain that still includes an interval with a moving endpoint.
+Rational changes of coordinates identify the highest Hodge line with the K3 residue and ten logarithmic differentials.
+The chains stay on the original relative models.
+In the finite-dimensional image of the actual pairings, strictness gives $F^{13}W_{23}=0$. The ordinary integral is positive, so its coefficient cannot vanish or remain solely in lower weight.
+No injectivity conjecture for numerical periods is used.
+
+\newpage
+\lead{Why a finite catalogue cannot close.}
+Let $\Vcut{h}$ be the rational span of the canonical amplitudes of all primitive $\phi^4$ graphs through $h$ loops, with no masses or external momenta.
+The full constant coaction of Brown \cite{coaction} tests whether all the corresponding Galois conjugates are in the span.
+Theorem 1.2 constructs a graph $G_h$ at every integer $h\geq 8$ with
+\[
+    \Delta_L\amp{G_h}\notin\OO(C_{0,0})\otimes_{\Q}\Vcut{h}.
+\]
+A double-triangle expansion increases the loop order by one, adds two logarithmic differentials and shifts the highest Hodge weight by four.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+\bi{截止}{Cutoff} & \bi{最高权商}{Highest quotient} & \bi{权}{Weight} & \bi{Hodge 型}{Hodge types}\\
+\midrule
+$8$ & $T(Y)(-11)$ & $24$ & $(13,11),\ (11,13)$\\
+$9$ & $T(Y)(-13)$ & $28$ & $(15,13),\ (13,15)$\\
+$h$ & $T(Y)(-(2h-5))$ & $4h-8$ & $(2h-3,2h-5),\ (2h-5,2h-3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Set $n=2h-3$. A bound from a trivalent vertex holds for \emph{every} input graph.
+After removing subrepresentations with both Hodge indices at most $n-1$, the image of $\Vcut{h}$ lies in $F^n$.
+The two-dimensional quotient in the table survives, but its intersection with this Hodge step is only a line.
+Even cancellations between terms of higher weight cannot supply the second direction within that cutoff.
+
+\lead{The distinction at infinite loop order.}
+Brown's conjecture asks for stability of $V=\bigcup_h\Vcut{h}$ \cite[Conjecture 2]{coaction}.
+The graph witnessing failure changes with $h$. A higher cutoff could supply a missing conjugate of a fixed earlier graph.
+For example, closure would require a finite combination in $W_{24}$ whose class lies in the specific copy for $G_8$ outside $F^{12}$.
+Theorems 8.1 and 9.3 force the same contributing graph to have at least nine loops, the requisite simple factor, a failure of the Hodge bound for the eight-loop cutoff, and vanishing $c_2$ at every prime for every deletion of its completion.
+These are necessary conditions. Closure of the union and numerical independence from multiple zeta values remain undecided.
+
+\lead{Evidence.}
+The proof is mathematical. Reproducible exact calculations check the graph, rational identities and intersection matrix. The results have no Lean or Comparator certification.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\raggedright
+\setlength{\itemsep}{1pt}
+\bibitem{kthree} F. Brown and O. Schnetz, \emph{A K3 in $\phi^4$}, \arxiv{1006.4064v5}.
+\bibitem{framing} F. Brown and D. Doryn, \emph{Framings for graph hypersurfaces}, \arxiv{1301.3056v1}.
+\bibitem{panzer} E. Panzer and O. Schnetz, \emph{The Galois coaction on $\phi^4$ periods}, \arxiv{1603.04289v2}.
+\bibitem{coaction} F. Brown, \emph{Feynman amplitudes, coaction principle, and cosmic Galois group}, \arxiv{1512.06409v3}.
+\end{thebibliography}
+\endgroup
+\end{document}
