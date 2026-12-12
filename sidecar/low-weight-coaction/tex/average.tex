@@ -1,0 +1,26 @@
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[x=1.37cm,y=1.37cm,draw=ink,line width=0.55pt,font=\small]
+    \begin{scope}[xshift=-27mm]
+      \fill[wash] (0,0)--(0.5,0.86603)--(1,0.57735)--(1,-0.57735)--(0.5,-0.86603)--cycle;
+      \draw[teal,densely dashed] (-1,0)--(0,0)--(0.5,0.86603) (0,0)--(0.5,-0.86603);
+      \draw (1,0.57735)--(0,1.1547)--(-1,0.57735)--(-1,-0.57735)--(0,-1.1547)--(1,-0.57735)--cycle;
+      \node at (0.56,0) {$s_1$};
+      \node at (-0.32,0.47) {$s_2$};
+      \node at (-0.32,-0.47) {$s_3$};
+      \node at (0,-1.46) {$S_3$};
+    \end{scope}
+    \begin{scope}[xshift=27mm]
+      \fill[wash] (0,0) rectangle (0.92,0.92);
+      \draw[teal,densely dashed] (0,-0.92)--(0,0.92) (-0.92,0)--(0.92,0);
+      \draw (-0.92,-0.92) rectangle (0.92,0.92);
+      \node at (0.46,0.46) {$(+,+)$};
+      \node at (-0.46,0.46) {$(\mathord{-},+)$};
+      \node at (0.46,-0.46) {$(+,\mathord{-})$};
+      \node at (-0.46,-0.46) {$(\mathord{-},\mathord{-})$};
+      \node at (0,-1.46) {$S_2\times S_2$};
+    \end{scope}
+  \end{tikzpicture}
+  \caption{\bi{两种二维面的对称性。左图按最大坐标分区，右图标出两个块内坐标差的符号。虚线只表示对称轴所在的分界。每个权函数均在整个面上积分。}{Symmetries of the two possible two-faces. The sectors record the largest coordinate on the left and the signs of the two within-block differences on the right. Dashed lines mark the ties. Each weight is integrated over the entire face.}}
+  \label{fig:average}
+\end{figure}

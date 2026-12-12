@@ -1,0 +1,5 @@
+/tex/.aux/
+/.build/
+/.standalone/
+__pycache__/
+.DS_Store

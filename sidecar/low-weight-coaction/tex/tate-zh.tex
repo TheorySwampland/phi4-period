@@ -1,0 +1,266 @@
+\section{由小面得到的混合 Tate 界}\label{sec:tate}
+
+本节证明 $M_G$ 的权至多七部分来自 $\Q$ 上的混合 Tate 动机。
+这个权界选出置换多面体中维数至多七的面。
+这样的面每个分块至多含八个元素。
+我们先考察相应的环面补，再对小面组成的整个复形取实现，保留记录扩张数据的面间映射。
+
+\subsection{行列式消元}
+
+在 $\Q$ 上的有理系数几何动机范畴中，记 $\DMT(\Q)$ 为 Tate 对象 $\Q(n)$（$n\in\Z$）生成的厚三角子范畴。
+它对张量积和对偶封闭。
+记簇 $S$ 的普通动机和紧支撑动机分别为 $\mathsf{M}(S)$ 和 $\mathsf{M}^{c}(S)$。
+若 $\mathsf{M}^{c}(S)$ 属于 $\DMT(\Q)$，就称 $S$ 为混合 Tate 簇。
+当 $S$ 光滑时，由对偶性可将条件等价地改写在 $\mathsf{M}(S)$ 上。
+对闭子簇 $H\subseteq S$ 有定位三角
+\begin{equation*}
+    \mathsf{M}^{c}(H)\longrightarrow \mathsf{M}^{c}(S)
+    \longrightarrow \mathsf{M}^{c}(S\setminus H)
+    \longrightarrow \mathsf{M}^{c}(H)[1].
+\end{equation*}
+因此三个簇中任意两个为混合 Tate 簇时，第三个也有此性质。
+下文沿有限闭过滤反复使用这一点，同时用到乘积公式以及仿射空间和分裂环面的混合 Tate 性质
+\cite[命题~4.1.5、4.1.7，推论~4.1.8，定理~4.3.7]{voevodsky}。
+
+\begin{lemma}\label{lem:tate-pivot}
+    记 $\mathcal{S}_{n}$ 为可逆对称 $n\times n$ 矩阵簇。
+    $\mathcal{S}_{n}$ 以及下列矩阵空间中的可逆开集均为混合 Tate 簇。
+    \begin{equation}\label{eq:tate-wheel}
+        \begin{pmatrix}
+            a & b & 0 & d \\
+            b & e & f & 0 \\
+            0 & f & g & h \\
+            d & 0 & h & i
+        \end{pmatrix}
+    \end{equation}
+\end{lemma}
+
+\begin{proof}
+    从单点 $\mathcal{S}_{0}$ 起，将 $\mathcal{S}_{n}$ 按第一行首个非零元所在的列 $j$ 分层。
+    若 $j=1$，取首个对角元作主元。
+    若 $j>1$，取指标 $1,j$ 上的主子块，其形如
+    $\left(\begin{smallmatrix}0&u\\u&v\end{smallmatrix}\right)$，其中 $u\ne 0$。
+    两种情形下重排指标后都可写成
+    \begin{equation*}
+        \begin{pmatrix} H & B \\ B^{\mathsf{T}} & C \end{pmatrix},
+        \qquad C'=C-B^{\mathsf{T}}H^{-1}B,
+    \end{equation*}
+    其中 $H$ 为所取的 $m$ 阶主子块。
+    $H,B$ 的参数空间是 $\Gm$ 与仿射空间的直积。
+    对称块 $C$ 的所有独立坐标都自由，故将 $C$ 换成 $C'$ 是此参数空间上的代数平移。
+    由行列式等于 $\det(H)\det(C')$，余下因子为 $\mathcal{S}_{n-m}$。
+    归纳即得第一个断言。
+
+    对 $\mathcal{S}_{3}$ 再指定 $(1,2)$ 元为常数 $c$，上述论证仍适用。
+    这个约束固定 $H$ 或 $B$ 中的一个元素，$C$ 仍然自由。
+    当 $c=0$ 时只有 $j=1,3$ 两种可能，当 $c\ne 0$ 时只有 $j=1,2$ 两种可能。
+    $H,B$ 的非空参数空间仍是仿射空间与分裂环面的直积。
+    若 $c$ 为基底上的可逆函数，将第一行和第一列各乘以 $c^{-1}$，便把这一族化为 $c=1$ 的常值族。
+
+    在 \eqref{eq:tate-wheel} 的 $a\ne 0$ 层，$a$ 的 Schur 补为三阶对称矩阵，恰有一个非对角元指定为 $-bd/a$，其余独立坐标自由。
+    分别按 $b$ 和 $d$ 是否为零分层，即可使用上面的计算。
+    在 $a=0$、$b\ne 0$ 层取指标 $1,2$ 上的主子块。
+    在 $a=b=0$ 层必有 $d\ne 0$，取指标 $1,4$ 上的主子块。
+    在这两种情形下，$H,B$ 都只受上述零与非零条件限制，余下的二阶对称块自由。
+    平移后两者均得到因子 $\mathcal{S}_{2}$。
+\end{proof}
+
+\subsection{小拟阵的环面补}
+
+设 $\mathcal{N}$ 是 $I$ 上的拟阵，基集为 $\mathcal{B}(\mathcal{N})$，令
+\begin{equation*}
+    B_{\mathcal{N}}(x)=\sum_{b\in\mathcal{B}(\mathcal{N})}\prod_{e\in b}x_e,
+    \qquad
+    \mathcal{T}_{\mathcal{N}}=
+    \bigl\{[x]\in\Gm^{I}/\Gm\mid B_{\mathcal{N}}(x)\ne 0\bigr\}.
+\end{equation*}
+记 $\Gm^{I}$ 中相应的开集为 $\widehat{\mathcal{T}}_{\mathcal{N}}$。
+当 $I\ne\varnothing$ 时，选定一个坐标便有
+$\widehat{\mathcal{T}}_{\mathcal{N}}\cong\mathcal{T}_{\mathcal{N}}\times\Gm$。
+当 $I=\varnothing$ 时，两者均按单点处理。
+
+\begin{lemma}\label{lem:small}
+    若 $\mathcal{N}$ 是图拟阵或余图拟阵且 $|I|\le 8$，则 $\mathcal{T}_{\mathcal{N}}$ 为混合 Tate 簇。
+    特别地，至多八条边的图的 $\Psi_G$ 在射影环面中的补具有此性质。
+\end{lemma}
+
+\begin{proof}
+    对 $|I|$ 作归纳，$|I|\le 1$ 时显然。
+    环面上逐坐标取逆交换拟阵与其对偶，因为
+    \begin{equation*}
+        B_{\mathcal{N}^{*}}(x)=
+        \left(\prod_{e\in I}x_e\right)B_{\mathcal{N}}(x^{-1}).
+    \end{equation*}
+    若拟阵为 $s$ 个非空分支的直和，则基多项式分解为乘积，在每个分支各选一个标记坐标便有
+    \begin{equation*}
+        \mathcal{T}_{\mathcal{N}}\cong
+        \Gm^{s-1}\times\prod_{\alpha=1}^{s}\mathcal{T}_{\mathcal{N}_{\alpha}}.
+    \end{equation*}
+    因此可设 $\mathcal{N}$ 是图拟阵且作为拟阵连通。
+    去掉孤立点后，表示它的图连通且没有自环和桥，因为自环或桥各自构成单元素拟阵分支。
+
+    假设基多项式在必要时取对偶后，可由较小的图拟阵或余图拟阵 $\mathcal{M}$ 的基多项式作代换 $x_e=x_1+x_2$ 得到。
+    其余坐标记为 $y$。
+    在 $x_1+x_2\ne 0$ 层，映射
+    \begin{equation*}
+        [y:x_1:x_2]\longmapsto
+        \left([y:x_1+x_2],\frac{x_1}{x_1+x_2}\right)
+    \end{equation*}
+    将环面补空间落在这一层上的部分同构地映到 $\mathcal{T}_{\mathcal{M}}\times(\A^{1}\setminus\{0,1\})$。
+    逆映射将 $x_e$ 分拆为 $tx_e,(1-t)x_e$。
+    在 $x_1+x_2=0$ 层，归一化为 $(x_1,x_2)=(1,-1)$。
+    多项式变为 $B_{\mathcal{M}}(y,0)$。
+    若 $e$ 属于每一组基，则此式恒为零，该层为空。
+    否则该层为 $\widehat{\mathcal{T}}_{\mathcal{M}\setminus e}$，因为不含 $e$ 的基恰为删除次式的基。
+    由归纳假设两层均为混合 Tate 簇。
+
+    对两条平行边，删去其一得到 $\mathcal{M}$，树多项式便有上述代换关系。
+    在简单图中，将二价顶点与其两条关联边缩并为一条边 $e$，则补树多项式满足这一代换关系。
+    事实上，含 $e$ 的树提升为同时含两条边的树，不含 $e$ 的树有两种提升，各自略去两条边中的一条。
+
+    只需再处理最小度至少三的简单图。
+    度数之和至多十六，故顶点数为四或五。
+    四点时图为 $K_4$。
+    五点时度列为 $(4,3,3,3,3)$，缺失的两条边互不相交，故图为四辐轮。
+
+    对这两张图，先允许边坐标为零，考虑 $\A^{I}$ 中树多项式的非零集。
+    由矩阵树定理，该多项式等于约化加权 Laplace 矩阵的行列式。
+    对 $K_4$ 去掉任意顶点，对四辐轮去掉轮心。
+    余下的边权取负给出非对角元，连到所去顶点的边权则使各对角元可独立指定。
+    这个可逆线性坐标变换分别给出任意三阶对称矩阵和 \eqref{eq:tate-wheel}。
+    引理~\ref{lem:tate-pivot} 适用于这两个仿射补。
+
+    对至少有一个零坐标的部分，按零坐标的数目作过滤。
+    设零坐标的指标恰为非空集 $J$，若删去 $J$ 后秩下降，则这一层为空。
+    否则该层为 $\widehat{\mathcal{T}}_{\mathcal{N}\setminus J}$，由归纳假设为混合 Tate 簇。
+    定位三角遂给出 $\widehat{\mathcal{T}}_{\mathcal{N}}$ 的混合 Tate 性质。
+    这个簇光滑，且将标记坐标取为一便得到向 $\mathcal{T}_{\mathcal{N}}$ 投影的截面。
+    因此 $\mathsf{M}(\mathcal{T}_{\mathcal{N}})$ 是其普通动机的直因子，结论得证。
+\end{proof}
+
+\subsection{混合 Tate 复形的实现}
+
+记逆变的上同调实现为 $R$，保留有理的 Betti 与 de Rham 空间、比较同构、过滤和实 Frobenius。
+对于光滑簇组成的有界复形，若微分由态射图形的带符号和给出，我们使用 \cite[第~1.5 节]{dg} 和 \cite{huber,corrigendum} 的构造。
+它将次数 $-p$ 的项送至第 $p$ 列的普通余链，将态射的图形送至拉回。
+Betti 复形由奇异余链总化得到，共轭作用于复点。
+在 de Rham 一侧，取相容的光滑紧化上的对数复形，并在 $\C$ 上与 Betti 余链比较。
+比较对复形态射具有函子性，这些态射包括按次数截段所得的商投影。
+与几何 Hodge 结构以及 Huber 实现的 Betti 和 de Rham 分量的一致性见 \cite[命题~4.2.7、4.4.2]{lecomte}。
+
+\begin{lemma}\label{lem:tate-realization}
+    实现函子 $\mathrm{real}\colon\MT(\Q)\to\HH$ 全忠实，其本质像对子商封闭。
+    若 $K\in\DMT(\Q)$，则对每个 $j$，$H^{j}R(K)$ 均属于这个本质像。
+\end{lemma}
+
+\begin{proof}
+    在 $\DMT(\Q)$ 上有一个有界 $t$ 结构，其心为混合 Tate 动机范畴 $\MT(\Q)$
+    \cite[第~1.1、1.6 节]{dg}。
+    在心上我们用协变实现 $\mathrm{real}$。
+    每个 Tate 对象的上同调实现都集中在零次，这条性质对迭代扩张封闭，故对心中的每个对象成立。
+    将 $R$ 作用于 $K$ 的 $t$ 截断塔遂得
+    \begin{equation*}
+        H^{j}R(K)\cong
+        \mathrm{real}\bigl((H_{\MT}^{-j}K)^{\vee}\bigr).
+    \end{equation*}
+    右边取对偶源于上同调的逆变约定。
+
+    为核对 \cite[命题~2.14]{dg} 的目标范畴，考虑 $\HH$ 中权分次均为 Tate 对象直和的对象组成的全子范畴。
+    由 $\gr^{W}$ 的正合性及每个 Tate 对象的单性，这个子范畴对子商封闭
+    \cite[第~3.1 节及注~3.2]{notes}。
+    对其中的对象 $V'$，可以恢复 de Rham 分次
+    \begin{equation*}
+        (V'_{\dR})_{n}=W_{-2n}V'_{\dR}\cap F^{-n}V'_{\dR}
+        \xrightarrow{\ \sim\ }\gr^{W}_{-2n}V'_{\dR}.
+    \end{equation*}
+    投影为满射是因为此权分次的型为 $(-n,-n)$，为单射是因为 $F^{-n}$ 在更低权上为零。
+    在这个分次上，从 de Rham 到 Betti 的比较为 $(2\pi i)^{-n}$ 乘以一个有理同构。
+    $\Q$ 只有一个复嵌入，且与共轭相容恰是实 Frobenius 条件。
+    这将上述子范畴连同态射识别为 \cite[第~2.13 节]{dg} 的混合 Tate Hodge 实现系统范畴。
+    该文命题~2.14 给出全忠实性及本质像对子对象的封闭性。
+    对偶性给出对商的封闭性。
+\end{proof}
+
+\subsection{普通面复形的截段}
+
+\begin{theorem}\label{thm:tate}
+    对任意常数型 motic 图 $G$，$W_7M_G$ 与 $W_7Q_G$ 均属于 $\MT(\Q)$ 在 $\HH$ 中的本质像。
+\end{theorem}
+
+\begin{proof}
+    沿用第~\ref{sec:face} 节的记号，设 $H\subseteq F$ 为 $\Pi$ 的非空面，且 $\dim F\le 7$。
+    设 $E_1,\ldots,E_s$ 为 $H$ 的有序分块，则
+    \begin{equation*}
+        \sum_{\alpha=1}^{s}(|E_\alpha|-1)=\dim H\le 7.
+    \end{equation*}
+    轨道环面的特征标格为各块上坐标和为零的格的直和，故每个块给出一个射影环面因子。
+    由初始基集的贪心描述，$\Psi_H$ 分解为各次式 $\mathcal{N}_\alpha$ 的基多项式的乘积，每个次式由余图拟阵先收缩此前各块再限制到 $E_\alpha$ 得到。
+    因此
+    \begin{equation*}
+        O_H\cong\prod_{\alpha=1}^{s}\mathcal{T}_{\mathcal{N}_\alpha}.
+    \end{equation*}
+    每个次式仍是余图拟阵，且至多有八个元素。
+    由引理~\ref{lem:small}，$O_H$ 为混合 Tate 簇。
+    对 $W_F$ 依次取维数不超过给定上界的各层 $O_H$ 的并，得到闭过滤，可知它也是混合 Tate 簇。
+    它光滑，故 $\mathsf{M}(W_F)\in\DMT(\Q)$。
+
+    这里对闭面取普通限制。
+    在光滑簇及有理系数有限对应的范畴 $\mathrm{SmCor}(\Q)_{\Q}$ 中，取有界复形 $K$，其各项和微分为
+    \begin{equation*}
+        K^{-p}=\bigoplus_{\codim F=p}[W_F],
+        \qquad
+        \partial_{H,F}=[F:H]\,\Gamma_{H,F}
+        \quad(H\subset F,\ \dim H=\dim F-1),
+    \end{equation*}
+    其中 $\Gamma_{H,F}$ 是包含映射 $W_H\hookrightarrow W_F$ 的图形，其余矩阵元为零。
+    更确切地，若 $\codim F=p$，则所示矩阵元从 $K^{-p-1}$ 的直和项 $[W_H]$ 映向 $K^{-p}$ 的直和项 $[W_F]$。
+    态射的图形到源的投影是有限态射。
+    经过余维二面区间的两条路径给出相同的复合图形，关联号相消。
+    因而在对应范畴中已有 $\partial^{2}=0$。
+    仍用同一记号表示这个复形在几何动机中的像。
+    引理~\ref{lem:hodge} 证明中的紧化 $B_I$ 及删去除子 $A'|_{B_I}$ 给出整个面图表和所有截段的相容延拓。
+    它们给出构造 $R$ 所用的普通对数复形。
+    依 \cite[第~1.5~节]{dg} 的约定，第 $p$ 列的对数权过滤先移为 $W'_m=W_{m+p}$，总化后再作 décalage。
+    对总次数 $p+q$ 的闭余链，由于总微分为零，第 $p$ 列的过滤条件就是属于 $W_{m-q}$。
+    在该列的上同调上，这给出 $H^q$ 的通常权 $m$，没有 Tate 扭转。
+
+    $K$ 的实现为
+    \begin{equation*}
+        R(K)\simeq
+        \operatorname{Tot}\left(
+            \RG(W)\longrightarrow
+            \bigoplus_{\codim F=1}\RG(W_F)\longrightarrow\cdots
+        \right)
+        \simeq\RG(W,D).
+    \end{equation*}
+    事实上，在 $D$ 上任一点，增广闭覆盖解析的茎是以经过该点的各边界分支为顶点的单纯形的增广复形。
+    在 $D$ 之外只余首项。
+    忘去过滤后的 de Rham 复形由引理~\ref{lem:column} 中 $\mathcal{P}$ 的导出整体截面计算，在 $\Omega^{\bullet}_{W_F}$ 上取普通拉回。
+    它的横向核为 $\Omega_W^{\bullet}(\log D)(-D)$，Hodge 过滤则由上面的相容紧化给出。
+    结合引理~\ref{lem:toric}，这一比较给出 $H^dR(K)$ 与 $M_G$ 在 $\HH$ 中的同构。
+
+    令 $c=\max(0,d-7)$。
+    在进入动机范畴前，记 $K_{<c}$ 为只保留次数 $-p$（$p<c$）的子复形，并令 $K_{\ge c}=K/K_{<c}$。
+    此商保留原次数以及余下各项间的全部微分。
+    按次数过滤可见，它由各个 $\mathsf{M}(W_F)$（$\dim F\le 7$）的移位经迭代扩张得到。
+    特别地，$K_{\ge c}\in\DMT(\Q)$。
+    逆变实现将商映射送至 $p\ge c$ 各列的包含映射，得到三角
+    \begin{equation*}
+        R(K_{\ge c})\longrightarrow R(K)\longrightarrow
+        R(K_{<c})\longrightarrow R(K_{\ge c})[1].
+    \end{equation*}
+    对 $p<c$，$R(K_{<c})$ 的列谱序列第一页上，第 $p$ 列对总次数 $d$ 的贡献为
+    \begin{equation*}
+        \bigoplus_{\codim F=p} H^{d-p}(W_F),
+        \qquad d-p\ge 8.
+    \end{equation*}
+    由光滑性，这些群的权至少为 $d-p$。
+    于是按列过滤给出 $W_7H^{d}R(K_{<c})=0$，参见 \cite[命题~10.4]{notes} 的权论证。
+    由权严格性，上述三角的长正合列与商映射 $M_G\to Q_G$ 给出满射
+    \begin{equation*}
+        W_7H^{d}R(K_{\ge c})\longrightarrow W_7M_G
+        \longrightarrow W_7Q_G.
+    \end{equation*}
+    由引理~\ref{lem:tate-realization}，两个目标都是同一个 $\MT(\Q)$ 对象的实现的子商。
+    由本质像对子商封闭即得定理。
+\end{proof}

@@ -1,0 +1,308 @@
+\section{A toric model of the graph pair}\label{sec:toric}
+
+For a connected matroid we use two compactifications of the same torus.
+The permutohedral variety records the order of the edge parameters and will allow us to integrate representatives on faces.
+The other, defined by the monomials of $\Psi_G$, makes series and parallel operations explicit.
+The toric geometry of sector decompositions and the convergence criterion for Mellin integrals are treated in \cite[Propositions~3.3, 3.5, 4.20, 4.23 and Remark~4.24]{schultka}.
+For a related description by toric relative homology in the theory of GKZ systems, see \cite[Sections~4--5]{nasrollahpoursamami}.
+We give the comparison with Brown's pair for the single polynomial $\Psi_G$, keeping track of the Betti class.
+
+\subsection{Comparison of the pair}
+
+Write $\mathcal{B}$ for the set of indicator vectors of complements of spanning forests, taking a spanning tree in each graph component.
+These are the bases of the cographic matroid.
+A matroid and its dual have the same components, since a direct sum dualizes componentwise.
+Thus even a connected graph can have several matroid components.
+Put
+\begin{equation*}
+    \Psi_G=\sum_{b\in\mathcal{B}}x^{b},\qquad
+    P=\conv(\mathcal{B}),\qquad
+    T=\Gm^{E}/\Gm,\qquad
+    L=\ker\bigl(\Z^{E}\xrightarrow{\sum}\Z\bigr).
+\end{equation*}
+The character lattice of $T$ is $L$.
+The ratios of the monomials define a map to projective space.
+Set
+\begin{align*}
+    X&=\overline{\bigl\{[x^{b}]_{b\in\mathcal{B}}\mid x\in T\bigr\}}
+          \subset\PP^{|\mathcal{B}|-1},\\
+    U&=X\cap\Bigl\{\sum_{b}z_{b}\ne 0\Bigr\},\qquad
+    D_X=U\cap\Bigl\{\prod_{b}z_{b}=0\Bigr\}.
+\end{align*}
+The same notation applies to any matroid basis polynomial.
+In the connected case the differences of bases generate $L$.
+Indeed, for elements $i,j$ in a circuit, extend the circuit minus $i$ to a basis.
+Its fundamental circuit for $i$ is the given circuit, so one can insert $i$ in place of $j$.
+Such differences generate $L$ by connectedness.
+Thus $T$ maps isomorphically to the dense torus of $X$ and $\dim P=d$.
+The open set $U$ is affine and may be singular.
+
+Let $Z$ be the smooth projective toric variety of the braid fan in $\R^{E}/\R\mathbf{1}$.
+Its cones record weak orders on the coordinates.
+Write $\partial Z=Z\setminus T$ and put
+\begin{equation*}
+    Y=\overline{\{\Psi_G=0\}\cap T}^{\,Z},\qquad
+    W=Z\setminus Y,\qquad D=W\setminus T,\qquad T^{\circ}=W\cap T .
+\end{equation*}
+All boundaries are reduced.
+We orient $T(\R)_{>0}$ by the invariant volume form $\nu=\Omega_G/\prod_{e}x_e$, with the edge order used for $\sigma_G$.
+
+\begin{lemma}\label{lem:toric}
+    The monomial map extends to $Z$ and to Brown's $P^G$, with inverse image of the hyperplane $\sum_b z_b=0$ equal to $Y$ and $Y_G$, respectively.
+    In every degree there is a comparison in $\HH$
+    \begin{equation}\label{eq:toric-comparison}
+        H^{i}(U_G,D_G)\simeq H^{i}(W,D),
+    \end{equation}
+    which in degree $d$ identifies the functional $\sigma_G$ with integration over the closure of the positive torus.
+    For a connected matroid both sides are obtained by pullback from $H^i(U,D_X)$, with the same positive framing.
+\end{lemma}
+
+\begin{proof}
+    The braid fan refines the normal fan of $P$, allowing lineality in the latter.
+    Indeed, to maximize a weight on bases, order the elements by decreasing weight and extend an independent set greedily.
+    This attains the rank of every prefix, and summation by parts shows that equality at the strict drops characterizes all maximizers.
+    Applying this to the negative of the valuation vector, we find in each maximal toric chart a single monomial attaining the minimum order along every coordinate divisor.
+    After division by this monomial, the projective coordinates are regular and include $1$.
+    Their sum is nonzero at the fixed point and has no boundary component in its zero divisor.
+    This gives the asserted extension on $Z$.
+
+    Brown's coordinate blowups give a smooth projective toric variety with full toric boundary \cite[Section~5.1 and Definitions~6.3--6.4]{brown}.
+    Each orbit contains a point of the closure of the positive torus, obtained by approaching it along a one-parameter subgroup.
+    By \cite[Theorem~6.7]{brown} this closure misses $Y_G$.
+    Consequently $Y_G$ contains no orbit and is the closure of the torus zero locus.
+    In particular, a monomial factor from a self-loop contributes no component to $Y_G$, in agreement with \cite[Lemma~9.2]{brown}.
+    On a fixed-point chart factor out the coordinatewise minimum powers from the monomials.
+    The sum of the remaining monomials cuts out this closure, since they have no common coordinate factor and their coefficients are positive.
+    At the fixed point the sum is nonzero, so one of the monomials is a unit.
+    This gives the morphism $P^G\to X$ and identifies the pullback of the hyperplane.
+
+    Take a common smooth projective toric refinement of $P^G$ and $Z$, for instance by normalizing the closure of the diagonal torus in their product and applying \cite[Theorem~11.1.9]{cox}.
+    On the refinement the two morphisms to $X$ agree on $T$, hence everywhere.
+    Their polar divisors therefore coincide, and the reduced inverse images of the two toric boundaries are the full boundary of the refinement.
+    Removing the common divisor gives proper maps of pairs which are isomorphisms off the relative boundaries.
+    For connected matroids the maps to $(U,D_X)$ also have these properties.
+    Indeed, on each chart a nonzero cone mapping to the dense torus would annihilate every basis difference.
+
+    For any such map $f:(S',B')\to(S,B)$, with $B'=f^{-1}(B)$ as sets, let $j',j$ denote the inclusions of the respective open complements.
+    The natural map $j_!\Q\to Rf_*j'_!\Q$ is an isomorphism off $B$.
+    At a point of $B$ the target stalk vanishes by proper base change, since the entire fibre is in $B'$.
+    Thus relative pullback is a Betti isomorphism.
+    It is an isomorphism in $\HH$ by functoriality and faithfulness of the exact Betti functor.
+    For singular pairs we use the usual simplicial construction of relative cohomology \cite[Sections~8.2--8.3, especially (8.3.8)--(8.3.9)]{deligne}, taking resolutions and algebraic de Rham complexes over $\Q$.
+
+    On the positive domains all these proper maps have degree one on the interior and send the boundary to the boundary.
+    For $X$ the map $\mu([z_b])=\sum_b b z_b/\sum_b z_b$ identifies the positive closure $X_{\geq 0}$ with $P$.
+    Indeed the charts of $Z$ show that the surviving indices on an orbit are the bases on a face $J\subset P$.
+    Its positive part is parametrized by $z_b=\exp\langle b,u\rangle$ for $b\in J\cap\mathcal{B}$ and $u\in\operatorname{span}(J-J)$.
+    For $y\in\relint J$ the function
+    \begin{equation*}
+        u\longmapsto\log\sum_{b\in J\cap\mathcal{B}}\exp\langle b-y,u\rangle
+    \end{equation*}
+    has gradient $\mu([z_b])-y$.
+    It is strictly convex because the differences span the parameter space. Since $J-y$ contains a ball about zero in that space, the function tends to infinity with $\|u\|$.
+    Thus it has a unique minimum.
+    This gives a bijection face by face, hence a homeomorphism by compactness.
+    The pushforward of the relative fundamental class is therefore the required class.
+\end{proof}
+
+\subsection{Convergent representatives}
+
+We now work on the smooth model.
+This step uses the full dimension of the basis polytope.
+The boundary conditions on a form and the conditions ensuring convergence of its integral will come from the same strict inequalities.
+
+\begin{lemma}\label{lem:global}
+    Suppose the matroid is connected and $N\geq 2$.
+    Every class in $H^{d}_{\dR}(W,D)$ has a representative with zero boundary data which is a finite rational linear combination of the absolutely integrable forms
+    \begin{equation}\label{eq:interior-form}
+        \frac{x^{a}}{\Psi_G^{k}}\,\nu,\qquad
+        k\geq 1,\qquad a\in\relint(kP)\cap\Z^{E}.
+    \end{equation}
+    Moreover, for $i>d$ one has $H^{i}(W,D)=0$.
+\end{lemma}
+
+\begin{proof}
+    In the relative de Rham complex of \cite[Section~10.2]{notes}, take the alternating restrictions of ordinary forms to intersections of boundary components.
+    Its horizontal cohomology is concentrated in column zero, where it is $\Omega_W^{\bullet}(\log D)(-D)$.
+    To see this, write $D$ locally as $t_1\cdots t_s=0$.
+    For a differential monomial $\dd t_I$ with $i\in I$, the restriction to $t_i=0$ vanishes automatically.
+    In the remaining coordinates the alternating restriction complex of the coordinate hyperplanes is exact in positive columns, with initial kernel generated by $\prod_{i\leq s,\,i\notin I}t_i$.
+    This can also be checked on each monomial in the completed local ring.
+    The resulting kernel in degree $d$ is the entire sheaf of regular top forms.
+
+    On $Z$ the logarithmic differentials of characters give
+    \begin{equation*}
+        \Omega_Z^{q}(\log\partial Z)(-\partial Z)
+            \simeq \OO_Z(-\partial Z)\otimes_{\Q}\bigwedge^{q}L_{\Q},
+        \qquad \OO_Z(-\partial Z)\simeq\omega_Z .
+    \end{equation*}
+    Here $L_{\Q}=L\otimes_{\Z}\Q$.
+    The line bundle $\OO_Z(Y)$ is nef and big, as the pullback of $\OO_X(1)$ along a birational morphism.
+    Toric Kawamata--Viehweg vanishing \cite[Theorem~3.4]{mustata} gives $H^i(Z,\omega_Z(kY))=0$ for $i>0$ and $k\geq 1$.
+    For the inclusion $h:W\hookrightarrow Z$ the complement is an effective Cartier divisor, so $h$ is affine and
+    \begin{equation*}
+        h_{*}(\omega_Z|_{W})=\varinjlim_{k\geq 1}\omega_Z(kY).
+    \end{equation*}
+    Cohomology commutes with this limit, as one sees on a finite affine cover of $Z$.
+    Thus every term of the relative logarithmic complex on $W$ is acyclic for global sections.
+    This argument allows singular $Y$ and requires no affineness of $W$.
+
+    It remains to describe the coefficient space $\Gamma(W,\OO_W(-D))$.
+    Fix $b_0\in\mathcal{B}$ and on $T$ put $f=x^{-b_0}\Psi_G$.
+    For a primitive ray generator $v$ of the braid fan,
+    \begin{equation*}
+        \operatorname{ord}_{v}(f)=\min_{b\in\mathcal{B}}\langle v,b-b_0\rangle .
+    \end{equation*}
+    Distinct terms of minimum order become distinct characters on the orbit after removal of a common monomial, so cannot cancel identically.
+    Multiplying a section with poles bounded by $kY$ by $f^k$ gives a Laurent polynomial on $T$.
+    Write its exponents as $a-kb_0\in L$.
+    Applying the same order computation to this polynomial, the required vanishing on the boundary is equivalent, term by term, to
+    \begin{equation*}
+        \langle v,a-kb_0\rangle>
+        k\min_{b\in\mathcal{B}}\langle v,b-b_0\rangle
+        \qquad (\forall v).
+    \end{equation*}
+    Since the fan refines the normal fan and $P$ has dimension $d$, these inequalities say precisely that $a\in\relint(kP)$.
+    Conversely they give a regular section on $W$ vanishing along $D$.
+    Taking global sections therefore gives a complex of length $d$ whose top term is spanned by \eqref{eq:interior-form}.
+    The inclusion of the horizontal kernel above puts these forms in column zero with every boundary component zero.
+
+    Finally, on $\R^{E}_{0}=\{u\mid\sum_e u_e=0\}$ the relative interior condition gives some $\epsilon>0$ such that
+    \begin{equation*}
+        0<\frac{\exp\langle a,u\rangle}{\Psi_G(e^{u})^{k}}
+           \leq \exp\Bigl(\langle a,u\rangle-k\max_{b}\langle b,u\rangle\Bigr)
+           \leq \exp(-\epsilon\|u\|).
+    \end{equation*}
+    Under $x=e^u$ the pullback of $\nu$ is a constant volume form, proving absolute convergence.
+\end{proof}
+
+To locate the physical form, write $a(S)=\sum_{e\in S}a_e$.
+By the greedy argument for spanning forests, $P$ is defined by $a(E)=h_G$ and, for every nonempty proper $S\subset E$, the inequality $a(S)\geq h_S$.
+Indeed the maximum forest size in $S$ is $|S|-h_S$, and the bounds for all prefixes can be attained simultaneously.
+For a connected matroid with $N\geq 2$, every such inequality is strict in the relative interior, and each coordinate lies strictly between $0$ and $1$ there.
+Thus at $k=2$ the sole possible exponent is $\mathbf{1}$, giving $\Omega_G/\Psi_G^2$ exactly under the primitive logarithmic conditions.
+These conditions force matroid connectedness, since the strict inequalities for two complementary unions of components would contradict $N=2h_G$.
+The lemma itself puts no bound on $k$.
+
+\subsection{Relative scales}
+
+For a matroid component $C$ put $d_C=|C|-1$.
+Write $(W_C,D_C)$ for its smooth pair, taking $(\operatorname{Spec}\Q,\varnothing)$ for a singleton.
+In that case its polynomial is $1$ or one variable.
+
+\begin{lemma}\label{lem:scale}
+    If the matroid has components $C_1,\ldots,C_s$, then as graded realizations
+    \begin{equation}\label{eq:relative-scale}
+        H^{\bullet}(U_G,D_G)\simeq
+        \bigotimes_{i=1}^{s}H^{\bullet}(W_{C_i},D_{C_i})
+        \otimes H^{\bullet}_{c}\bigl(\Gm^{s-1}\bigr).
+    \end{equation}
+    In degree $d$ the simplex pairs only with the summand of degrees $d_{C_i}$ on the components and degree one on each relative scale.
+    There it is the product of the component functionals and the unit framings of $H_c^1(\Gm)=\QQ$, with the product orientation.
+\end{lemma}
+
+\begin{proof}
+    Choose $e_i\in C_i$ and split $T$ by the component projective coordinates and the ratios $x_{e_i}/x_{e_s}$ for $i<s$.
+    Compactify by $\prod_i Z_{C_i}\times(\PP^1)^{s-1}$.
+    Since $\Psi_G=\prod_i\Psi_{C_i}$, the torus zero locus extends to the union of the polar divisors from the components.
+    This union contains no orbit.
+    On a common smooth projective toric refinement with $Z$ neither polar pullback has a boundary component, because the image of a boundary divisor is an orbit closure.
+    The two pullbacks agree on $T$ and hence everywhere.
+    The proper comparison in Lemma~\ref{lem:toric} applies, and Künneth for pairs gives \eqref{eq:relative-scale} with a factor $H^\bullet(\PP^1,\{0,\infty\})$ for each ratio.
+
+    The positive domain becomes the product of the closed positive domains of the components and $s-1$ copies of the interval $[0,\infty]$.
+    Its fundamental class is the exterior product, which selects the indicated multidegree.
+    The connecting map from the two endpoints identifies the class of $(0,1)$ modulo constants with the generator pairing to $1$ on the oriented interval.
+    This gives the stated normalization.
+    The degree-two class $H_c^2(\Gm)=\Q(-1)$ is retained in the graded formula.
+\end{proof}
+
+\subsection{Series and parallel extension}
+
+Brown proposed the corresponding relation on spaces of graph periods in \cite[Section~9.4]{brown}.
+Tapušković constructed an edge-subdivision morphism and explicitly stated the resulting invariance of the graph period space in the absence of kinematics \cite[Proposition~1.2, Corollary~1.3 and the discussion after (10)]{tapuskovic}.
+For the numerical relation see also \cite[Lemma~2]{panzer}.
+The calculation in all degrees rests on a deformation retraction of the affine open $U'$ of the extended matroid onto the section $s_0(U)$ defined below.
+
+\begin{lemma}\label{lem:series}
+    Start with a connected matroid on at least two elements and replace $x_e$ in its basis polynomial by $x_1+x_2$, or perform the dual operation.
+    Denote the resulting monomial pair by $(U',D'_X)$.
+    There is a homotopy equivalence $U'(\C)\simeq U(\C)$ and, in every degree, an isomorphism in $\HH$
+    \begin{equation}\label{eq:series-shift}
+        H^{j+1}(U',D'_X)\simeq H^{j}(U,D_X)
+    \end{equation}
+    compatible with the positive functionals after a choice of orientation.
+    In particular, for a graph obtained from two parallel edges by series and parallel extensions, $U(\C)$ is contractible and $H^{\bullet}(U,D_X)$ is concentrated in degree $d$, where it is $\QQ$ with its unit framing.
+\end{lemma}
+
+\begin{proof}
+    Duality replaces $b$ by $\mathbf{1}-b$ and acts by inversion on $T$.
+    Relabelling the projective coordinates identifies the two monomial pairs and their positive domains, with orientation sign $(-1)^d$.
+    We may thus consider just the substitution $x_e=x_1+x_2$.
+    For the complement-of-tree polynomial this is edge subdivision.
+    In the matroid of the displayed bases it adds a parallel copy of $e$, preserving connectedness.
+
+    Normalize the sum of projective coordinates to one on each affine open.
+    On $U$, separate the bases containing $e$ from the others and write the resulting two coordinate groups as $(u,y)$.
+    On $U'$ the groups are $(u_1,u_2,y)$.
+    The matrix with columns $u_1,u_2$ has rank at most one, first on the dense torus and then on the closure.
+    There are maps
+    \begin{align*}
+        p:U'&\longrightarrow U,&
+        (u_1,u_2,y)&\longmapsto(u_1+u_2,y),\\
+        s_t:U&\longrightarrow U',&
+        (u,y)&\longmapsto(tu,(1-t)u,y),\qquad t\in\A^1 .
+    \end{align*}
+    The formulas preserve the normalized sum and take values in the stated varieties by substitution on a dense open and passage to the closure.
+    In particular $p$ is defined even when $u_1=-u_2$.
+
+    Write $S_i=s_i(U)$ for $i=0,1$ and let $B'$ be the union of the loci where some $y_j=0$ or some row $(u_{1j},u_{2j})$ vanishes.
+    The rank condition gives
+    \begin{equation*}
+        D'_X=B'\cup S_0\cup S_1,\qquad
+        S_0\cap S_1\subset B',\qquad s_i^{-1}B'=D_X,\qquad p(B')\subset D_X .
+    \end{equation*}
+    Indeed, outside $B'$ a zero entry of one column forces that entire column to vanish.
+    The homotopy
+    \begin{equation*}
+        (u_1,u_2,y)\longmapsto
+        \bigl(\lambda u_1,u_2+(1-\lambda)u_1,y\bigr),\qquad \lambda\in\A^1,
+    \end{equation*}
+    joins $s_0p$ to the identity and preserves $B'$.
+    It preserves $U'$ by the same substitution argument.
+    Hence $p$ gives the absolute homotopy equivalence and identifies $H^j(U',B')$ with $H^j(U,D_X)$ by pullback.
+
+    The two sections and relative Mayer--Vietoris for this cover give $H^j(D'_X,B')\simeq H^j(U,D_X)^{\oplus 2}$.
+    Since $ps_i$ is the identity, restriction from $H^j(U',B')$ is the diagonal.
+    In the exact sequence of the triple $(U',D'_X,B')$ the next restriction is also injective.
+    Thus $H^{j+1}(U',D'_X)$ is the cokernel of the diagonal, identified by the difference of the two entries as in \eqref{eq:series-shift}.
+    This includes $j=-1$, with negative cohomology zero.
+    The maps inducing the isomorphisms are algebraic pullbacks and connecting morphisms of pairs, so the calculation holds in $\HH$.
+
+    On positive domains $(t,z)\mapsto s_t(z)$ maps $[0,1]\times X_{\geq 0}$ onto $X'_{\geq 0}$ with degree one for the product orientation.
+    Its interior inverse uses $t=x_1/(x_1+x_2)$.
+    The side boundary maps into $B'$. Writing $\sigma$ for the original positive class, the remaining boundary is $(s_1)_*\sigma-(s_0)_*\sigma$.
+    This is dual to the difference used above.
+    For the initial pair of parallel edges, $U=\A^1$ and $D_X=\{0,1\}$.
+    The interval gives the unit on its only relative cohomology, $H^1=\QQ$.
+    Induction proves the last assertion.
+\end{proof}
+
+\begin{remark}\label{rem:banana}
+    For clarity we compute the three-edge banana directly in Brown's model.
+    Here $\Psi_G=x_1x_2+x_1x_3+x_2x_3$ and $P^G$ is the blowup of $\PP^2$ at the three coordinate points.
+    Inversion of the torus extends to this surface, since negation preserves its braid fan.
+    It interchanges $Y_G$ and the strict transform of the line $x_1+x_2+x_3=0$, preserving the full boundary.
+    The line misses all three centers, so after inversion $U_G$ is the blowup of $\A^2$ at three points.
+    The boundary is a hexagon of three exceptional projective lines alternating with three affine lines.
+    Thus
+    \begin{equation*}
+        H^1(U_G)=0,\qquad H^1(D_G)=\QQ,\qquad
+        H^2(U_G)\simeq\Q(-1)^{\oplus 3}\simeq H^2(D_G).
+    \end{equation*}
+    The degree-two restriction has matrix $-I_3$ in the exceptional divisor classes and the degree coordinates on the projective lines.
+    Exactness gives $M_G\simeq\QQ$.
+    For the other middle graph of \cite[Section~9.3, p.~530]{brown}, with polynomial $x_1(x_2+x_3)$, Lemma~\ref{lem:scale} gives the same $M_G$ and places $\Q(-1)$ in relative degree three.
+    For both graphs the parenthesis there gives an additional summand $\Q(-1)$ in degree two.
+    Our calculation agrees with the conclusion there that all simplex periods are rational.
+\end{remark}

@@ -1,0 +1,306 @@
+\section{The face complex with normal logarithmic forms}
+\label{sec:face}
+
+We use two operations on a face.
+In the complex we restrict the coefficients of logarithmic forms, retaining the logarithmic differentials of all ambient characters.
+For integration we then pull the resulting forms back to a real affine face.
+The first operation gives a filtration by mixed Hodge substructures, and the second computes the simplex pairing.
+
+\subsection{Restriction to a face}
+
+Use the Euclidean structure on $L_{\R}=\{u\in\R^{E}\mid\sum_{e}u_{e}=0\}$.
+Let $\Pi$ be the permutohedron obtained by centring the convex hull of the permutations of $(1,\ldots,N)$ at the origin.
+We use the braid fan of Section~\ref{sec:toric} with initial terms of \emph{maximum} weight, so that $x=\exp(tu)$ selects the exponents maximizing $\langle b,u\rangle$ as $t\to+\infty$.
+An ordered partition $(E_{1},\ldots,E_{p+1})$, read from highest to lowest weight, determines a nonempty face $F$ of dimension $r=d-p$.
+Write $Z_{F}$ for the corresponding orbit closure in $Z$, $W_{F}=Z_{F}\cap W$, $i_{F}\colon W_{F}\hookrightarrow W$, and $O_{F}$ for the intersection of the orbit itself with $W$.
+Thus $W_{\Pi}=W$ and $O_{\Pi}=T^{\circ}$.
+
+Let $\mathcal{B}_{F}$ consist of the maximizing bases for this weak order.
+Write $J_{a}=E_{1}\cup\cdots\cup E_{a}$ and $J_{0}=\varnothing$.
+The greedy rule characterizes these bases by $b(J_{a})=\rk(J_{a})$ for every $a$, with rank taken in the cographic matroid.
+Indeed, consecutive weight differences are positive at the block breaks, and one can attain all the prefix ranks simultaneously by extending bases.
+Consequently $\mathcal{B}_{F}$ is a product of basis sets, the factor for block $a$ coming from contraction of $J_{a-1}$ followed by restriction to $E_{a}$.
+Set
+\begin{equation*}
+    P_{F}=\conv(\mathcal{B}_{F}),\qquad
+    \Psi_{F}=\sum_{b\in\mathcal{B}_{F}}x^{b},\qquad
+    A_{F}=\sum_{k\geq 0}\ \sum_{a\in kP_{F}\cap\Z^{E}}
+    \Q\,\frac{x^{a}}{\Psi_{F}^{k}}.
+\end{equation*}
+Here $\dim P_{F}$ may be smaller than $r$.
+The sum defining $A_{F}$ is taken in the function field of the orbit.
+The ratios are invariant under rescaling each block independently, and $k=0$ gives constants.
+
+For $H\subseteq F$ the restriction $\rho_{FH}$ sends $x^{a}/\Psi_{F}^{k}$ to $x^{a}/\Psi_{H}^{k}$ if $a\in kP_{H}$, and to zero otherwise.
+On $\ell_{m}=\dlog x^{m}$ for $m\in L$ it acts as the identity.
+Orient every face, using the orientation of the positive logarithmic coordinates for $\Pi$, and write $[F:H]$ for the boundary incidence number of a facet $H$ of $F$.
+Define the total complex $C$ by
+\begin{equation}
+    \label{eq:face-complex}
+    \begin{aligned}
+        C^{p,q}&=\bigoplus_{\codim F=p}A_{F}\otimes_{\Q}\bigwedge^{q}L_{\Q},&
+        \mathcal{D}&=\delta+(-1)^{p}\dd_{\log},\\
+        (\delta\eta)_{H}&=\sum_{F\supset H,\ \codim F=p}[F:H]\rho_{FH}\eta_{F}
+        &&(\codim H=p+1).
+    \end{aligned}
+\end{equation}
+The vertical differential $\dd_{\log}$ differentiates the coefficients in logarithmic coordinates and kills the $\ell_{m}$.
+Denote by $C_{\leq s}$ the subcomplex in columns $p\geq d-s$, consisting of faces of dimension at most $s$.
+
+\subsection{Comparison of the column filtration}
+
+\begin{lemma}
+    \label{lem:column}
+    The complex $C$ computes $H^{\bullet}_{\dR}(W,D)$.
+    Under comparison the decreasing filtration by columns induces a filtration by mixed Hodge substructures.
+    Its first page on the Betti side is
+    \begin{equation}
+        \label{eq:face-column}
+        E_{1}^{p,q}\cong\bigoplus_{\codim F=p}
+        \bigoplus_{b=0}^{p}H^{q-b}(O_{F},\Q)(-b)^{\oplus\binom{p}{b}} .
+    \end{equation}
+    The summand indexed by $b$ has weights at least $q+b$.
+\end{lemma}
+
+\begin{proof}
+    Put $\mathcal{L}^{\bullet}=\Omega_{W}^{\bullet}(\log D)$ and $D_{F}=W_{F}\setminus O_{F}$.
+    Use the following two complexes of sheaves with horizontal incidence differential, writing the column of index $p$ in each case.
+    \begin{equation*}
+        \mathcal{P}^{p,\bullet}=\bigoplus_{\codim F=p}i_{F*}\Omega_{W_{F}}^{\bullet},
+        \qquad
+        \mathcal{N}^{p,\bullet}=\bigoplus_{\codim F=p}i_{F*}
+        \bigl(\mathcal{L}^{\bullet}\otimes_{\OO_{W}}\OO_{W_{F}}\bigr).
+    \end{equation*}
+    In the second expression we tensor each term and descend the differential.
+    Indeed, $\dd t=t\,\dlog t$ for each boundary coordinate $t$, so the ideal of every intersection is stable under logarithmic differentiation.
+    The same identity gives a natural map $\mathcal{P}\to\mathcal{N}$ by lifting ordinary differentials locally.
+
+    Both horizontal complexes resolve $\mathcal{L}^{\bullet}(-D)$ in column zero, in each form degree.
+    For $\mathcal{N}$ this is the alternating resolution of the ideal of a union of coordinate hyperplanes tensored with a locally free sheaf.
+    For $\mathcal{P}$, a monomial in the differentials already vanishes on the components whose $\dd t$ it contains, and one applies that resolution to the remaining components.
+    Locally the resolution is exact by grouping power series monomials according to the coordinates on which they vanish, or by successive restriction to coordinate hyperplanes.
+    The incidence signs agree with the alternating signs up to changing the generators for the faces, since the faces containing a given face form a Boolean interval and the two paths around each square have opposite signs.
+    The map $\mathcal{P}\to\mathcal{N}$ is the identity on the common kernel.
+    The ordinary closed cover in $\mathcal{P}$ computes the relative de Rham complex.
+
+    The toric logarithmic frame identifies the terms on $W_{F}$ in $\mathcal{N}$ with $\OO_{W_{F}}\otimes_{\Q}\bigwedge^{q}L_{\Q}$.
+    On the smooth projective toric variety $Z_{F}$ the divisor $Y|_{Z_{F}}$ is cut out by a section of a globally generated line bundle with polytope $P_{F}$ up to translation.
+    Dividing the sections of its $k$-th power by the $k$-th power of the defining section gives precisely the displayed ratios.
+    At the generic point of $Z_{H}$ a vertex monomial of $P_{H}$ trivializes the line bundle.
+    Restriction keeps exactly the lattice monomials of $kP_{H}$, proving the formula for $\rho_{FH}$ even when $P_{H}=P_{F}$.
+    Demazure vanishing \cite[Theorem~9.2.3]{cox} and the direct limit over pole orders give $\Gamma(W_{F},\OO)=A_{F}$ and $H^{i}(W_{F},\OO)=0$ for $i>0$.
+    Thus $\Gamma(W,\mathcal{N})=C$ computes derived sections for every column truncation.
+
+    Write $j\colon T^{\circ}\hookrightarrow W$.
+    In the heart of the constructible $t$-structure on the derived category of mixed Hodge modules on $W_{\C}$, take the augmented closed cover
+    \begin{equation*}
+        \mathcal{A}^{p}=\bigoplus_{\codim F=p}i_{F*}\Q_{W_{F}},
+        \qquad S_{p}=\ker(\mathcal{A}^{p}\xrightarrow{\delta}\mathcal{A}^{p+1}).
+    \end{equation*}
+    We use unshifted constant objects.
+    Closed direct images and inverse images preserve this heart \cite[Remark~4.6]{saito}, \cite[\S3.2]{petersen}.
+    At a boundary point the rational stalk complex is the augmented cochain complex of the simplex on the branches through the point, as in \cite[Proposition~4.7]{dupont}.
+    Thus $S_{0}=j_{!}\Q_{T^{\circ}}$, $S_{d+1}=0$, and the exact sequences
+    \begin{equation*}
+        0\longrightarrow S_{p}\longrightarrow\mathcal{A}^{p}
+        \longrightarrow S_{p+1}\longrightarrow 0
+    \end{equation*}
+    give distinguished triangles
+    \begin{equation*}
+        S_{p+1}[-p-1]\longrightarrow S_{p}[-p]
+        \longrightarrow \mathcal{A}^{p}[-p]\longrightarrow S_{p+1}[-p].
+    \end{equation*}
+    On rational sheaves these are precisely the triangles for the tails $\mathcal{A}^{\geq p}$.
+    Indeed, the two-term complex $[\mathcal{A}^{p}\to S_{p+1}]$ in degrees $p,p+1$ maps into $\mathcal{A}^{\geq p}$ by inclusion.
+    This is a quasi-isomorphism on the whole complex, on the subcomplex starting at $p+1$, and on the quotient in degree $p$.
+    The inclusion of cycles identifies the two-term complex with $S_{p}[-p]$.
+    Fix the sign of the first arrow by the inclusion of the tails.
+    If rotation contributes a minus sign, change both the first and last arrows by the automorphism $-1$ of the first object.
+
+    Tensor this entire tower with $K=Rj_{*}\Q_{T^{\circ}}$ and apply $\RG(W,-)$.
+    By the projection formula the unit $\Q_{W}\to K$ induces an isomorphism $S_{0}\to S_{0}\otimes K$, since its restriction to $T^{\circ}$ is an isomorphism.
+    We obtain a tower in the derived category of mixed Hodge structures with total cohomology $H^{\bullet}(W,D)$ and graded terms
+    \begin{equation*}
+        \bigoplus_{\codim F=p}\RG(W_{F},i_{F}^{*}K)[-p].
+    \end{equation*}
+
+    The mixed Hodge structure on the total cohomology agrees with Deligne's relative structure by \cite[Theorem~4.2 and Corollary~4.3]{saitocomparison}, with empty deleted divisor there and with $D$ as the relative boundary.
+
+    To identify the filtration, use the following commutative diagram on $W^{\mathrm{an}}$, suppressing analytification on the sheaves.
+    \begin{equation}
+        \label{eq:face-comparison}
+        \begin{tikzcd}[column sep=large,row sep=large]
+            \mathcal{A}^{\bullet}_{\C}
+                \arrow[r,"\sim"] \arrow[d]
+                & \mathcal{P}^{\bullet,\bullet} \arrow[d]\\
+            \mathcal{A}^{\bullet}_{\C}\otimes_{\C}\mathcal{L}^{\bullet}
+                \arrow[r,"\sim"]
+                & \mathcal{N}^{\bullet,\bullet}
+        \end{tikzcd}
+    \end{equation}
+    The upper map includes constants.
+    The left map uses the unit under the logarithmic comparison $\mathcal{L}^{\bullet}\simeq Rj_{*}\C$ \cite[(3.1.7)--(3.1.8)]{deligneii}.
+    The bottom map on $W_{F}$ passes from inverse image of sheaves to restriction of coefficients.
+    Both horizontal maps are quasi-isomorphisms on each column.
+    For the lower map take local boundary equations $t_{1}\cdots t_{h}=0$ with $W_{F}$ given by $t_{1}=\cdots=t_{p}=0$.
+    On a Taylor term of total normal degree $n>0$, interior multiplication by $\sum_{i=1}^{p}t_{i}\partial_{t_{i}}$ divided by $n$ contracts the kernel, by Cartan's formula.
+    The series still converges locally, and all normal $\dlog t_{i}$ survive in degree zero in the normal variables.
+    The vertical maps are quasi-isomorphisms on the total complexes, the right one by the common kernel above.
+    Thus the lower row identifies every column truncation, and the full comparison agrees with the usual relative comparison in the upper row.
+
+    We compute the graded terms and check the algebraic comparison.
+    For $a_{F}\colon O_{F}\hookrightarrow W_{F}$ the unit map
+    \begin{equation*}
+        i_{F}^{*}K\longrightarrow Ra_{F*}a_{F}^{*}i_{F}^{*}K
+    \end{equation*}
+    is an isomorphism.
+    In the preceding polydisc its stalk map separates the $h$ punctured coordinates into the first $p$ normal ones and the $h-p$ punctured coordinates on $W_{F}$, inducing the product isomorphism on cohomology.
+    Rational realization detects isomorphisms of complexes of mixed Hodge modules.
+
+    Smoothness of the cone gives a split toric chart $\Gm^{r}\times\A^{p}$ with orbit $\Gm^{r}\times\{0\}$.
+    Intersecting $O_{F}\times\A^{p}$ with $W$ leaves an open neighbourhood of the entire zero section.
+    In it the open immersion $j$ is the restriction of $\mathrm{id}_{O_{F}}\times k$, where $k\colon\Gm^{p}\hookrightarrow\A^{p}$.
+    Open base change and the external product give
+    \begin{equation*}
+        a_{F}^{*}i_{F}^{*}K\simeq\Q_{O_{F}}\boxtimes 0^{*}Rk_{*}\Q_{\Gm^{p}},
+        \qquad
+        \RG(\Gm^{p},\Q)\xrightarrow{\ \sim\ }0^{*}Rk_{*}\Q_{\Gm^{p}} .
+    \end{equation*}
+    The second map is restriction to the stalk, an isomorphism since a product of small punctured discs in $\Gm^{p}(\C)$ is a homotopy equivalent subspace.
+    All these maps are defined in the mixed Hodge formalism, so Künneth gives \eqref{eq:face-column} as mixed Hodge structures.
+    Complex conjugation acts on the normal factor of degree $b$ by $(-1)^{b}$.
+
+    The normal coordinates of this chart are characters on $T$.
+    Their logarithmic differentials have identity residue matrix along the $p$ components containing $W_{F}$.
+    Together with the tangent characters they split the algebraic column on $W_{F}$ as
+    \begin{equation*}
+        \mathcal{L}^{\bullet}|_{W_{F}}
+        \cong\Omega_{W_{F}}^{\bullet}(\log D_{F})\otimes_{\Q}
+        \bigwedge^{\bullet}\Q^{p},
+    \end{equation*}
+    with zero differential on the exterior factor.
+    Algebraically, allowing additional poles along $D_{F}$ does not change the tangential complex up to quasi-isomorphism.
+    Increase the pole order one component at a time.
+    For the step from $n-1$ to $n>0$ at $t=0$, the Lie derivative of $t\partial_{t}$ acts by $-n$ on the quotient, so contraction divided by $-n$ gives a homotopy.
+    Since $a_F$ is the complement of an effective Cartier divisor, it is affine, and the limit over pole orders computes $Ra_{F*}\Omega^\bullet_{O_F}$.
+    The tangential complex compares with $O_{F}$ by logarithmic de Rham comparison, and each normal generator integrates to $2\pi i$ on the corresponding positively oriented circle.
+    Thus analytification induces a quasi-isomorphism on derived sections of each column after extension to $\C$.
+    The maps in \eqref{eq:face-comparison} commute with all face restrictions before any splitting is chosen.
+    The splittings themselves may depend on $F$.
+    Finally $O_{F}$ is smooth, giving the bound $(q-b)+2b=q+b$ on weights.
+\end{proof}
+
+\subsection{The Hodge filtration}
+
+\begin{lemma}
+    \label{lem:hodge}
+    Let $\eta\in C^{p,q}$ satisfy $\dd_{\log}\eta=0$ and $\delta\eta=0$ as forms.
+    Suppose that on each face its components are sums of $q$-fold wedges of ambient $\ell_{m}$ and tangential $\dlog f$ with $f\in\OO(O_{F})^{\times}$, with constant coefficients.
+    Then $[\eta]\in F^{q}H^{p+q}_{\dR}(W,D)$.
+\end{lemma}
+
+\begin{proof}
+    Principalize the ideal of $Y$ on $Z$ with the toric boundary as initial normal crossing divisor, ordering its branches and using the marked ideal $(Z,Z,\partial Z,\mathcal{I}_Y,1)$ \cite[Theorem~1.3 and Definitions~2.2]{bm}.
+    The resulting smooth projective variety $\overline{W}$ is unchanged over $W$.
+    Let $A'$ be the reduced inverse image of $Y$ and $B$ the union of the strict transforms of the toric boundary components.
+    All centers lie over $Y$, and no toric boundary component lies in $Y$.
+    Thus $A'$ and $B$ have no common component and their union has simple normal crossings.
+    No component of any intersection $B_{I}=\bigcap_{i\in I}B_{i}$ lies in $A'$, since intersecting with a further component increases codimension.
+    Thus the nonempty $B_{I}$ are exactly the closures of the $W_{F}$, including $B_{\varnothing}=\overline{W}$.
+
+    Put $\overline{\mathcal{L}}^{\bullet}=\Omega_{\overline{W}}^{\bullet}(\log(A'+B))$.
+    For the same two types of restriction as in \eqref{eq:face-comparison}, the terms on $B_{I}$ are now
+    \begin{equation*}
+        \overline{\mathcal{P}}_{I}^{\bullet}
+        =\Omega_{B_{I}}^{\bullet}(\log(A'|_{B_{I}}))
+        \longrightarrow
+        \overline{\mathcal{N}}_{I}^{\bullet}
+        =\overline{\mathcal{L}}^{\bullet}|_{B_{I}} .
+    \end{equation*}
+    On the left one allows poles only along $A'$ and uses ordinary pullback along the branches of $B$.
+    On the right one restricts the coefficients.
+    The same local calculation in the coordinates of $B$, with the logarithmic differentials along $A'$ as additional generators, identifies both horizontal kernels with $\overline{\mathcal{L}}^{\bullet}(-B)$ and gives exactness in higher columns for each form degree.
+    Hence this map of total complexes is a filtered quasi-isomorphism for the filtration by form degree.
+    To see the simplicial model explicitly, order the boundary branches and index their intersections by weakly increasing strings.
+    Over each boundary point this gives the simplex on the branches through it, and normalization removes the repeated indices.
+    The $B_I$ provide compatible smooth projective compactifications for this model.
+    On the left this filtration induces the relative Hodge filtration by Deligne's construction for the closed cover of $D$ and its map to $W$ \cite[(3.2.2)]{deligneii}, \cite[(8.1.15), (8.1.19), (8.3.8)--(8.3.9)]{deligne}.
+    Restriction to $W$ recovers the right vertical map in \eqref{eq:face-comparison}.
+
+    Ambient characters have zeros and poles only on $A'+B$.
+    For $B_{I}=\overline{W_{F}}$, let $R_{I}$ be the reduced divisor $B_{I}\setminus O_{F}$.
+    A unit on $O_{F}$ has logarithmic differential in $\Omega_{B_{I}}^{1}(\log R_{I})$, which maps naturally into $\overline{\mathcal{N}}_{I}^{1}$.
+    In normal crossing coordinates this inclusion keeps the tangential logarithmic generators, and its image is the kernel of the residues along $B_{i}$ for $i\in I$.
+    Thus $\eta$ extends to a global cochain in $\overline{\mathcal{N}}$ of form degree $q$.
+    Both cocycle identities persist by density of $W_{F}$ in each $B_{I}$ and local freeness of the terms.
+    This proves the assertion without using form degree on arbitrary regular forms of the open varieties.
+\end{proof}
+
+\subsection{Truncation of the positive domain}
+
+Assume henceforth in this section that the matroid is connected and $d\geq 1$.
+For $u\in L_{\R}$ define $\operatorname{ev}_{F}$ by evaluating each coefficient of $A_{F}$ at $x=\exp(u)$ and replacing $\ell_{m}$ by $\langle m,\dd u\rangle$.
+This gives smooth forms on the whole space $L_{\R}$, since $\Psi_{F}$ is positive there after exponentiation.
+Blockwise scale invariance gives $\dd\operatorname{ev}_{F}=\operatorname{ev}_{F}\dd_{\log}$.
+For a cochain $\eta$ of total degree $d$ and $R>0$, set
+\begin{equation}
+    \label{eq:face-pairing}
+    I_{R}(\eta)=\sum_{p=0}^{d}\epsilon_{p}\sum_{\codim F=p}
+    \int_{RF}\operatorname{ev}_{F}(\eta_{F}),
+    \qquad \epsilon_{0}=1,\qquad
+    \epsilon_{p+1}=(-1)^{p+1}\epsilon_{p}.
+\end{equation}
+Here $RF$ denotes dilation about the origin with the induced orientation, and the integral uses ordinary pullback to this face.
+
+\begin{lemma}
+    \label{lem:pairing}
+    For $\mathcal{D}\eta=0$ one has
+    \begin{equation*}
+        \lim_{R\to\infty}I_{R}(\eta)=
+        \langle\sigma_{G},\comp[\eta]\rangle.
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    Let $H$ be a facet of $F$ and $u\in RH$.
+    Order the coordinates so that $u_{1}\geq\cdots\geq u_{N}$ and put $J(i)=\{1,\ldots,i\}$ in this order.
+    At every block break of $H$ one has $u_{i}-u_{i+1}\geq R$, since the coordinates of successive blocks lie in disjoint intervals of consecutive ranks at every vertex and hence on the whole face.
+    Choose a greedy basis $b_{*}\in\mathcal{B}_{H}$ for this total order and write $m_{*}=\langle b_{*},u\rangle$.
+    For $a\in kP_{F}\cap\Z^{E}$, summation by parts gives
+    \begin{equation*}
+        km_{*}-\langle a,u\rangle
+        =\sum_{i=1}^{N-1}(u_{i}-u_{i+1})
+        \bigl(kb_{*}-a\bigr)(J(i)).
+    \end{equation*}
+    All prefix differences on the right are nonnegative integers.
+    If $a\notin kP_{H}$ at least one of them is positive at a block break of $H$, by the prefix characterization of that face.
+    Thus the normalized numerator $e^{\langle a,u\rangle-km_{*}}$ is bounded by one, and by $e^{-R}$ for every discarded term.
+    The normalized denominators $s_{J}=e^{-m_{*}}\Psi_{J}(e^{u})$ for $J=F,H$ satisfy
+    \begin{equation*}
+        1\leq s_{H}\leq s_{F},\qquad
+        0\leq s_{F}-s_{H}\leq|\mathcal{B}_{F}|e^{-R},\qquad
+        |s_{F}^{-k}-s_{H}^{-k}|\leq k|\mathcal{B}_{F}|e^{-R}.
+    \end{equation*}
+    Hence for every fixed component $\beta_{F}$ the estimate
+    \begin{equation*}
+        \operatorname{ev}_{F}(\beta_{F})
+        -\operatorname{ev}_{H}(\rho_{FH}\beta_{F})=O_{\beta_{F}}(e^{-R})
+    \end{equation*}
+    holds coefficientwise on all of $RH$, including its corners.
+
+    For $\beta$ of total degree $d-1$, Stokes' theorem on $RF$ and the recursion for $\epsilon_{p}$ give
+    \begin{equation*}
+        \begin{aligned}
+            I_{R}(\mathcal{D}\beta)
+            &=\sum_{F,H}\epsilon_{p}(-1)^{p}[F:H]\int_{RH}
+            \bigl(\operatorname{ev}_{F}(\beta_{F})
+            -\operatorname{ev}_{H}(\rho_{FH}\beta_{F})\bigr)\\
+            &=O_{\beta}\bigl((1+R)^{d-1}e^{-R}\bigr).
+        \end{aligned}
+    \end{equation*}
+    Here $H$ ranges over the facets of $F$, $p=\codim F$, and $\dim H\leq d-1$.
+    By Lemma~\ref{lem:global}, $[\eta]$ has an absolutely integrable global top form representative $\omega$ from interior lattice points.
+    It belongs to the common relative kernel and defines a cochain supported in the $\Pi$ component.
+    Lemma~\ref{lem:column} gives $\eta-\omega=\mathcal{D}\beta$ in the global complex.
+    Since $R\Pi$ exhausts $L_{\R}$, the limit of $I_{R}(\omega)$ is its integral over the positive domain, which is the claimed comparison pairing.
+\end{proof}

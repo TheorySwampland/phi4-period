@@ -1,0 +1,119 @@
+\section{The coaction and the graph criterion}\label{sec:conclusion}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Theorem~\ref{thm:upper} gives the upper bounds in \eqref{eq:main}, including arbitrary cancellations.
+The double edge supplies $1$, and Lemma~\ref{lem:tetra} supplies $\zm(3)$ inside $V$.
+The latter belongs to $W_6 A$ by Lemma~\ref{lem:tetraweight} and is independent of $1$ by its numerical period.
+Effectivity handles negative weights.
+Since $A$ is stable and the weight filtration is by subrepresentations, all the common spaces in \eqref{eq:main} are stable.
+
+Explicitly, in the basis of \eqref{eq:zetamatrix}, put
+$\chi_3=(\mathbb{L}^{\dR})^3$ and $u_3=[Z_3,e_0^\vee,e_3]^{\dR}$.
+Here $\mathbb{L}^{\dR}$ is the character on $\Q(-1)$.
+The coaction is
+\begin{equation}\label{eq:matrix}
+  \Delta_L 1=1\otimes 1,\qquad
+  \Delta_L\zm(3)=\chi_3\otimes\zm(3)+u_3\otimes 1 .
+\end{equation}
+Indeed the bottom line is fixed, and the action on the quotient is $\chi_3$.
+Both coefficients belong to $\mathcal{B}_{\mathrm{gr}}$ because $Z_3$ is a subquotient of $M_{K_4}$ by Theorem~\ref{thm:upper} and Lemma~\ref{lem:tetra}.
+One obtains coefficients of a subquotient by lifting a vector and extending a functional.
+\end{proof}
+
+\begin{remark}
+The distinction about coefficients in Section~\ref{sec:frame} can be seen in \eqref{eq:matrix}.
+The span $\mathcal{B}_{\mathrm{gr}}$ of Definition~7.5 of \cite{brown}, taken literally, contains the group-like coefficient $\chi_3$.
+It does not contain $\chi_3^{-1}$.
+Indeed as a right comodule in the full coordinate ring each coefficient space with fixed first functional is a quotient of $(M_G)_{\dR}$, by the matrix coproduct.
+Thus every finite sum of these spaces is effective.
+The line spanned by $\chi_3^{-1}$ under this same coproduct realizes $\Q(3)$ of weight $-6$.
+This explains the use of the rigid tensor category for the group in (7.4) of \cite{brown}.
+The membership test \eqref{eq:test} involves only the coefficients that actually occur.
+\end{remark}
+
+\subsection{Which graphs contribute the second line?}
+
+\begin{proof}[Proof of Theorem~\ref{thm:graph}]
+A subdivision of $K_4$ gives a $K_4$ minor.
+By Lemmas~\ref{lem:unit} and~\ref{lem:tetra}, $A_G$ then contains $1$ and $\zm(3)$.
+Theorem~\ref{thm:main} gives equality in weight at most seven.
+
+In the other direction, use the classical characterization of series-parallel blocks by the absence of a subdivision of $K_4$ \cite[Theorem~5.4.10 and Lemma~5.4.11]{oxley}.
+For clarity, discard isolated vertices and work in a nonsingleton component of the cycle matroid.
+Its graph is a block, since a cut vertex would separate the cycles.
+One can remove a parallel copy or suppress a bivalent vertex, stopping at a double edge.
+These reductions preserve the block property until that stopping case, and cannot create a subdivision, since an edge introduced by suppression can be expanded back to a path.
+
+Here is the simple-graph step of the characterization.
+In a simple two-connected graph on at least three vertices with no such subdivision, there is a bivalent vertex outside any prescribed edge.
+For a triangle this holds directly.
+A three-connected graph would have a vertex $v$ and a cycle in its complement.
+Three internally disjoint paths from $v$ to distinct points of the cycle, meeting the cycle only at their ends, exist by Menger's theorem and give the forbidden subdivision.
+Otherwise take a separating pair $x,y$.
+For each component of the graph minus that pair, take the induced subgraph on that component and $x,y$, adding the edge $xy$ if missing.
+Each resulting graph is smaller and two-connected, since excursions through other components can be replaced by $xy$ or removed after deletion of a vertex.
+Each is free of the subdivision, since there is a path between $x$ and $y$ through another component to replace a virtual edge.
+Induct using $xy$ as the prescribed edge.
+This gives a bivalent vertex inside each component, with degree unchanged in the original graph.
+The endpoints of the original prescribed edge meet at most one such component.
+This proves the step.
+
+Each nonsingleton component is therefore obtained from a double edge by series and parallel extensions.
+Apply Lemma~\ref{lem:series}, and combine the components and singleton factors by Lemma~\ref{lem:scale}.
+Only the product of units is seen by the simplex.
+\end{proof}
+
+For a connected graph satisfying \eqref{eq:primitive} with $N>2$, a self-loop or a parallel pair would violate the strict inequality.
+There is no bridge.
+A bivalent vertex would leave $N-2$ edges and at least $h_G-1$ cycles on deleting its two incident edges, again violating the inequality.
+Thus the graph is simple of minimum degree at least three, and its matroid is connected by Section~\ref{sec:toric}.
+It contains a subdivision of $K_4$.
+
+In Brown's terminology \cite[\S\S4.2 and~8.1]{brown} one may realize $W_7 A_G$ by descendants of degree at most five, where a tensor of graphs has degree $\sum_i(|E_i|-1)$.
+If the subdivision is all of $G$, shorten its paths by contraction until $K_4$ remains, allowing zero steps.
+For a proper subdivision subgraph, first take its face, then contract the two factors to $K_4$ and a single self-loop, respectively.
+In the absence of any subdivision, contract to the self-loop alone.
+This bound is sharp, since every factor of a descendant of degree below five has at most five edges and therefore has only rational periods.
+Here the descendant periods allow arbitrary relative classes.
+
+\subsection{Consequences and limits}
+
+For the tetrahedron Lemma~\ref{lem:tetraweight} bounds the whole object.
+Consequently $A_{K_4}=\Q\,1\oplus\Q\,\zm(3)$.
+By Lemma~\ref{lem:global} its numerical image is exactly the space of convergent generalized periods in even dimension of \cite[Definition~1, Lemma~1, (6)--(8)]{panzer}.
+Indeed the exponents $a$ of \eqref{eq:interior-form} are the indices of that definition in dimension $2k$, by its homogeneity condition and convergence inequalities.
+Thus for the three-spoke wheel this gives $\Q+\Q\zeta(3)$ in the notation of \cite[Conjecture~1]{panzer}.
+Panzer gives numerical evidence for the wheels with three, four and five spokes \cite[Table~1 and the discussion after (20)]{panzer}.
+The argument here does not classify the higher wheels.
+
+The exclusion in weight four also constrains individual products at higher weights.
+For the single-product mechanism see \cite[after Conjecture~1.3]{ps}, \cite[after Conjecture~2]{panzer} and \cite[\S2.3]{nonlinear}.
+It gives the following statement for rational polynomials in any finite set of depth-one motivic zeta values of odd index.
+\begin{equation}\label{eq:exclude}
+  A\ \cap\ \zm(2)\,\Q[\zm(3),\zm(5),\zm(7),\ldots]=0 .
+\end{equation}
+To prove it, first $\zm(2)=-(\mathbb{L}^{\mot})^2/24$ is nonzero of weight four, so cannot belong to $A$ by Theorem~\ref{thm:four}.
+Here we use the motivic even zeta relation \cite[Lemma~4.5]{single} and the depth-one matrices \cite[\S5.4]{notes}.
+Take the rigid subcategory of $\HH$ generated by $\Q(-1)$ and the finitely many odd zeta extensions used in a given polynomial.
+Its group $J$ maps onto $\Gm$ by the Tate character, since no nonzero power of that character is trivial.
+The kernel is a closed subgroup of the product of additive groups on the upper-right entries of the extension matrices.
+In characteristic zero it is a vector subspace.
+Conjugation by any lift of $\lambda\in\Gm$ sends the translation parameter $t_r$ of the odd index $r$ to $\lambda^{-r}t_r$.
+The kernel is commutative, so this is independent of the lift.
+The weights are distinct, hence the subspace is a sum of coordinate lines.
+None can be missing, since the corresponding extension would then factor through the torus and split, contradicting its nonzero distinguished period.
+The kernel therefore translates all these odd zeta periods independently while fixing $\zm(2)$.
+
+Write $z_r=\zm(r)$ for these odd indices.
+The coaction on $x=\zm(2)P(z_r)$ has coefficients in $\OO(J)$, which injects into $\mathcal{P}_{\HH}^{\dR}$ by Tannaka duality.
+If $x\in A$, stability implies vanishing modulo $A$ in the second factor, already with coefficients in $\OO(J)$ by injectivity.
+Restricting to the kernel gives $\zm(2)P(z_r+t_r)\in A[t_r]$.
+The coefficient of a monomial of maximal total degree from the polynomial is its nonzero rational coefficient times $\zm(2)$.
+This is impossible for a nonzero polynomial and proves \eqref{eq:exclude}.
+
+The argument neither gives a decomposition of an arbitrary amplitude into such products nor rules out numerical coincidences with higher-weight periods.
+For a graph containing a subdivision of $K_4$, the proof puts $\zm(3)$ in $A_G$.
+It does not place $\zm(3)$ in the subrepresentation generated by each such physical $I_G^{\mot}$.
+In higher weights one must still place the other conjugates, including those allowed by non-Tate subquotients, in the span of the prescribed physical classes.
+Passing from absolute cohomology to the framed quotient is essential here, as illustrated by the distinction following \cite[Theorem~5]{doryn}.
+No loop-lowering or algebra-closure property of $V$ has been used.

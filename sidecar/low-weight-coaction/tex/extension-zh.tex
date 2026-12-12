@@ -1,0 +1,77 @@
+\section{唯一可能的非平凡扩张}\label{sec:extension}
+
+前两节给出两种不同的限制。
+定理~\ref{thm:four} 利用 Betti 泛函消去了 $Q_G$ 中的中间权层。
+定理~\ref{thm:tate} 确定了剩余扩张所在的算术范畴。
+现在合用这两种限制。
+
+以 $Z_3$ 表示标准的 zeta 扩张
+\begin{equation}\label{eq:zeta}
+  0\longrightarrow\QQ\xrightarrow{\iota}Z_3
+    \xrightarrow{\rho}\Q(-3)\longrightarrow 0
+  \qquad \bigl(Z_3\in\MT(\Q)\bigr).
+\end{equation}
+其实现仍记作 $Z_3$。
+每个这样的扩张都有两个特定的提升。
+由严格性和 $F^3\QQ=0$，$\Q(-3)_{\dR}$ 的生成元唯一提升到 $e_3\in F^3(Z_3)_{\dR}$。
+由于顶层的实 Frobenius 符号为 $-1$，底层 Betti 直线上的泛函 $1$ 唯一延拓为 $F_\infty$ 不变的泛函 $\sigma_+$。
+选定 $Z_3$ 的扩张类，使得取 $e_0=\iota_{\dR}(1)$ 后，上述标架给出的周期及周期矩阵为
+\begin{equation}\label{eq:zetamatrix}
+  [Z_3,\sigma_+,e_3]^{\mot}=\zm(3),
+  \qquad
+  \begin{pmatrix}
+    1 & \zm(3)\\
+    0 & (\mathbb{L}^{\mot})^3
+  \end{pmatrix}.
+\end{equation}
+矩阵的 de Rham 列为 $e_0,e_3$，Betti 行为 $\sigma_+$ 和 $\rho_{\B}$，其中 Tate 直线均取标准基。
+这里 $\mathbb{L}^{\mot}$ 为 Lefschetz 周期，取值 $2\pi i$。
+构造见 \cite[第~5.4、6.5(2)--6.6~节]{notes} 和 \cite{brownmt}。
+取切向基点 $0,1$ 间的直线路径以及由 $\dd t/t,\dd t/(1-t)$ 给出的深度一的字，得到正值 $\zeta(3)$。
+分裂扩张在这组标架下的右上角元素为零，故式~\eqref{eq:zeta} 不分裂。
+
+\begin{theorem}\label{thm:upper}
+对每个 $G$，实现 $W_7 Q_G$ 同构于 $\QQ$ 或 $Z_3$。
+在后一情形下，允许对顶层直线作有理缩放后，可取将底层标架送到 $1$ 的同构。
+特别地，
+\begin{equation}\label{eq:upper}
+  W_5 A=\Q\,1,\qquad
+  W_7 A=W_6 A\ \subseteq\ \Q\,1\oplus\Q\,\zm(3).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+记 $P'=W_7 Q_G$。
+由定理~\ref{thm:four}，其底层 $W_4 P'$ 经单纯形泛函识别为 $\QQ$。
+由定理~\ref{thm:tate}，它来自 $\Q$ 上的混合 Tate 动机，因而剩余权为偶数，只可能是六。
+由引理~\ref{lem:tate-realization} 的全忠实性和像对子商的封闭性，在 $\MT(\Q)$ 中得到正合列
+\begin{equation*}
+  0\longrightarrow\QQ\longrightarrow P'\longrightarrow
+  \Q(-3)\otimes U'\longrightarrow 0
+\end{equation*}
+其中 $U'$ 为有理重数空间。
+这里沿用原记号表示提升后的对象。
+
+沿 $u\in U'$ 决定的态射 $\Q(-3)\to\Q(-3)\otimes U'$ 拉回扩张，即得连接同态
+\begin{equation}\label{eq:connecting}
+  U'\longrightarrow\Ext^1_{\MT(\Q)}\bigl(\Q(-3),\QQ\bigr)
+  \simeq K_5(\Q)\otimes_{\Z}\Q .
+\end{equation}
+由 Borel 的秩定理和混合 Tate 扩张公式 \cite[第~1.6~节]{dg}、\cite[式~(6.5)]{notes}，最右侧空间为一维。
+这个映射是单射。
+若核中有非零向量，它就能提升为投影非零的态射 $\Q(-3)\to P'$，从而给出 $Q_G$ 的一个纯子对象。
+在这条直线上实 Frobenius 作用为 $-1$，正单纯形泛函将它消去。
+这与 $Q_G$ 的最小性矛盾。
+
+因此 $\dim U'\leq 1$。
+若取等号，缩放 $U'$ 的基，使之在式~\eqref{eq:connecting} 下的像为式~\eqref{eq:zeta} 的扩张类。
+扩张类相等，在这组基下就有固定两端的同构。
+两个特定提升由唯一性得以保持，故整个带标架周期空间由 $1$ 和 $\zm(3)$ 张成。
+若 $U'=0$，则只余单位。
+对每个表达式中的有限多个图应用引理~\ref{lem:finite}，便得式~\eqref{eq:upper}。
+\end{proof}
+
+式~\eqref{eq:connecting} 的秩计算在 $\MT(\Q)$ 中进行。
+若只知道是 Tate 型 Hodge 结构的扩张，允许任意的比较矩阵元素，就没有这一步所需的依据。
+此处也无须假定在 $\Z$ 上无分歧。
+可能来自 $K_1(\Q)$ 的贡献已由比较矩阵的行计算排除。

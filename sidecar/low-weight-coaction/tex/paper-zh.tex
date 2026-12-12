@@ -1,0 +1,33 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\newif\ifChinese
+\Chinesetrue
+\newcommand{\TitleText}{动机图周期的低权余作用}
+\newcommand{\SubjectText}{完整实现范畴中直至 Hodge 权七的常数图周期}
+\newcommand{\RunningTitle}{动机图周期的低权余作用}
+\input{style}
+
+\begin{document}
+\articlehead{动机图周期的低权余作用}
+
+\begin{overview}
+对无质量、无外动量的 motic 图，在 Brown 的完整实现范畴中固定正单纯形，允许任意相对 de Rham 类。
+我们证明，在不限制圈数的情形下，所得动机周期空间的 Hodge 权过滤在第零至第五步均为 $\Q\,1$，在第六和第七步均为 $\Q\,1\oplus\Q\,\zm(3)$。
+双边图和四面体的规范 $\phi^4$ 振幅已经张成后一空间。
+证明先在置换簇上保留法向对数微分，通过对称截断消去权四以内单纯形标架的非平凡贡献。
+再将维数至多为七的闭面连同限制映射一并实现为 $\Q$ 上的混合 Tate 复形，由此控制剩余的扩张。
+对固定图，第二个方向出现当且仅当图含有四面体的细分。
+原始 $\phi^4$ 图规范振幅的有理线性张成在不限制权时是否对余作用封闭，仍是开放问题。
+\end{overview}
+
+\input{intro-zh}
+\input{frame-zh}
+\input{toric-zh}
+\input{face-zh}
+\input{cancellation-zh}
+\input{tate-zh}
+\input{extension-zh}
+\input{wheel-zh}
+\input{conclusion-zh}
+\input{reference}
+\end{document}

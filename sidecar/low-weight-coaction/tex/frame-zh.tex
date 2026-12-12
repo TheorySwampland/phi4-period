@@ -1,0 +1,156 @@
+\section{两个标架}\label{sec:frame}
+
+\subsection{图与实现}
+
+除非说明扩张基域，簇与向量空间均定义在 $\Q$ 上。
+常数型图指没有质量和外动量的 $(0,0)$ 型图。
+记 $E=E_G$、$N=|E|\geq 1$、$d=N-1$，并以 $h_S$ 表示边集 $S\subseteq E$ 所给子图的第一 Betti 数。
+置 $h_G=h_E$。
+在此类型下，图为 \emph{motic} 当且仅当删去任一条边都会使 $h_G$ 下降，等价地，每条边都在某个圈上 \cite[定义~3.1]{brown}。
+这一较大的图类允许自环和平行边。
+孤立点不影响以下数据。
+给 $E$ 选定一个次序，令
+\begin{equation}\label{eq:kirchhoff}
+  \Psi_G=\sum_{\mathcal{T}}\prod_{e\notin\mathcal{T}}x_e,\qquad
+  \Omega_G=\sum_{i=1}^{N}(-1)^i x_i\,
+  \dd x_1\wedge\cdots\wedge\widehat{\dd x_i}\wedge\cdots\wedge\dd x_N,
+\end{equation}
+其中 $\mathcal{T}$ 在每个连通分支中取一棵生成树。
+在正坐标截面上以 $\Omega_G$ 定向正射影单纯形。
+改变边序时两个符号同时改变。
+
+构造 Brown 的 $P^G$ 时，从 $\PP^{N-1}$ 出发，按中心维数递增的次序，对每个非空真 motic 子图，沿由 $x_e=0$（$e$ 遍历该子图的边）定义的坐标子空间作爆破。
+按 Brown 的约定，删去的除子 $Y_G$ 是图超曲面的严格变换，即环面零集的闭包。
+记 $U_G=P^G\setminus Y_G$，记 $D_G$ 为 $U_G$ 内坐标边界全变换的约化除子。
+由 \cite[定理~6.7]{brown}，正单纯形的闭包不交于 $Y_G$。
+它定义一个相对同调类，从而给出泛函
+\begin{equation*}
+  M_G=H^d(U_G,D_G),\qquad \sigma_G\in (M_G)_{\B}^{\vee}.
+\end{equation*}
+代数对的 $H^j$ 如未指定分量，指完整的实现对象。
+
+我们使用 Brown 的范畴 $\HH$ \cite[第~3.1--3.2~节]{notes}。
+对象具有带权过滤的有理 Betti 空间和 de Rham 空间 $M_{\B},M_{\dR}$，以及保持权过滤的比较同构
+$\comp\colon M_{\dR}\otimes\C\xrightarrow{\sim}M_{\B}\otimes\C$。
+在 $M_{\dR}$ 上给定的有理递减过滤 $F^\bullet$ 在 $M_{\B}$ 上诱导分次可极化的混合 Hodge 结构。
+对合 $F_\infty$ 作用于 $M_{\B}$，满足
+$\comp(\bar{v})=F_\infty\overline{\comp(v)}$。
+态射保持上述全部数据。
+Tate 对象 $\Q(-a)$ 的权为 $2a$，型为 $(a,a)$，比较因子为 $(2\pi i)^a$，实 Frobenius 为 $(-1)^a$。
+图对象是有效的，即 Hodge 指标非负。
+特别地，$W_{-1}M_G=0$ 且 $F^1\cap W_0=0$。
+单纯形为实链，故 $\sigma_G F_\infty=\sigma_G$。
+
+给定 $\sigma\in M_{\B}^{\vee}$ 与 $v\in M_{\dR}$，符号 $[M,\sigma,v]^{\mot}$ 表示从 de Rham 到 Betti 的张量同构挠子上的函数 $c\mapsto\sigma(c_M v)$。
+它具有双线性，并满足
+\begin{equation}\label{eq:frame}
+  [M,\sigma'\circ f_{\B},v]^{\mot}
+   =[M',\sigma',f_{\dR}v]^{\mot}
+   \qquad (f\colon M\longrightarrow M').
+\end{equation}
+在 $\comp$ 处取值给出数值周期映射 $\per$。
+本文所用的是 $\mathcal{P}_{\HH}^{\mot}$ 中符号本身的相等关系。
+
+\begin{definition}\label{def:space}
+对常数型 motic 图，令
+\begin{equation*}
+  \Phi_G(v)=[M_G,\sigma_G,v]^{\mot},\qquad
+  A_G=\Phi_G((M_G)_{\dR}),\qquad A=\sum_G A_G=\FP .
+\end{equation*}
+记 $\mathcal{G}_{\phi^4}$ 为最大顶点度不超过四且满足下列条件的有限连通图的集合
+\begin{equation}\label{eq:primitive}
+  N=2h_G,\qquad |S|>2h_S\quad(\varnothing\ne S\subsetneq E).
+\end{equation}
+令
+\begin{equation}\label{eq:physical}
+  \omega_G=[\Omega_G/\Psi_G^2],\qquad
+  I_G^{\mot}=\Phi_G(\omega_G),\qquad
+  V=\sum_{G\in\mathcal{G}_{\phi^4}}\Q\,I_G^{\mot}.
+\end{equation}
+所有求和都表示有限线性组合。
+\end{definition}
+
+这些图都是 motic 图，因为删去桥会使 $h_G$ 保持不变。
+上述不等式保证收敛，且拉回给出相对类 \cite[定义~7.2、9.1、9.6 及式~(9.2)]{brown}。
+第~\ref{sec:toric}~节还将从多面体的严格不等式得到同一组条件。
+对双边图，坐标 $t=x_1/(x_1+x_2)$ 将图对化为 $(\A^1,\{0,1\})$，微分形式化为 $\dd t$，单纯形化为 $[0,1]$。
+故单位已在 $V$ 中。
+
+\subsection{矩阵系数与最小商}
+
+对 de Rham 基 $(e_i)$ 及其对偶基 $(e_i^\vee)$，交换两个张量因子后，Brown 的公式为
+\begin{equation}\label{eq:coaction}
+  \Delta_L\Phi_G(v)=
+  \sum_i [M_G,e_i^\vee,v]^{\dR}\otimes\Phi_G(e_i).
+\end{equation}
+第一因子是 $\HH$ 的 de Rham Tannaka 群上的函数 $g\mapsto e_i^\vee(gv)$。
+这里仅翻转右余作用的两个因子，不施对极映射。
+等价地，作为左余作用时使用相反余乘法。
+因此 $A_G$ 稳定，且每个 $\Phi_G(v)$ 生成的子表示都包含在 $A_G$ 内。
+
+关于 \cite[定义~7.5 及式~(7.2)--(7.4)]{brown}，这里把系数约定说清楚。
+记 $\mathcal{B}_{\mathrm{gr}}$ 为 $\mathcal{P}_{\HH}^{\dR}$ 中所有 $M_G$ 的 de Rham 矩阵系数的张成。
+式~\eqref{eq:coaction} 取值于这些系数。
+使用群的表述时，可取由 $M_G$ 生成的刚性张量范畴，对应于 $\mathcal{B}_{\mathrm{gr}}$ 生成的 Hopf 子代数。
+对任意子空间 $S\subseteq A$ 和 $x\in A$，记 $\pi_S\colon A\to A/S$ 为商映射，则判据
+\begin{equation}\label{eq:test}
+  (\mathrm{id}\otimes\pi_S)\Delta_L x=0
+\end{equation}
+在 $\mathcal{B}_{\mathrm{gr}}$、这一 Hopf 子代数以及 $\mathcal{P}_{\HH}^{\dR}$ 中完全相同。
+因为包含映射与 $A/S$ 张量后仍为单射。
+这恰好给出 $C_{0,0}$ 的系数包含关系，无须假设有效对象的系数张成已经含有所有特征标的逆。
+特别地，Tate 作用完整保留。
+
+令 $Q_G={}_{\sigma_G}M_G$ 为 $M_G$ 除以其 Betti 空间被 $\sigma_G$ 消去的最大子对象所得的商。
+将这类子对象求和便得到其存在性。
+诱导泛函仍记作 $\sigma_G$，它不消去任何非零子对象。
+
+\begin{lemma}\label{lem:finite}
+映射 $\Phi_G$ 将 $(Q_G)_{\dR}$ 与 $A_G$ 识别为同一个带过滤表示。
+对任一有限图族 $\mathcal{I}$ 和任意 $n$，有
+\begin{equation}\label{eq:strict}
+  W_n\Bigl(\sum_{G\in\mathcal{I}} A_G\Bigr)
+   =\sum_{G\in\mathcal{I}}\Phi_G\bigl(W_n(M_G)_{\dR}\bigr).
+\end{equation}
+左侧的过滤由 $\mathcal{P}_{\HH}^{\mot}$ 诱导。
+\end{lemma}
+
+\begin{proof}
+由式~\eqref{eq:coaction}，核在完整 de Rham 群下不变，故由 Tannaka 对偶知它是某个子对象的 de Rham 实现。
+在 $\comp$ 处取值可见 $\sigma_G$ 消去该子对象的 Betti 空间，因为其 de Rham 空间经比较后在 $\C$ 上张成此 Betti 空间的复化。
+反过来，式~\eqref{eq:frame} 表明每个这样的子对象都映为零。
+这就是 \cite[第~9.2~节]{brown} 中的最小商描述。
+
+周期环是 $\HH$ 的一个归纳对象的 de Rham 实现，其权过滤见 \cite[定义~3.1 及注~3.2]{notes}。
+从 $M_G$ 的有限直和出发，将系数映射求和就得到至该归纳对象的态射。
+其像是有限维的，由权过滤的严格性得到式~\eqref{eq:strict}。
+具体地，若某个向量的像的权至多为 $n$，依定义将这个周期写成若干权至多为 $n$ 的对象的系数之和。
+将这些对象加入直和。
+在共同的像中，对原直和出发的映射应用严格性，便可将该周期提升到原直和的权至多为 $n$ 的部分。
+这包含了不同图之间相消的情形。
+\end{proof}
+
+Panzer 与 Schnetz 已借助 Brown 的面映射指出图周期的次式单调性 \cite[v2，第~4~页脚注~8]{ps}。
+其较早的数值版本见 \cite[命题~37]{periods}。
+以下回顾证明，特别说明限制到子图时所需的单位。
+
+\begin{lemma}\label{lem:unit}
+若 $H$ 是常数型 motic 图 $G$ 的非空 motic 次式，则 $A_H\subseteq A_G$。
+特别地，每个这样的 $G$ 都满足 $1\in A_G$。
+\end{lemma}
+
+\begin{proof}
+Brown 的面映射 \cite[定理~3.6、7.8，式~(7.7)，第~8.1~节]{brown} 给出
+\begin{equation*}
+  A_{G/e}\subseteq A_G,\qquad
+  A_\gamma A_{G/\gamma}\subseteq A_G
+\end{equation*}
+分别对应于收缩一条边后仍有边的情形，以及取非空真 motic 边子图 $\gamma$ 的情形。
+第二个包含关系用到面上两个单纯形类的乘积。
+取向的符号不影响空间。
+收缩保持 motic 性。
+收缩到只剩一条边时，该边必为自环，其图对是带空边界的点。
+这就给出单位。
+最后将次式写成先收缩再限制边集的形式。
+若限制到真 motic 子图 $H$，就在第二个包含关系中对相应商图使用单位。
+\end{proof}

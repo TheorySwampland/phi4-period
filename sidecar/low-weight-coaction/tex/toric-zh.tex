@@ -1,0 +1,308 @@
+\section{图对的环面模型}\label{sec:toric}
+
+对连通拟阵，我们使用同一环面的两种紧化。
+置换簇记录边参数的次序，便于下文在各个面上积分。
+另一种紧化由 $\Psi_G$ 的单项式给出，便于处理串并联运算。
+扇区分解的环面几何与 Mellin 积分的收敛判据见 \cite[命题~3.3、3.5、4.20、4.23 及注~4.24]{schultka}。
+GKZ 系统中相关的环面相对同调描述见 \cite[第~4--5 节]{nasrollahpoursamami}。
+本节对单个多项式 $\Psi_G$ 给出与 Brown 图对的比较，并追踪 Betti 标架。
+
+\subsection{代数对的比较}
+
+令 $\mathcal{B}$ 为生成森林的补集的示性向量集，其中在图的每个连通分支上取一棵生成树。
+这些向量对应余图拟阵的基。
+对偶运算逐个直和因子进行，故拟阵与其对偶的连通分支相同。
+图本身即使连通，其拟阵也可能有多个连通分支。
+记
+\begin{equation*}
+    \Psi_G=\sum_{b\in\mathcal{B}}x^{b},\qquad
+    P=\conv(\mathcal{B}),\qquad
+    T=\Gm^{E}/\Gm,\qquad
+    L=\ker\bigl(\Z^{E}\xrightarrow{\sum}\Z\bigr).
+\end{equation*}
+环面 $T$ 的特征标格为 $L$。
+各单项式的比值定义一个到射影空间的映射。
+置
+\begin{align*}
+    X&=\overline{\bigl\{[x^{b}]_{b\in\mathcal{B}}\mid x\in T\bigr\}}
+          \subset\PP^{|\mathcal{B}|-1},\\
+    U&=X\cap\Bigl\{\sum_{b}z_{b}\ne 0\Bigr\},\qquad
+    D_X=U\cap\Bigl\{\prod_{b}z_{b}=0\Bigr\}.
+\end{align*}
+对任意拟阵的基多项式也沿用这套记号。
+若拟阵连通，基的差生成 $L$。
+事实上，对同一回路中的元素 $i,j$，将从该回路删去 $i$ 所得的独立集扩张成基。
+加入 $i$ 时的基本回路就是原回路，故可用 $i$ 换出 $j$。
+由连通性，这些差生成 $L$。
+因此 $T$ 同构地映到 $X$ 的稠密环面，且 $\dim P=d$。
+开集 $U$ 是仿射簇，可以有奇点。
+
+令 $Z$ 为 $\R^{E}/\R\mathbf{1}$ 中辫形扇对应的光滑射影环面簇。
+扇的锥记录坐标的弱序。
+记 $\partial Z=Z\setminus T$，并置
+\begin{equation*}
+    Y=\overline{\{\Psi_G=0\}\cap T}^{\,Z},\qquad
+    W=Z\setminus Y,\qquad D=W\setminus T,\qquad T^{\circ}=W\cap T .
+\end{equation*}
+所有边界都取约化结构。
+在 $T(\R)_{>0}$ 上以不变体积形式 $\nu=\Omega_G/\prod_{e}x_e$ 定向，边序与 $\sigma_G$ 的边序一致。
+
+\begin{lemma}\label{lem:toric}
+    单项式映射在 $Z$ 和 Brown 的 $P^G$ 上均可延拓，超平面 $\sum_b z_b=0$ 的逆像分别为 $Y$ 和 $Y_G$。
+    在 $\HH$ 中每个次数都有比较同构
+    \begin{equation}\label{eq:toric-comparison}
+        H^{i}(U_G,D_G)\simeq H^{i}(W,D),
+    \end{equation}
+    在次数 $d$ 上，$\sigma_G$ 对应正环面闭包上的积分。
+    若拟阵连通，两边均由 $H^i(U,D_X)$ 拉回而得，并与正域标架相容。
+\end{lemma}
+
+\begin{proof}
+    辫形扇细分 $P$ 的法扇，后者允许有线性子空间。
+    事实上，为使基的权最大，按权递减排列元素并贪心地扩张独立集即可。
+    这使每个前缀都达到满秩，分部求和表明，在权严格下降的各处达到满秩正好刻画全部最大权基。
+    把上述论证用于赋值向量的相反数，可见在每个极大锥对应的仿射图中，有同一个单项式在所有坐标除子上都取得最小阶。
+    除以该单项式后，所有射影坐标都正则，且其中一个是 $1$。
+    它们的和在不动点处非零，故零除子不含边界分支。
+    这给出 $Z$ 上的延拓。
+
+    Brown 的坐标爆破给出光滑射影环面簇，边界为全环面边界 \cite[第~5.1 节及定义~6.3--6.4]{brown}。
+    每条轨道都含正环面闭包中的点，沿单参数子群取极限即可得到。
+    由 \cite[定理~6.7]{brown}，该闭包与 $Y_G$ 不交。
+    故 $Y_G$ 不含任何轨道，恰为环面上零点集的闭包。
+    特别地，自环产生的单项式因子不贡献 $Y_G$ 的分支，这与 \cite[引理~9.2]{brown} 一致。
+    在每个不动点的仿射图中，从各单项式提出每个坐标的最小幂。
+    余下的单项式无公共坐标因子且系数均正，故它们的和定义上述闭包。
+    该和在不动点处非零，故其中一个单项式为单位。
+    这给出态射 $P^G\to X$ 并确定了超平面的拉回。
+
+    取 $P^G$ 与 $Z$ 的共同光滑射影环面细分，例如先将两者乘积中对角环面的闭包正规化，再应用 \cite[定理~11.1.9]{cox}。
+    细分上到 $X$ 的两个态射在 $T$ 上相同，故处处相同。
+    因此两边极除子的拉回相同，两个环面边界的约化逆像均为细分的全边界。
+    去掉共同的极除子，得到对的固有态射，在相对边界之外为同构。
+    若拟阵连通，到 $(U,D_X)$ 的态射也具备这些性质。
+    这是因为，若某个非零锥对应的轨道映入稠密环面，则该锥与所有基差的配对都为零。
+
+    对任一这样的态射 $f:(S',B')\to(S,B)$，其中按集合有 $B'=f^{-1}(B)$，记相应补集的开嵌入为 $j',j$。
+    自然映射 $j_!\Q\to Rf_*j'_!\Q$ 在 $B$ 外是同构。
+    在 $B$ 的每一点，整个纤维都落在 $B'$ 中，故由固有基变换定理，右边的茎也为零。
+    因而相对拉回在 Betti 实现上是同构。
+    再由函子性和 Betti 函子的忠实正合性，得到 $\HH$ 中的同构。
+    对奇异代数对，采用相对上同调的标准单纯构造 \cite[第~8.2--8.3 节，尤其是 (8.3.8)--(8.3.9)]{deligne}，其中解消和代数 de Rham 复形都在 $\Q$ 上取。
+
+    在正域上，这些固有态射在内部的度数都是一，且将边界映入边界。
+    对 $X$，映射 $\mu([z_b])=\sum_b b z_b/\sum_b z_b$ 给出从闭正域 $X_{\geq 0}$ 到 $P$ 的同胚。
+    事实上，由 $Z$ 的仿射图可知，每个轨道上保留下来的坐标恰以面 $J\subset P$ 上的基为指标。
+    其正域可参数化为 $z_b=\exp\langle b,u\rangle$，其中 $b\in J\cap\mathcal{B}$ 且 $u\in\operatorname{span}(J-J)$。
+    对 $y\in\relint J$，函数
+    \begin{equation*}
+        u\longmapsto\log\sum_{b\in J\cap\mathcal{B}}\exp\langle b-y,u\rangle
+    \end{equation*}
+    的梯度为 $\mu([z_b])-y$。
+    由于基差张满参数空间，该函数严格凸，又由于 $J-y$ 在该空间中包含以零为中心的一个球，函数值随 $\|u\|$ 趋于无穷而趋于正无穷。
+    故该函数有唯一的极小点。
+    这逐面给出双射，紧性保证它是同胚。
+    因此相对基本类的推前正是所需的类。
+\end{proof}
+
+\subsection{收敛代表}
+
+以下在光滑模型上工作。
+这一步要用到基多面体满维。
+形式的边界条件与积分的收敛条件将由同一组严格不等式给出。
+
+\begin{lemma}\label{lem:global}
+    设拟阵连通且 $N\geq 2$。
+    每个 $H^{d}_{\dR}(W,D)$ 中的类都有边界分量全为零的代表，它是下列绝对可积形式的有限有理线性组合
+    \begin{equation}\label{eq:interior-form}
+        \frac{x^{a}}{\Psi_G^{k}}\,\nu,\qquad
+        k\geq 1,\qquad a\in\relint(kP)\cap\Z^{E}.
+    \end{equation}
+    此外，当 $i>d$ 时，$H^{i}(W,D)=0$。
+\end{lemma}
+
+\begin{proof}
+    在 \cite[第~10.2 节]{notes} 的相对 de Rham 复形中，取普通微分形式到各边界分支交的交错限制。
+    横向上同调集中于第零列，等于 $\Omega_W^{\bullet}(\log D)(-D)$。
+    事实上，局部写 $D$ 为 $t_1\cdots t_s=0$。
+    对微分单项式 $\dd t_I$，当 $i\in I$ 时，限制到 $t_i=0$ 自动为零。
+    对其余坐标，交错限制给出坐标超平面并的增广复形，除首项外均正合，首项的核由 $\prod_{i\leq s,\,i\notin I}t_i$ 生成。
+    这一点也可在完备局部环中逐单项式检验。
+    在次数 $d$，所得核就是全部正则顶形式层。
+
+    在 $Z$ 上，取特征标的对数微分得到
+    \begin{equation*}
+        \Omega_Z^{q}(\log\partial Z)(-\partial Z)
+            \simeq \OO_Z(-\partial Z)\otimes_{\Q}\bigwedge^{q}L_{\Q},
+        \qquad \OO_Z(-\partial Z)\simeq\omega_Z .
+    \end{equation*}
+    这里 $L_{\Q}=L\otimes_{\Z}\Q$。
+    线丛 $\OO_Z(Y)$ 是 $\OO_X(1)$ 沿双有理态射的拉回，故大且数值有效。
+    环面簇的 Kawamata--Viehweg 消没定理 \cite[定理~3.4]{mustata} 给出 $H^i(Z,\omega_Z(kY))=0$，其中 $i>0$ 且 $k\geq 1$。
+    开嵌入 $h:W\hookrightarrow Z$ 的补集为有效 Cartier 除子，因而 $h$ 是仿射态射，且
+    \begin{equation*}
+        h_{*}(\omega_Z|_{W})=\varinjlim_{k\geq 1}\omega_Z(kY).
+    \end{equation*}
+    在 $Z$ 的有限仿射覆盖上可见，上同调与此直极限交换。
+    因此 $W$ 上相对对数复形各项的正次上同调均为零。
+    这里允许 $Y$ 有奇点，也不要求 $W$ 仿射。
+
+    还需描述系数空间 $\Gamma(W,\OO_W(-D))$。
+    固定 $b_0\in\mathcal{B}$，在 $T$ 上令 $f=x^{-b_0}\Psi_G$。
+    对辫形扇的任一射线本原生成元 $v$，有
+    \begin{equation*}
+        \operatorname{ord}_{v}(f)=\min_{b\in\mathcal{B}}\langle v,b-b_0\rangle .
+    \end{equation*}
+    除去一个公共单项式后，最小阶的不同项在轨道上给出不同特征标，不能恒等抵消。
+    对极点以 $kY$ 为界的截面，乘以 $f^k$ 后在 $T$ 上得到 Laurent 多项式。
+    将其指数写为 $a-kb_0\in L$。
+    对此多项式作同样的阶数计算，边界上的消失条件逐项等价于
+    \begin{equation*}
+        \langle v,a-kb_0\rangle>
+        k\min_{b\in\mathcal{B}}\langle v,b-b_0\rangle
+        \qquad (\forall v).
+    \end{equation*}
+    扇细分了法扇且 $P$ 的维数为 $d$，故这些不等式恰好表示 $a\in\relint(kP)$。
+    反之，满足这些不等式的项给出 $W$ 上沿 $D$ 消失的正则截面。
+    因此取整体截面后得到长度为 $d$ 的复形，其顶项由 \eqref{eq:interior-form} 张成。
+    通过上述横向核的嵌入，这些形式都放在第零列，所有边界分量均为零。
+
+    最后，在 $\R^{E}_{0}=\{u\mid\sum_e u_e=0\}$ 上，相对内部条件保证存在 $\epsilon>0$ 使得
+    \begin{equation*}
+        0<\frac{\exp\langle a,u\rangle}{\Psi_G(e^{u})^{k}}
+           \leq \exp\Bigl(\langle a,u\rangle-k\max_{b}\langle b,u\rangle\Bigr)
+           \leq \exp(-\epsilon\|u\|).
+    \end{equation*}
+    在 $x=e^u$ 下，$\nu$ 拉回为常系数体积形式，故积分绝对收敛。
+\end{proof}
+
+为定位物理形式，记 $a(S)=\sum_{e\in S}a_e$。
+将贪心论证用于生成森林，得到 $P$ 的描述为 $a(E)=h_G$ 及对每个非空真子集 $S\subset E$ 有 $a(S)\geq h_S$。
+事实上，$S$ 内森林的最大边数为 $|S|-h_S$，且所有前缀的界可同时达到。
+若拟阵连通且 $N\geq 2$，则在相对内部上述每个不等式均严格成立，每个坐标也都严格介于 $0$ 与 $1$ 之间。
+故 $k=2$ 时唯一可能的指数为 $\mathbf{1}$，恰在原始对数发散条件下给出 $\Omega_G/\Psi_G^2$。
+这些条件本身蕴含拟阵连通，因为对两个互补的分支并集分别应用严格不等式将与 $N=2h_G$ 矛盾。
+引理本身不限制 $k$ 的上界。
+
+\subsection{相对尺度}
+
+对每个拟阵连通分支 $C$，置 $d_C=|C|-1$。
+记 $(W_C,D_C)$ 为相应的光滑对，单元素分支取 $(\operatorname{Spec}\Q,\varnothing)$。
+这时分支的多项式是 $1$ 或单个变量。
+
+\begin{lemma}\label{lem:scale}
+    若拟阵的连通分支为 $C_1,\ldots,C_s$，则有分次实现同构
+    \begin{equation}\label{eq:relative-scale}
+        H^{\bullet}(U_G,D_G)\simeq
+        \bigotimes_{i=1}^{s}H^{\bullet}(W_{C_i},D_{C_i})
+        \otimes H^{\bullet}_{c}\bigl(\Gm^{s-1}\bigr).
+    \end{equation}
+    在次数 $d$，单纯形只与各分支次数为 $d_{C_i}$、各相对尺度次数为一的直和项配对。
+    取乘积定向后，这一项上的泛函是各分支泛函与各个 $H_c^1(\Gm)=\QQ$ 的单位标架的乘积。
+\end{lemma}
+
+\begin{proof}
+    选取 $e_i\in C_i$，将 $T$ 分解为各分支的射影环面与各比值 $x_{e_i}/x_{e_s}$ 所给的环面的乘积，其中 $i<s$。
+    取乘积紧化 $\prod_i Z_{C_i}\times(\PP^1)^{s-1}$。
+    由于 $\Psi_G=\prod_i\Psi_{C_i}$，环面上零点集的闭包就是来自各分支的极除子之并。
+    该并集不含任何轨道。
+    取此紧化与 $Z$ 的共同光滑射影环面细分，两边的极除子拉回后都没有边界分支，因为边界除子的像是轨道闭包。
+    两个拉回在 $T$ 上相同，故处处相同。
+    应用引理~\ref{lem:toric} 中的固有态射的比较结果，再用对的 Künneth 公式得到 \eqref{eq:relative-scale}，其中每个比值贡献一个因子 $H^\bullet(\PP^1,\{0,\infty\})$。
+
+    正域变为各分支闭正域与 $s-1$ 个区间 $[0,\infty]$ 的乘积。
+    其基本类为外积，故只选取所述的多重次数。
+    两个端点给出的连接同态把 $(0,1)$ 模常数的类送到与定向区间配对为 $1$ 的生成元。
+    这给出所述归一化。
+    分次公式中仍保留二次上同调 $H_c^2(\Gm)=\Q(-1)$。
+\end{proof}
+
+\subsection{串联与并联扩张}
+
+Brown 在 \cite[第~9.4 节]{brown} 提出了图周期空间上的相应关系。
+Tapušković 构造了边细分的态射，并明确陈述了无外部运动学时相应的图周期空间不变性 \cite[命题~1.2、推论~1.3 及式~(10) 之后的讨论]{tapuskovic}。
+数值关系另见 \cite[引理~2]{panzer}。
+为计算所有次数的相对上同调，先构造扩张后拟阵的仿射开集 $U'$ 到 $s_0(U)$ 的形变收缩。
+
+\begin{lemma}\label{lem:series}
+    从至少有两个元素的连通拟阵出发，在基多项式中将 $x_e$ 换成 $x_1+x_2$，或作其对偶运算。
+    记所得单项式模型的对为 $(U',D'_X)$。
+    则 $U'(\C)\simeq U(\C)$ 同伦等价，且每个次数都有 $\HH$ 中的同构
+    \begin{equation}\label{eq:series-shift}
+        H^{j+1}(U',D'_X)\simeq H^{j}(U,D_X)
+    \end{equation}
+    选定相容定向后，同构保持正域泛函。
+    特别地，对从双边图经串并联扩张得到的图，$U(\C)$ 可缩，$H^{\bullet}(U,D_X)$ 仅在次数 $d$ 有一份带单位标架的 $\QQ$。
+\end{lemma}
+
+\begin{proof}
+    对偶将 $b$ 换成 $\mathbf{1}-b$，在 $T$ 上对应逐坐标取逆。
+    重标射影坐标就能识别两边的单项式模型及正域，定向符号为 $(-1)^d$。
+    因此只需考虑替换 $x_e=x_1+x_2$。
+    对补树多项式，这对应边细分。
+    对上述基所定义的拟阵，这相当于给 $e$ 添加一个平行元，因而保持连通性。
+
+    在两个仿射开集上分别将射影坐标之和归一为一。
+    在 $U$ 上，按基是否含 $e$ 将坐标分为 $(u,y)$ 两组。
+    在 $U'$ 上，相应的坐标组为 $(u_1,u_2,y)$。
+    以 $u_1,u_2$ 为列的矩阵在稠密环面上秩至多一，故在闭包上也如此。
+    定义映射
+    \begin{align*}
+        p:U'&\longrightarrow U,&
+        (u_1,u_2,y)&\longmapsto(u_1+u_2,y),\\
+        s_t:U&\longrightarrow U',&
+        (u,y)&\longmapsto(tu,(1-t)u,y),\qquad t\in\A^1 .
+    \end{align*}
+    公式保持归一化的坐标和，在稠密开集上代入后再取闭包可见，映射的像落在所述簇内。
+    特别地，$p$ 在 $u_1=-u_2$ 时仍有定义。
+
+    令 $S_i=s_i(U)$，其中 $i=0,1$，并令 $B'$ 为某个 $y_j=0$ 或某行 $(u_{1j},u_{2j})$ 为零的各闭集之并。
+    由秩条件得
+    \begin{equation*}
+        D'_X=B'\cup S_0\cup S_1,\qquad
+        S_0\cap S_1\subset B',\qquad s_i^{-1}B'=D_X,\qquad p(B')\subset D_X .
+    \end{equation*}
+    事实上，在 $B'$ 之外，某一列有一个零元就迫使整列为零。
+    同伦
+    \begin{equation*}
+        (u_1,u_2,y)\longmapsto
+        \bigl(\lambda u_1,u_2+(1-\lambda)u_1,y\bigr),\qquad \lambda\in\A^1,
+    \end{equation*}
+    将 $s_0p$ 与恒等映射相连，并保持 $B'$。
+    同样的代入论证说明它保持 $U'$。
+    故 $p$ 给出绝对空间的同伦等价，且其拉回将 $H^j(U',B')$ 与 $H^j(U,D_X)$ 识别。
+
+    由两个截面和该覆盖的相对 Mayer--Vietoris 序列，得到 $H^j(D'_X,B')\simeq H^j(U,D_X)^{\oplus 2}$。
+    由于 $ps_i$ 是恒等映射，从 $H^j(U',B')$ 出发的限制是对角嵌入。
+    在三元组 $(U',D'_X,B')$ 的正合列中，下一次数的限制仍是单射。
+    故 $H^{j+1}(U',D'_X)$ 为对角嵌入的余核，取两项之差即得 \eqref{eq:series-shift}。
+    这里也包括 $j=-1$ 的情形，约定负次上同调为零。
+    诱导上述同构的映射均为代数拉回和对的连接态射，故计算在 $\HH$ 中成立。
+
+    在正域上，$(t,z)\mapsto s_t(z)$ 将 $[0,1]\times X_{\geq 0}$ 映到 $X'_{\geq 0}$ 上，按乘积定向其度数为一。
+    内部逆映射用到 $t=x_1/(x_1+x_2)$。
+    侧边界映入 $B'$。记原正域的基本类为 $\sigma$，则余下的边界为 $(s_1)_*\sigma-(s_0)_*\sigma$。
+    这正与上述取差映射对偶。
+    初始双边图满足 $U=\A^1$ 且 $D_X=\{0,1\}$。
+    区间在唯一非零的相对上同调 $H^1=\QQ$ 上给出单位标架。
+    归纳即得最后的断言。
+\end{proof}
+
+\begin{remark}\label{rem:banana}
+    为澄清三边香蕉图的情形，这里直接在 Brown 的模型中计算。
+    此时 $\Psi_G=x_1x_2+x_1x_3+x_2x_3$，$P^G$ 为 $\PP^2$ 在三个坐标点处的爆破。
+    由于取负保持其辫形扇，环面取逆可延拓到该曲面。
+    这将 $Y_G$ 与直线 $x_1+x_2+x_3=0$ 的严格变换互换，并保持全边界。
+    该直线避开三个中心，故取逆后的 $U_G$ 是 $\A^2$ 在三点处的爆破。
+    边界是由三条例外射影直线与三条仿射直线交替组成的六边形。
+    因此
+    \begin{equation*}
+        H^1(U_G)=0,\qquad H^1(D_G)=\QQ,\qquad
+        H^2(U_G)\simeq\Q(-1)^{\oplus 3}\simeq H^2(D_G).
+    \end{equation*}
+    以例外除子类为基，在各射影直线上取次数，则二次限制映射的矩阵为 $-I_3$。
+    由正合性得 $M_G\simeq\QQ$。
+    对 \cite[第~9.3 节，第~530 页]{brown} 中间两图中的另一图，其多项式为 $x_1(x_2+x_3)$，引理~\ref{lem:scale} 给出相同的 $M_G$，而 $\Q(-1)$ 出现在相对三次上同调中。
+    对这两幅图，该处括注在二次上同调中均多列出一份 $\Q(-1)$。
+    本计算与该处关于单纯形周期均为有理数的结论一致。
+\end{remark}

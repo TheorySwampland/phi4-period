@@ -1,0 +1,115 @@
+\section{The tetrahedron}\label{sec:wheel}
+
+Let $G=K_4$, the wheel with three spokes, and put $U_{\mathrm{orig}}=\PP^5\setminus\{\Psi_G=0\}$.
+Bloch, Esnault and Kreimer proved that $H^5(U_{\mathrm{orig}})\simeq\Q(-3)$ and that $\Omega_G/\Psi_G^2$ generates its de Rham realization \cite[Theorems~11.2 and~12.4]{bek}.
+To bound the weights of the relative object $M_G$, we also need to control the exceptional divisors of the blow-up and the boundary of the pair.
+
+\begin{lemma}\label{lem:tetraweight}
+    The tetrahedron satisfies $W_6 M_{K_4}=M_{K_4}$.
+\end{lemma}
+
+\begin{proof}
+    We first consider a motic graph $H$ of type $(0,0)$ with $1\leq n=|E_H|\leq 5$.
+    We claim that $H^j(U_H)$ has weights at most $j$.
+    Let $s$ be the number of connected components of its matroid.
+    Each component is a singleton or of series-parallel type.
+    Indeed, loops and bridges are singleton components.
+    After reducing parallel pairs and suppressing vertices of degree two, a nontrivial irreducible component would have a simple graph representative of minimum degree at least three.
+    This requires at least four vertices and six edges.
+
+    By Lemma~\ref{lem:series}, a component with $n_i$ elements has relative cohomology concentrated in degree $n_i-1$, where it is $\QQ$.
+    This also holds for a singleton.
+    Since $\sum_i(n_i-1)=n-s$, Lemma~\ref{lem:scale} gives
+    \begin{equation*}
+        H^j(U_H,D_H)\simeq H_c^{j-(n-s)}(\Gm^{s-1}).
+    \end{equation*}
+    The two nonzero groups $H_c^1(\Gm)=\QQ$ and $H_c^2(\Gm)=\Q(-1)$ have weights zero and two, respectively.
+    The Künneth formula thus bounds the weights of the relative group by $j$.
+
+    We pass to absolute cohomology by induction on $n$, starting with a point for $n=1$.
+    Write $D_H=\bigcup_{\alpha\in\Lambda_H}D_{H,\alpha}$ and for nonempty $I\subseteq\Lambda_H$ set $D_{H,I}=\bigcap_{\alpha\in I}D_{H,\alpha}$.
+    Brown's boundary description \cite[Theorems~5.1 and~6.5, proof of Theorem~7.8]{brown} gives
+    \begin{equation*}
+        D_{H,e}\simeq U_{H/e},
+        \qquad
+        D_{H,\gamma}\simeq U_\gamma\times U_{H/\gamma}
+    \end{equation*}
+    for an edge $e$ and a proper motic subgraph $\gamma$ with at least two edges.
+    These formulas already remove the strict transform of the graph hypersurface.
+    The remaining boundary on each product is the union of the boundaries from the factors.
+    Iteration therefore expresses each nonempty intersection as a product of graph complements with fewer edges.
+    The factors are again motic by \cite[Theorem~3.6]{brown}.
+    By induction and the Künneth formula, $H^b(D_{H,I})$ has weights at most $b$.
+    The ordinary closed cover gives the spectral sequence
+    \begin{equation*}
+        E_1^{a,b}=\bigoplus_{\substack{I\subseteq\Lambda_H\\ |I|=a+1}}
+        H^b(D_{H,I})\ \Longrightarrow\ H^{a+b}(D_H),
+        \qquad a\geq 0.
+    \end{equation*}
+    There is no Tate twist in this sequence.
+    It bounds the weights of $H^j(D_H)$ by $j$, so the exact sequence
+    \begin{equation*}
+        H^j(U_H,D_H)\longrightarrow H^j(U_H)\longrightarrow H^j(D_H)
+    \end{equation*}
+    proves the induction step.
+    For $G$, all the boundary factors have at most five edges.
+    The same argument therefore bounds the weights of $H^b(D_{G,I})$ by $b$ and those of $H^4(D_G)$ by four.
+
+    Let $E=\bigcup_i E_i\subset U_G$ be the union of the exceptional divisors in the open complement.
+    In type $(0,0)$ the motic subgraphs are precisely the bridgeless subgraphs \cite[Definition~3.1 and Remark~3.2]{brown}.
+    For $G$, each blow-up centre lies over a coordinate space $L_\gamma=\bigcap_{e\in E_\gamma}\{x_e=0\}$ contained in $\{\Psi_G=0\}$.
+    Indeed, every spanning tree omits at least one edge of a cycle in $\gamma$, so every complementary tree monomial vanishes on $L_\gamma$.
+    Consequently $U_G\setminus E\simeq U_{\mathrm{orig}}$.
+    The exceptional components correspond to the four triangles, the three four-cycles and the six subgraphs $G\setminus e$.
+    Two such components meet only for nested subgraphs \cite[Theorem~5.1]{brown}.
+    No four-cycle contains a triangle, so these chains have length at most two.
+
+    The divisor $E$ has simple normal crossings and no triple intersections.
+    Mayer--Vietoris for cohomology with supports and purity give an exact sequence
+    \begin{equation*}
+        \bigoplus_i H^3(E_i)(-1)\longrightarrow H_E^5(U_G)
+        \longrightarrow \bigoplus_{i<k} H^2(E_i\cap E_k)(-2).
+    \end{equation*}
+    The right-hand term comes from degree six with support in codimension two.
+    The boundary bounds above give weights at most five on the left and at most six on the right, including the twists.
+    Thus $H_E^5(U_G)$ has weights at most six.
+    Finally, localization and the exact sequence of the pair give
+    \begin{align*}
+        H_E^5(U_G)&\longrightarrow H^5(U_G)\longrightarrow H^5(U_{\mathrm{orig}}),\\
+        H^4(D_G)&\longrightarrow M_G\longrightarrow H^5(U_G).
+    \end{align*}
+    Since $H^5(U_{\mathrm{orig}})\simeq\Q(-3)$, strictness for weights gives the asserted bound first for $H^5(U_G)$ and then for $M_G$.
+\end{proof}
+
+\begin{lemma}\label{lem:tetra}
+    The canonical tetrahedron amplitude satisfies $I_{K_4}^{\mot}=6\zm(3)$.
+    In particular, $\zm(3)\in V$.
+\end{lemma}
+
+\begin{proof}
+    The graph $K_4$ is trivalent with six edges and three loops.
+    A cycle requires at least three edges.
+    A proper subgraph with at least two independent cycles must be connected on all four vertices, so it has exactly five edges and two loops.
+    Hence $I_{K_4}^{\mot}\in V$.
+    Lemma~\ref{lem:tetraweight} and Theorem~\ref{thm:upper} give
+    \begin{equation*}
+        I_{K_4}^{\mot}=a\cdot 1+b\,\zm(3),
+        \qquad a,b\in\Q.
+    \end{equation*}
+    In the Feynman period formula of Brown and Schnetz \cite[Definition~61 and Theorem~62]{wheel}, take $n=3$ and $\lambda=k=1$.
+    All edge weights and the gamma prefactor are then one, so
+    \begin{equation*}
+        \per(I_{K_4}^{\mot})
+        =\int_{\sigma_{K_4}}\frac{\Omega_{K_4}}{\Psi_{K_4}^2}
+        =\binom{4}{2}\zeta(3)=6\zeta(3).
+    \end{equation*}
+    Apéry's theorem \cite{apery} gives the linear independence of $1$ and $\zeta(3)$ over $\Q$.
+    Therefore $a=0$ and $b=6$.
+    This use of the numerical period map requires injectivity only on the displayed two-dimensional span.
+\end{proof}
+
+\begin{remark}
+    Brown and Schnetz also evaluate the integral of the invariant trace form $\omega^5$ on the same wheel \cite[Corollary~63 and Theorem~65]{wheel}.
+    With the orientation chosen to make the trace integral positive, its value is ten times the Feynman period, giving $60\zeta(3)$.
+    The amplitude here uses $\Omega_{K_4}/\Psi_{K_4}^2$ throughout.
+\end{remark}

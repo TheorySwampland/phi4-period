@@ -1,0 +1,114 @@
+\section{四面体}\label{sec:wheel}
+
+令 $G=K_4$ 为三辐轮图，记 $U_{\mathrm{orig}}=\PP^5\setminus\{\Psi_G=0\}$。
+Bloch、Esnault 与 Kreimer 已证明 $H^5(U_{\mathrm{orig}})\simeq\Q(-3)$，且 $\Omega_G/\Psi_G^2$ 生成其 de Rham 实现 \cite[定理~11.2、12.4]{bek}。
+为了给出相对对象 $M_G$ 的权上界，还须控制爆破的例外除子和相对上同调中的边界项。
+
+\begin{lemma}\label{lem:tetraweight}
+    四面体满足 $W_6 M_{K_4}=M_{K_4}$。
+\end{lemma}
+
+\begin{proof}
+    先考虑一个 motic 图 $H$，设其类型为 $(0,0)$，且 $1\leq n=|E_H|\leq 5$。
+    我们将证明 $H^j(U_H)$ 的权至多为 $j$。
+    设其拟阵有 $s$ 个连通分支。
+    每个分支或为单元素，或为串并联型。
+    事实上，自环和桥各自构成单元素分支。
+    归并平行边并消去二价顶点后，若仍有无法归约的非平凡分支，它可由最小度至少为三的简单图表示。
+    这样的图至少有四个顶点和六条边。
+
+    由引理~\ref{lem:series}，含 $n_i$ 个元素的分支只在相对次数 $n_i-1$ 贡献一个 $\QQ$，单元素分支亦然。
+    由于 $\sum_i(n_i-1)=n-s$，引理~\ref{lem:scale} 给出
+    \begin{equation*}
+        H^j(U_H,D_H)\simeq H_c^{j-(n-s)}(\Gm^{s-1}).
+    \end{equation*}
+    仅有的两个非零群 $H_c^1(\Gm)=\QQ$ 与 $H_c^2(\Gm)=\Q(-1)$ 的权分别为零和二。
+    由 Künneth 公式，上述相对上同调的权至多为 $j$。
+
+    现在对 $n$ 作归纳，转到绝对上同调。初始情形 $n=1$ 对应一个点。
+    写 $D_H=\bigcup_{\alpha\in\Lambda_H}D_{H,\alpha}$，对非空 $I\subseteq\Lambda_H$ 记 $D_{H,I}=\bigcap_{\alpha\in I}D_{H,\alpha}$。
+    由 Brown 对边界的描述 \cite[定理~5.1、6.5 及定理~7.8 的证明]{brown}，有
+    \begin{equation*}
+        D_{H,e}\simeq U_{H/e},
+        \qquad
+        D_{H,\gamma}\simeq U_\gamma\times U_{H/\gamma}
+    \end{equation*}
+    其中 $e$ 为一条边，$\gamma$ 为至少含两条边的真 motic 子图。
+    这些公式中已删去图超曲面的严格变换。
+    乘积上的其余边界是各因子边界的逆像之并。
+    反复应用这一分解，即可把每个非空交写成边数更少的图所给开补的乘积。
+    由 \cite[定理~3.6]{brown}，各因子对应的图仍为 motic 图。
+    由归纳假设和 Künneth 公式，$H^b(D_{H,I})$ 的权至多为 $b$。
+    普通闭覆盖给出谱序列
+    \begin{equation*}
+        E_1^{a,b}=\bigoplus_{\substack{I\subseteq\Lambda_H\\ |I|=a+1}}
+        H^b(D_{H,I})\ \Longrightarrow\ H^{a+b}(D_H),
+        \qquad a\geq 0.
+    \end{equation*}
+    此谱序列没有 Tate 扭转。
+    由此可知 $H^j(D_H)$ 的权至多为 $j$，再用正合列
+    \begin{equation*}
+        H^j(U_H,D_H)\longrightarrow H^j(U_H)\longrightarrow H^j(D_H)
+    \end{equation*}
+    即得归纳结论。
+    对于 $G$，边界上各因子所对应的图均至多有五条边。
+    重复上述边界论证，得到各 $H^b(D_{G,I})$ 的权至多为 $b$，且 $H^4(D_G)$ 的权至多为四。
+
+    记 $E=\bigcup_i E_i\subset U_G$ 为开补内的例外除子之并。
+    对 $(0,0)$ 型图，motic 子图恰为无桥子图 \cite[定义~3.1 及注~3.2]{brown}。
+    对于 $G$，每个爆破中心都位于某个坐标子空间 $L_\gamma=\bigcap_{e\in E_\gamma}\{x_e=0\}$ 的上方，该子空间包含于 $\{\Psi_G=0\}$。
+    事实上，任一生成树都必须从 $\gamma$ 的一个圈中至少略去一条边，故每个补树单项式都在 $L_\gamma$ 上消失。
+    于是 $U_G\setminus E\simeq U_{\mathrm{orig}}$。
+    例外分支分别对应四个三角形、三个四边圈和六个子图 $G\setminus e$。
+    两个例外分支相交的必要条件是相应子图之间有包含关系 \cite[定理~5.1]{brown}。
+    四边圈不包含三角形，故严格包含链至多有两项。
+
+    除子 $E$ 为简单正规交叉除子，且没有三重交。
+    对带支撑上同调应用 Mayer--Vietoris 正合列和纯性，得到
+    \begin{equation*}
+        \bigoplus_i H^3(E_i)(-1)\longrightarrow H_E^5(U_G)
+        \longrightarrow \bigoplus_{i<k} H^2(E_i\cap E_k)(-2).
+    \end{equation*}
+    右项来自以余维二的交为支撑的六次上同调。
+    计入扭转后，上述边界估计给出左项的权至多为五，右项的权至多为六。
+    故 $H_E^5(U_G)$ 的权至多为六。
+    最后，由定位正合列与相对上同调正合列得
+    \begin{align*}
+        H_E^5(U_G)&\longrightarrow H^5(U_G)\longrightarrow H^5(U_{\mathrm{orig}}),\\
+        H^4(D_G)&\longrightarrow M_G\longrightarrow H^5(U_G).
+    \end{align*}
+    结合 $H^5(U_{\mathrm{orig}})\simeq\Q(-3)$ 和权过滤的严格性，先得 $H^5(U_G)$ 的权至多为六，再得 $M_G$ 的权也至多为六。
+\end{proof}
+
+\begin{lemma}\label{lem:tetra}
+    四面体的规范振幅满足 $I_{K_4}^{\mot}=6\zm(3)$。
+    特别地，$\zm(3)\in V$。
+\end{lemma}
+
+\begin{proof}
+    图 $K_4$ 为三价图，有六条边、三个独立圈。
+    一个圈至少需要三条边。
+    含至少两个独立圈的真子图必连通且包含全部四个顶点，故恰有五条边和两个独立圈。
+    这就验证了图的原始性条件，因而 $I_{K_4}^{\mot}\in V$。
+    由引理~\ref{lem:tetraweight} 和定理~\ref{thm:upper}，可写成
+    \begin{equation*}
+        I_{K_4}^{\mot}=a\cdot 1+b\,\zm(3),
+        \qquad a,b\in\Q.
+    \end{equation*}
+    在 Brown 与 Schnetz 的 Feynman 周期公式 \cite[定义~61 及定理~62]{wheel} 中取 $n=3$ 和 $\lambda=k=1$。
+    此时各边权及伽马函数给出的前因子均为一，因而
+    \begin{equation*}
+        \per(I_{K_4}^{\mot})
+        =\int_{\sigma_{K_4}}\frac{\Omega_{K_4}}{\Psi_{K_4}^2}
+        =\binom{4}{2}\zeta(3)=6\zeta(3).
+    \end{equation*}
+    由 Apéry 定理 \cite{apery}，$1$ 与 $\zeta(3)$ 在 $\Q$ 上线性无关。
+    故 $a=0$，$b=6$。
+    这里仅用到数值周期映射在上述二维空间上的单射性。
+\end{proof}
+
+\begin{remark}
+    Brown 与 Schnetz 还计算了同一轮图上不变迹形式 $\omega^5$ 的积分 \cite[推论~63 及定理~65]{wheel}。
+    取使迹积分为正的定向，这一积分是费曼周期的十倍，值为 $60\zeta(3)$。
+    本文的振幅始终采用 $\Omega_{K_4}/\Psi_{K_4}^2$。
+\end{remark}

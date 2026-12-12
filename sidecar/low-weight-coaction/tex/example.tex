@@ -1,0 +1,23 @@
+% The positive orientation fixes both signs in the two displayed periods.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,draw=ink,line width=0.85pt,
+    dot/.style={circle,fill=sea,inner sep=0pt,minimum size=4.4pt}]
+    \coordinate (a) at (0,0);
+    \coordinate (b) at (1.48,0);
+    \draw (a) .. controls (0.30,0.66) and (1.18,0.66) .. (b);
+    \draw (a) .. controls (0.30,-0.66) and (1.18,-0.66) .. (b);
+    \node[dot] at (a) {};
+    \node[dot] at (b) {};
+    \node[anchor=west] at (1.76,0.23) {$I_{\parallel}^{\mot}=1$};
+    \node[anchor=west,muted,font=\small] at (1.76,-0.31) {$N=2,\ h=1$};
+    \draw[hair,line width=0.45pt] (5.39,-0.57)--(5.39,0.65);
+    \coordinate (u) at (6.62,-0.56);
+    \coordinate (v) at (8.25,-0.56);
+    \coordinate (w) at (7.435,0.85);
+    \coordinate (s) at (7.435,-0.09);
+    \draw (u)--(v)--(w)--cycle (u)--(s)--(v) (s)--(w);
+    \foreach \vertex in {u,v,w,s} {\node[dot] at (\vertex) {};}
+    \node[anchor=west] at (8.55,0.23) {$I_{K_4}^{\mot}=6\zm(3)$};
+    \node[anchor=west,muted,font=\small] at (8.55,-0.31) {$N=6,\ h=3$};
+\end{tikzpicture}
+\end{center}

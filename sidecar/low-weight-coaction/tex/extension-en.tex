@@ -1,0 +1,77 @@
+\section{The one possible extension}\label{sec:extension}
+
+The last two sections impose different restrictions.
+Theorem~\ref{thm:four} uses the Betti functional to remove the intermediate weights in $Q_G$.
+Theorem~\ref{thm:tate} locates the remaining extension in an arithmetic category.
+We now use both restrictions.
+
+Let $Z_3$ denote the standard zeta extension
+\begin{equation}\label{eq:zeta}
+  0\longrightarrow\QQ\xrightarrow{\iota}Z_3
+    \xrightarrow{\rho}\Q(-3)\longrightarrow 0
+  \qquad \bigl(Z_3\in\MT(\Q)\bigr).
+\end{equation}
+We also write $Z_3$ for its realization.
+For any such extension there are two distinguished lifts.
+The generator of $\Q(-3)_{\dR}$ lifts uniquely to $e_3\in F^3(Z_3)_{\dR}$ by strictness and $F^3\QQ=0$.
+The functional $1$ on the bottom Betti line extends uniquely to an $F_\infty$-invariant functional $\sigma_+$ since the top line has sign $-1$.
+We choose the class of $Z_3$ so that, with $e_0=\iota_{\dR}(1)$, the distinguished period and the period matrix are
+\begin{equation}\label{eq:zetamatrix}
+  [Z_3,\sigma_+,e_3]^{\mot}=\zm(3),
+  \qquad
+  \begin{pmatrix}
+    1 & \zm(3)\\
+    0 & (\mathbb{L}^{\mot})^3
+  \end{pmatrix}.
+\end{equation}
+The matrix has de Rham columns $e_0,e_3$ and Betti rows $\sigma_+$ and $\rho_{\B}$, using the standard bases of the Tate lines.
+Here $\mathbb{L}^{\mot}$ is the Lefschetz period, with value $2\pi i$.
+For the construction see \cite[\S5.4 and \S\S6.5(2)--6.6]{notes} and \cite{brownmt}.
+The straight path with tangential endpoints $0,1$ and the depth-one word in $\dd t/t,\dd t/(1-t)$ give the positive value $\zeta(3)$.
+A split extension has zero upper-right entry in these frames, so \eqref{eq:zeta} is nonsplit.
+
+\begin{theorem}\label{thm:upper}
+For each $G$, the realization $W_7 Q_G$ is either $\QQ$ or $Z_3$.
+In the second case the isomorphism can be chosen to carry the bottom framing to $1$, allowing rational rescaling of the top line.
+In particular,
+\begin{equation}\label{eq:upper}
+  W_5 A=\Q\,1,\qquad
+  W_7 A=W_6 A\ \subseteq\ \Q\,1\oplus\Q\,\zm(3).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Write $P'=W_7 Q_G$.
+By Theorem~\ref{thm:four} its bottom $W_4 P'$ is $\QQ$, identified by the simplex functional.
+By Theorem~\ref{thm:tate} it is mixed Tate over $\Q$, so its remaining weights are even and the only possible one is six.
+Full faithfulness and closure under subquotients in Lemma~\ref{lem:tate-realization} give an exact sequence in $\MT(\Q)$
+\begin{equation*}
+  0\longrightarrow\QQ\longrightarrow P'\longrightarrow
+  \Q(-3)\otimes U'\longrightarrow 0
+\end{equation*}
+for a rational multiplicity space $U'$.
+We use the same symbols for the lifted objects.
+
+Pulling back along the morphism $\Q(-3)\to\Q(-3)\otimes U'$ defined by $u\in U'$ gives the connecting homomorphism
+\begin{equation}\label{eq:connecting}
+  U'\longrightarrow\Ext^1_{\MT(\Q)}\bigl(\Q(-3),\QQ\bigr)
+  \simeq K_5(\Q)\otimes_{\Z}\Q .
+\end{equation}
+The last space has dimension one by Borel's rank theorem and the mixed Tate extension formula \cite[\S1.6]{dg}, \cite[(6.5)]{notes}.
+The map is injective.
+A nonzero vector in its kernel would lift to a map $\Q(-3)\to P'$ with nonzero projection, hence give a pure subobject of $Q_G$.
+Real Frobenius acts on that line by $-1$, so the positive simplex functional kills it.
+This contradicts the minimality of $Q_G$.
+
+Thus $\dim U'\leq 1$.
+If equality holds, rescale a basis of $U'$ so that its class under \eqref{eq:connecting} is the class of \eqref{eq:zeta}.
+Equality of extension classes gives an isomorphism fixing both ends in these bases.
+The two distinguished lifts are then preserved by uniqueness, so the whole framed space is spanned by $1$ and $\zm(3)$.
+If $U'=0$, only the unit remains.
+Applying Lemma~\ref{lem:finite} to the finitely many graphs in any expression proves \eqref{eq:upper}.
+\end{proof}
+
+The rank computation in \eqref{eq:connecting} is made in $\MT(\Q)$.
+An extension of Tate Hodge structures with an arbitrary comparison entry would not justify it.
+Nor is unramifiedness over $\Z$ required.
+The possible $K_1(\Q)$ contribution has already been removed by the calculation of the comparison row.

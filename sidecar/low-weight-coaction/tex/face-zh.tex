@@ -1,0 +1,305 @@
+\section{保留法向对数微分的面复形}
+\label{sec:face}
+
+在面上要区分两种操作。
+在复形中只限制对数形式的系数，保留环境环面上所有特征标的对数微分。
+积分时再把所得形式拉回到实仿射面上。
+前一种操作给出由混合 Hodge 子结构组成的过滤，后一种操作用来计算单纯形配对。
+
+\subsection{面限制}
+
+在 $L_{\R}=\{u\in\R^{E}\mid\sum_{e}u_{e}=0\}$ 上取标准欧氏结构。
+取 $(1,\ldots,N)$ 的所有排列的凸包，将其重心平移到原点，所得置换多面体记为 $\Pi$。
+沿用第~\ref{sec:toric} 节的辫形扇，初始项取权重\emph{最大}者，这样 $x=\exp(tu)$ 在 $t\to+\infty$ 时选出的指数使 $\langle b,u\rangle$ 最大。
+按权重从高到低排列的有序分块 $(E_{1},\ldots,E_{p+1})$ 确定一个非空面 $F$，其维数为 $r=d-p$。
+记 $Z$ 中相应的轨道闭包为 $Z_{F}$，令 $W_{F}=Z_{F}\cap W$，$i_{F}\colon W_{F}\hookrightarrow W$，轨道本身与 $W$ 的交记为 $O_{F}$。
+于是 $W_{\Pi}=W$，$O_{\Pi}=T^{\circ}$。
+
+记在这一弱序下达到最大权重的基集为 $\mathcal{B}_{F}$。
+设 $J_{a}=E_{1}\cup\cdots\cup E_{a}$，$J_{0}=\varnothing$。
+由贪心规则，充要条件是对每个 $a$ 都有 $b(J_{a})=\rk(J_{a})$，这里取余图拟阵的秩。
+这是因为各分块断点处的相邻权重差为正，而逐次扩基可同时达到所有前缀的秩。
+所以 $\mathcal{B}_{F}$ 是各块上基集的直积，第 $a$ 块的拟阵由先收缩 $J_{a-1}$ 再限制到 $E_{a}$ 得到。
+令
+\begin{equation*}
+    P_{F}=\conv(\mathcal{B}_{F}),\qquad
+    \Psi_{F}=\sum_{b\in\mathcal{B}_{F}}x^{b},\qquad
+    A_{F}=\sum_{k\geq 0}\ \sum_{a\in kP_{F}\cap\Z^{E}}
+    \Q\,\frac{x^{a}}{\Psi_{F}^{k}}.
+\end{equation*}
+这里 $\dim P_{F}$ 可以小于 $r$。
+定义 $A_{F}$ 的和取在轨道的函数域中。
+各比值在各块独立的尺度变换下不变，$k=0$ 给出常数。
+
+当 $H\subseteq F$ 时，若 $a\in kP_{H}$，限制 $\rho_{FH}$ 把 $x^{a}/\Psi_{F}^{k}$ 送到 $x^{a}/\Psi_{H}^{k}$，否则送到零。
+对 $m\in L$，它保持 $\ell_{m}=\dlog x^{m}$ 不变。
+给每个面定向，其中 $\Pi$ 取正域对数坐标的定向，记 $F$ 与其余维一子面 $H$ 的边界关联数为 $[F:H]$。
+定义总复形 $C$ 如下。
+\begin{equation}
+    \label{eq:face-complex}
+    \begin{aligned}
+        C^{p,q}&=\bigoplus_{\codim F=p}A_{F}\otimes_{\Q}\bigwedge^{q}L_{\Q},&
+        \mathcal{D}&=\delta+(-1)^{p}\dd_{\log},\\
+        (\delta\eta)_{H}&=\sum_{F\supset H,\ \codim F=p}[F:H]\rho_{FH}\eta_{F}
+        &&(\codim H=p+1).
+    \end{aligned}
+\end{equation}
+纵微分 $\dd_{\log}$ 在对数坐标中对系数求导，在 $\ell_{m}$ 上为零。
+记由维数至多 $s$ 的面组成的子复形为 $C_{\leq s}$，即保留 $p\geq d-s$ 的列。
+
+\subsection{列过滤的比较}
+
+\begin{lemma}
+    \label{lem:column}
+    复形 $C$ 计算 $H^{\bullet}_{\dR}(W,D)$。
+    在比较同构下，按列的递减过滤在上同调上给出混合 Hodge 子结构的过滤。
+    Betti 端的第一页为
+    \begin{equation}
+        \label{eq:face-column}
+        E_{1}^{p,q}\cong\bigoplus_{\codim F=p}
+        \bigoplus_{b=0}^{p}H^{q-b}(O_{F},\Q)(-b)^{\oplus\binom{p}{b}} .
+    \end{equation}
+    指标为 $b$ 的直和项的权至少为 $q+b$。
+\end{lemma}
+
+\begin{proof}
+    令 $\mathcal{L}^{\bullet}=\Omega_{W}^{\bullet}(\log D)$，$D_{F}=W_{F}\setminus O_{F}$。
+    考虑下列两个层复形，横微分均取带关联数的限制，以下写出各自的第 $p$ 列。
+    \begin{equation*}
+        \mathcal{P}^{p,\bullet}=\bigoplus_{\codim F=p}i_{F*}\Omega_{W_{F}}^{\bullet},
+        \qquad
+        \mathcal{N}^{p,\bullet}=\bigoplus_{\codim F=p}i_{F*}
+        \bigl(\mathcal{L}^{\bullet}\otimes_{\OO_{W}}\OO_{W_{F}}\bigr).
+    \end{equation*}
+    第二式逐项作张量积，微分由原微分诱导。
+    事实上，每个边界坐标 $t$ 都满足 $\dd t=t\,\dlog t$，故每个分支交的理想在对数微分下稳定。
+    同一等式保证了局部提升普通微分给出自然映射 $\mathcal{P}\to\mathcal{N}$。
+
+    两个横复形在每个形式次数上都是 $\mathcal{L}^{\bullet}(-D)$ 的解析，核位于第零列。
+    对 $\mathcal{N}$，这是坐标超平面并的理想的交错解析张量一个局部自由层。
+    对 $\mathcal{P}$，微分单项式在它所含 $\dd t$ 对应的分支上已自动为零，对其余分支应用上述解析即可。
+    局部可依次限制到各坐标超平面证明正合性，也可在幂级数环中按各单项式所含的坐标分组验证。
+    包含给定面的所有面构成布尔区间，每个方形的两条路径符号相反，故逐面调整生成元的符号即可使关联号与交错号一致。
+    映射 $\mathcal{P}\to\mathcal{N}$ 在公共核上为恒等。
+    $\mathcal{P}$ 中的普通闭覆盖计算相对 de Rham 复形。
+
+    环面不变的对数标架把 $\mathcal{N}$ 在 $W_{F}$ 上的项识别为 $\OO_{W_{F}}\otimes_{\Q}\bigwedge^{q}L_{\Q}$。
+    在光滑射影环面簇 $Z_{F}$ 上，除子 $Y|_{Z_{F}}$ 由一个全局生成线丛的截面截出，该线丛的多面体为 $P_{F}$ 的平移。
+    将该线丛 $k$ 次幂的单项式截面除以定义截面的 $k$ 次幂，恰好得到上列比值。
+    在 $Z_{H}$ 的一般点，用 $P_{H}$ 的顶点单项式作线丛的局部平凡化。
+    限制时恰好保留 $kP_{H}$ 的格点单项式，故 $\rho_{FH}$ 公式成立，也包括 $P_{H}=P_{F}$ 的情形。
+    由 Demazure 消没定理 \cite[定理~9.2.3]{cox} 及对极阶取直极限，得 $\Gamma(W_{F},\OO)=A_{F}$，且 $i>0$ 时 $H^{i}(W_{F},\OO)=0$。
+    因此 $\Gamma(W,\mathcal{N})=C$ 对每个列截段都计算导出整体截面。
+
+    记 $j\colon T^{\circ}\hookrightarrow W$。
+    在 $W_{\C}$ 上混合 Hodge 模导出范畴的可构 $t$ 结构的心中取增广闭覆盖
+    \begin{equation*}
+        \mathcal{A}^{p}=\bigoplus_{\codim F=p}i_{F*}\Q_{W_{F}},
+        \qquad S_{p}=\ker(\mathcal{A}^{p}\xrightarrow{\delta}\mathcal{A}^{p+1}).
+    \end{equation*}
+    此处常值对象均不作移位。
+    闭嵌入的直像和逆像保持这个心，见 \cite[注~4.6]{saito}、\cite[\S3.2]{petersen}。
+    在边界点，有理茎复形是以过该点的分支为顶点的单纯形的增广余链复形，参见 \cite[命题~4.7]{dupont}。
+    故 $S_{0}=j_{!}\Q_{T^{\circ}}$，$S_{d+1}=0$，并有短正合列
+    \begin{equation*}
+        0\longrightarrow S_{p}\longrightarrow\mathcal{A}^{p}
+        \longrightarrow S_{p+1}\longrightarrow 0
+    \end{equation*}
+    在导出范畴中旋转并移位，得到三角
+    \begin{equation*}
+        S_{p+1}[-p-1]\longrightarrow S_{p}[-p]
+        \longrightarrow \mathcal{A}^{p}[-p]\longrightarrow S_{p+1}[-p].
+    \end{equation*}
+    在有理层上，这些三角恰是尾段 $\mathcal{A}^{\geq p}$ 的三角。
+    事实上，位于 $p,p+1$ 次的两项复形 $[\mathcal{A}^{p}\to S_{p+1}]$ 自然包含于 $\mathcal{A}^{\geq p}$。
+    该包含在总复形、从 $p+1$ 次开始的子复形和第 $p$ 次的商复形上均为拟同构。
+    用闭元的包含把两项复形与 $S_{p}[-p]$ 识别。
+    首箭头的符号按尾段包含确定。
+    若旋转产生负号，就在首对象上作自同构 $-1$，同时改变首末两个箭头的符号。
+
+    将整个塔与 $K=Rj_{*}\Q_{T^{\circ}}$ 作张量积，再施以 $\RG(W,-)$。
+    单位映射 $\Q_{W}\to K$ 限制到 $T^{\circ}$ 上是同构，故由投影公式诱导同构 $S_{0}\to S_{0}\otimes K$。
+    总上同调上的混合 Hodge 结构与 Deligne 的相对结构一致，见 \cite[定理~4.2 及推论~4.3]{saitocomparison}，其中取空的删去除子，以 $D$ 为相对边界。
+    所得塔位于混合 Hodge 结构的导出范畴中，总上同调为 $H^{\bullet}(W,D)$，分次项为
+    \begin{equation*}
+        \bigoplus_{\codim F=p}\RG(W_{F},i_{F}^{*}K)[-p].
+    \end{equation*}
+
+    为了识别过滤，在 $W^{\mathrm{an}}$ 上考虑下列交换图，层的解析化记号从略。
+    \begin{equation}
+        \label{eq:face-comparison}
+        \begin{tikzcd}[column sep=large,row sep=large]
+            \mathcal{A}^{\bullet}_{\C}
+                \arrow[r,"\sim"] \arrow[d]
+                & \mathcal{P}^{\bullet,\bullet} \arrow[d]\\
+            \mathcal{A}^{\bullet}_{\C}\otimes_{\C}\mathcal{L}^{\bullet}
+                \arrow[r,"\sim"]
+                & \mathcal{N}^{\bullet,\bullet}
+        \end{tikzcd}
+    \end{equation}
+    上箭头为常数的包含。
+    左箭头由对数比较 $\mathcal{L}^{\bullet}\simeq Rj_{*}\C$ 下的单位映射给出，见 \cite[(3.1.7)--(3.1.8)]{deligneii}。
+    下箭头在 $W_{F}$ 上把层的逆像映到系数的张量限制。
+    两条横箭头逐列都是拟同构。
+    对下箭头，取局部边界方程 $t_{1}\cdots t_{h}=0$，其中 $W_{F}$ 由 $t_{1}=\cdots=t_{p}=0$ 给出。
+    对法向总次数为 $n>0$ 的 Taylor 项，用 $\sum_{i=1}^{p}t_{i}\partial_{t_{i}}$ 作内乘再除以 $n$，由 Cartan 公式即得核的收缩同伦。
+    级数仍局部收敛，法向变量零次项保留全部法向 $\dlog t_{i}$。
+    两条竖箭头在总复形上为拟同构，右箭头的这一性质来自上述公共核。
+    因此下行识别每个列截段，全复形上的比较则与上行通常的相对比较一致。
+
+    以下计算分次项并核对代数比较。
+    对 $a_{F}\colon O_{F}\hookrightarrow W_{F}$，单位映射
+    \begin{equation*}
+        i_{F}^{*}K\longrightarrow Ra_{F*}a_{F}^{*}i_{F}^{*}K
+    \end{equation*}
+    是同构。
+    在上述多圆盘中，茎上的映射把 $h$ 个穿孔坐标分成前 $p$ 个法向坐标和 $W_{F}$ 上的 $h-p$ 个穿孔坐标，诱导上同调的直积公式同构。
+    有理实现能检测混合 Hodge 模复形的同构。
+
+    锥的光滑性给出分裂的环面坐标图 $\Gm^{r}\times\A^{p}$，轨道为 $\Gm^{r}\times\{0\}$。
+    将 $O_{F}\times\A^{p}$ 与 $W$ 相交后，仍保留整个零截面的一个开邻域。
+    在此邻域中，开嵌入 $j$ 是 $\mathrm{id}_{O_{F}}\times k$ 的限制，其中 $k\colon\Gm^{p}\hookrightarrow\A^{p}$。
+    由开基变换和外积得
+    \begin{equation*}
+        a_{F}^{*}i_{F}^{*}K\simeq\Q_{O_{F}}\boxtimes 0^{*}Rk_{*}\Q_{\Gm^{p}},
+        \qquad
+        \RG(\Gm^{p},\Q)\xrightarrow{\ \sim\ }0^{*}Rk_{*}\Q_{\Gm^{p}} .
+    \end{equation*}
+    第二个映射是到茎的限制。小穿孔圆盘之积嵌入 $\Gm^{p}(\C)$ 是同伦等价，故该映射为同构。
+    这些映射均在混合 Hodge 理论中定义，故 Künneth 公式给出混合 Hodge 结构的同构 \eqref{eq:face-column}。
+    复共轭在 $b$ 次法向因子上的作用为 $(-1)^{b}$。
+
+    该坐标图的法坐标在 $T$ 上是特征标。
+    它们的对数微分沿包含 $W_{F}$ 的 $p$ 个分支的留数矩阵为单位阵。
+    它们和切向特征标一起给出 $W_{F}$ 上代数列的分解
+    \begin{equation*}
+        \mathcal{L}^{\bullet}|_{W_{F}}
+        \cong\Omega_{W_{F}}^{\bullet}(\log D_{F})\otimes_{\Q}
+        \bigwedge^{\bullet}\Q^{p},
+    \end{equation*}
+    其中外代数因子的微分为零。
+    在代数端，沿 $D_{F}$ 允许任意附加极阶不改变切向复形的拟同构类。
+    逐个分支增加极阶。
+    在 $t=0$ 处将极阶由 $n-1$ 增至 $n>0$ 时，$t\partial_{t}$ 的 Lie 导数在商上作用为 $-n$，故内乘再除以 $-n$ 就给出收缩同伦。
+    因为 $a_F$ 是有效 Cartier 除子之补的嵌入，所以它是仿射态射，沿极阶取直极限就计算出 $Ra_{F*}\Omega^\bullet_{O_F}$。
+    切向复形由对数 de Rham 比较对应于 $O_{F}$，每个法向生成元在相应的正向圆周上积分为 $2\pi i$。
+    所以扩张标量到 $\C$ 后，解析化在每列的导出整体截面上诱导拟同构。
+    在选择任何分解之前，图 \eqref{eq:face-comparison} 中的映射就已与所有面限制交换。
+    分解本身可以依赖于 $F$。
+    最后，$O_{F}$ 光滑，故权的下界为 $(q-b)+2b=q+b$。
+\end{proof}
+
+\subsection{Hodge 过滤}
+
+\begin{lemma}
+    \label{lem:hodge}
+    设 $\eta\in C^{p,q}$ 在形式层面满足 $\dd_{\log}\eta=0$ 及 $\delta\eta=0$。
+    假设在每个面上，其分量是环境微分 $\ell_{m}$ 与切向微分 $\dlog f$ 的 $q$ 重外积的常系数线性组合，其中 $f\in\OO(O_{F})^{\times}$。
+    则 $[\eta]\in F^{q}H^{p+q}_{\dR}(W,D)$。
+\end{lemma}
+
+\begin{proof}
+    以环面边界为初始正规交叉除子，在 $Z$ 上对 $Y$ 的理想作主化，选定边界分支次序，取标记理想 $(Z,Z,\partial Z,\mathcal{I}_Y,1)$，见 \cite[定理~1.3 及定义~2.2]{bm}。
+    所得光滑射影簇 $\overline{W}$ 在 $W$ 上方不变。
+    记 $Y$ 的约化逆像为 $A'$，环面边界各分支的严格变换之并为 $B$。
+    所有中心均在 $Y$ 上方，且没有环面边界分支含于 $Y$。
+    因此 $A'$ 与 $B$ 没有公共分支，两者之并为简单正规交叉除子。
+    对任何分支交 $B_{I}=\bigcap_{i\in I}B_{i}$，再与另一分支相交会增加余维，故其不可约分支均不含于 $A'$。
+    因此非空的 $B_{I}$ 恰为各 $W_{F}$ 的闭包，其中 $B_{\varnothing}=\overline{W}$。
+
+    令 $\overline{\mathcal{L}}^{\bullet}=\Omega_{\overline{W}}^{\bullet}(\log(A'+B))$。
+    与图 \eqref{eq:face-comparison} 中两类限制对应的 $B_{I}$ 上的项现在为
+    \begin{equation*}
+        \overline{\mathcal{P}}_{I}^{\bullet}
+        =\Omega_{B_{I}}^{\bullet}(\log(A'|_{B_{I}}))
+        \longrightarrow
+        \overline{\mathcal{N}}_{I}^{\bullet}
+        =\overline{\mathcal{L}}^{\bullet}|_{B_{I}} .
+    \end{equation*}
+    左边只许沿 $A'$ 有极点，对 $B$ 的各分支取普通拉回。
+    右边取系数限制。
+    在 $B$ 的坐标中重复前面的局部计算，把沿 $A'$ 的对数微分作为额外生成元，就得到两个横向核均为 $\overline{\mathcal{L}}^{\bullet}(-B)$，其余各列在每个形式次数上正合。
+    故该总复形映射对于形式次数过滤是过滤拟同构。
+    具体地，把边界分支排序，用弱递增的指标串给它们的交编号，由此得到单纯模型。
+    在每个边界点上方得到经过该点的分支所张成的单纯形，归一化后重复指标被去掉。
+    各 $B_I$ 给出这一模型相容的光滑射影紧化。
+    对左边，依 Deligne 的构造，将 $D$ 的闭覆盖及其到 $W$ 的映射一并考虑，该过滤诱导相对 Hodge 过滤，见 \cite[(3.2.2)]{deligneii}、\cite[(8.1.15), (8.1.19), (8.3.8)--(8.3.9)]{deligne}。
+    限制回 $W$ 即得图 \eqref{eq:face-comparison} 的右竖箭头。
+
+    环境特征标只在 $A'+B$ 上有零极点。
+    对 $B_{I}=\overline{W_{F}}$，记约化除子 $B_{I}\setminus O_{F}$ 为 $R_{I}$。
+    $O_{F}$ 上可逆函数的对数微分属于 $\Omega_{B_{I}}^{1}(\log R_{I})$，后者自然嵌入 $\overline{\mathcal{N}}_{I}^{1}$。
+    在正规交叉坐标中，这个包含保持切向对数生成元，其像恰为沿 $i\in I$ 的各 $B_{i}$ 取留数的公共核。
+    因此 $\eta$ 延拓为 $\overline{\mathcal{N}}$ 中形式次数为 $q$ 的整体余链。
+    各项局部自由，且每个 $W_{F}$ 在相应的 $B_{I}$ 中稠密，故两条闭合关系在延拓后仍成立。
+    这就证明了结论，全程只对可作上述延拓的形式使用形式次数。
+\end{proof}
+
+\subsection{正域的截断}
+
+本节余下部分假设拟阵连通且 $d\geq 1$。
+对 $u\in L_{\R}$，将 $A_{F}$ 中的系数在 $x=\exp(u)$ 处求值，并将 $\ell_{m}$ 换成 $\langle m,\dd u\rangle$，由此定义 $\operatorname{ev}_{F}$。
+指数映射后 $\Psi_{F}$ 恒正，所以所得形式在整个 $L_{\R}$ 上光滑。
+由各块的尺度不变性，$\dd\operatorname{ev}_{F}=\operatorname{ev}_{F}\dd_{\log}$。
+对总次数为 $d$ 的余链 $\eta$ 及 $R>0$，令
+\begin{equation}
+    \label{eq:face-pairing}
+    I_{R}(\eta)=\sum_{p=0}^{d}\epsilon_{p}\sum_{\codim F=p}
+    \int_{RF}\operatorname{ev}_{F}(\eta_{F}),
+    \qquad \epsilon_{0}=1,\qquad
+    \epsilon_{p+1}=(-1)^{p+1}\epsilon_{p}.
+\end{equation}
+这里 $RF$ 是关于原点放大后带诱导定向的面，积分取到此面的普通拉回。
+
+\begin{lemma}
+    \label{lem:pairing}
+    若 $\mathcal{D}\eta=0$，则
+    \begin{equation*}
+        \lim_{R\to\infty}I_{R}(\eta)=
+        \langle\sigma_{G},\comp[\eta]\rangle.
+    \end{equation*}
+\end{lemma}
+
+\begin{proof}
+    设 $H$ 为 $F$ 的余维一子面，$u\in RH$。
+    将坐标重排为 $u_{1}\geq\cdots\geq u_{N}$，按此顺序记 $J(i)=\{1,\ldots,i\}$。
+    在 $H$ 的每个分块断点都有 $u_{i}-u_{i+1}\geq R$，因为在每个顶点，相邻块的坐标分属两个不交的连续名次区间，取凸包后这一性质仍成立。
+    对这个全序取贪心基 $b_{*}\in\mathcal{B}_{H}$，记 $m_{*}=\langle b_{*},u\rangle$。
+    对 $a\in kP_{F}\cap\Z^{E}$，分部求和给出
+    \begin{equation*}
+        km_{*}-\langle a,u\rangle
+        =\sum_{i=1}^{N-1}(u_{i}-u_{i+1})
+        \bigl(kb_{*}-a\bigr)(J(i)).
+    \end{equation*}
+    右边的前缀差全是非负整数。
+    若 $a\notin kP_{H}$，则由面对应的前缀条件，在 $H$ 至少一个分块断点处前缀差为正。
+    因此归一化分子 $e^{\langle a,u\rangle-km_{*}}$ 至多为一，对每个被舍去的项则至多为 $e^{-R}$。
+    对 $J=F,H$，归一化分母 $s_{J}=e^{-m_{*}}\Psi_{J}(e^{u})$ 满足
+    \begin{equation*}
+        1\leq s_{H}\leq s_{F},\qquad
+        0\leq s_{F}-s_{H}\leq|\mathcal{B}_{F}|e^{-R},\qquad
+        |s_{F}^{-k}-s_{H}^{-k}|\leq k|\mathcal{B}_{F}|e^{-R}.
+    \end{equation*}
+    所以对每个固定分量 $\beta_{F}$，有
+    \begin{equation*}
+        \operatorname{ev}_{F}(\beta_{F})
+        -\operatorname{ev}_{H}(\rho_{FH}\beta_{F})=O_{\beta_{F}}(e^{-R})
+    \end{equation*}
+    该估计对每个系数在整个 $RH$ 上一致成立，包括所有角点。
+
+    设 $\beta$ 的总次数为 $d-1$。在 $RF$ 上应用 Stokes 定理并利用 $\epsilon_{p}$ 的递推式，得
+    \begin{equation*}
+        \begin{aligned}
+            I_{R}(\mathcal{D}\beta)
+            &=\sum_{F,H}\epsilon_{p}(-1)^{p}[F:H]\int_{RH}
+            \bigl(\operatorname{ev}_{F}(\beta_{F})
+            -\operatorname{ev}_{H}(\rho_{FH}\beta_{F})\bigr)\\
+            &=O_{\beta}\bigl((1+R)^{d-1}e^{-R}\bigr).
+        \end{aligned}
+    \end{equation*}
+    这里 $H$ 遍历 $F$ 的余维一子面，$p=\codim F$，且 $\dim H\leq d-1$。
+    由引理~\ref{lem:global}，$[\eta]$ 有一个由内部格点给出的绝对可积整体顶形式代表 $\omega$。
+    它属于公共相对核，对应的余链只在 $\Pi$ 上可能非零。
+    由引理~\ref{lem:column}，在整体复形中有 $\eta-\omega=\mathcal{D}\beta$。
+    因为 $R\Pi$ 穷尽 $L_{\R}$，$I_{R}(\omega)$ 的极限是它在正域上的积分，即所求的比较配对。
+\end{proof}
