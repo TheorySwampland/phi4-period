@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #25](25-martin-sequence-completeness.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/25-martin-sequence-completeness.md)，提交 `c239c9d` | 本次研究目标的依据 |
+| [Physics Atlas #25](25-martin-sequence-completeness.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/25-martin-sequence-completeness.md)，提交 `c239c9d` | 本次研究目标的依据 |
 | [*Feynman symmetries of the Martin and $c_2$ invariants of regular graphs*](arxiv-2304.05299v2/source/main.tex) | [arXiv:2304.05299v2](https://arxiv.org/abs/2304.05299v2) | 参考；题面所引文献 |
 | [*The five-twist identity for Feynman periods*](arxiv-2505.02578v1/source/main.tex) | [arXiv:2505.02578v1](https://arxiv.org/abs/2505.02578v1) | 参考；题面所引文献 |
 

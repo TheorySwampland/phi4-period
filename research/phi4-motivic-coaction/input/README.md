@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #8](08-phi4-motivic-coaction.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/08-phi4-motivic-coaction.md)，提交 `c239c9d` | 本次研究目标的依据 |
+| [Physics Atlas #8](08-phi4-motivic-coaction.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/08-phi4-motivic-coaction.md)，提交 `c239c9d` | 本次研究目标的依据 |
 | [*Feynman Amplitudes and Cosmic Galois group*](arxiv-1512.06409v3/source/CoactionPhysics22.tex) | [arXiv:1512.06409v3](https://arxiv.org/abs/1512.06409v3) | 参考；题面所引文献；题面未标版本，此为获取时的最新版 |
 | [*The Galois coaction on $φ^4$ periods*](arxiv-1603.04289v2/source/coaction.tex) | [arXiv:1603.04289v2](https://arxiv.org/abs/1603.04289v2) | 参考；题面所引文献 |
 | [*$φ^3$ theory at six loops*](arxiv-2505.15485v2/source/6lphi32.tex) | [arXiv:2505.15485v2](https://arxiv.org/abs/2505.15485v2) | 参考；题面所引文献 |
