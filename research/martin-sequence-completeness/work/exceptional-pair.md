@@ -4,7 +4,7 @@ Research date: 2026-11-15. This note records the original reduction of the two e
 
 ## Source
 
-The version-locked edge lists are in [the Panzer–Schnetz ancillary file](source/periods-1603.04289v2.txt), at the four corresponding Period records. The supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/source/main.tex), lines 2494–2507, explicitly treats equality of the full sequences as conjectural. Its finite evidence extends through \(r=8\), with further modular evidence described there. The five-twist paper does not resolve these pairs.
+The version-locked edge lists are in [the Panzer–Schnetz ancillary file](source/periods-1603.04289v2.txt), at the four corresponding Period records. The supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/README.md), lines 2494–2507, explicitly treats equality of the full sequences as conjectural. Its finite evidence extends through \(r=8\), with further modular evidence described there. The five-twist paper does not resolve these pairs.
 
 ## Exact first transition formula
 

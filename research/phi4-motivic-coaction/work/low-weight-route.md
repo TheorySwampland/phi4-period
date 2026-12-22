@@ -207,7 +207,7 @@ No nonrational class with zero full, saturated residue has been exhibited in an 
 
 ## Source
 
-* Brown, [arXiv:1512.06409v3](https://arxiv.org/abs/1512.06409v3), [local source](../input/arxiv-1512.06409v3/source/CoactionPhysics22.tex): §5.4 for the removed affine hyperplanes; §8.2 for the skeleton and non-affine warning; §8.5 for affine descendant spanning; §9.3 for trivial three-edge graph periods; §9.5 for the proposed weight-seven statement.
+* Brown, [arXiv:1512.06409v3](https://arxiv.org/abs/1512.06409v3), [local source](../input/arxiv-1512.06409v3/README.md): §5.4 for the removed affine hyperplanes; §8.2 for the skeleton and non-affine warning; §8.5 for affine descendant spanning; §9.3 for trivial three-edge graph periods; §9.5 for the proposed weight-seven statement.
 * Brown, [*Notes on motivic periods*, Proposition 10.7](https://arxiv.org/html/1512.06410v3), for the exact stratum-vanishing hypothesis.
 * Tapušković, [arXiv:2303.17534v1, §1.4 and §3](https://arxiv.org/html/2303.17534), for the motivic subdivision construction.
 * The affine banana form, local residue, and toric cohomology calculations above are this exploration’s explicit deductions. The banana form and B₄ calculation were developed with the delegated graphical route. The candidate planar-duality input retains the status stated in its own note.

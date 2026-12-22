@@ -179,7 +179,7 @@ B+h+\frac{4k}{3}
 \tag{13}
 \]
 
-Singleton cuts have size \(4r\) by regularity. Thus this core is \(4r\)-edge-connected. The supplied source's [Martin lower bound, `thm:martin-min`](../input/arxiv-2304.05299v2/source/main.tex) gives a strictly positive invariant, so \(A_\nu(\mathbf1)>0\). Equation (3) also gives \(A_\nu(\ell\mathbf1)\equiv A_\nu(\mathbf1)\pmod\ell\) for primes \(\ell\); therefore the family is nonzero arbitrarily far out in the positive cone. Every frame fixes \(\mathbf1\). This argument uses only integer graphs, and does not assert strict ordinary convergence at the central point.
+Singleton cuts have size \(4r\) by regularity. Thus this core is \(4r\)-edge-connected. The supplied source's [Martin lower bound, `thm:martin-min`](../input/arxiv-2304.05299v2/README.md) gives a strictly positive invariant, so \(A_\nu(\mathbf1)>0\). Equation (3) also gives \(A_\nu(\ell\mathbf1)\equiv A_\nu(\mathbf1)\pmod\ell\) for primes \(\ell\); therefore the family is nonzero arbitrarily far out in the positive cone. Every frame fixes \(\mathbf1\). This argument uses only integer graphs, and does not assert strict ordinary convergence at the central point.
 
 It follows that an all-parameter frame-symmetrized Martin identity between two same-size independent-transition core families forces one fixed frame identity. More generally, the same implication holds on any eventual open cone on which every orbit family is nonzero somewhere. The full-family conclusion then extends to all nonnegative \(t\), and the integer realization of (11) extends it to every standard nonnegative marginal tuple. The converse follows by reindexing the frame group.
 

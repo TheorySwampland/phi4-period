@@ -226,6 +226,6 @@ Over the positive base interior, $0\leq a\leq\alpha_e$ is the ordered interval f
 
 ## Source
 
-* Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), [local source](../input/arxiv-1512.06409v3/source/CoactionPhysics22.tex), §§3, 5 and 6: motic union/quotient properties, coordinate blowups and flag charts, and boundary product/factorization.
+* Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), [local source](../input/arxiv-1512.06409v3/README.md), §§3, 5 and 6: motic union/quotient properties, coordinate blowups and flag charts, and boundary product/factorization.
 * Tapušković, [*The cosmic Galois group, the sunrise Feynman integral, and the relative completion of $\Gamma_1(6)$*](https://arxiv.org/abs/2303.17534), §3: the existing subdivision morphism and graph-period comparison. The stronger total-space statement in this note is a new proposed derivation, not attributed to that paper.
 * The elementary-transform argument, maximal-core calculation, simultaneous-folding argument, and boundary bookkeeping are the exploratory derivations recorded here.

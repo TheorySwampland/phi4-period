@@ -19,7 +19,7 @@ Use a propagator of exponent \(\omega\),
 
 and normalized integration measure \(d^D x/\pi^{D/2}\). A completed conformal weighted graph has incident exponent sum \(D\) at every vertex. Its period fixes three vertices at \(0,e,\infty\), with \(|e|=1\), and integrates all remaining finite vertices. At \(D=4\), exponent one on every edge is the ordinary period normalization.
 
-The supplied [Schnetz source](../input/arxiv-2505.02578v1/source/main.tex) gives weighted completion invariance, the convergence criterion prop:conv1, and the four-point double-transposition identity cor:doublet. In its notation the propagator exponent is \(\lambda\nu\); thus its strict cut threshold \(D/\lambda\) becomes exponent sum \(D\).
+The supplied [Schnetz source](../input/arxiv-2505.02578v1/README.md) gives weighted completion invariance, the convergence criterion prop:conv1, and the four-point double-transposition identity cor:doublet. In its notation the propagator exponent is \(\lambda\nu\); thus its strict cut threshold \(D/\lambda\) becomes exponent sum \(D\).
 
 The standard conformal star Mellin representation is given in §4.1 and Appendix A of Paulos–Spradlin–Volovich, [Mellin Amplitudes for Dual Conformal Integrals](https://arxiv.org/abs/1203.6362v1). The version and download checksum are recorded in [the source provenance](source/1203.6362v1-provenance.json). The formula below is its four-point specialization, in the present propagator convention. The remaining convergence, gluing, and certificate application arguments are developed here.
 

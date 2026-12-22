@@ -30,7 +30,7 @@ The conclusion includes equality of vertex counts; equal size is not an extra hy
 
 ## Schwinger normalization
 
-The supplied [Schnetz source](../input/arxiv-2505.02578v1/source/main.tex), equation with source label “para”, writes the position period as
+The supplied [Schnetz source](../input/arxiv-2505.02578v1/README.md), equation with source label “para”, writes the position period as
 
 \[
 P_{D,\nu}(H)

@@ -6,7 +6,7 @@ The arithmetic verification in Brown–Schnetz, §§2–4, transfers to the ring
 
 This addendum concerns the coefficient calculation only. Identification with the canonical graph integrals uses the separate Green and collision constructions. It supersedes the earlier uncertainty about whether the arithmetic portion of the published proof itself requires a further motivic conjecture.
 
-The audit used the pinned [Brown–Schnetz source](source/arxiv-1208.1890v2/ZigZagv2.tex), from the Hoffman subsection through the end of §4. The precise dependency is listed below rather than inferred from the numerical conclusion of that paper.
+The audit used the pinned [Brown–Schnetz source](source/arxiv-1208.1890v2/README.md), from the Hoffman subsection through the end of §4. The precise dependency is listed below rather than inferred from the numerical conclusion of that paper.
 
 ## Formal series
 

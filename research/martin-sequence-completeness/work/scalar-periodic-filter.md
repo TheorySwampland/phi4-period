@@ -149,7 +149,7 @@ v_pR_{p-1}=2\sum_j u_j+e_{q/2}=\sum_{j<q}e_j=-2
 
 for that candidate. The pole-slope multiplier is a \(p\)-adic unit because all its indices are below \(2q\).
 
-The source [lemma `lem:Martin-pow-divisible`](../input/arxiv-2304.05299v2/source/main.tex) states \(p\mid M(G^{[p-1]})\) for four-regular graphs with at least four vertices. Conditional on endpoint transfer, the ratio valuation \(-2\) then forces the larger/source endpoint's Martin value to be divisible by \(p^3\). For endpoints with at least six vertices, the same source's equation `eq:c2-martin` states
+The source [lemma `lem:Martin-pow-divisible`](../input/arxiv-2304.05299v2/README.md) states \(p\mid M(G^{[p-1]})\) for four-regular graphs with at least four vertices. Conditional on endpoint transfer, the ratio valuation \(-2\) then forces the larger/source endpoint's Martin value to be divisible by \(p^3\). For endpoints with at least six vertices, the same source's equation `eq:c2-martin` states
 
 \[
 c_2^{(p)}(G\setminus v)\equiv\frac{M(G^{[p-1]})}{3p}\pmod p,

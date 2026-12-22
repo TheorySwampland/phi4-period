@@ -12,7 +12,7 @@ A=P(K)=6\zeta(3),\qquad B=P(O)=20\zeta(5),
 \tag{1}
 \]
 
-The period evaluations are the first two cases of the [Brown–Schnetz zigzag theorem](https://arxiv.org/abs/1208.1890v2). The first Martin values appear in the supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/source/main.tex), table first-martins, and follow from its closed zigzag formula.
+The period evaluations are the first two cases of the [Brown–Schnetz zigzag theorem](https://arxiv.org/abs/1208.1890v2). The first Martin values appear in the supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/README.md), table first-martins, and follow from its closed zigzag formula.
 
 Both graphs have two edge-disjoint triangles. The [triangle-gluing construction](product-gluing.md) therefore realizes every product of \(p\) copies of \(K\) and \(q\) copies of \(O\), where \(p,q\geq0\) and \(p+q\geq1\), as an admissible graph. Write \(\mathcal G_{p,q}\) for all graphs obtainable by such gluings; the particular available triangles and identifications may vary.
 

@@ -108,7 +108,7 @@ For homogeneous core forms, the same proof works in each integer dimension \(4k\
 
 Assume now that \(h\) is a positive integer and every edge weight in **both** completed graphs \(G,G^*\) is a nonnegative integer. Expand each weight into that many distinct parallel edges, obtaining ordinary loopless \(2h\)-regular multigraphs. The positive decompletion weights \(\alpha_e\) and raw dual weights \(\beta_e=h-\alpha_e\) are integers; zero completion weights are omitted. Keep the edge-labelled primal and dual propagators used in (2), even when several dual edges have the same endpoints.
 
-The supplied spanning-tree coefficient theorem, label `thm martin as coeff` in [Panzer–Yeats](../input/arxiv-2304.05299v2/source/main.tex), gives the compressed form
+The supplied spanning-tree coefficient theorem, label `thm martin as coeff` in [Panzer–Yeats](../input/arxiv-2304.05299v2/README.md), gives the compressed form
 
 \[
 M(G)=\frac{\prod_e\alpha_e!}{h!}

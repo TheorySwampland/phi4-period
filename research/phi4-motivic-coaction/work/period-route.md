@@ -20,7 +20,7 @@ This calculation resolves a specific possible concern: the known eight-loop fail
 
 ## Source boundary
 
-The authoritative target is [the problem statement](../input/08-phi4-motivic-coaction.md), interpreted through [the input record](../input/README.md). The local Panzer–Schnetz source is [coaction.tex](../input/arxiv-1603.04289v2/source/coaction.tex), version [1603.04289v2](https://arxiv.org/abs/1603.04289v2).
+The authoritative target is [the problem statement](../input/08-phi4-motivic-coaction.md), interpreted through [the input record](../input/README.md). The local Panzer–Schnetz source is [coaction.tex](../input/arxiv-1603.04289v2/README.md), version [1603.04289v2](https://arxiv.org/abs/1603.04289v2).
 
 Relevant source locations are:
 

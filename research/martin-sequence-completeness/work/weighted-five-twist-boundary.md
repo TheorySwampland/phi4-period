@@ -1,6 +1,6 @@
 # Boundary condition for a weighted five-twist
 
-Research date: 2026-11-15. This note fixes the exponent convention and derives the boundary and completion conditions needed to search weighted transition cores. The source is the supplied [five-twist paper](../input/arxiv-2505.02578v1/source/main.tex), especially thm:main and prop:AA. The deductions are exploratory and await independent review.
+Research date: 2026-11-15. This note fixes the exponent convention and derives the boundary and completion conditions needed to search weighted transition cores. The source is the supplied [five-twist paper](../input/arxiv-2505.02578v1/README.md), especially thm:main and prop:AA. The deductions are exploratory and await independent review.
 
 ## Dual boundary degree
 

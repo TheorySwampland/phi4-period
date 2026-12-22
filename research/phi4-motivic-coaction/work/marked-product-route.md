@@ -42,7 +42,7 @@ The source correction is essential: the triangle-free completed graph $K_{4,4}$ 
 
 The [arXiv source archive for 1603.04289v2](https://arxiv.org/src/1603.04289v2) contains the ancillary member `anc/Periods`, omitted from the initial source-only input collection. Its completed edge lists for $P_{3,1},P_{4,1},P_{5,1},P_{6,3},P_{6,4}$ have been extracted into [marked-product-source.json](marked-product-source.json), with source and SHA-256 provenance. No analytic evaluation from that file is used as a canonical motivic identity.
 
-The local paper also explicitly identifies $P_{6,4}$ with $K_{4,4}$ and records the analytic relation $P_{6,4}=12P_4P_3-16P_{6,3}$ at [source lines 1288–1294](../input/arxiv-1603.04289v2/source/coaction.tex).
+The local paper also explicitly identifies $P_{6,4}$ with $K_{4,4}$ and records the analytic relation $P_{6,4}=12P_4P_3-16P_{6,3}$ at [source lines 1288–1294](../input/arxiv-1603.04289v2/README.md).
 
 The completed edge set for $C_{6,3}$ is
 

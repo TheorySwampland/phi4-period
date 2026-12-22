@@ -116,4 +116,4 @@ Interior of the Newton polytope makes \(e^{-\sigma}\) integrable. Integrating th
 
 ## Source and status
 
-The graph-period convergence and no-two-vertex-cut facts are taken from the supplied problem and [Panzer–Yeats](../input/arxiv-2304.05299v2/source/main.tex). The Laurent change of variables, convexity argument, and lattice derivation are given in full above. Their role is to establish hypotheses for the proposed analytic recovery argument; they alone do not establish period recovery.
+The graph-period convergence and no-two-vertex-cut facts are taken from the supplied problem and [Panzer–Yeats](../input/arxiv-2304.05299v2/README.md). The Laurent change of variables, convexity argument, and lattice derivation are given in full above. Their role is to establish hypotheses for the proposed analytic recovery argument; they alone do not establish period recovery.

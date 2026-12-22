@@ -89,7 +89,7 @@ This supplies a finite certificate framework for the sequence side. It provides 
 ## Source
 
 * [Specified problem](../input/25-martin-sequence-completeness.md).
-* [Panzer–Yeats source](../input/arxiv-2304.05299v2/source/main.tex): labels `prop:edge-cuts`, `thm:Martin=ST-partitions`, `martin-power-from-diagonal`, and `cor p recursive`.
+* [Panzer–Yeats source](../input/arxiv-2304.05299v2/README.md): labels `prop:edge-cuts`, `thm:Martin=ST-partitions`, `martin-power-from-diagonal`, and `cor p recursive`.
 * [Creative telescoping for rational functions using the Griffiths–Dwork method](https://arxiv.org/abs/1301.4313), Bostan–Lairez–Salvy, 2013.
 
 The size limit and explicit separation bound have complete elementary derivations above; they have not been assigned a separate independent review.

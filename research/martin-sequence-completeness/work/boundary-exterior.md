@@ -48,7 +48,7 @@ After deleting \(u\), extending the same fixed exterior forests to spanning tree
 
 holds for each fixed outside coloring. Its bijection changes only the star edges or transition edges, so the auxiliary forests \(L_i\) remain fixed. Summing the identity over the outside colorings proves equality of the two sides of (1) after pairing with the arbitrary tuple \(\mathbf R\). Equality for all such tuples is exactly (1). ∎
 
-This argument uses the local combinatorial proposition with source label “prop:pruefer-bij” from the [supplied Panzer–Yeats source](../input/arxiv-2304.05299v2/source/main.tex), rather than assuming that the surrounding graph is regular. In particular, no claim that each boundary partition survives the bijection is made. The four-star counterexample in [five-twist.md](five-twist.md) concerns the stronger and false entrywise recurrence.
+This argument uses the local combinatorial proposition with source label “prop:pruefer-bij” from the [supplied Panzer–Yeats source](../input/arxiv-2304.05299v2/README.md), rather than assuming that the surrounding graph is regular. In particular, no claim that each boundary partition survives the bijection is made. The four-star counterexample in [five-twist.md](five-twist.md) concerns the stronger and false entrywise recurrence.
 
 ## Four-terminal twist in the quotient
 
@@ -98,7 +98,7 @@ To see this, a forest cannot contain two parallel copies of the same edge. For e
 
 If the original network is internally 4-regular, then \(Q^{[r]}\) is internally \(4r=2k\)-regular. If its paired boundary degrees agree, so do those after duplication. Applying (2), or (3) in the circular-planar case, and canceling the scalar in (4) proves the corresponding equality for \(F_{Q,r}\) for every positive integer \(r\). The transition graphs occurring during the proof need not be uniform edge duplications of a single base graph; they are handled by the labeled-edge convention throughout.
 
-For the five-twist construction, the unit-weight quadrilateral-face condition makes the relative dual internally 4-regular, and invariance of the relevant outer-side edge totals makes its paired boundary degrees agree. These are exactly the hypotheses appearing in the proof of Theorem “thm:main” in the [supplied Schnetz source](../input/arxiv-2505.02578v1/source/main.tex). Transporting (3) back through the relative planar-dual forest map is the remaining separate step.
+For the five-twist construction, the unit-weight quadrilateral-face condition makes the relative dual internally 4-regular, and invariance of the relevant outer-side edge totals makes its paired boundary degrees agree. These are exactly the hypotheses appearing in the proof of Theorem “thm:main” in the [supplied Schnetz source](../input/arxiv-2505.02578v1/README.md). Transporting (3) back through the relative planar-dual forest map is the remaining separate step.
 
 ## Elementary support constraint
 

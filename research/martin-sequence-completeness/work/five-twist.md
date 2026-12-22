@@ -6,7 +6,7 @@ Continuation: the obstruction described here has since been resolved in the univ
 
 ## Source boundary
 
-The supplied [five-twist source](../input/arxiv-2505.02578v1/source/main.tex), Theorem `thm:main`, proves a period identity for a planar four-terminal insertion whose internal faces satisfy a degree condition. For unit edge weights in dimension four, these internal faces are quadrilaterals. Relative planar duality turns the insertion into an internally 4-regular network, and an ordinary double transposition there corresponds to the desired reflection in the original insertion.
+The supplied [five-twist source](../input/arxiv-2505.02578v1/README.md), Theorem `thm:main`, proves a period identity for a planar four-terminal insertion whose internal faces satisfy a degree condition. For unit edge weights in dimension four, these internal faces are quadrilaterals. Relative planar duality turns the insertion into an internally 4-regular network, and an ordinary double transposition there corresponds to the desired reflection in the original insertion.
 
 The [v2 revision](https://arxiv.org/html/2505.02578v2), immediately after equation (23), states that all direct identities within the four-regular class through eleven loops are already ordinary-twist consequences. The independent examples pass outside that class. The exceptional eight-loop pairs $P_{8,30},P_{8,36}$ and $P_{8,31},P_{8,35}$ are explicitly not explained by the five-twist. Thus a new proof of Martin invariance would need either a general identity or genuinely new higher-loop/in-between-class applications.
 

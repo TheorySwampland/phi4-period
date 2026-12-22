@@ -33,7 +33,7 @@ F_g=
 
 Here \(\eta(s)=\sum_{n\geq1}(-1)^{n-1}n^{-s}\). The change from the paper's loop parameter to \(g=\ell-1\) accounts for the parity convention.
 
-The supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/source/main.tex), equation Martin(C12), gives
+The supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/README.md), equation Martin(C12), gives
 
 \[
 m(g)=\frac{(3g+7)2^g+2(-1)^g}{9}.

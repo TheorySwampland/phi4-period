@@ -113,5 +113,5 @@ This does not yet upgrade the unconditional bottom-weight result to Hodge weight
 
 ## Source
 
-* Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), [version-locked local source](../input/arxiv-1512.06409v3/source/CoactionPhysics22.tex): §5 for the blowup construction and total boundary, §6 for graph motives, and §9.3 for the single-loop lemma and the three-edge parenthetical.
+* Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), [version-locked local source](../input/arxiv-1512.06409v3/README.md): §5 for the blowup construction and total boundary, §6 for graph motives, and §9.3 for the single-loop lemma and the three-edge parenthetical.
 * All further claims in this note are the explicit derivation above and are subject to the candidate-result status stated at the start.

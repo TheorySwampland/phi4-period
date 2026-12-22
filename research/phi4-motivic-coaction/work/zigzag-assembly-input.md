@@ -193,6 +193,6 @@ This note does not independently inspect the geometric proofs of simultaneous re
 
 ## Source
 
-* Brown–Schnetz, [version-locked source](source/arxiv-1208.1890v2/ZigZagv2.tex), §1.2 for the overlap identity and §5 for $v=\widetilde w01w$, the sign, recurrence and coefficient extraction.
+* Brown–Schnetz, [version-locked source](source/arxiv-1208.1890v2/README.md), §1.2 for the overlap identity and §5 for $v=\widetilde w01w$, the sign, recurrence and coefficient extraction.
 * [zigzag-motivic-coefficient.md](zigzag-motivic-coefficient.md) for the formal series, complete arithmetic dependency and puncture-order proof.
 * [zigzag-kernel-chain.md](zigzag-kernel-chain.md) and [zigzag-moving-green.md](zigzag-moving-green.md) for the actual total-chain inputs to which (7) applies.

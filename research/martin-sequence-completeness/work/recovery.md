@@ -4,7 +4,7 @@ Status: a proposed complete proof of the implication “equal Martin sequences i
 
 ## Source and normalization
 
-For a completed graph on $n$ vertices, put $H=G\setminus v$, $m=2n-4$, and $d=m-1$. Panzer–Yeats’ Corollary 5.20, equation `eq:martin-power-diagonal` in [the supplied source](../input/arxiv-2304.05299v2/source/main.tex), gives
+For a completed graph on $n$ vertices, put $H=G\setminus v$, $m=2n-4$, and $d=m-1$. Panzer–Yeats’ Corollary 5.20, equation `eq:martin-power-diagonal` in [the supplied source](../input/arxiv-2304.05299v2/README.md), gives
 
 $$
 a_r=[x_1^r\cdots x_m^r]\Psi_H^{2r}

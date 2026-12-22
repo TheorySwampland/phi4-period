@@ -126,5 +126,5 @@ The calculation gives a specific geometric route to those questions. It does not
 
 ## Source
 
-* Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), [version-locked local source](../input/arxiv-1512.06409v3/source/CoactionPhysics22.tex), §§5–6 for coordinate blowup models and avoidance of the positive simplex, §9.4 for the proposed planar-duality graph-period relation, and §9.5 for the conditional low-weight discussion.
+* Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), [version-locked local source](../input/arxiv-1512.06409v3/README.md), §§5–6 for coordinate blowup models and avoidance of the positive simplex, §9.4 for the proposed planar-duality graph-period relation, and §9.5 for the conditional low-weight discussion.
 * The relative-modification lemma, common-model comparison, and framed Cremona calculation are the candidate derivation given above. The specific tension with the source is documented in [banana-reduction.md](banana-reduction.md).

@@ -13,7 +13,7 @@ r,\qquad r+a,\qquad a,\qquad b,\qquad c.
 \tag{1}
 \]
 
-The supplied [five-twist theorem](../input/arxiv-2505.02578v1/source/main.tex), source label thm:main, requires each internal face of length \(N\) to have exponent sum
+The supplied [five-twist theorem](../input/arxiv-2505.02578v1/README.md), source label thm:main, requires each internal face of length \(N\) to have exponent sum
 
 \[
 2r(N-2).

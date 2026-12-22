@@ -164,6 +164,6 @@ This calculation removes the previously identified higher Tate classes in one co
 
 ## Source
 
-* Brown’s [version-locked source](../input/arxiv-1512.06409v3/source/CoactionPhysics22.tex), §8.2, supplies the weight-skeleton framework; §9.3 supplies the top relative motive of a single-vertex graph.
+* Brown’s [version-locked source](../input/arxiv-1512.06409v3/README.md), §8.2, supplies the weight-skeleton framework; §9.3 supplies the top relative motive of a single-vertex graph.
 * The incidence, Künneth, and connecting-map calculations above are explicit derivations for this batch. The delegated graphical route supplied the closed-form incidence ranks and the refinement caveat.
 * The conditional banana application uses the existing candidate comparison without independently reviewing it.

@@ -236,6 +236,6 @@ Letting \(\delta\downarrow0\) proves (3).
 
 ## Source and scope
 
-The period normalization and \(P(K_4)=6\zeta(3)\) are given in the [supplied Schnetz source](../input/arxiv-2505.02578v1/source/main.tex), equation with source label “PG” and the paragraph following its parametric formula. The shell, cutoff-bubble, and squeeze calculations are derived above.
+The period normalization and \(P(K_4)=6\zeta(3)\) are given in the [supplied Schnetz source](../input/arxiv-2505.02578v1/README.md), equation with source label “PG” and the paragraph following its parametric formula. The shell, cutoff-bubble, and squeeze calculations are derived above.
 
 The result concerns this split collision pattern with \(B,D,0\) distinct. It does not identify the asymptotic of an aligned pattern with marginal proper subclusters. The proof establishes the leading logarithmic coefficient and an \(o(\log(1/\epsilon))\) remainder; a sharper bounded remainder would require additional estimates not used here.

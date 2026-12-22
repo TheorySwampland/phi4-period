@@ -7,7 +7,7 @@ M(P_{8,30}^{[r]})=M(P_{8,36}^{[r]})\qquad(r\geq1).
 \tag{1}
 \]
 
-The combinatorial argument uses only the Martin recursion and the balanced-twist theorem from the supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/source/main.tex), respectively the statements labeled def:Martin-intro and prop:twist. It does not use period recovery, numerical integration, or any finite-prefix inference. Together with the separately proposed [recovery theorem](recovery.md), (1) implies the corresponding equality of periods. **Continuation:** the [direct weighted-integral proof](star-triangle-period.md) now obtains that period equality and the full positive Mellin-family equality from the same certificate, independently of recovery. These are exploration results pending independent review; novelty has not been established. The general completeness conjecture and the other exceptional pair remain unresolved.
+The combinatorial argument uses only the Martin recursion and the balanced-twist theorem from the supplied [Panzer–Yeats source](../input/arxiv-2304.05299v2/README.md), respectively the statements labeled def:Martin-intro and prop:twist. It does not use period recovery, numerical integration, or any finite-prefix inference. Together with the separately proposed [recovery theorem](recovery.md), (1) implies the corresponding equality of periods. **Continuation:** the [direct weighted-integral proof](star-triangle-period.md) now obtains that period equality and the full positive Mellin-family equality from the same certificate, independently of recovery. These are exploration results pending independent review; novelty has not been established. The general completeness conjecture and the other exceptional pair remain unresolved.
 
 ## Local identity
 

@@ -13,7 +13,7 @@ c(S):=\sum_{i\in S,\ j\notin S}\omega_{ij}>D.
 \tag{1}
 \]
 
-The supplied [Schnetz source](../input/arxiv-2505.02578v1/source/main.tex) explicitly allows real edge weights and states the completed convergence criterion as prop:conv1. With its weights multiplied by \(\lambda\), this is exactly (1). The completed period is finite and positive. Its integrand has no sign cancellations, even when some exponents are negative.
+The supplied [Schnetz source](../input/arxiv-2505.02578v1/README.md) explicitly allows real edge weights and states the completed convergence criterion as prop:conv1. With its weights multiplied by \(\lambda\), this is exactly (1). The completed period is finite and positive. Its integrand has no sign cancellations, even when some exponents are negative.
 
 Regularity rewrites (1) as
 

@@ -12,9 +12,9 @@ The following author sources were downloaded from version-specific arXiv URLs. O
 
 | Source | Local record |
 | --- | --- |
-| Brown–Schnetz, *Proof of the zig-zag conjecture*, arXiv:1208.1890v2 | [ZigZagv2.tex](source/arxiv-1208.1890v2/ZigZagv2.tex) |
-| Schnetz, *Graphical functions and single-valued multiple polylogarithms*, arXiv:1302.6445v1 | [gf.tex](source/arxiv-1302.6445v1/gf.tex) |
-| Brown–Dupont, *Single-valued integration and double copy*, arXiv:1810.07682v3 | [main1.tex](source/arxiv-1810.07682v3/main1.tex) |
+| Brown–Schnetz, *Proof of the zig-zag conjecture*, arXiv:1208.1890v2 | [ZigZagv2.tex](source/arxiv-1208.1890v2/README.md) |
+| Schnetz, *Graphical functions and single-valued multiple polylogarithms*, arXiv:1302.6445v1 | [gf.tex](source/arxiv-1302.6445v1/README.md) |
+| Brown–Dupont, *Single-valued integration and double copy*, arXiv:1810.07682v3 | [main1.tex](source/arxiv-1810.07682v3/README.md) |
 
 The 2013 Schnetz version is used because its theorem numbering matches the zigzag paper's citation.
 

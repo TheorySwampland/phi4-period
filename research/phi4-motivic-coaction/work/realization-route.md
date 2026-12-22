@@ -171,5 +171,5 @@ Graph-class constraints and low-loop enumeration are handled separately in the g
 
 ## Source
 
-* Francis Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), version 3; the version-locked [local source](../input/arxiv-1512.06409v3/source/CoactionPhysics22.tex) was used. Relevant locations are §7.2–7.5 (canonical periods, coaction, cyclic representation, face morphism), §8.2–8.5 (skeleton, finiteness, affine comparison), §9.2–9.3 (minimal Betti-visible quotient and bottom weight), and §9.5 (the target conjecture and conditional wheel discussion).
+* Francis Brown, [*Feynman amplitudes, coaction principle, and cosmic Galois group*](https://arxiv.org/abs/1512.06409v3), version 3; the version-locked [local source](../input/arxiv-1512.06409v3/README.md) was used. Relevant locations are §7.2–7.5 (canonical periods, coaction, cyclic representation, face morphism), §8.2–8.5 (skeleton, finiteness, affine comparison), §9.2–9.3 (minimal Betti-visible quotient and bottom weight), and §9.5 (the target conjecture and conditional wheel discussion).
 * The group-factor criterion, finite certificate, loop criterion, and face-deficit calculation above are supplied with their own derivations. They do not depend on period-map injectivity.
