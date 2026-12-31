@@ -49,7 +49,7 @@ The formalization record at revision `b3540d760ea505fa79580a1fc5e605c572bbb276` 
 
 ## Provenance · 固定版本
 
-The statement checked on 2026-12-12 was the 2026-10-08 text of Problem 8 at revision `2488fbb697a7dd542e85dccd35baa1ad87614cc2`, unchanged at `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`. Its Git blob is `a6b01edc8c4007f8b44813342f75140e6f4dea80` and the exact text has SHA-256 `1455f02e01c61e19c859148009e3bb84e7e4294e1fe67cb3f5c2c0bb66bf4404`. The two reference copies with expanded links have matching SHA-256 `57e164670f457405898fad01292466c7d6770c06ebc2843ee50d059a8806db5c`. The source snapshot is access-controlled. The public mathematical formulation is [Brown, Definition 9.6 and Conjecture 2](https://arxiv.org/pdf/1512.06409v3#page=53).
+The statement checked on 2026-12-12 was the 2026-10-08 text of Problem 8 at revision `2488fbb697a7dd542e85dccd35baa1ad87614cc2`, unchanged at `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`. Its Git blob is `a6b01edc8c4007f8b44813342f75140e6f4dea80` and the exact text has SHA-256 `1455f02e01c61e19c859148009e3bb84e7e4294e1fe67cb3f5c2c0bb66bf4404`. The two reference copies with expanded links have matching SHA-256 `37832ababd17748829878dc4b51ea5d1f8795c71d9e5ac0e5c3ce1573918c0e1`. The source snapshot is access-controlled. The public mathematical formulation is [Brown, Definition 9.6 and Conjecture 2](https://arxiv.org/pdf/1512.06409v3#page=53).
 
 早期工作稿保留了前三边分区和最后的有理换元，也指出中间的相对标架传递尚有缺口。下列各版本按数学内容列出。版本标识只供持有原稿者查对，独立副本无须访问这些历史记录。
 
